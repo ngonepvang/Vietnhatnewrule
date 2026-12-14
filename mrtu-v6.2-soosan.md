@@ -1,5 +1,5 @@
 # Instruction v6.2 — Xe tải cẩu Soosan (bản con của v6.0) — Site Map / Revision Baseline
-Phiên bản: v6.2.4 · Cập nhật 13/11/2026
+Phiên bản: v6.2.5 · Cập nhật 26/11/2026
 Nguồn đối chiếu: sitemap chốt 22/08/2026 · bổ sung 26/08/2026 · rà soát & cập nhật live Haravan 13/11/2026
 
 > **Bản chốt sitemap 22/08/2026 & hợp nhất KL270 ngày 13/11/2026.** Slug đang live và 301 đã chốt — không bàn lại. Phạm vi cụm và nguồn dữ liệu xem mục 0.
@@ -37,7 +37,8 @@ Không ghi số lượng ở đây. Nguồn duy nhất là chính các danh sác
 | --- | --- | --- |
 | Product | mục 4 | Cột Trạng thái phân biệt Live / Đã ẩn (301) |
 | Model cẩu | mục 2 | Danh sách khoá, thêm bằng lệnh `~~6.2` |
-| Pillar | `/pages/xe-tai-gan-cau` | Dùng chung toàn ngành cẩu |
+| Pillar toàn ngành | `/pages/xe-tai-gan-cau` | Dùng chung toàn ngành cẩu |
+| Pillar hãng Soosan | `/pages/cau-soosan` | Hub cẩm nang cẩu Soosan toàn diện (live 26/11/2026) |
 | Collection hãng | `/collections/cau-soosan` | |
 | Collection tải trọng | mục 3 | Dùng chung đa hãng |
 | Blog | mục 5 | |
@@ -81,8 +82,9 @@ Model mới chỉ được thêm bằng lệnh `~~6.2`, kèm đủ thông số c
 
 | Tầng | URL | Vai | Trạng thái |
 | --- | --- | --- | --- |
-| Pillar | `/pages/xe-tai-gan-cau` | Tổng quan toàn ngành, không nhắm hãng | ✅ Giữ — rà bỏ mốc năm lỗi thời (13/11/2026) |
-| Collection hãng | `/collections/cau-soosan` | Danh mục toàn cụm Soosan | ✅ Live — cập nhật chuẩn v6.H.5 & bỏ N270 (13/11/2026) |
+| Pillar toàn ngành | `/pages/xe-tai-gan-cau` | Tổng quan toàn ngành, không nhắm hãng | ✅ Giữ — rà bỏ mốc năm lỗi thời (13/11/2026) |
+| Pillar hãng Soosan | `/pages/cau-soosan` | Hub cẩm nang cẩu Soosan toàn diện, dải 3–15T | ✅ Live — khởi tạo 26/11/2026 chuẩn v6.H |
+| Collection hãng | `/collections/cau-soosan` | Danh mục toàn cụm Soosan | ✅ Live — cập nhật chuẩn v6.H.5, đổi Title 'Xe tải gắn cẩu Soosan' & liên kết Pillar (26/11/2026) |
 | Collection tải trọng | `/collections/xe-tai-gan-cau-3-tan` | Đa hãng theo mức tải | ✅ Giữ |
 | Collection tải trọng | `/collections/xe-tai-gan-cau-5-tan` | Đa hãng | ✅ Giữ |
 | Collection tải trọng | `/collections/xe-tai-gan-cau-7-8-tan` | Đa hãng — giữ từ khoá "xe tải gắn cẩu 8 tấn" | ✅ Giữ |
@@ -228,6 +230,7 @@ Nguồn hợp lệ theo thứ tự ưu tiên: hồ sơ đăng kiểm → catalog
 | Từ khoá | Intent | Loại trang | URL sở hữu |
 | --- | --- | --- | --- |
 | xe tải gắn cẩu là gì · cẩu tự hành là gì | Thông tin | Pillar | `/pages/xe-tai-gan-cau` |
+| cẩu Soosan · cẩu tự hành Soosan · cẩu Soosan là gì | Thông tin & Hub | Pillar hãng | `/pages/cau-soosan` |
 | xe tải gắn cẩu Soosan · xe cẩu Soosan | Thương mại | Collection hãng | `/collections/cau-soosan` |
 | xe tải gắn cẩu 8 tấn | Thương mại | Collection tải trọng | `/collections/xe-tai-gan-cau-7-8-tan` |
 | xe tải gắn cẩu 15 tấn | Thương mại | Collection tải trọng | `/collections/xe-tai-gan-cau-15-tan` |
@@ -267,6 +270,7 @@ Mỗi Product một Purple Cow khác nhau. Kho còn trống ⇒ khi viết bài,
 
 ## 12. Nhật ký
 
+- **26/11/2026 — v6.2.5.** Khởi tạo Pillar Page cấp thương hiệu Soosan và chuẩn hóa toàn diện tín hiệu nhận diện Head Keywords: ① Tạo mới live trang Pillar [`/pages/cau-soosan`](file:///pages/cau-soosan) (ID Haravan `1004540858`, Title: *"Cẩu Soosan Là Gì? Xuất Xứ, Cách Đọc Mã SCS & Bảng Giá 2026"*), chuẩn v6.H tích hợp đầy đủ số cốt lõi 8 model cẩu Soosan, bảng giá 2 tầng, ma trận xe nền và liên kết điều hướng 15 sản phẩm xe + 6 bài blog trục. ② Cập nhật `/collections/cau-soosan`: đổi Title hiển thị từ `SOOSAN` sang `Xe tải gắn cẩu Soosan`, đặt banner callout dẫn thẳng về Pillar Page. ③ Chạy batch script cập nhật internal link 2 chiều từ toàn bộ 6 bài blog trục Soosan và 15 sản phẩm xe nền trỏ về `/pages/cau-soosan`. ④ Khai báo và nộp lại toàn bộ Sitemaps lên Google Search Console (`sc-domain:vietnhatcorp.net`), hoàn tất URL Inspection.
 - **13/11/2026 — v6.2.4.** Cập nhật trạng thái live toàn cụm sau đợt rà soát & tối ưu SEO Haravan + GSC: ① Bỏ hẳn Dongfeng N270 (#4 cũ `dongfeng-n270-gan-cau-scs746l-8-tan`) khỏi cụm Soosan vì là cabin cũ; ẩn sản phẩm cũ trên Website & POS, gỡ khỏi collection `cau-soosan` và thiết lập **301 Redirect** sang #14 `/products/kl270-gan-cau-scs746l-8-tan`. ② Cập nhật #14 Dongfeng KL270 theo Spec Sheet Soosan Vina Motor (`DFL1250A13` 6×4, động cơ `ISD270 50`, tải hàng `8.950 kg`, thùng `8.080 × 2.385 × 650 mm`, tổng tải `24.000 kg`, giữ đủ 2 biến thể Cơ bản & Cảnh báo quá tải) và cập nhật toàn bộ internal link từ `cau-soosan`, các Product Soosan & Blog B1/B4/B6 về KL270. ③ Hoàn thiện live #15 `b180-gan-cau-scs524-5-tan` và toàn bộ các bài Blog trục B1–B6; đồng bộ mục 8.1 với thông số đã xác minh của các model Soosan; bỏ các mốc năm lỗi thời, `Default Title`, chuỗi cấm 10.1 và bổ sung đủ ALT ảnh.
 - **09/09/2026 — v6.2.3.** Đồng bộ với v6.0.10 + v6.H (6.H.3). ① Mục 0.0: bỏ tham chiếu "mục 14B Design System" và "mục 25B" (không còn tồn tại) → trỏ v6.H H1–H10 và v6.0 mục 15; ghi rõ phiên bản file mẹ. ② Thêm **mục 0.0.1 Luật khuyết dữ liệu** — bảng ánh xạ "CẦN BỔ SUNG trong file này → bỏ dòng/bỏ khối trong bài", danh sách chuỗi cấm, trỏ C21/C22 + P1–P22. ③ Mục 8: đổi "Luật 4 con số" → **Luật số cốt lõi**; chỉ ① ② ③ chặn xuất bản, ④ chiều cao nâng móc thiếu thì bỏ dòng không chặn (đồng bộ quyết định đã chốt ở 6.1); **xoá câu ra lệnh ghi "Đang cập nhật"** — đây là nguồn gốc lỗi lọt chữ nội bộ vào bài đã đăng. ④ Mục 4.1: bổ sung "không ghi chú cạnh link" cho URL chưa live. ⑤ Mục 4.3: thêm việc rà lại Product live theo mục 10.1. ⑥ Mục 6: thêm điều kiện đủ số cốt lõi mới viết B1/B3. ⑦ Mục 8.1: thêm cảnh báo trạng thái + ưu tiên lấy dữ liệu SCS746L/SCS1516S. ⑧ Mục 11: bổ sung đường thoát Purple Cow từ nguồn dịch vụ. ⑨ Vô hiệu câu "mọi file HTML xuất ra phải có nút copy" ở nhật ký 22/08 — trái v6.H H9 (đầu ra là 1 file thân bài sạch, không nút copy, không khung xem trước). ⑩ Bỏ thẻ `<aside>` ở đầu file, thay bằng blockquote. Không đổi slug, mã model, sitemap, registry.
 - **29/08/2026** — v6.2.2. Bỏ hẳn mục 0 "Trạng thái tổng quan" có cột Số lượng; mục 0 nay là "Phạm vi cụm", chỉ trỏ nguồn, không khai số. Siết mục 0.1: cấm khai số ở mọi nơi kể cả bảng nội bộ. Sửa aside và mục 10 cho khớp. Gộp đề xuất blog `cau-soosan-co-tot-khong` vào B5. Bổ sung thứ tự ưu tiên nguồn ở mục 8.1. Lý do gốc: hai chỗ cùng khai một con số đã gây sai lệch 13/14.

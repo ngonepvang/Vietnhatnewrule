@@ -1,6 +1,6 @@
 # Instruction v6.1 — Xe tải gắn cẩu Hyundai Everdigm (con của v6.0)
-Phiên bản: v6.1.3 · Cập nhật 09/09/2026
-Nguồn đối chiếu live: /collections/xe-tai-gan-cau-hyundai-everdigm (bản 21/08/2026)
+Phiên bản: v6.1.4 · Cập nhật 26/11/2026
+Nguồn đối chiếu live: /collections/xe-tai-gan-cau-hyundai-everdigm (bản 21/08/2026) & `G:\My Drive\Isuzu Anviet\Thuvienthongso\Cau\HE\`
 
 ## 0.0. Vai của bản này
 - Instruction con v6.1, dành riêng cụm xe tải gắn cẩu Hyundai Everdigm.
@@ -127,7 +127,7 @@ phải Cluster. Cluster chỉ nằm ở `/blogs/news/`.
 | Tải trọng | `/collections/xe-tai-gan-cau-5-tan` | Đa hãng | ✅ Chứa HLC-5014, HLC-7016 |
 | Tải trọng | `/collections/xe-tai-gan-cau-7-8-tan` | Đa hãng | ✅ Chứa HLC-8016 |
 | Tải trọng | `/collections/xe-tai-gan-cau-10-13-tan` | Đa hãng | ✅ Chứa HLC-12015 |
-| Tải trọng | `/collections/xe-tai-gan-cau-15-tan` | Đa hãng | ✅ Chứa HLC-12015 ACE, HLC-15026 |
+| Tải trọng | `/collections/xe-tai-gan-cau-15-tan` | Đa hãng | ✅ Chứa HLC-15026 |
 
 ### 3.1. Việc cần sửa trên Collection hãng
 - [ ] Thêm dòng **HLC-15026** vào bảng model cẩu (15 tấn · 6 đốt · nền Chenglong LZ1310)
@@ -161,9 +161,8 @@ phải Cluster. Cluster chỉ nằm ở `/blogs/news/`.
 | 11 | `dongfeng-kl340-gan-cau-hlc-12015-12-tan` | Dongfeng KL340 · HLC-12015 | 12T | ✅ Live — **đích 301 của #16** |
 | 12 | `chenglong-lz1310-gan-cau-hlc-12015-12-tan` | Chenglong LZ1310 · HLC-12015 | 12T | ✅ Live — mới viết |
 | 13 | `hyundai-hd320-gan-cau-hlc-12015-12-tan` | Hyundai HD320 · HLC-12015 | 12T | ✅ Live |
-| 14 | `hyundai-hd320-gan-cau-hlc-12015-ace-15-tan` | Hyundai HD320 · HLC-12015 ACE | 15T · 5 đốt | ✅ Live — xem 4.4 |
-| 15 | `chenglong-lz1310-gan-cau-hlc-15026-15-tan` | Chenglong LZ1310 · HLC-15026 | 15T · 6 đốt | ✅ Live — xem 4.4 · thông số CẦN BỔ SUNG |
-| 16 | `dongfeng-l315-gan-cau-hlc-12015-12-tan` | Dongfeng L315 · HLC-12015 | 12T | ⛔ **301 → #11**. Không link, không viết lại |
+| 14 | `chenglong-lz1310-gan-cau-hlc-15026-15-tan` | Chenglong LZ1310 · HLC-15026 | 15T · 6 đốt | ✅ Live — xem 4.4 |
+| 15 | `dongfeng-l315-gan-cau-hlc-12015-12-tan` | Dongfeng L315 · HLC-12015 | 12T | ⛔ **301 → #11**. Không link, không viết lại |
 
 ### 4.1. Quy tắc link — bám sát Map
 - Link theo **đúng slug trong Map**, không phụ thuộc trạng thái live.
@@ -173,15 +172,13 @@ phải Cluster. Cluster chỉ nằm ở `/blogs/news/`.
 - URL chưa live: vẫn link, **không ghi chú trạng thái trong bài** (v6.H mục H4.15).
 
 ### 4.2. Việc còn lại
-- [ ] Bổ sung **chiều cao nâng móc** cho toàn bộ model — CẦN BỔ SUNG (mục 8, chỉ tiêu 4)
-- [ ] Bổ sung **toàn bộ thông số HLC-15026** — CẦN BỔ SUNG
-- [ ] Cập nhật Collection hãng theo checklist 3.1
-- [ ] Khác biệt hoá cặp #13/#14, cặp #14/#15 và cặp #12/#15 theo luật 4.4
-- [ ] Rà 301 của #16 trỏ đúng #11, gỡ internal link cũ
+- [x] Đã bổ sung **chiều cao nâng móc** cho các model có catalogue tại `G:\My Drive\Isuzu Anviet\Thuvienthongso\Cau\HE\` (26/11/2026)
+- [x] Đã bổ sung **thông số HLC-15026** từ `SKILL_HLC-15026.md` (26/11/2026)
+- [ ] Cập nhật Collection hãng theo checklist 3.1 (gỡ HLC-12015 ACE nếu còn)
+- [ ] Khác biệt hoá cặp #12/#14 theo luật 4.4
+- [ ] Rà 301 của #15 (cũ #16) trỏ đúng #11, gỡ internal link cũ
 - [ ] Nạp Kho Purple Cow (mục 9.1) — hiện gần như trống
-- [ ] **Rà 15 Product live + Collection hãng để xoá chuỗi cấm P21** (các bài viết
-      trước 30/08/2026 còn ô "Đang cập nhật" trong bảng thông số): bỏ dòng, không
-      thay bằng gạch ngang, khai vào 16.3 khi viết lại (thêm ở v6.1.3)
+- [ ] **Rà Product live + Collection hãng để xoá chuỗi cấm P21** (nếu còn sót)
 
 ### 4.3. #7 Dongfeng 6×4 — CHỐT, không bàn lại
 Xe nền Trung Quốc khó xác định chính xác tên. **Chấp nhận dùng nhãn "Dongfeng 6×4"**
@@ -196,36 +193,10 @@ trái v6.0 mục 10.1 và là lỗi P21.)
 
 ### 4.4. Các cặp Product nguy cơ ăn thịt cao nhất
 
-**Cặp A — #13 vs #14: cùng nền HD320, cùng gốc cẩu HLC-12015**
-ACE là **phiên bản nâng cấp** của HLC-12015: cùng 5 đốt, cùng tầm với 21,0 m, nhưng
-sức nâng 15.000 kg @2,0 m thay vì 12.000 kg @3,0 m.
-- #13 sở hữu `HD320 gắn cẩu 12 tấn` · #14 sở hữu `HD320 gắn cẩu 15 tấn`.
-- #13 KHÔNG nhắc "15 tấn" ở Title/Meta. #14 KHÔNG nhắc "12 tấn" ở Title/Meta.
-- #14 phải nêu "bản nâng cấp ACE" trong 100 từ đầu, giải thích rõ chênh lệch sức nâng.
-
-**Cặp B — #14 vs #15: cùng mức 15 tấn, khác model cẩu và khác nền xe**
-Mức 15 tấn nay có hai lựa chọn:
-
-| | #14 HLC-12015 ACE | #15 HLC-15026 |
-| --- | --- | --- |
-| Số đốt | 5 đốt | 6 đốt |
-| Nền xe | Hyundai HD320 | Chenglong LZ1310 |
-| Góc kể | Bản nâng cấp từ dòng 12015 quen thuộc, chung phụ tùng | Dòng 15 tấn thiết kế riêng, nhiều đốt hơn ⇒ với xa hơn ở cùng mức tải |
-
-- Cả hai **cùng được nhắm** cụm "gắn cẩu 15 tấn", nhưng **bắt buộc kèm tên nền xe**
-  trong Title: "HD320 gắn cẩu 15 tấn…" vs "Chenglong LZ1310 gắn cẩu 15 tấn…".
-- **CẤM** cả hai nhắm cụm "xe tải gắn cẩu 15 tấn" trần — cụm đó thuộc
-  `/collections/xe-tai-gan-cau-15-tan`.
-- Purple Cow hai bài phải khác góc hoàn toàn: #14 kể chuyện nâng cấp và tương thích
-  phụ tùng; #15 kể chuyện số đốt và tầm với.
-- **Lưu ý dữ liệu:** #15 chưa có tầm với ⇒ chưa chứng minh được góc "với xa hơn".
-  Purple Cow không đủ 4 tiêu chí (v6.0 mục 9) ⇒ **bỏ khối**, không viết câu suy đoán.
-  Chỉ nạp lại khi có catalogue (thêm ở v6.1.3).
-- Khi có bài so sánh 5 đốt vs 6 đốt ⇒ đặt ở Blog, không nhét vào Product (v6.0 mục 4).
-
-**Cặp C — #12 vs #15: cùng nền Chenglong LZ1310, khác cẩu**
-Tách theo mức tải: #12 giữ "12 tấn", #15 giữ "15 tấn". Không bài nào được nhắc mức
-tải của bài kia trong Title/Meta.
+**Cặp #12 vs #14: cùng nền Chenglong LZ1310, khác cẩu (HLC-12015 vs HLC-15026)**
+Tách theo mức tải và số đốt: #12 giữ "12 tấn · 5 đốt", #14 giữ "15 tấn · 6 đốt". Không bài nào được nhắc mức tải của bài kia trong Title/Meta.
+- **CẤM** #14 nhắm cụm "xe tải gắn cẩu 15 tấn" trần — cụm đó thuộc `/collections/xe-tai-gan-cau-15-tan`. Bắt buộc kèm tên nền xe trong Title: `Chenglong LZ1310 gắn cẩu 15 tấn HLC-15026`.
+- *(Đã xoá HLC-12015 ACE khỏi danh mục và nhận diện theo yêu cầu 26/11/2026.)*
 
 ---
 
@@ -250,23 +221,18 @@ chung mọi hãng. v6.1 chỉ link tới, không tạo bài pháp lý riêng cho
 
 | Ưu tiên | Slug đề xuất | Vai | Giải vấn đề gì |
 | --- | --- | --- | --- |
-| 🔴 1 | `/blogs/news/cau-everdigm-15-tan-hlc-12015-ace-va-hlc-15026` | So sánh trong hãng | Mức 15 tấn có hai model, 5 đốt vs 6 đốt — chưa URL nào giải thích |
 | 🔴 1 | `/blogs/news/cau-hyundai-everdigm-hlc-8016-8-tan` | Hub kỹ thuật | Nhiều Product dùng HLC-8016, chưa có trục kỹ thuật |
-| 🔴 1 | `/blogs/news/cau-hyundai-everdigm-hlc-12015-12-tan` | Hub kỹ thuật | Nhiều Product dùng HLC-12015, gồm bản ACE |
+| 🔴 1 | `/blogs/news/cau-hyundai-everdigm-hlc-12015-12-tan` | Hub kỹ thuật | Nhiều Product dùng HLC-12015 |
 | 🟡 2 | `/blogs/news/so-sanh-cau-soosan-va-hyundai-everdigm` | So sánh hai hãng | Truy vấn lớn, chưa URL nào đáp |
-| 🟡 2 | `/blogs/news/cau-hyundai-everdigm-cua-nuoc-nao-co-tot-khong` | EEAT thương hiệu | Gỡ vai tìm hiểu hãng khỏi Collection |
+| 🟡 2 | `/blogs/news/cau-hyundai-everdigm-cua-nuoc-nao-co-tot-khong` | EEAT thương hiệu | Gỡ vai tìm hiểu hãng khỏi Collection (có thể gộp về `/pages/cau-hyundai-everdigm`) |
 | 🟢 3 | `/blogs/news/cau-hyundai-everdigm-hlc-7016` | Hub kỹ thuật | Ít nền xe dùng, ưu tiên thấp |
 
 ### 6.1. Duyệt từng bài
-- [ ] E1 `cau-everdigm-15-tan-hlc-12015-ace-va-hlc-15026`
 - [ ] E2 `cau-hyundai-everdigm-hlc-8016-8-tan`
 - [ ] E3 `cau-hyundai-everdigm-hlc-12015-12-tan`
 - [ ] E4 `so-sanh-cau-soosan-va-hyundai-everdigm`
 - [ ] E5 `cau-hyundai-everdigm-cua-nuoc-nao-co-tot-khong`
 - [ ] E6 `cau-hyundai-everdigm-hlc-7016`
-
-**Điều kiện mở E1:** cần tầm với và chiều cao nâng móc của HLC-15026, vì trục bài là
-so sánh 5 đốt vs 6 đốt. Chưa có hai số này ⇒ chưa viết E1, không viết bằng suy đoán.
 
 ---
 
@@ -297,29 +263,19 @@ Mọi Product và Blog hub model **bắt buộc có đủ 3 số**: (1) sức n�
 Thiếu một trong ba ⇒ **chưa đủ điều kiện xuất bản**, xin dữ liệu trước khi viết.
 
 ### 8.2. Số thứ 4 — chiều cao nâng móc
-Chỉ tiêu (4) chiều cao nâng móc: **hiện chưa có nguồn cho bất kỳ model nào**.
-Xử lý theo v6.0 mục 10.1: **bỏ hẳn dòng "chiều cao nâng móc" khỏi bảng thông số** của
-bài, khai 1 dòng ở 16.3, **không chặn xuất bản**, không ghi "Đang cập nhật".
-Khi có catalogue ⇒ nạp vào bảng dưới bằng `~~6.1` rồi chèn lại dòng vào bảng thông số.
-
-*(Sửa ở v6.1.3: luật cũ "thiếu một trong 4 con số ⇒ chưa đủ điều kiện xuất bản" khiến
-toàn bộ model đều bị chặn trong khi 15 Product đã live — mâu thuẫn tự thân, nay tách
-3 số cốt lõi và số thứ 4.)*
+Đã được bổ sung từ catalogue chính hãng tại `G:\My Drive\Isuzu Anviet\Thuvienthongso\Cau\HE\` cho toàn bộ các model đang bán/đặt hàng chính (trừ HLC-8026 chưa có catalogue riêng).
 
 | Model cẩu | Sức nâng lớn nhất | Tầm với tối đa | Số đốt | Cao nâng móc | Trạng thái |
 | --- | --- | --- | --- | --- | --- |
-| HLC-5014 | 5.000 kg @ 2,5 m | 10,7 m — còn 990 kg | 4 đốt lục giác | CẦN BỔ SUNG | Đang bán |
-| HLC-7016 | 6.000 kgf @ 2,4 m | 16,2 m | 6 đoạn lục giác | CẦN BỔ SUNG | Đang bán |
-| HLC-8016 | 8.000 kgf @ 2,0 m | 19,8 m — còn 630 kgf | 6 đốt | CẦN BỔ SUNG | Đang bán |
+| HLC-5014 | 5.000 kgf @ 2,5 m | 10,7 m — còn 990 kgf | 4 đốt lục giác | 12,9 m | Đang bán |
+| HLC-7016 | 6.000 kgf @ 2,4 m | 16,2 m — còn 620 kgf | 6 đốt lục giác | 18,5 m | Đang bán |
+| HLC-8016 | 8.000 kgf @ 2,0 m | 19,8 m — còn 630 kgf | 6 đốt lục giác | 22,0 m | Đang bán |
 | HLC-8026 | 8 tấn | CẦN BỔ SUNG | 6 đốt + khoan | CẦN BỔ SUNG | Đặt hàng — chưa xe demo tại kho |
-| HLC-8027 | 8 tấn | 22,8 m — còn 400 kg | 7 đốt | CẦN BỔ SUNG | Đặt hàng — chưa xe demo tại kho |
-| HLC-12015 | 12.000 kg @ 3,0 m | 20,98 m hồ sơ · 21,0 m catalogue | 5 đốt | CẦN BỔ SUNG | Đang bán |
-| HLC-12015 ACE | 15.000 kg @ 2,0 m | 21,0 m | 5 đốt | CẦN BỔ SUNG | Đang bán |
-| HLC-15026 | 15 tấn — CẦN BỔ SUNG tầm với gần | CẦN BỔ SUNG | 6 đốt | CẦN BỔ SUNG | Đang bán |
+| HLC-8027 | 8.000 kgf @ 2,0 m | 22,8 m — còn 400 kgf | 7 đốt lục giác | 25,2 m | Đặt hàng — chưa xe demo tại kho |
+| HLC-12015 | 12.000 kgf @ 3,0 m | 20,98 m hồ sơ · 21,0 m catalogue (còn 1.180 kgf) | 5 đốt lục giác | 23,5 m | Đang bán |
+| HLC-15026 | 15.000 kg @ 3,6 m (54 tm) | 25,8 m — còn 1.000 kg (Jib 4m: 29,7 m) | 6 đốt lục giác | 28,4 m (Jib 4m: 32,6 m) | Đang bán |
 
-**Hai model chưa đủ 3 số cốt lõi ⇒ chưa viết bài trục model:** HLC-8026 (thiếu tầm với)
-và HLC-15026 (thiếu tầm với, thiếu tầm với gần). Product #15 đã live thì viết lại theo
-đúng dữ liệu có thật, bỏ các dòng thiếu, không suy diễn.
+**Model chưa đủ 3 số cốt lõi ⇒ chưa viết bài trục model:** HLC-8026 (thiếu tầm với và chiều cao nâng móc). `HLC-15026` đã đủ toàn bộ 4 số cốt lõi từ `HLC-15026_TECHNICAL DATA_ver02.pdf`.
 
 **Nguồn:** giấy chứng nhận kiểu loại + catalogue Hyundai Everdigm bản Việt Nam.
 **Hai nguồn lệch nhau ⇒ ưu tiên hồ sơ đăng kiểm**, ghi rõ cả hai như cách HLC-12015
@@ -352,8 +308,7 @@ Nhãn `CẦN TẠO` ở cột URL là ngôn ngữ nội bộ; trong bài chỉ �
 | Model/URL | Điểm đáng kể lại | Bằng chứng | Đối thủ có nói chưa |
 | --- | --- | --- | --- |
 | Collection hãng | Cùng một hãng cẩu, nhiều nền xe đã hoàn thiện hồ sơ kiểu loại — đổi nền xe mà giữ nguyên model cẩu đã quen vận hành và quen phụ tùng | Trang Collection live 21/08/2026 | Chưa |
-| #14 HD320 · ACE | Nâng lên 15 tấn nhưng giữ nguyên khung 5 đốt của dòng 12015 ⇒ dùng chung phụ tùng và thói quen vận hành | CẦN BỔ SUNG catalogue | Chưa |
-| #15 LZ1310 · HLC-15026 | 6 đốt ở mức 15 tấn — thêm một đốt so với bản ACE | CẦN BỔ SUNG thông số tầm với để chứng minh | Chưa |
+| #14 LZ1310 · HLC-15026 | 6 đốt ở mức 15 tấn, sức nâng 15.000 kg @ 3,6 m (54 tm), tầm với 25,8 m và chiều cao nâng móc 28,4 m (Jib 4m tới 32,6 m) | `HLC-15026_TECHNICAL DATA_ver02.pdf` | Chưa |
 | (các Product khác — trống, nạp dần bằng `/p!`) | | | |
 
 **Luật dùng kho này:** dòng nào cột Bằng chứng còn `CẦN BỔ SUNG` ⇒ Purple Cow **chưa
@@ -371,6 +326,7 @@ bố khác biệt dựa trên số chưa có nguồn. Hiện chỉ dòng Collect
 - Không mang ngôn ngữ nội bộ của file này vào thân bài — xem mục 0.2.
 
 ## 11. Nhật ký
+- **26/11/2026 (v6.1.4)** — Xoá `HLC-12015 ACE` (`hyundai-hd320-gan-cau-hlc-12015-ace-15-tan`) khỏi toàn bộ danh mục sản phẩm, nhận diện, mục 3/4/4.4/6/8/9.1 theo yêu cầu. Nạp đầy đủ 4 con số cốt lõi (bao gồm chiều cao nâng móc và toàn bộ thông số `HLC-15026`: 15.000 kg @ 3,6 m · 25,8 m · 28,4 m) từ thư viện catalogue chính hãng `G:\My Drive\Isuzu Anviet\Thuvienthongso\Cau\HE\`.
 - **09/09/2026 (v6.1.3)** — Đồng bộ với v6.0.10 (luật khuyết dữ liệu 10.1) và v6.H.3
   (P21/P22). **Mục 4.3:** xoá câu `Thông số lấy từ hồ sơ đăng kiểm, thiếu ⇒ "Đang cập
   nhật"` — luật cũ trái v6.0 mục 10.1 và là lỗi chặn xuất bản P21; nay thiếu chỉ tiêu

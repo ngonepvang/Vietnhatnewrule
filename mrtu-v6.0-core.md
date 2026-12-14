@@ -1,5 +1,5 @@
 # INSTRUCTION v6.0 — BẢN TỔNG (content layer) · vietnhatcorp.net
-Phiên bản: v6.0.11 · 09/09/2026
+Phiên bản: v6.0.12 · 14/12/2026
 Tầng trình bày nằm ở `Haravan.md` (v6.H). Bộ nạp nằm ở `00-LOAD-mrtu.md`.
 
 ## ▶️ 0. Vai của file này
@@ -73,7 +73,12 @@ Nguyên tắc: nội dung không giúp ra quyết định mua model đó → kh�
 ## ▶️ 5. Chống ăn thịt từ khoá & audit
 
 ### ✔️ 5.1 Sổ đăng ký từ khoá
-Mỗi cụm từ khoá = **đúng 1 URL** sở hữu. Trước khi viết/sửa, tra registry ở bản con 6.x; đã có URL sở hữu → không viết bài mới, chỉ nâng cấp URL cũ. Registry lưu: `Từ khoá | Intent | Loại trang | URL sở hữu | Trạng thái | Ghi chú`.
+Mỗi cụm từ khoá = **đúng 1 URL** sở hữu. Trước khi viết/sửa bất kỳ bài xe tải gắn cẩu nào, **bắt buộc** tra `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` (Sổ đăng ký tổng & Ma trận 10 tầng) và bản con 6.x tương ứng; đã có URL sở hữu → không viết bài mới, chỉ nâng cấp URL cũ. Registry lưu: `Từ khoá | Intent | Loại trang | URL sở hữu | Trạng thái | Ghi chú`.
+
+**Ba luật chống ăn thịt bắt buộc (bổ sung 14/12/2026):**
+- **Luật từ đồng nghĩa:** `xe tải gắn cẩu` = `xe cẩu tự hành` = `xe cẩu thùng` = `xe tải cẩu` là 1 thực thể duy nhất. Gom toàn bộ biến thể vào **cùng 1 URL** đúng tầng (Title/H2/mở bài); **cấm tuyệt đối** tạo 2 URL tách riêng cho 2 cách gọi khác nhau của cùng 1 tải trọng hoặc cùng 1 hãng.
+- **Luật ranh giới thương mại vs kiến thức (`15 tấn` vs `15–22 tấn`):** Từ khoá mua hàng theo tải trọng (`xe tải gắn cẩu N tấn`) thuộc độc quyền **Collection tải trọng** (`/collections/xe-tai-gan-cau-{N}-tan`). Pillar phân khúc (`/pages/xe-tai-gan-cau-15-22-tan`) chỉ nhận intent kiến thức nền (`phân loại`, `xe nền 8×4/10×4`, `dải siêu tải`), không đặt từ khoá thương mại `"N tấn"` trần vào Title/H1 để tranh với Collection.
+- **Luật anchor text tự nhiên:** Cấm tuyệt đối dùng thuật ngữ SEO nội bộ như `"Pillar ..."`, `"Cluster ..."`, `"Hub ..."` làm anchor text hiển thị trên web. Anchor phải mô tả đúng ý định người đọc và trỏ nhất quán về đúng URL chủ sở hữu từ khoá đó.
 
 ### ✔️ 5.2 Dấu hiệu bị ăn thịt
 Nhiều URL cùng nhắm 1 từ khoá · title/H2 gần giống · Product chứa bảng so sánh & pháp lý (lấn Cluster) · nhiều bài mỏng cùng chủ đề · Collection viết dài như Pillar.
@@ -115,9 +120,9 @@ Breadcrumb → Mở bài trả lời trực tiếp intent (có entity) → Box h
 Đây là nơi đặt: so sánh đa hãng · mặt bằng giá · kinh nghiệm chọn · pháp lý/QCVN chi tiết.
 
 ### ✔️ 7.3 Pillar (`~sp`/`~ssp`)
-Breadcrumb → Mở bài định nghĩa → Mục lục → Các H2 lớn (mỗi H2 = 1 mảng kiến thức, kết bằng link xuống Cluster/Product/Collection) → FAQ tổng quan ≥ 6 → CTA mềm → Liên hệ → Ngày cập nhật.
+Breadcrumb → Mở bài định nghĩa (3 đoạn) → Box tóm tắt nhanh → Mục lục → Các H2 lớn (mỗi H2 = 1 mảng kiến thức: xuất xứ, kết cấu, cách đọc mã, ưu/giới hạn, chọn xe nền, ứng dụng 2×2, pháp lý/bảo dưỡng; kết bằng link xuống Cluster/Collection) → FAQ tổng quan ≥ 6 → **Khối danh mục thẻ sản phẩm kèm ảnh nhỏ 72×54px (H4.17 — chia theo phân nhóm, trỏ trực tiếp về `/products/{slug}`)** → Khối chốt cuối trang 5 phần → Ngày cập nhật.
 
-Nhiệm vụ chính: toả internal link (≥ 6). Không bán trực tiếp, không bảng thông số model.
+Nhiệm vụ chính: giải quyết trọn vẹn kiến thức nền của ngành/thương hiệu và toả internal link trực quan xuống toàn bộ Product (có ảnh thumbnail thật) + Cluster/Collection. Không nhồi bảng thông số chi tiết của từng xe lẻ.
 
 ### ✔️ 7.4 Collection (`~scl`/`~sscl`)
 Breadcrumb → Intro danh mục (nhóm này là gì, cho ai) → Tiêu chí chọn nhanh → Điểm khác biệt danh mục (1–2 câu) → Điều hướng tới Product/Cluster (≥ 3 link) → 1 CTA → Liên hệ ngắn.
@@ -146,6 +151,7 @@ Breadcrumb → Mở bài intent rõ → Box highlight → H2/H3 nội dung chín
 | FAQ | ≥ 6 | ≥ 4 | ≥ 4 | tuỳ | ≥ 6 |
 | CTA giữa + cuối | ✅ | ✅ | ✅ | 1 CTA | CTA mềm |
 | Internal link | ≥ 3 | ≥ 3 | ≥ 3 | ≥ 3 tới Product | ≥ 6 xuống cụm |
+| Khối thẻ sản phẩm có ảnh nhỏ (H4.17) | ❌ | tuỳ | tuỳ | ❌ | ✅ (khi cụm có SP live) |
 | Mục lục | ❌ | tuỳ | tuỳ | ❌ | ✅ |
 | Liên hệ + ngày cập nhật | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Phần dành cho biên tập | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -315,6 +321,7 @@ Không cần sửa `mrtu-v6.1-everdigm.md`, `mrtu-v6.2-soosan.md`, `mrtu-v6.3-ma
 
 ## ▶️ 21. Nhật ký
 
+- **14/12/2026 — v6.0.12.** Bổ sung 3 luật chống ăn thịt bắt buộc tại mục 5.1 (Luật từ đồng nghĩa `xe tải gắn cẩu = xe cẩu tự hành = xe cẩu thùng = xe tải cẩu`; Luật ranh giới thương mại `Collection tải trọng` vs kiến thức `Pillar phân khúc`; Luật anchor text tự nhiên cấm lọt chữ `"Pillar..."` lên web) và dẫn chiếu bắt buộc tới `SKILL_Xe_Tai_Gan_Cau_Sitemap.md`.
 - **09/09/2026 — v6.0.11.** Đồng bộ mã bảng kiểm hình thức `P1–P20` → **P1–P22** tại mục 0, mục 14, C20 và mục 20 (v6.H đã lên 6.H.3 với P21 quét chuỗi cấm, P22 quét placeholder chưa điền). Mục 14 thêm dòng phiên bản `Haravan.md` hiện hành + bắt buộc **kiểm vai file theo L2.1** sau sự cố `Haravan.md` bị ghi đè bằng nội dung file này; C20 thêm điều kiện tương ứng. Mục 2 thêm **luật URL canonical sản phẩm** (chỉ `/products/{slug}`, cấm nhánh lồng collection) — phát hiện khi rà cụm 6.3; C14 cập nhật chéo. Mục 18 thêm **luật số cốt lõi của cụm** (3 số chặn xuất bản / số còn lại bỏ dòng) để bản con không tự đặt luật "thiếu là ghi Đang cập nhật". Mục 19 điểm 6 đổi thành **đầu ra mặc định là nguyên file để dán đè**, bỏ lối trả lời tìm–thay từng dòng. Mục 20 thêm 4 dòng vô hiệu/quy đổi: C1–C20 → C1–C22, "Luật 4 con số", "nút copy"; sửa tên file 6.3 thành `mrtu-v6.3-mam-quay-toa.md` (gist đã đổi tên, có đuôi `.md`). Ảnh hưởng file khác: `00-LOAD-mrtu.md` → LOAD-2.3 · `Haravan.md` → chỉ frontmatter · bản con đã đồng bộ ở 6.1.3, 6.2.3, 6.3.5. Không đổi kiến trúc, không đổi khung Quality Gate.
 - **09/09/2026 — v6.0.10.** Sửa lỗi thật: bài viết bị lọt chữ "Đang cập nhật", "CẦN BỔ SUNG", "cần xác minh" và các câu AI nói với biên tập vào thân bài HTML dán lên web. Nguyên nhân gốc: mục 1 và mục 10 cũ **ra lệnh** ghi "Đang cập nhật" + "1–2 câu minh bạch dữ liệu tại section liên quan" — luật này đã **XOÁ**, không giữ song song. Thêm **mục 10.1 "Luật khuyết dữ liệu — thân bài sạch"**: danh sách chuỗi cấm, xử lý theo bậc bỏ dòng → bỏ khối → gỡ heading/câu dẫn/mục lục/link, ngoại lệ chú thích tên tài liệu nguồn, luật giá. Cập nhật chéo: mục 0 (vai file), mục 1, mục 3 (`/p` + đầu ra theo H9 mới), mục 6 (CẦN TẠO chỉ ở 16.3), mục 7 (bỏ khối khỏi thứ tự), mục 8 (✅ = bắt buộc khi có dữ liệu + ngưỡng dừng 3 khối), mục 9 (Purple Cow thiếu bằng chứng → ưu tiên nguồn dịch vụ, không đủ thì bỏ khối), mục 10 (ảnh thiếu), mục 11 (trụ Trust), mục 12 (giá), mục 13 (cổng quét chuỗi cấm trước khi giao), mục 16.3 (bảng "Đã bỏ khỏi bài vì thiếu dữ liệu" + nơi duy nhất được ghi chú nội bộ), mục 17 (sửa C9/C13/C14/C16/C20, thêm **C21/C22**), mục 18 (bản con), mục 19 (điểm 6 + đánh số), mục 20 (thêm dòng vô hiệu luật cũ). Mục 14 và mục 20 sửa `P1–P18` → `P1–P20` cho khớp 6.H.2. Bổ sung `~~6.3` vào bảng lệnh mục 3 và mục 19.
 - **30/08/2026 — v6.0.9.** Viết lại toàn bộ file. Trước đó `mrtu-v6.0-core.md` chứa nhầm nội dung bộ nạp (LOAD-1.0), trùng vai `00-LOAD-mrtu.md` và hệ không có bản tổng. Nay file này giữ đúng tầng nội dung; phần bộ nạp đã gộp về `00-LOAD-mrtu.md` (LOAD-2.0); tầng trình bày giữ ở `Haravan.md` (6.H.1) và chỉ trỏ tới tại mục 14. Thêm mục 15 Luật số đếm mở, mục 17 Quality Gate nội dung, mục 20 bảng tương thích tên mục cũ.

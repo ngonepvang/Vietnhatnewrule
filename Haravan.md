@@ -61,7 +61,7 @@ Toàn bộ CSS inline trong style="..." của từng thẻ. Không có ngoại l
 
 Heading: không H1 trong nội dung, bắt đầu từ Breadcrumb. H2 tiền tố ▶️, H3 tiền tố ✔️. Không dùng ✅/🔰 làm tiền tố tiêu đề. Không đánh số heading.
 
-Responsive: mọi flex phải có flex-wrap:wrap; bảng rộng bọc trong div overflow-x:auto + min-width trên <table>; card dùng grid auto-fit.
+Responsive: mọi flex phải có flex-wrap:wrap; bảng rộng bọc trong div overflow-x:auto + min-width trên <table>; card dùng flex-wrap với flex-basis theo số cột (4 card: calc(50% - 8px), 6 card: calc(33.333% - 11px)) và min-width:min(100%,280px) để không bị rớt lẻ 3+1 trên desktop.
 
 Nút bấm: luôn là <a> inline style, chữ trắng in đậm, min-height:44px, bo 6px, có padding rõ.
 
@@ -178,14 +178,14 @@ Không đủ 4 tiêu chí của v6.0 mục 9 ⇒ bỏ khối, không viết câu
 <li>Câu hỏi 1?</li><li>Câu hỏi 2?</li><li>Câu hỏi 3?</li><li>Câu hỏi 4?</li>
 </ol>
 </div>
-✔️ H4.10. Card ứng dụng — grid, mỗi thẻ một màu
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;align-items:stretch;margin-bottom:24px;">
-<div style="background:#e3f2fd;border-top:4px solid #1976d2;border-radius:8px;padding:16px;display:flex;flex-direction:column;">
-<div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;"><span style="background:#fff;border-radius:50%;width:40px;height:40px;display:flex;align-items:center;justify-content:center;font-size:20px;">🏗️</span><strong>Tên lĩnh vực</strong></div>
+✔️ H4.10. Card ứng dụng — flex cân đối (2×2 hoặc 3×2), mỗi thẻ một màu
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:stretch;margin-bottom:24px;">
+<div style="flex:1 1 calc(50% - 8px);min-width:min(100%,280px);box-sizing:border-box;background:#e3f2fd;border-top:4px solid #1976d2;border-radius:8px;padding:16px;display:flex;flex-direction:column;">
+<div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;"><span style="background:#fff;border-radius:50%;width:40px;height:40px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:20px;">🏗️</span><strong>Tên lĩnh vực</strong></div>
 <p style="text-align:justify;color:#333;margin:0;line-height:1.7;">Mô tả ứng dụng.</p>
 </div>
 </div>
-Luân phiên 4 cặp màu ở H2. Icon emoji trong vòng tròn trắng 40px. Số card chọn để không lẻ bố cục: 4 (2×2), 6 (3+3), 8 (4×2).
+Luân phiên 4 cặp màu ở H2. Icon emoji trong vòng tròn trắng 40px (bắt buộc có `flex-shrink:0` để không bị méo hình bầu dục khi tiêu đề xuống dòng). Số card chọn để không lẻ bố cục: 4 (2×2 dùng `flex:1 1 calc(50% - 8px)`), 6 (3×2 dùng `flex:1 1 calc(33.333% - 11px)`), 8 (4×2 hoặc 2×4). Cấm dùng `grid-template-columns:repeat(auto-fit,minmax(280px,1fr))` cho 4 card vì trên khung Haravan desktop (1100–1200px) sẽ tự chia 3+1 bị lẻ 1 hộp.
 
 ✔️ H4.11. Phụ kiện / an toàn kèm theo
 <div style="margin-bottom:24px;">
@@ -230,6 +230,29 @@ Link theo slug đã chốt trong bản con 6.x kể cả khi URL chưa live. Kh�
 <p style="color:#555;margin:0;line-height:1.7;">Câu trả lời ngắn, trực tiếp.</p>
 </div>
 Câu cuối bỏ border-bottom.
+
+✔️ H4.17. Khối danh mục thẻ sản phẩm có ảnh nhỏ (Pillar — đặt ngay sau FAQ, trước khối chốt)
+Mọi trang Pillar (`/pages/…`) khi cụm đã có sản phẩm live bắt buộc phải có khối danh mục điều hướng sản phẩm kèm ảnh thumbnail `72×54px` (tỷ lệ 4:3, `object-fit:cover`), chia theo phân nhóm tải trọng/dòng sản phẩm (H3 màu `#2e7d32`), bố cục Flexbox 2 cột cân đối (`flex:1 1 calc(50% - 6px);min-width:min(100%,280px)`), tham chiếu chuẩn hiển thị `/pages/xe-dien-3-banh`. Tuyệt đối tuân thủ Luật số đếm mở (v6.0 mục 15): không ghi con số đếm cứng (vd "14 mẫu", "21+ mẫu") lên tiêu đề H2 với các cụm mở.
+
+<div id="danh-muc-san-pham" style="margin:36px 0;background:#ffffff;border:1px solid #e0e6ed;border-radius:12px;padding:24px 28px;box-shadow:0 4px 16px rgba(0,0,0,0.04);">
+<div style="border-bottom:2px solid #1a3c6e;padding-bottom:12px;margin-bottom:24px;">
+<h2 style="margin:0;font-size:19px;font-weight:bold;color:#1a3c6e;display:flex;align-items:center;"><span style="display:inline-block;width:10px;height:22px;background:#ef6c00;border-radius:3px;margin-right:12px;flex-shrink:0;"></span>▶️ DANH MỤC CÁC MẪU [TÊN CỤM] SẴN HÀNG TẠI VIETNHATCORP</h2>
+<p style="margin:8px 0 0;font-size:14px;color:#666;">Bấm vào từng model để xem thông số kỹ thuật chi tiết, biểu đồ tải và nhận báo giá xuất xưởng:</p>
+</div>
+<div style="margin-bottom:24px;">
+<h3 style="font-size:16px;color:#2e7d32;margin:0 0 14px;font-weight:bold;display:flex;align-items:center;">✔️ 1. Tên phân nhóm dòng / tải trọng</h3>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:stretch;">
+<div style="flex:1 1 calc(50% - 6px);min-width:min(100%,280px);box-sizing:border-box;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:12px 14px;display:flex;align-items:center;gap:12px;">
+<img src="URL-ANH-THAT-TU-HARAVAN" alt="Tên sản phẩm thật" style="width:72px;height:54px;object-fit:cover;border-radius:6px;flex-shrink:0;background:#eee;">
+<div style="flex:1;">
+<a href="/products/slug-san-pham" style="color:#1a3c6e;font-size:14px;font-weight:bold;text-decoration:none;display:block;line-height:1.4;">Tên sản phẩm thật</a>
+<a href="/products/slug-san-pham" style="font-size:12px;color:#e65100;font-weight:bold;margin-top:4px;display:inline-block;text-decoration:none;">Liên hệ báo giá ›</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+Quy tắc: chỉ đưa vào các `/products/…` đang published và có ảnh thật trên Haravan (`https://…`); không chèn thẻ sản phẩm rỗng ảnh hoặc URL chưa tạo. Nhóm phân khúc cuối cùng đổi `margin-bottom:24px;` thành `margin-bottom:0;`.
 
 ▶️ H5. CTA giữa bài — bắt buộc có 2 nút, canh giữa
 Lỗi thường gặp: CTA giữa bài chỉ là một dòng chữ trong hộp vàng. Bắt buộc hộp vàng viền #ffc107, canh giữa, một dòng dẫn in đậm gắn tên model thật, hai nút Zalo + Gọi.
@@ -361,7 +384,7 @@ Khối chốt cuối trang	cố định theo H6	5 phần
 Mở bài trả lời trực tiếp intent 90–120 từ · box highlight 40–70 từ, 3–5 bullet · mỗi H2 250–500 từ · bảng so sánh 4–8 dòng, 3–5 cột · phân tích chuyên sâu 300–600 từ · FAQ ≥ 4 câu, đáp án 40–70 từ · CTA giữa 1–2.
 
 ✔️ H8.4. Pillar
-Mở bài định nghĩa 120–180 từ · mục lục 6–12 dòng · mỗi H2 300–600 từ, kết mỗi H2 có ≥ 1 link xuống cụm · tổng internal link ≥ 6 · FAQ ≥ 6 câu, đáp án 50–90 từ · CTA mềm 25–40 từ. Không bảng thông số model.
+Mở bài định nghĩa 120–180 từ (3 đoạn) · box tóm tắt nhanh · mục lục 6–12 dòng (có mục trỏ xuống `#danh-muc-san-pham`) · mỗi H2 300–600 từ, kết mỗi H2 có ≥ 1 link xuống cụm · tổng internal link ≥ 6 · FAQ ≥ 6 câu, đáp án 50–90 từ · **khối danh mục thẻ sản phẩm kèm ảnh nhỏ 72×54px theo H4.17** (chia theo phân nhóm tải trọng/dòng xe, chỉ gồm các `/products/…` đang live có ảnh thật, đặt ngay sau FAQ và trước khối chốt) · 1 CTA giữa bài + khối chốt 5 phần. Không nhồi bảng thông số chi tiết của từng xe lẻ.
 
 ✔️ H8.5. Collection
 Intro danh mục 80–120 từ · tiêu chí chọn nhanh 4–6 bullet, mỗi bullet 10–25 từ · điểm khác biệt danh mục 40–80 từ (1–2 câu, có /p thì thêm bằng chứng) · điều hướng Product ≥ 3 link · 1 CTA · liên hệ ngắn. Không vượt 800 từ, không nhồi thông số.
@@ -435,7 +458,7 @@ P2	Bảng dài gộp bằng hàng nhóm xám, không tách nhiều bảng rời
 P3	Mini-table cốt lõi dạng thẻ flex có header xanh, 4–6 dòng có số thật
 P4	CTA giữa bài canh giữa, hộp #fff3cd viền #ffc107, đủ 2 nút Zalo + Gọi, dòng dẫn có tên model thật
 P5	Đủ 4 khối màu: Purple Cow tím, blockquote xám, giới hạn đỏ nhạt, hộp tự chẩn đoán xám (khối nào bị bỏ theo v6.0 mục 10.1 thì đã khai ở 16.3)
-P6	Card ứng dụng grid minmax(280px,1fr), mỗi thẻ một cặp màu + icon tròn trắng 40px; không phải bảng 2 cột; không lẻ card
+P6	Card ứng dụng flex-wrap cân đối (4 card dùng flex:1 1 calc(50% - 8px);min-width:min(100%,280px) để luôn 2×2; 6 card dùng calc(33.333% - 11px)), mỗi thẻ một cặp màu + icon tròn trắng 40px có flex-shrink:0; không phải bảng 2 cột; không lẻ card (3+1)
 P7	FAQ từng câu kẻ dưới #eee, câu hỏi bold #333, đáp án #555; câu cuối bỏ kẻ
 P8	Khối chốt xanh bo 10px, 2 nút canh giữa, 3 đường phân cách trắng mờ, liên hệ 6 dòng vàng #ffd700, đủ 5 phần
 P9	Mọi nút min-height:44px, bo 6px, chữ trắng in đậm

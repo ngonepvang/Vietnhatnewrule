@@ -163,3 +163,36 @@ Mỗi thay đổi: ghi nguồn → đích vào mục 8, sao lưu HTML trước k
 9. Nguồn
 Crawl trực tiếp vietnhatcorp.net ngày 02/11/2026: collection, /products/{handle}.js, sitemap.
 Google Search Central — Consolidate duplicate URLs
+
+
+---
+
+## CẬP NHẬT 6.6.1 (04/12/2026) — KIẾN TRÚC 4 NHÁNH CẨU CŨ, CẨU MINI & CHO THUÊ
+
+### 1. Sitemap Pillar & Collection chuẩn 4 nhánh (+ Cẩu Mini)
+| Nhánh / Phân loại | Pillar (`/pages/...`) | Collection (`/collections/...`) | Ghi chú |
+| :--- | :--- | :--- | :--- |
+| **Cẩu cũ tổng hợp** | `/pages/cau-banh-lop-cau-banh-xich` · `/pages/bang-gia-xe-cau-cu-cap-nhat` | `/collections/cau-cu` | Hub tổng hợp 64 SP, có `H4.17` |
+| **Cẩu bánh lốp cũ (12–200T)** | `/pages/cau-lop-cu` *(mới tạo 04/12/2026)* | `/collections/cau-lop-cu` | 37 SP + nhóm 12–16T, 25–55T, 60–200T |
+| **Cẩu bánh xích cũ (4,9–250T)** | `/pages/cau-xich-cu` | `/collections/cau-xich-cu` | 27 SP (gồm Mini 4,9–16T & cần giàn) |
+| **Cẩu cũ Nhật Bản (Nhật bãi)** | `/pages/cau-cu-nhat-ban` | `/collections/cau-cu-nhat-bai` | 46 SP Nhật bãi, đã gắn `H4.17` |
+| **Cẩu cũ Trung Quốc** | `/pages/cau-cu-trung-quoc` | `/collections/cau-cu-trung-quoc` | 18 SP XCMG/Zoomlion/Sany, đã gắn `H4.17` |
+| **Cẩu Mini Nhật bãi (4,9–20T)** | Liên kết trực tiếp tại `cau-cu-nhat-ban` & `cau-lop-cu`/`cau-xich-cu` | `/collections/cau-mini` | 10 SP bánh xích & bánh lốp 4,9–16T |
+
+### 2. Sản phẩm Cẩu Mini mới tạo (04/12/2026) & Product nâng cấp
+- `/products/cau-banh-xich-mini-kobelco-ck90ur-4-9-tan-2000` (4,9 tấn, 2000, Serial `YA-00239`)
+- `/products/cau-banh-xich-mini-maeda-cc1485g-1-4-9-tan` (4,9 tấn, cần 10,1 m)
+- `/products/cau-banh-xich-mini-hitachi-tx160-8-tan-16-tan-class` (hạng 16T / nâng 8T @ 2,5 m)
+- `/products/cau-banh-lop-tadano-gr-120n-1-12-tan-doi-2006` (12 tấn, 08/2006, 3.131 giờ)
+- `/products/cau-banh-lop-kato-mr-130ri-13-tan-doi-2014` (`KRM-13H-II`, 13 tấn, 01/2014, rộng 1,995 m)
+- `/products/cau-banh-lop-tadano-crevo-160-gr-160n-3-16-tan` (`CREVO 160 G3α`, 16 tấn, cần 27,5 m)
+- `/products/cau-banh-lop-kobelco-rk160-3-16-tan-doi-2004` (16 tấn, đời 2004, chân chống H)
+- **Nâng cấp v6.H.5:** `/products/mua-cau-banh-lop-35-tan-cu-kinh-nghiem-chon-xe` (Zoomlion QY35V532.6Y đời 2018)
+
+### 3. Blog Hub mới & Nhật ký gộp / 301 Redirect
+- `/blogs/news/cho-thue-xe-cau-banh-lop-va-banh-xich` *(Hub Cho thuê 4,9–1.600T mới, liên kết chéo `/pages/cho-thue-cau-banh-lop-800-1600-2200-tan`)*
+- `/blogs/news/tong-quan-cac-doi-cau-kobelco-rk250` *(Hub gom 6 đời Kobelco RK250 1991–2013 chống ăn thịt từ khóa)*
+- `/blogs/news/tong-quan-cac-doi-xe-cau-kato-50-tan` *(Hub gom Kato KR-500 / KR50H-L2 50 tấn)*
+- **Đã xóa & 301:**
+  - `/blogs/news/ban-cho-thue-cau-xich-35-1200-tan-toan-quoc` → **301** → `/blogs/news/bao-gia-thue-cau-banh-xich-100-500-tan` (đã nâng cấp thành 35–500T)
+  - `/products/kato-kr-500-rough-terrain-crane-50-tan-thong-so` → **301** → `/blogs/news/tong-quan-cac-doi-xe-cau-kato-50-tan`
