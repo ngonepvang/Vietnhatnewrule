@@ -220,6 +220,7 @@ Lưu ý trụ Trust: minh bạch dữ liệu thể hiện bằng **ghi tên tài
 - **Price:** giá bán = số thật; nếu là khoảng giá thì điền mức sàn. Không để 0 hoặc trống. Giá so sánh để trống nếu không khuyến mãi; khi có thì phải **cao hơn** giá bán. Khoảng giá đầy đủ vẫn hiển thị trong HTML mô tả **khi đã có số thật**; chưa có số thì không viết dòng giá nào trong bài.
 - **SKU:** mã quản lý nội bộ.
 - **Tồn kho:** xe nhập theo đơn → để trống "Có quản lý tồn kho".
+- **Blog / Article (`/blogs/news/...`):** **Cấm gắn `Tags` hệ thống trên Haravan** (luôn để trống `tags: ""` trong Haravan Admin và khi gọi `haravan_create_article` / `haravan_update_article`) để không sinh các trang `/blogs/news/tagged/...` (gây thin content, chia loãng liên kết nội bộ và lỗi hiển thị).
 
 ## ▶️ 13. Quy trình làm việc
 

@@ -22,6 +22,8 @@
 5. **Kiểm tra Anchor Text & Link Canonical:**
    - Mọi link sản phẩm chỉ dùng `/products/{slug}` (tuyệt đối không dùng `/collections/{col}/products/{slug}`).
    - **Cấm tuyệt đối** lộ thuật ngữ SEO nội bộ (`"Pillar..."`, `"Cluster..."`, `"Hub..."`) trong anchor text hoặc nội dung hiển thị trên web.
+6. **Cấm gắn Blog Tags hệ thống trên Haravan:**
+   - Khi đăng mới hoặc cập nhật bất kỳ bài viết nào trong `/blogs/news/...`, **luôn để trống trường `Tags` (`""`)** trên Haravan Admin và API (`haravan_create_article` / `haravan_update_article`). Không để Haravan tự sinh các URL rác `/blogs/news/tagged/...` gây thin content và lỗi SEO.
 
 ---
 

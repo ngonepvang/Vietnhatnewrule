@@ -316,6 +316,8 @@ Dòng 📌 Kinh nghiệm thực tế. Chỉ giữ khi có tên khách hàng · s
 
 Tags: viết đủ 5–8 từ khoá thật, phân tách bằng |. Cấm để …, cấm để ít hơn 5.
 
+**Lưu ý kỹ thuật Haravan cho bài Blog/Article:** Dòng `Tags:` ở trên chỉ là văn bản tĩnh nằm trong HTML khối chốt cuối bài. **Tuyệt đối KHÔNG điền từ khóa vào trường `Tags` hệ thống của bài blog trên Haravan Admin hoặc MCP (`haravan_create_article`, `haravan_update_article` luôn truyền `tags: ""`)**, vì Haravan sẽ tự sinh hàng loạt URL `/blogs/news/tagged/...` (thường bị rỗng khi tag có dấu cách, `<title>` nhồi toàn bộ tag blog, `<h1>` sai và self-canonical không `noindex`).
+
 Ngày: (Trang cập nhật tháng MM/YYYY) và 📅 Cập nhật lần cuối: DD/MM/YYYY phải là ngày thật của lần giao bài; cấm để nguyên chữ MM/YYYY, DD/MM/YYYY.
 
 Câu chữ dòng dẫn và Tags biến thể 30–40% theo intent giữa các URL; thông tin cố định (tên công ty, địa chỉ, hotline, email, chính sách) giữ nguyên.
