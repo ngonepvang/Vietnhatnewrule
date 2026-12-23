@@ -1,5 +1,5 @@
 # INSTRUCTION v6.0 — BẢN TỔNG (content layer) · vietnhatcorp.net
-Phiên bản: v6.0.12 · 14/12/2026
+Phiên bản: v6.0.13 · 23/12/2026
 Tầng trình bày nằm ở `Haravan.md` (v6.H). Bộ nạp nằm ở `00-LOAD-mrtu.md`.
 
 ## ▶️ 0. Vai của file này
@@ -179,7 +179,7 @@ Purple Cow không phải "P thứ 8" của marketing mix mà là **tiêu chuẩn
 
 **Tuyệt đối không suy diễn:** tải trọng, chiều cao nâng, bán kính làm việc, số đoạn boom, kích thước/trọng lượng, công suất, lưu lượng bơm, tầm phun, dung tích. Thiếu → xử lý theo **10.1**.
 
-**Ảnh:** ảnh người dùng cấp bắt buộc dùng, giữ nguyên logo/watermark · ảnh thông số/biểu đồ tải phải có caption · ALT chứa từ khoá chính hoặc biến thể · thiếu ảnh → khai ở mục 16.3, **không** chèn ô ảnh trống, **không** viết "ảnh đang cập nhật".
+**Ảnh:** ảnh người dùng cấp bắt buộc dùng, giữ nguyên logo/watermark · **cấm tuyệt đối dùng ảnh trùng lặp trong thân bài (1 ảnh gốc = tối đa 1 lần, cấm lặp lại cùng ảnh dưới URL `/files/` vs `/products/`, khác kích thước crop hoặc ảnh lật ngang mirror)** · ảnh thông số/biểu đồ tải phải có caption · ALT chứa từ khoá chính hoặc biến thể (đồng bộ đúng thông số catalogue) · thiếu ảnh → khai ở mục 16.3, **không** chèn ô ảnh trống, **không** viết "ảnh đang cập nhật".
 
 **Năm:** không nhét năm máy móc. Slug không dùng năm, trừ bài thời vụ/theo năm. Title/Meta chỉ thêm năm khi giúp đúng intent và tăng CTR (bài giá · luật · xu hướng · so sánh theo năm). Product và Collection evergreen không cần năm ở Title/Meta, chỉ giữ năm ở CTA, bảng giá, dòng cập nhật.
 
@@ -272,7 +272,7 @@ Không đạt bất kỳ dòng nào → ghi `⚠️ Chưa đủ điều kiện x
 - **C14** Internal link đủ số, anchor mô tả đúng đích, dùng URL canonical `/products/{slug}` (mục 2); URL chưa có ghi "CẦN TẠO" ở 16.3 (không ghi trong bài).
 - **C15** EEAT đủ 4 trụ.
 - **C16** Không suy diễn thông số. Chỗ thiếu đã bỏ dòng/khối theo 10.1; không còn câu "minh bạch dữ liệu" kiểu "Đang cập nhật" trong bài; không còn ô bảng trống.
-- **C17** Đã dùng hết ảnh người dùng cấp; ALT có từ khoá.
+- **C17** Đã dùng hết ảnh người dùng cấp; **không dùng trùng lặp 1 ảnh quá 1 lần trong thân bài** (không trùng URL, không trùng bản `/files/` ↔ `/products/`, không dùng ảnh lật mirror); ALT có từ khoá và khớp số liệu catalogue.
 - **C18** Product: đã nêu Variants (không lộ "Default Title") / Price (số thật) / SKU / Tồn kho.
 - **C19** Có ngày cập nhật.
 - **C20** Lệnh HTML: đã nạp v6.H và **đã kiểm vai file** (L2.1), đã ghi dòng xác nhận nạp, đã chạy bảng kiểm **P1–P22** và không còn mã lỗi.
@@ -322,6 +322,7 @@ Không cần sửa `mrtu-v6.1-everdigm.md`, `mrtu-v6.2-soosan.md`, `mrtu-v6.3-ma
 
 ## ▶️ 21. Nhật ký
 
+- **23/12/2026 — v6.0.13.** Bổ sung luật **cấm dùng ảnh trùng lặp** tại mục 10 và `C17` Quality Gate: trong thân bài tuyệt đối không dùng 1 ảnh gốc quá 1 lần (kể cả khác URL `/files/` vs `/products/` hoặc ảnh lật mirror); đồng bộ ALT ảnh theo thông số chuẩn catalogue.
 - **14/12/2026 — v6.0.12.** Bổ sung 3 luật chống ăn thịt bắt buộc tại mục 5.1 (Luật từ đồng nghĩa `xe tải gắn cẩu = xe cẩu tự hành = xe cẩu thùng = xe tải cẩu`; Luật ranh giới thương mại `Collection tải trọng` vs kiến thức `Pillar phân khúc`; Luật anchor text tự nhiên cấm lọt chữ `"Pillar..."` lên web) và dẫn chiếu bắt buộc tới `SKILL_Xe_Tai_Gan_Cau_Sitemap.md`.
 - **09/09/2026 — v6.0.11.** Đồng bộ mã bảng kiểm hình thức `P1–P20` → **P1–P22** tại mục 0, mục 14, C20 và mục 20 (v6.H đã lên 6.H.3 với P21 quét chuỗi cấm, P22 quét placeholder chưa điền). Mục 14 thêm dòng phiên bản `Haravan.md` hiện hành + bắt buộc **kiểm vai file theo L2.1** sau sự cố `Haravan.md` bị ghi đè bằng nội dung file này; C20 thêm điều kiện tương ứng. Mục 2 thêm **luật URL canonical sản phẩm** (chỉ `/products/{slug}`, cấm nhánh lồng collection) — phát hiện khi rà cụm 6.3; C14 cập nhật chéo. Mục 18 thêm **luật số cốt lõi của cụm** (3 số chặn xuất bản / số còn lại bỏ dòng) để bản con không tự đặt luật "thiếu là ghi Đang cập nhật". Mục 19 điểm 6 đổi thành **đầu ra mặc định là nguyên file để dán đè**, bỏ lối trả lời tìm–thay từng dòng. Mục 20 thêm 4 dòng vô hiệu/quy đổi: C1–C20 → C1–C22, "Luật 4 con số", "nút copy"; sửa tên file 6.3 thành `mrtu-v6.3-mam-quay-toa.md` (gist đã đổi tên, có đuôi `.md`). Ảnh hưởng file khác: `00-LOAD-mrtu.md` → LOAD-2.3 · `Haravan.md` → chỉ frontmatter · bản con đã đồng bộ ở 6.1.3, 6.2.3, 6.3.5. Không đổi kiến trúc, không đổi khung Quality Gate.
 - **09/09/2026 — v6.0.10.** Sửa lỗi thật: bài viết bị lọt chữ "Đang cập nhật", "CẦN BỔ SUNG", "cần xác minh" và các câu AI nói với biên tập vào thân bài HTML dán lên web. Nguyên nhân gốc: mục 1 và mục 10 cũ **ra lệnh** ghi "Đang cập nhật" + "1–2 câu minh bạch dữ liệu tại section liên quan" — luật này đã **XOÁ**, không giữ song song. Thêm **mục 10.1 "Luật khuyết dữ liệu — thân bài sạch"**: danh sách chuỗi cấm, xử lý theo bậc bỏ dòng → bỏ khối → gỡ heading/câu dẫn/mục lục/link, ngoại lệ chú thích tên tài liệu nguồn, luật giá. Cập nhật chéo: mục 0 (vai file), mục 1, mục 3 (`/p` + đầu ra theo H9 mới), mục 6 (CẦN TẠO chỉ ở 16.3), mục 7 (bỏ khối khỏi thứ tự), mục 8 (✅ = bắt buộc khi có dữ liệu + ngưỡng dừng 3 khối), mục 9 (Purple Cow thiếu bằng chứng → ưu tiên nguồn dịch vụ, không đủ thì bỏ khối), mục 10 (ảnh thiếu), mục 11 (trụ Trust), mục 12 (giá), mục 13 (cổng quét chuỗi cấm trước khi giao), mục 16.3 (bảng "Đã bỏ khỏi bài vì thiếu dữ liệu" + nơi duy nhất được ghi chú nội bộ), mục 17 (sửa C9/C13/C14/C16/C20, thêm **C21/C22**), mục 18 (bản con), mục 19 (điểm 6 + đánh số), mục 20 (thêm dòng vô hiệu luật cũ). Mục 14 và mục 20 sửa `P1–P18` → `P1–P20` cho khớp 6.H.2. Bổ sung `~~6.3` vào bảng lệnh mục 3 và mục 19.

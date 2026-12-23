@@ -1,5 +1,5 @@
 INSTRUCTION v6.H — HARAVAN PRESENTATION LAYER (SKILL)
-Phiên bản 6.H.5 · Cập nhật 03/11/2026
+Phiên bản 6.H.6 · Cập nhật 23/12/2026
 Tách từ Instruction v6.0 (mục 14, 14B, 15 + các dòng checklist/Quality Gate về hình thức).
 File này tự chứa: đọc một mình là làm được HTML Haravan đúng chuẩn.
 
@@ -19,7 +19,7 @@ Thứ tự nạp khi viết bài HTML: v6.0 (quy tắc) → v6.H (trình bày) �
 
 Xác nhận nạp: trước khi xuất bài HTML, ghi đúng 1 dòng trong chat:
 
-Đã nạp: v6.0 + v6.H (6.H.5) + 6.x — loại trang: … — định mức chữ: …
+Đã nạp: v6.0 + v6.H (6.H.6) + 6.x — loại trang: … — định mức chữ: …
 Xác nhận đầu ra: ngay sau khi xuất file, ghi đúng 1 dòng trong chat:
 
 Đầu ra: 1 file [slug].html — khối biên tập trên cùng + nút 📋 Copy HTML + xem trước; nút chỉ copy thân bài sạch.
@@ -207,7 +207,7 @@ Mỗi dòng phải đủ tên · số lượng · năm. Thiếu một trong ba �
 <img src="URL-ANH" alt="[từ khoá chính hoặc biến thể]" style="width:100%;height:auto;border-radius:8px;display:block;">
 <p style="font-size:13px;color:#666;text-align:center;margin:8px 0 0;">Caption gắn với bằng chứng khác biệt.</p>
 </div>
-Ảnh người dùng cung cấp bắt buộc dùng, giữ nguyên logo/watermark. Không có ảnh ⇒ bỏ khối; cấm ô ảnh trống, cấm caption "ảnh đang cập nhật".
+Ảnh người dùng cung cấp bắt buộc dùng, giữ nguyên logo/watermark. Không có ảnh ⇒ bỏ khối; cấm ô ảnh trống, cấm caption "ảnh đang cập nhật". **Cấm dùng ảnh trùng lặp:** trong cùng một bài viết tuyệt đối không dùng 1 ảnh quá 1 lần (cấm lặp lại cùng ảnh dưới dạng URL `/files/` và `/products/`, khác hậu tố kích thước, hay ảnh lật ngang mirror).
 
 ✔️ H4.14. Mục lục (Pillar)
 <div style="background:#f5f7fa;border:1px solid #e0e0e0;border-radius:8px;padding:16px 20px;margin-bottom:24px;">
@@ -449,7 +449,7 @@ Trước khi đưa file ra, quét chuỗi thân bài (nội dung textarea src) �
 Chuỗi cấm — Đang cập nhật, Chưa có dữ liệu, CẦN BỔ SUNG, CẦN TẠO, cần xác minh, chờ catalog, theo Map, TBD, N/A → P21.
 Placeholder & ô trống — [, ], …, DD/MM/YYYY, MM/YYYY, URL-ANH, Tên lĩnh vực, TÊN MODEL, <td></td> → P22.
 Rác lớp vỏ — File HTML Haravan, 📋 Copy HTML, ✅ Đã copy, ▼ Xem trước, không dán lên web, PHẦN DÀNH CHO BIÊN TẬP, <style, onclick → P13/P15/P20.
-Thêm 1 lượt kiểm link ảnh: mọi src ảnh khớp nguyên văn URL người dùng cấp (đủ dấu _/__, hậu tố _1024x1024), có tiền tố https: → P18.
+Thêm 1 lượt kiểm link ảnh & chống trùng ảnh: mọi `src` ảnh khớp nguyên văn URL gốc (đủ dấu `_`/`__`), có tiền tố `https:`; kiểm tra **0 ảnh trùng lặp** trong `body_html` (cùng ảnh xuất hiện 2 lần, khác URL `/files/` ↔ `/products/`, hoặc ảnh lật mirror) → P18.
 
 Còn 1 chỗ ⇒ không giao bài, sửa rồi giao lại.
 
@@ -472,7 +472,7 @@ P14	Không có ghi chú/lưu ý/chỉ dẫn biên tập nào trong thân bài Ha
 P15	Chuỗi thân bài không chứa nút copy, khung xem trước, nhãn tên file, <style>, JS; vỏ file có đủ 3 lớp H9.1 và nút Copy + xem trước cùng đọc từ textarea src
 P16	Đúng định mức số chữ mục H8; lệch quá 20% phải nêu lý do ở mục 16.3 (H8.8)
 P17	Bảng rộng có overflow-x:auto + min-width; mọi flex có flex-wrap:wrap
-P18	Đã dùng ảnh người dùng cung cấp, src khớp nguyên văn URL gốc (đủ _/__, có https:), ALT có từ khoá, giữ nguyên logo/watermark; không có ô ảnh trống
+P18	Đã dùng ảnh người dùng cung cấp, src khớp nguyên văn URL gốc (đủ _/__, có https:), ALT có từ khoá và khớp số liệu chuẩn, giữ nguyên logo/watermark; không có ô ảnh trống; **tuyệt đối không dùng lặp 1 ảnh quá 1 lần trong thân bài** (không trùng URL, không trùng `/files/` ↔ `/products/`, không dùng ảnh lật mirror)
 P19	Chuỗi thân bài mở đầu bằng <div> Breadcrumb, kết thúc bằng </div> khối chốt; không <!DOCTYPE>/<html>/<head>/<body>, không ký tự lạ trước/sau (vỏ file được phép có các thẻ này)
 P20	Chuỗi thân bài không còn chuỗi rác của lớp vỏ: File HTML Haravan, 📋 Copy HTML, ✅ Đã copy, ▼ Xem trước, PHẦN DÀNH CHO BIÊN TẬP, tên slug/tên file, câu không dán lên web
 P21	Đã quét và không còn chuỗi cấm của v6.0 mục 10.1 trong thân bài: Đang cập nhật · Chưa có dữ liệu · Chưa cập nhật · CẦN BỔ SUNG · CẦN TẠO · cần xác minh · chưa xác thực · chờ catalog · theo Map · TBD · N/A. Chú thích chân bảng chỉ ghi tên tài liệu nguồn (H4.2)
@@ -487,6 +487,8 @@ Mục H1–H10 áp dụng cho mọi Instruction con 6.x (6.1 Everdigm, 6.2 Soosa
 Tương thích tên mục cũ: bản con ghi "v6.0 mục 14 / 14B / 15 — Design System, màu, CTA, HTML" ⇒ đọc thành H1–H10 bản này. Bản con ghi "Quality Gate lỗi 11–14 (hình thức)" ⇒ đọc thành P1–P22.
 
 ▶️ H12. Nhật ký cập nhật
+23/12/2026 — v6.H.6. Bổ sung luật **cấm dùng ảnh trùng lặp trong thân bài** tại H4.13, cổng quét H9.5 và tiêu chuẩn P18 (H10): trong cùng một bài viết tuyệt đối không dùng 1 ảnh quá 1 lần, kể cả khi tồn tại ở hai đường dẫn `/files/` và `/products/` hoặc dưới dạng ảnh lật ngang (mirror). Cập nhật phiên bản 6.H.5 → 6.H.6.
+
 03/11/2026 — v6.H.5. Theo yêu cầu người dùng: đầu ra ~ss* trở lại 1 file có nút Copy + khối biên tập trên cùng, thay cho mô hình "file thân bài trơn + khối biên tập trong chat" của 6.H.2. Giữ bài học Dongfeng B180 bằng cách tách vỏ file và chuỗi thân bài: nút Copy chỉ lấy chuỗi thân bài trong textarea src, mọi luật sạch (P13–P15, P19–P22) áp lên chuỗi đó; cấm Ctrl+A cả trang. Viết lại H7 (vị trí đầu file, mẫu hộp vàng HTML 9 trường, vẫn in tóm tắt trong chat) và H9 (cấu trúc 3 lớp, quy cách chuỗi thân bài, dòng hướng dẫn dùng, cổng quét trên chuỗi thân bài + lượt kiểm link ảnh). Lượt kiểm link ảnh thêm sau lỗi thật bài Tadano GR-120NL-1 (03/11/2026): ghép URL ảnh thiếu một dấu _ (__8_1024x1024 thay vì __8__1024x1024) ⇒ 6 ảnh không hiện. Cập nhật chéo: frontmatter (version, updated, companions thêm mrtu-v6.6-cau-cu.md, LOAD-2.4), H0.1 (~~6.6, dòng xác nhận đầu ra mới), H1 (cảnh báo áp lên chuỗi copy), H2 (màu khối biên tập), H10 (sửa P13, P15, P18, P19, P20), H11 (thêm 6.6). Ảnh hưởng file khác: 00-LOAD-mrtu.md → LOAD-2.4; mrtu-v6.0-core.md mục 3, 13 và mục 20 dòng "nút copy" còn ghi theo mô hình cũ — chờ sửa bằng ~~6.0 (đến khi sửa, theo L6 điểm 1: quy cách file đầu ra → Haravan.md thắng). Phiên bản: 6.H.4 → 6.H.5.
 
 10/09/2026 — v6.H.4. Phục hồi file sau sự cố đè file lần hai: nội dung 6.H.3 được lấy nguyên văn từ revision gist 5e422eb8fa541fec1e9e627919944052e822dd6f, không viết lại từ trí nhớ. Frontmatter: đồng bộ companions theo phiên bản thực tế của cả bộ — 00-LOAD-mrtu.md (LOAD-2.3) · mrtu-v6.0-core.md (v6.0.11) · mrtu-v6.1-everdigm.md (6.1.3) / mrtu-v6.2-soosan.md (6.2.3) / mrtu-v6.3-mam-quay-toa.md (6.3.5) — bổ sung đuôi .md cho bản con 6.3 theo tên thật trên gist; version 6.H.3 → 6.H.4, updated 10/09/2026, description đổi số bản. H0.1: dòng xác nhận nạp ghi 6.H.4. H0.3: đổi tiêu đề thành "Trạng thái đồng bộ với v6.0" và xoá câu cũ "v6.0 mục 14 và 20 ghi P1–P20 là số cũ, đọc thành P1–P22" — v6.0.11 đã sửa thẳng thành P1–P22 nên hai file khớp mã, không còn quy ước đọc bù. H0.5: thêm ghi nhận sự cố đè file 10/09/2026 và cách phục hồi từ lịch sử gist (endpoint api.github.com/gists/…/commits + raw theo <version-sha>). H6: ngày mẫu trong khối chốt đổi sang 10/09/2026 cho khớp ngày giao. Các mục H1–H5, H7–H11 giữ nguyên 100% nội dung 6.H.3, không đổi một quy tắc trình bày nào. Ảnh hưởng file khác: 00-LOAD-mrtu.md và các bản con 6.1/6.2/6.3 không phải sửa; mrtu-v6.0-core.md không phải sửa. Phiên bản: 6.H.3 → 6.H.4.
