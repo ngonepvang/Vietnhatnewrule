@@ -1,0 +1,416 @@
+{
+ "url": "/products/xe-tai-thung-lung-cho-lap-cau-chenglong-6x4",
+ "type": "product",
+ "id": "1075107807",
+ "breadcrumb": [
+  [
+   "/collections/xe-tai-gan-cau",
+   "Xe tải gắn cẩu"
+  ],
+  "Chenglong 6x4 thùng lửng chờ lắp cẩu"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Chở được 13,95 tấn hôm nay, để sẵn khung cho cái cẩu ngày mai",
+   "so": [
+    [
+     "13.950",
+     "kg",
+     "Tải khi chưa lắp cẩu"
+    ],
+    [
+     "9,53",
+     "m",
+     "Thùng lửng"
+    ],
+    [
+     "270",
+     "HP",
+     "Máy Yuchai YC6A270-50"
+    ],
+    [
+     "6×4",
+     "",
+     "Hai cầu chủ động"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/files/200000335365/file/xe-chenglong-3-chan-thung-lung-2__4__master.jpg",
+    "alt": "Xe tải Chenglong 3 chân thùng lửng dài, nhìn từ phía sau tại xưởng"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Chenglong 6x4 thùng lửng chờ lắp cẩu 9,53m</strong> là xe 3 chân đăng ký chạy hàng được ngay như xe tải thường. Khi đủ tiền hoặc tìm được cẩu ưng, anh chị làm hồ sơ cải tạo rồi gắn cẩu lên sau.",
+    "Cách mua này hay ở chỗ chia tiền làm hai lần. Chỗ phải tính trước là lắp cẩu xong, xe không còn chở 13,95 tấn và thùng cũng không còn 9,53 m. Bên dưới có số thật từ hai xe cùng nền đã lắp cẩu."
+   ],
+   "ten_hop": "Nên đi đường này nếu",
+   "hop": [
+    "Đang có hàng dài, nặng cần chở ngay",
+    "Đã có sẵn hoặc đang tìm cẩu cũ hợp ý",
+    "Chưa chắc cần cẩu 5 hay 8 tấn, muốn chạy một thời gian rồi quyết"
+   ],
+   "ten_khong": "Mua xe lắp sẵn nếu",
+   "khong": [
+    "Có việc cẩu ngay trong tháng này",
+    "Không có người theo giấy tờ cải tạo",
+    "Cần cẩu 10–12 tấn trở lên, nên bắt đầu từ xe 4 chân"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cẩu nặng 3,4 tấn, xe mất hẳn 4,45 tấn tải",
+   "doan": [
+    "Nhiều người lấy tải của xe trừ cân nặng của cẩu ra số hàng còn lại. Tính vậy là hụt. Đây là tải ghi trong hồ sơ của ba xe Chenglong 3 chân cùng tổng tải 24 tấn:"
+   ],
+   "thanh": [
+    {
+     "so": 13950,
+     "nhan": "13.950 kg",
+     "chu": "thùng lửng, chưa cẩu",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 11500,
+     "nhan": "11.500 kg",
+     "chu": "đã lắp Hyundai Everdigm HLC-5014 loại 5 tấn, mất 2.450 kg",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 9500,
+     "nhan": "9.500 kg",
+     "chu": "đã lắp HLC-8016 loại 8 tấn, mất 4.450 kg",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Riêng cẩu HLC-8016 nặng 3.420 kg. Phần 1.030 kg chênh thêm nằm ở khung phụ, chân chống sau, dầu thủy lực, bu lông và gia cố. Vì vậy khi chọn cẩu cũ, hỏi trọn bộ lắp lên nặng bao nhiêu, đừng hỏi mỗi cái cẩu.",
+    "Ai thường chở 12 tấn mỗi chuyến thì cẩu 8 tấn sẽ làm mình phải đi thêm chuyến. Biết trước điều này rẻ hơn nhiều so với biết sau khi hàn xong."
+   ],
+   "nguon": "Hồ sơ kiểu loại của từng xe: 9.920 + 13.950 + 130; 12.370 + 11.500 + 130; 14.370 + 9.500 + 130, đều bằng 24.000 kg."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Thùng ngắn lại gần một mét",
+   "doan": "Cẩu đứng giữa cabin và thùng, nên thùng phải lùi về sau:",
+   "thanh": [
+    {
+     "so": 9.53,
+     "nhan": "9,53 m",
+     "chu": "lúc mua, chưa có cẩu",
+     "mau": "#1a3c6e"
+    },
+    {
+     "so": 8.54,
+     "nhan": "8,54 m",
+     "chu": "sau khi lắp HLC-5014",
+     "mau": "#5f94c9"
+    },
+    {
+     "so": 8.3,
+     "nhan": "8,30 m",
+     "chu": "sau khi lắp HLC-8016",
+     "mau": "#8fb4da"
+    }
+   ],
+   "sau": "Hàng quen dài 9 m sẽ không nằm gọn được nữa. Thùng đóng bây giờ nên có khoang trước tháo rời hoặc cắt được, hỏi xưởng ngay lúc đặt để sau này khỏi bỏ cả thùng.",
+   "nguon": "Lòng thùng theo hồ sơ hai xe Chenglong 3 chân đã lắp cẩu tại VietNhatCorp. Cẩu khác thì số khác."
+  },
+  {
+   "loai": "goi",
+   "cau": "Có cẩu nào trong đầu rồi? Nhắn hãng, mã và hàng hay chở, chúng tôi tính tải và chiều dài thùng còn lại.",
+   "zalo": "Gửi mã cẩu dự định"
+  },
+  {
+   "loai": "anh",
+   "h2": "Xe trong xưởng",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-chenglong-3-chan-thung-lung-2__5__defc3bf9e9a44e0aa2ae9b4382619bbd.jpg",
+     "alt": "Nhìn dọc sàn thùng lửng dài của xe Chenglong 3 chân, sàn sóng kim loại",
+     "h3": "Sàn thép dập sóng, thành cao 65 cm",
+     "doan": [
+      "Lòng thùng 9.530 × 2.350 × 650 mm, hơn 22 m² sàn. Sàn sóng thoát nước tốt, nhưng hàng chân nhỏ như máy móc phải lót gỗ cho khỏi lún, khỏi trượt."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/xe-chenglong-3-chan-thung-lung-2__2__master.jpg",
+     "alt": "Đuôi xe Chenglong thùng lửng 3 chân màu trắng đang hoàn thiện trong xưởng",
+     "h3": "Hai cầu sau đều kéo",
+     "doan": [
+      "Trục 2 và trục 3 cùng chủ động, tám bánh sau bám đất. Vào công trường nền đất ẩm là thấy khác hẳn xe 3 chân một cầu.",
+      "Cản sau thấp, có sơn phản quang. Khi bốc bằng xe nâng từ phía đuôi, coi chừng càng nâng chạm vào đây."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số theo giấy chứng nhận",
+   "ten": "Chenglong LZ1250M5DBT/VHC-TL25",
+   "nhom": [
+    [
+     "KHỐI LƯỢNG",
+     [
+      [
+       "Khối lượng bản thân",
+       "9.920 kg"
+      ],
+      [
+       "Khối lượng hàng thiết kế / cho phép",
+       "13.950 / 13.950 kg"
+      ],
+      [
+       "Khối lượng toàn bộ thiết kế / cho phép",
+       "24.000 / 24.000 kg"
+      ],
+      [
+       "Phân bố lên trục 1 / 2 / 3",
+       "6.400 / 8.800 / 8.800 kg"
+      ]
+     ]
+    ],
+    [
+     "KÍCH THƯỚC",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "11.845 × 2.500 × 3.145 mm"
+      ],
+      [
+       "Lòng thùng",
+       "9.530 × 2.350 × 650 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "5.850 + 1.350 mm"
+      ],
+      [
+       "Vết bánh trục 1 / 2 / 3",
+       "2.050 / 1.860 / 1.860 mm"
+      ]
+     ]
+    ],
+    [
+     "MÁY VÀ GẦM",
+     [
+      [
+       "Công thức bánh xe",
+       "6×4, 3 trục"
+      ],
+      [
+       "Động cơ",
+       "YC6A270-50, dầu, 6 xi lanh thẳng hàng, tăng áp"
+      ],
+      [
+       "Dung tích",
+       "7.520 cm³"
+      ],
+      [
+       "Công suất",
+       "199 kW (270 HP) tại 2.300 vòng/phút"
+      ],
+      [
+       "Lốp",
+       "12R22.5, số bánh 2 / 4 / 4"
+      ],
+      [
+       "Lái",
+       "Trục vít ê cu bi, trợ lực thủy lực"
+      ],
+      [
+       "Phanh chính",
+       "Tang trống cả ba trục, khí nén"
+      ],
+      [
+       "Phanh đỗ",
+       "Tác động trục 2 và 3, lò xo tích năng"
+      ]
+     ]
+    ],
+    [
+     "GIẤY TỜ",
+     [
+      [
+       "Quy chuẩn",
+       "QCVN 09:2024/BGTVT"
+      ],
+      [
+       "Chứng nhận kiểu loại",
+       "11709/VAQ09-01/25-00, hiệu lực tới 14/10/2028"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: giấy chứng nhận kiểu loại của xe. 9.920 + 13.950 + 130 (hai người) = 24.000 kg."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Mua hai bước hay mua xe có cẩu luôn?",
+   "doan": "Giá tham khảo đang ghi trên các trang của chúng tôi, dùng để nhìn khoảng chênh:",
+   "ten": "So ba cách mua trên nền Chenglong 3 chân",
+   "cot": [
+    "Cách mua",
+    "Giá từ",
+    "Tải hàng",
+    "Thùng"
+   ],
+   "hang": [
+    [
+     "Thùng lửng, lắp cẩu sau",
+     "1,3 tỷ",
+     "13.950 kg",
+     "9,53 m"
+    ],
+    [
+     "Có sẵn cẩu 5 tấn",
+     "2,0 tỷ",
+     "11.500 kg",
+     "8,54 m"
+    ],
+    [
+     "Có sẵn cẩu 8 tấn",
+     "2,35 tỷ",
+     "9.500 kg",
+     "8,30 m"
+    ]
+   ],
+   "nguon": "Giá tham khảo theo từng thời điểm, chưa gồm phí ra biển; hỏi lại trước khi quyết. Hai bản có cẩu dùng Hyundai Everdigm nhập Hàn Quốc.",
+   "sau": [
+    "Khoảng chênh so với bản cẩu 5 tấn là 700 triệu, với bản 8 tấn là 1,05 tỷ. Lấy giá cẩu cũ, cộng tiền khung phụ, bơm, công lắp, thiết kế cải tạo, kiểm định và những ngày xe nằm chờ. Tổng thấp hơn khoảng chênh kia một đoạn đáng kể thì đi hai bước mới có lời."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Chở cốt pha, giàn giáo, thép dài",
+   "doan": [
+    "Thùng dài 9,53 m xếp hai chồng giàn giáo nối đuôi vẫn thoải mái. Đa số cốt pha tấm, ván, chống tăng nằm gọn, không cần nhấc bửng sau.",
+    "Thép cây 11,7 m thì khác. Quy định cho hàng dài tối đa 1,1 lần chiều dài xe, tức xe này được khoảng 13 m tính cả phần thò. Cây 11,7 m đặt sát vách trước sẽ thò sau đuôi hơn 2 m, vượt mức đó. Cắt ngắn, uốn chữ U hoặc thuê mooc.",
+    "Cát, đá đổ đống cũng phải đong. Thùng chứa được hơn 14 khối, mà mỗi khối cát ẩm nặng cỡ 1,4 tấn trở lên. Đổ đầy là quá tải nhiều tấn."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Lắp cẩu sau, đi từng bước",
+   "the": [
+    [
+     "Chọn việc trước, chọn cẩu sau",
+     "Ghi ra món nặng nhất và chỗ xa nhất phải với. Cẩu 8 tấn chỉ nâng 8 tấn khi đứng sát, ra xa còn vài trăm ký."
+    ],
+    [
+     "Xem cẩu cũ tận nơi",
+     "Ra hết cần, giữ tải vài phút, nhìn xi lanh có tụt không. Đòi tem máy và giấy nguồn gốc, thiếu là khó làm hồ sơ."
+    ],
+    [
+     "Làm thiết kế cải tạo",
+     "Đơn vị thiết kế tính khung phụ, phân bố trục, tải còn lại. Chưa duyệt thì chưa cắt, chưa hàn."
+    ],
+    [
+     "Nghiệm thu, đăng kiểm lại",
+     "Xe đổi loại và đổi tải trên giấy. Cẩu còn phải kiểm định riêng rồi mới đưa vào làm."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trả lời xong bốn câu này hãy ký",
+   "cau": [
+    "Bao lâu nữa thì cần cẩu? Dưới hai tháng thì mua xe lắp sẵn cho rồi.",
+    "Khung xe có chừa chỗ đứng cho cẩu sau cabin, dây điện và bình hơi có phải dời không?",
+    "Hộp số lắp được bộ trích công suất loại nào?",
+    "Sau khi lắp cẩu, 9,5 tới 11,5 tấn tải có còn đủ cho hàng của mình?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng làm khi xe còn chờ cẩu",
+   "muc": [
+    "Hàn, khoan vào dầm chính của xe khi chưa có bản vẽ.",
+    "Đặt cẩu lên chạy tạm vài hôm rồi mới làm giấy. Xe sai thiết kế, tai nạn là tự chịu.",
+    "Chở ống, giàn giáo cao hơn thành thùng mà chỉ buộc một sợi dây.",
+    "Đứng trên hàng lúc xe lùi cho người ta dễ chỉ đường."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem trước chiếc xe sau khi có cẩu",
+   "link": [
+    [
+     "/products/chenglong-lz1250-gan-cau-hlc-5014-5-tan",
+     "Thùng 8,54 m, chở 11,5 tấn",
+     "Chenglong 3 chân gắn cẩu 5 tấn HLC-5014"
+    ],
+    [
+     "/products/chenglong-lz1250-gan-cau-hlc-8016-8-tan",
+     "Với xa 19,8 m, chở 9,5 tấn",
+     "Chenglong 6x4 gắn cẩu 8 tấn HLC-8016"
+    ],
+    [
+     "/products/chenglong-gan-kanglim-ks2056t-s",
+     "Cẩu 6 đốt, với 20,3 m",
+     "Chenglong 3 chân gắn Kanglim KS2056T-S"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Giấy tờ khi gắn cẩu",
+     "Pháp lý đăng kiểm xe tải gắn cẩu"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-kiem-tra-cau-cu-truoc-khi-mua",
+     "Trước khi trả tiền cẩu cũ",
+     "Cách kiểm tra cẩu cũ"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Chọn theo tải và hãng",
+     "Danh mục xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp về mua xe trước, lắp cẩu sau",
+   "cau": [
+    [
+     "Chưa có cẩu thì ra biển, đăng kiểm được không?",
+     "Được. Giấy chứng nhận ghi đây là ô tô tải thùng lửng. Tới lúc gắn cẩu mới phải làm hồ sơ cải tạo."
+    ],
+    [
+     "Lắp cẩu 12 tấn lên xe này được không?",
+     "Đừng tính theo hướng đó khi chưa có người thiết kế kiểm. Cẩu 8 tấn đã lấy mất 4.450 kg tải. Cẩu 12 tấn thường nằm trên xe 4 chân."
+    ],
+    [
+     "Lắp cẩu cũ loại 3 tới 5 tấn thì sao?",
+     "Hợp hơn với nền này, tải còn lại nhiều. Bản lắp HLC-5014 loại 5 tấn vẫn chở 11.500 kg. Cẩu cũ phải có tem và giấy tờ rõ."
+    ],
+    [
+     "Xe cao 3,145 m, lắp cẩu xong cao bao nhiêu?",
+     "Tùy cẩu. Bản HLC-5014 cao 3,63 m, bản HLC-8016 cao 3,85 m. Nhớ con số mới khi qua gầm cầu, cổng kho."
+    ],
+    [
+     "6x4 có tốn dầu hơn 6x2 không?",
+     "Có, vì kéo thêm một cầu. Bù lại không bị quay trơn tại chỗ khi vào nền đất. Chỉ chạy đường nhựa thì hỏi thêm bản 6x2."
+    ],
+    [
+     "Giá 1,3 tỷ đã gồm những gì?",
+     "Đó là giá tham khảo cho xe và thùng lửng. Thuế, phí ra biển, bảo hiểm tính riêng. Gọi 0918 666 480 để có số tại thời điểm hỏi, có hỗ trợ vay ngân hàng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Tính luôn cái cẩu từ lúc mua xe",
+   "phu": "Nhắn món hàng nặng nhất, khoảng cách phải với và thời gian dự định lắp. Chúng tôi cho biết nên mua hai bước hay lấy xe có sẵn cẩu.",
+   "ly_do": [
+    "Tính tải và chiều dài thùng sau khi lắp cẩu",
+    "Thông số trích từ giấy chứng nhận, gửi bản chụp để đối chiếu",
+    "Tư vấn hồ sơ cải tạo, đăng kiểm",
+    "Hỗ trợ vay ngân hàng, giao xe toàn quốc"
+   ],
+   "tags": "Chenglong 6x4 thùng lửng chờ lắp cẩu 9,53m | LZ1250M5DBT | xe tải Chenglong 3 chân thùng lửng | xe nền gắn cẩu cũ",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

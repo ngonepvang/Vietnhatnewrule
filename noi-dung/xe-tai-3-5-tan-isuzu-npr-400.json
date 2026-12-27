@@ -1,0 +1,382 @@
+{
+ "url": "/products/xe-tai-3-5-tan-isuzu-npr-400",
+ "type": "product",
+ "id": "1070491200",
+ "breadcrumb": [
+  [
+   "/collections/isuzu",
+   "Xe chuyên dùng Isuzu"
+  ],
+  "Isuzu NPR 400 3,5 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "NPR 400 thùng 5,1 m, tải 3.490 kg: thiếu đúng 10 kg là chạm mốc bằng lái cũ",
+   "so": [
+    [
+     "3.490",
+     "kg",
+     "Tải theo hồ sơ"
+    ],
+    [
+     "5,1",
+     "m",
+     "Lòng thùng tiêu chuẩn"
+    ],
+    [
+     "124",
+     "PS",
+     "Máy 4JJ1E, Euro 5"
+    ],
+    [
+     "3",
+     "người",
+     "Trên cabin"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Isuzu NPR 400 3,5 tấn</strong> là xe tải nhẹ hai trục, thùng dài khoảng 5,1 m, đóng được thùng lửng, mui bạt, kín, đông lạnh. Xe dùng máy dầu 3 lít, hộp số 5 cấp.",
+    "Trước đây hay nghe câu “mua NPR 400 khỏi đổi bằng”. Câu đó giờ chỉ đúng một phần. Đúng hay sai tùy tấm bằng của anh chị cấp năm nào và xe ghi tải bao nhiêu, nên chúng tôi để chuyện này lên trước."
+   ],
+   "ten_hop": "Người nên lấy",
+   "hop": [
+    "Giao hàng nội tỉnh, mỗi chuyến 2–3,4 tấn",
+    "Hàng cồng kềnh vừa phải, dài dưới 5 m",
+    "Tài xế có bằng C1, C hoặc B2 cấp trước 2025"
+   ],
+   "ten_khong": "Người nên xem xe khác",
+   "khong": [
+    "Chỉ có bằng B cấp từ năm 2025",
+    "Thường xuyên chở 4–5 tấn",
+    "Chở ống, thép cây 6 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Hơn kém 500 kg tải, khác luôn tấm bằng",
+   "doan": [
+    "Isuzu Việt Nam đang ghi hai mức tải cho cùng khung NPR ngắn: 3.490 kg và 3.990 kg. Bằng B2 cấp trước ngày 1/1/2025 chỉ cho lái xe tải có trọng tải thiết kế dưới 3.500 kg. Đặt cạnh nhau là thấy:"
+   ],
+   "thanh": [
+    {
+     "so": 3490,
+     "nhan": "3.490 kg",
+     "chu": "NPR bản tổng tải 7.200 kg: bằng B2 cũ còn lái được",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 3500,
+     "nhan": "3.500 kg",
+     "chu": "vạch dừng của bằng B2 cũ",
+     "mau": "#f9a825"
+    },
+    {
+     "so": 3990,
+     "nhan": "3.990 kg",
+     "chu": "NPR bản tổng tải 7.500 kg: phải có C1 hoặc C",
+     "mau": "#c0392b"
+    }
+   ],
+   "sau": [
+    "Còn bằng B cấp từ 2025 lại tính theo khối lượng toàn bộ của xe, tối đa 3.500 kg. NPR 400 nặng từ 7.200 kg khi đủ tải nên bằng B mới không lái được, dù thùng đang trống.",
+    "Bằng C1 cho xe trên 3.500 tới 7.500 kg, vừa đủ cho cả hai bản. Ai định thuê tài xế lâu dài, tìm người có C1 là chắc nhất."
+   ],
+   "nguon": "Tải và tổng tải: trang NPR Euro 5 của Isuzu Việt Nam. Hạng bằng: Luật Trật tự, an toàn giao thông đường bộ 2024 và quy định hạng B2 trước đó. Tải thật ghi ở giấy đăng kiểm từng xe."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Ba bản NPR, đọc cho ra khác biệt",
+   "doan": "Tên gọi ngoài bãi giống nhau, giấy tờ thì có tới ba mã. Cột cuối là phần chúng tôi trừ ra, cho biết xe và thùng được nặng tối đa bao nhiêu:",
+   "ten": "NPR Euro 5 theo Isuzu Việt Nam",
+   "cot": [
+    "Mã xe",
+    "Tổng tải",
+    "Tải hàng",
+    "Trục cơ sở",
+    "Xe + thùng"
+   ],
+   "hang": [
+    [
+     "NPR85KE5A",
+     "7.200 kg",
+     "3.490 kg",
+     "3.815 mm",
+     "3.515 kg"
+    ],
+    [
+     "NPR85KE5",
+     "7.500 kg",
+     "3.990 kg",
+     "3.815 mm",
+     "3.315 kg"
+    ],
+    [
+     "NPR85ME5",
+     "7.500 kg",
+     "3.490 kg",
+     "4.475 mm",
+     "3.815 kg"
+    ]
+   ],
+   "nguon": "Nguồn: Isuzu Việt Nam. Cột cuối = tổng tải trừ tải hàng trừ 195 kg cho ba người.",
+   "sau": [
+    "Bản tải 3.990 kg buộc phần xe và thùng nhẹ hơn 200 kg so với bản 3.490 kg. Muốn thùng kín dày hay thùng lạnh thì khó giữ được mức tải đó. Bản ME5 trục dài hơn 660 mm, dành cho người cần thùng dài."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp mặt bằng lái và nói loại thùng muốn đóng. Chúng tôi chỉ ra bản NPR lái được, chở được.",
+   "zalo": "Hỏi bản nào hợp bằng"
+  },
+  {
+   "loai": "anh",
+   "h2": "Ba kiểu thùng khách hay đóng",
+   "doan": "Thùng quyết định xe chở được gì và còn bao nhiêu tải. Kiểu càng kín càng nặng.",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/xe-t_i-3.5-t_n-isuzu-npr-400__4__1024x1024.jpg",
+     "alt": "Xe tải Isuzu NPR 400 thùng mui bạt nhìn ngang",
+     "h3": "Mui bạt",
+     "doan": [
+      "Dễ dùng nhất: hàng cao thì mở bạt, trời mưa thì che. Bốc được từ hai bên và phía sau. Kéo bạt căng, bạt phồng khi chạy nhanh sẽ rách ở chỗ khung kèo."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/xe-t_i-3.5-t_n-isuzu-npr-400__3__1024x1024.jpg",
+     "alt": "Xe tải Isuzu NPR 400 thùng kín có cửa hông",
+     "h3": "Thùng kín",
+     "doan": [
+      "Hợp hàng điện máy, bánh kẹo, chuyển phát. Có thêm cửa hông thì giao nhiều điểm đỡ phải dỡ hàng ngoài cùng. Kiểm gioăng cửa bằng cách đứng trong đóng cửa, thấy sáng ở đâu là hở ở đó."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/xe-t_i-3.5-t_n-isuzu-npr-400__2__1024x1024.jpg",
+     "alt": "Xe tải Isuzu NPR 400 lắp khung lồng chở gia cầm",
+     "h3": "Khung chở gia cầm",
+     "doan": [
+      "Khung hở nhiều tầng cho lồng gà, vịt. Nặng ở trên cao nên vào cua phải chậm. Rửa ngay sau chuyến, phân gà ăn mòn sắt rất nhanh."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Thùng đầy trước hay đủ tải trước?",
+   "doan": [
+    "Lòng thùng tiêu chuẩn khoảng 5.100 × 2.100 × 2.190 mm, tức chừng 23,5 khối. Chia 3.490 kg cho số đó ra gần 150 kg mỗi khối.",
+    "Hàng nhẹ hơn 150 kg/m³ như mút xốp, bim bim, thùng nhựa thì đầy thùng mà xe vẫn nhẹ. Hàng nặng hơn như nước đóng chai, gạch ốp, sơn thì mới xếp một phần thùng đã đủ cân.",
+    "Nước đóng chai chẳng hạn, mỗi khối xếp thùng nặng khoảng 800 kg. Hơn 4 khối là hết tải, trải ra sàn chỉ cao chừng 40 cm. Nhìn thùng còn trống mà xếp thêm là quá tải ngay."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số NPR 400",
+   "ten": "Isuzu NPR 400, Euro 5",
+   "nhom": [
+    [
+     "ĐỘNG CƠ",
+     [
+      [
+       "Mã máy",
+       "4JJ1E, dầu, 4 xi lanh thẳng hàng, tăng áp"
+      ],
+      [
+       "Dung tích",
+       "2.999 cm³"
+      ],
+      [
+       "Công suất",
+       "91 kW (124 PS) tại 2.600 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "354 Nm tại 1.500 vòng/phút"
+      ],
+      [
+       "Phun dầu",
+       "Common rail, điều khiển điện tử"
+      ],
+      [
+       "Hộp số",
+       "5 số tiến, 1 số lùi"
+      ]
+     ]
+    ],
+    [
+     "KÍCH THƯỚC, KHỐI LƯỢNG",
+     [
+      [
+       "Khung xe chưa đóng thùng",
+       "Khoảng 6.680 × 2.120 × 2.300 mm"
+      ],
+      [
+       "Lòng thùng tiêu chuẩn",
+       "Khoảng 5.100 × 2.100 × 2.190 mm"
+      ],
+      [
+       "Tải hàng",
+       "Khoảng 3.490 kg, tùy thùng"
+      ],
+      [
+       "Số chỗ",
+       "3 người"
+      ]
+     ]
+    ],
+    [
+     "GẦM, ĐIỆN, CABIN",
+     [
+      [
+       "Lái",
+       "Trợ lực thủy lực"
+      ],
+      [
+       "Phanh",
+       "Tang trống, thủy lực, trợ lực chân không"
+      ],
+      [
+       "Treo",
+       "Nhíp lá trước và sau"
+      ],
+      [
+       "Lốp",
+       "7.00-16, đối chiếu trên xe"
+      ],
+      [
+       "Ắc quy",
+       "12V"
+      ],
+      [
+       "Trong cabin",
+       "Điều hòa, radio, cổng USB/AUX"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp, đối chiếu tải với Isuzu Việt Nam. 91 kW đổi ra khoảng 124 PS."
+  },
+  {
+   "loai": "the",
+   "h2": "Hợp hàng nào, tuyến nào",
+   "the": [
+    [
+     "Giao siêu thị, tạp hóa",
+     "Ngày nhiều điểm dừng. Cabin thấp, lên xuống nhanh, đỡ mỏi chân hơn xe to."
+    ],
+    [
+     "Rau, hoa, trái cây",
+     "Mui bạt thoáng là đủ cho đường ngắn. Đi qua đêm nên tính thùng lạnh."
+    ],
+    [
+     "Đồ gỗ, nội thất",
+     "Thùng dài 5,1 m xếp vừa tủ, giường tháo rời. Lót chăn ở vách, cột từng lớp."
+    ],
+    [
+     "Vật liệu lẻ tới công trình nhỏ",
+     "Xi măng 50 kg thì 65 bao đã là 3.250 kg. Đếm bao, đừng nhìn thùng."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Giải quyết bốn việc trước khi đặt thùng",
+   "cau": [
+    "Giấy của xe ghi mã nào trong ba mã trên?",
+    "Đóng thùng xong còn chở được bao nhiêu kg, xưởng có cam kết bằng số không?",
+    "Phố mình giao hàng cấm xe tải giờ nào, cấm từ bao nhiêu tấn?",
+    "Bằng của người lái chính và người lái thay có đủ hạng không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Vài thói quen tốn tiền",
+   "muc": [
+    "Xếp hàng dồn hết về đuôi cho dễ bốc. Đầu xe nhẹ, lái bồng bềnh.",
+    "Chở 5 tấn vì “xe Isuzu khỏe mà”. Bị cân là phạt, nhíp với phanh thì mòn âm thầm.",
+    "Đổ dầu trôi nổi vào máy Euro 5, hệ thống phun và lọc khí thải hỏng trước.",
+    "Xuống dốc dài mà chỉ rà phanh. Về số thấp để máy ghì xe."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem thêm xe Isuzu",
+   "link": [
+    [
+     "/collections/isuzu",
+     "Từ xe rác tới xe bồn",
+     "Xe chuyên dùng Isuzu"
+    ],
+    [
+     "/products/xe-tai-gan-cau-3-tan-isuzu-unic-urv375",
+     "Tự bốc hàng lên thùng",
+     "Isuzu gắn cẩu Unic 3 tấn"
+    ],
+    [
+     "/products/xe-cho-rac-5-khoi-isuzu",
+     "Cùng cỡ xe nhẹ",
+     "Xe chở rác Isuzu 5 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-5-khoi-isuzu",
+     "Xe bồn nhỏ",
+     "Xe phun nước Isuzu 5 khối"
+    ],
+    [
+     "/products/bo-phu-tung-xe-tai-isuzu",
+     "Lọc, phanh, côn",
+     "Phụ tùng xe tải Isuzu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách mua NPR 400 hỏi gì",
+   "cau": [
+    [
+     "Tôi có bằng B2 đổi sang B năm 2025, lái được không?",
+     "Nhìn hạng ghi trên bằng mới. Hạng B chỉ lái xe có khối lượng toàn bộ tới 3.500 kg, NPR 400 vượt mức đó. Hạng C1 thì lái được."
+    ],
+    [
+     "NPR 400 là 3,5 tấn hay 4 tấn?",
+     "Có cả hai. Số 400 là tên bán hàng, còn tải ghi trong giấy là 3.490 kg hoặc 3.990 kg tùy mã xe và thùng."
+    ],
+    [
+     "Công suất 124 hay 130 mã lực?",
+     "91 kW đổi ra khoảng 124 PS. Con số 130 ở vài nơi là làm tròn lên hoặc nhầm đơn vị."
+    ],
+    [
+     "Gắn cẩu được không?",
+     "Về kỹ thuật thì được, nhưng cẩu ăn vào tải hàng, xe cỡ này còn chở rất ít. Cần cẩu thường xuyên thì xem xe nền lớn hơn."
+    ],
+    [
+     "Thùng 5,1 m chở thép cây 6 m có ổn không?",
+     "Không. Cây thép thò ra gần 1 m sau đuôi, vừa nguy hiểm vừa dễ bị giữ xe. Tìm xe có lòng thùng trên 6 m."
+    ],
+    [
+     "Mua trả góp cần chuẩn bị gì?",
+     "Giấy tờ cá nhân hoặc hồ sơ công ty và phần vốn đối ứng. Gọi 0918 666 480, chúng tôi hướng dẫn theo từng ngân hàng và báo giá kèm thùng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Bằng nào, hàng gì, thùng kiểu nào?",
+   "phu": "Trả lời ba câu đó qua Zalo, chúng tôi chọn mã NPR và tính tải còn lại sau khi đóng thùng.",
+   "ly_do": [
+    "Tư vấn mã xe theo đúng hạng bằng của người lái",
+    "Tính tải còn lại cho từng kiểu thùng",
+    "Xe mới, giấy tờ nguồn gốc rõ ràng",
+    "Hỗ trợ thủ tục trả góp, bảo dưỡng và phụ tùng"
+   ],
+   "tags": "Isuzu NPR 400 3,5 tấn | NPR85KE5A | xe tải Isuzu 3T5 | xe tải Isuzu thùng 5m1",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "url": "/products/xe-bon-xang-dau-22m3-ud-quester",
+ "type": "product",
+ "id": "1049455087",
+ "breadcrumb": [
+  [
+   "/collections/xe-chuyen-dung",
+   "Xe chuyên dùng"
+  ],
+  "Bồn xăng dầu 22 khối UD Quester"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Bồn 22 khối trên xe UD Quester 4 chân, chia 5 ngăn",
+   "so": [
+    [
+     "22",
+     "m³",
+     "Thể tích bồn"
+    ],
+    [
+     "5",
+     "ngăn",
+     "4 – 5 – 2 – 5 – 6 m³"
+    ],
+    [
+     "350",
+     "HP",
+     "Máy GH8E, Euro 5"
+    ],
+    [
+     "40",
+     "m³/h",
+     "Bơm Daeyang"
+    ]
+   ],
+   "anh": {
+    "src": "https://file.hstatic.net/200000335365/file/xe_tec_ud_23_khoi__7__7f14903170fa4460a9526abb5526e474_grande.jpg",
+    "alt": "Xe bồn xăng dầu 22 khối UD Quester 4 chân, bồn trắng sọc đỏ"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe bồn xăng dầu 22 khối UD 4 chân</strong> đóng trên nền UD Quester CGE84R, máy GH8E 350 HP đạt Euro 5. UD là tên mới của Nissan Diesel, đổi từ năm 2010, nên nhiều người vẫn gọi là xe Nissan 4 chân. Xe lắp ráp tại Thái Lan.",
+    "Nói luôn điều quan trọng nhất: 22 khối là sức chứa của bồn. Đổ đầy xăng và đổ đầy dầu diesel là hai chuyện khác nhau trên cân, vì dầu nặng hơn."
+   ],
+   "ten_hop": "Dành cho",
+   "hop": [
+    "Thương nhân giao xăng cho nhiều cửa hàng một chuyến",
+    "Mỏ, cảng, khu công nghiệp tự có kho dầu",
+    "Cần chở vài mặt hàng cùng lúc, mỗi ngăn một loại"
+   ],
+   "ten_khong": "Không dành cho",
+   "khong": [
+    "Cửa hàng trong phố, đường cấm xe 4 chân",
+    "Nơi chỉ nhận mỗi lần 5–10 khối",
+    "Người định chở dầu diesel đầy cả 22 khối mỗi chuyến"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đầy xăng thì lọt cân, đầy dầu thì vượt",
+   "doan": [
+    "Xe thân liền 4 trục nặng tối đa 30 tấn khi chạy đường bộ. Trừ khung xe 9.620 kg và ba người, còn 20.185 kg cho cả bồn lẫn hàng. Riêng vỏ bồn, tính theo tôn 4 mm và vách 5 mm, đã vào khoảng 2,3 tấn. Phần hàng còn nhiều nhất chừng 17,9 tấn:"
+   ],
+   "thanh": [
+    {
+     "so": 16280,
+     "nhan": "16,3 tấn",
+     "chu": "22 khối xăng, khoảng 0,74 kg mỗi lít",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 17885,
+     "nhan": "17,9 tấn",
+     "chu": "mức hàng cao nhất, khi mới tính vỏ bồn trần",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 18480,
+     "nhan": "18,5 tấn",
+     "chu": "22 khối dầu diesel, khoảng 0,84 kg mỗi lít",
+     "mau": "#c0392b"
+    }
+   ],
+   "sau": [
+    "Bơm, tủ van, khung phụ, lan can, lốp dự phòng cũng có cân nặng, nên thực tế mức giữa còn thấp hơn. Chở diesel, để trống ngăn 2 khối là cách dễ nhớ: 20 khối dầu nặng khoảng 16,8 tấn.",
+    "Con số có giá trị pháp lý là khối lượng hàng ghi trong giấy chứng nhận của chiếc xe đã đóng bồn. Hỏi số đó trước khi hỏi giá."
+   ],
+   "nguon": "Giới hạn 30 tấn: Thông tư 39/2024/TT-BGTVT. Tỷ trọng xăng, dầu và cân nặng vỏ bồn là ước lượng của chúng tôi, thay đổi theo nhiệt độ, loại hàng và cách đóng."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Năm ngăn, ghép đơn hàng thế nào?",
+   "doan": "Thứ tự trong hồ sơ là 4, 5, 2, 5 và 6 khối. Ngăn nhỏ ở giữa trông lạ mắt nhưng lại hay dùng:",
+   "thanh": [
+    {
+     "so": 4,
+     "nhan": "4 m³",
+     "chu": "ngăn thứ nhất"
+    },
+    {
+     "so": 5,
+     "nhan": "5 m³",
+     "chu": "ngăn thứ hai"
+    },
+    {
+     "so": 2,
+     "nhan": "2 m³",
+     "chu": "ngăn thứ ba, để trống khi chở dầu nặng hoặc giao đơn lẻ",
+     "mau": "#f9a825"
+    },
+    {
+     "so": 5,
+     "nhan": "5 m³",
+     "chu": "ngăn thứ tư"
+    },
+    {
+     "so": 6,
+     "nhan": "6 m³",
+     "chu": "ngăn thứ năm"
+    }
+   ],
+   "sau": [
+    "Ví dụ một chuyến ba điểm: 9 khối cho cửa hàng đầu (4 + 5), 5 khối cho cửa hàng hai, 6 khối cho cửa hàng ba. Vẫn dư ngăn 2 khối.",
+    "Mỗi ngăn có cổ nạp và van đo mức riêng. Điểm giao đầu nên lấy hàng ở phần bồn nào để xe không dồn nặng lên một cụm trục, hỏi kỹ thuật khi nhận xe."
+   ],
+   "nguon": "4 + 5 + 2 + 5 + 6 = 22 m³, theo hồ sơ bồn."
+  },
+  {
+   "loai": "anh",
+   "h2": "Quanh chiếc xe bồn UD",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/xe_tec_ud_23_khoi__11__b5bbf6f449724816bbfbc0a3a3f6c03d_grande.jpg",
+     "alt": "Phía sau xe bồn UD có chữ Cấm lửa, biểu trưng chất lỏng dễ cháy và thang lên nóc",
+     "h3": "Đuôi bồn: chữ, biểu trưng, thang",
+     "doan": [
+      "Chữ “Cấm lửa” và biểu trưng ngọn lửa phải nhìn rõ từ xa. Phai màu hay móp mép thì thay, vì xe đang chở hàng nguy hiểm mà mất biểu trưng là có lỗi.",
+      "Cản sau sơn phản quang đỏ trắng, đèn lắp thấp. Kiểm đèn trước mỗi chuyến tối."
+     ]
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/xe_tec_ud_23_khoi__8__6f63318b85b24de29218af0ebc67a723_grande.jpg",
+     "alt": "Hông xe bồn xăng dầu UD Quester 4 trục, tủ van bằng tôn nhám giữa thân",
+     "h3": "Tủ van nằm giữa, tầm tay người đứng",
+     "doan": [
+      "Người giao hàng thao tác từ mặt đất, không phải trèo. Lúc xem xe, mở tủ và nhìn từng mặt bích, chỗ nào ướt hoặc có mùi thì yêu cầu làm lại."
+     ]
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/xe_tec_ud_23_khoi__5__874506ff5ee042aeb2bb8b2033bbfaa0_grande.jpg",
+     "alt": "Cabin UD Quester với ghế lái, cần số sàn và giường phía sau",
+     "h3": "Cabin có giường",
+     "doan": [
+      "Vô lăng 4 chấu, cần số sàn, phía sau ghế có giường. Tài xế chờ lấy hàng ở kho đầu mối nhiều khi vài tiếng, có chỗ ngả lưng rất đáng giá."
+     ]
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/chassi_xe_tec_ud_cho_xang_dau_22_khoi_970630e6ae2f4a83a8ff4210811413d2_grande.jpg",
+     "alt": "Xe nền UD Quester 4 chân màu trắng chưa đóng bồn",
+     "h3": "Nền xe trước khi lên bồn",
+     "doan": [
+      "Khung trần nặng 9.620 kg. Trang bị có ABS và thanh cân bằng ngang ở treo trước. Hàng lỏng dễ sóng sánh khi vào cua, hai món này nên thử thật trên đường."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chở mặt hàng gì, mỗi điểm nhận mấy khối? Chúng tôi xếp thử vào năm ngăn và tính cân cho anh chị.",
+   "zalo": "Gửi lịch giao hàng"
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu bồn và xe nền",
+   "ten": "UD Quester CGE84R 08MS, bồn xăng dầu 22 m³",
+   "nhom": [
+    [
+     "BỒN CHỨA",
+     [
+      [
+       "Thể tích",
+       "22 m³"
+      ],
+      [
+       "Số ngăn",
+       "5 (4 – 5 – 2 – 5 – 6 m³)"
+      ],
+      [
+       "Kích thước bồn",
+       "8.940/8.700 × 2.400 × 1.410 mm"
+      ],
+      [
+       "Vật liệu",
+       "Thép SS400 nhập khẩu hoặc thép Nga"
+      ],
+      [
+       "Thân bồn / vách ngăn",
+       "4 mm / 5 mm"
+      ],
+      [
+       "Cổ nạp / van đo mức",
+       "5 bộ / 5 bộ"
+      ],
+      [
+       "Thu hồi hơi",
+       "Ống thép Ø49 dày 2 mm, 2 van DN49"
+      ],
+      [
+       "Bơm",
+       "Bánh răng Daeyang (Hàn Quốc), 40 m³/h"
+      ]
+     ]
+    ],
+    [
+     "XE NỀN",
+     [
+      [
+       "Kiểu xe",
+       "CGE84R 08MS, 4 trục"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "11.243/12.143 × 2.480 × 3.169 mm"
+      ],
+      [
+       "Khối lượng khung xe",
+       "9.620 kg"
+      ],
+      [
+       "Khối lượng thiết kế của xe nền",
+       "39.400 kg"
+      ],
+      [
+       "Khối lượng toàn bộ tối đa trên đường bộ",
+       "30.000 kg với xe 4 trục"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ",
+     [
+      [
+       "Mã máy",
+       "GH8E 350 EC06"
+      ],
+      [
+       "Kiểu",
+       "Diesel 4 kỳ, 6 xi lanh thẳng hàng, tăng áp, làm mát khí nạp"
+      ],
+      [
+       "Công suất",
+       "350 HP"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.200 Nm"
+      ],
+      [
+       "Khí thải",
+       "Euro 5"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp; giới hạn đường bộ theo Thông tư 39/2024/TT-BGTVT. Mức 39.400 kg là sức chịu của khung, không phải mức được chạy."
+  },
+  {
+   "loai": "chu",
+   "h2": "Giấy tờ khi chở xăng dầu",
+   "doan": [
+    "Xăng dầu là chất lỏng dễ cháy, thuộc hàng nguy hiểm loại 3. Nghị định 161/2024/NĐ-CP, bản hợp nhất số 79/VBHN-BXD, miễn giấy phép vận chuyển cho nhiên liệu lỏng dưới 1.500 lít. Xe 22 khối vượt xa mức này nên phải có giấy phép.",
+    "Giấy phép có thời hạn tối đa 24 tháng. Người lái hoặc người áp tải phải qua tập huấn, hai năm một lần, và mang giấy chứng nhận theo xe. Biểu trưng dán theo đúng mẫu quy định.",
+    "Quy định mảng này đang được sửa, nơi nhận hồ sơ có thể đổi. Trước khi nộp, hỏi lại cơ quan cấp phép ở nơi mình đăng ký kinh doanh. Phòng cháy chữa cháy thì hỏi thẳng công an phụ trách."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Ai hay đặt xe cỡ này",
+   "the": [
+    [
+     "Thương nhân phân phối",
+     "Một xe đi hai ba cửa hàng. Năm ngăn giúp chở cả xăng lẫn dầu mà không phải đi hai lượt."
+    ],
+    [
+     "Mỏ đá, mỏ than",
+     "Chủ yếu dầu diesel cho máy xúc, xe ben. Tính tải theo mức 20 khối cho an toàn."
+    ],
+    [
+     "Kho nhà máy, bến cảng",
+     "Bơm 40 m³/h rút 22 khối mất khoảng 33 phút trên lý thuyết. Ống dài, bồn đích đặt cao thì lâu hơn."
+    ],
+    [
+     "Đơn vị vận tải thuê",
+     "Đổi khách thường xuyên thì hỏi kỹ yêu cầu làm sạch bồn khi chuyển từ dầu sang xăng, việc này giao nơi chuyên làm."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn điều cần thấy trên giấy",
+   "cau": [
+    "Khối lượng hàng được phép chở là bao nhiêu kg, tính theo xăng hay dầu?",
+    "Bồn đã kiểm định, có bảng dung tích từng ngăn chưa?",
+    "Thép thân bồn là SS400 hay thép Nga, có chứng chỉ vật liệu không?",
+    "Bảo hành xe nền và bảo hành bồn, bơm ghi riêng thế nào?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Quanh xe xăng dầu, đừng bao giờ",
+   "muc": [
+    "Hút thuốc, bật lửa hoặc hàn cắt gần xe, kể cả khi bồn đã trút hết. Hơi xăng còn lại vẫn cháy.",
+    "Tự ý chui vào bồn. Việc này chỉ dành cho người có nghề, có quy trình và thiết bị riêng.",
+    "Bỏ xe một mình khi đang giao hàng.",
+    "Mang bình chữa cháy hết hạn cho có. Kiểm hạn và áp suất trước mỗi chuyến.",
+    "Đỗ nghỉ trong khu dân cư, dưới đường điện hoặc cạnh nơi có lửa."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xe bồn và xe 4 chân khác",
+   "link": [
+    [
+     "/products/xe-phun-nuoc-rua-duong-17-khoi-chenglong",
+     "Bồn chở nước, 4 chân",
+     "Xe phun nước Chenglong 17 khối"
+    ],
+    [
+     "/products/xe-hut-chat-thai-hyundai-6-khoi-mighty-w11s",
+     "Bồn hút chân không",
+     "Xe hút chất thải Hyundai 6 khối"
+    ],
+    [
+     "/products/xe-nang-dau-cho-may-dongfeng-4-chan-l315",
+     "4 chân chở máy công trình",
+     "Dongfeng L315 nâng đầu"
+    ],
+    [
+     "/products/dongfeng-4-chan-gan-cau-ks2056t-s-8-tan",
+     "4 chân có cẩu",
+     "Dongfeng 4 chân gắn Kanglim 8 tấn"
+    ],
+    [
+     "/collections/xe-chuyen-dung",
+     "Xem cả nhóm",
+     "Xe chuyên dùng"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi nhanh về xe 22 khối",
+   "cau": [
+    [
+     "Chở đủ 22 khối dầu diesel được không?",
+     "Không nên tính như vậy. 22 khối dầu nặng khoảng 18,5 tấn, cộng khung xe, bồn và người thì vượt 30 tấn. Chừng 20 khối là hợp lý hơn, chốt theo giấy của xe."
+    ],
+    [
+     "Sao ảnh và tên cũ có chỗ ghi 23 khối?",
+     "Tính theo kích thước ngoài, lòng bồn vào khoảng 23 khối. Phần phía trên phải chừa lại vì xăng dầu nở khi nóng, nên dung tích dùng là 22."
+    ],
+    [
+     "UD với Nissan là một à?",
+     "UD Trucks trước là Nissan Diesel, đổi tên năm 2010. Tìm phụ tùng thì đọc mã máy GH8E và mã xe CGE84R, đừng chỉ nói xe Nissan."
+    ],
+    [
+     "Bảo hành bao lâu?",
+     "Tờ giới thiệu Quester CGE 350 của hãng ghi 24 tháng hoặc 300.000 km cho xe. Thời điểm giao xe áp dụng thế nào, và phần bồn, bơm ra sao, chúng tôi ghi vào hợp đồng."
+    ],
+    [
+     "Lái xe cần bằng hạng gì?",
+     "Hạng C, kèm giấy tập huấn vận chuyển hàng nguy hiểm."
+    ],
+    [
+     "Giá một chiếc hết bao nhiêu?",
+     "Tùy loại thép, bộ bơm và số ngăn. Nhắn cấu hình qua Zalo 0918 666 480, chúng tôi tách giá xe nền và giá bồn."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Tính cân trước, đóng bồn sau",
+   "phu": "Gửi mặt hàng, số điểm giao và quãng đường. Chúng tôi chia ngăn, cộng tải rồi gửi báo giá từng phần.",
+   "ly_do": [
+    "Cộng tải theo từng mặt hàng, nói rõ ngăn nào phải để trống",
+    "Báo giá tách xe nền, bồn và bơm",
+    "Chọn được loại thép và cách chia ngăn",
+    "Tư vấn hồ sơ đăng kiểm, trả góp"
+   ],
+   "tags": "xe bồn xăng dầu 22 khối UD 4 chân | UD Quester CGE350 | xe téc xăng dầu 22m3 | xe bồn Nissan UD",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

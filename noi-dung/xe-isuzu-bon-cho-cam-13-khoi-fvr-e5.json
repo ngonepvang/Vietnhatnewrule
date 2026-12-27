@@ -1,0 +1,375 @@
+{
+ "url": "/products/xe-isuzu-bon-cho-cam-13-khoi-fvr-e5",
+ "type": "product",
+ "id": "1071134919",
+ "breadcrumb": [
+  [
+   "/collections/isuzu",
+   "Xe chuyên dùng Isuzu"
+  ],
+  "Bồn chở cám FVR 13 khối"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Bồn 13 khối, giấy cho chở 7.700 kg: cám nặng nhẹ quyết định đổ tới đâu",
+   "so": [
+    [
+     "7.700",
+     "kg",
+     "Cám được chở"
+    ],
+    [
+     "13",
+     "m³",
+     "Thể tích bồn"
+    ],
+    [
+     "2",
+     "ngăn",
+     "Chia bồn"
+    ],
+    [
+     "241",
+     "PS",
+     "Máy 6HK1E4NC"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe bồn chở cám Isuzu FVR 13 khối</strong> là xe 2 chân tổng tải 16 tấn, chở thức ăn chăn nuôi dạng rời từ nhà máy tới thẳng silo của trại. Cám đi từ bồn sang silo, không qua bao, không cần đội bốc vác.",
+    "Người mua hay hỏi bồn mấy khối trước. Chúng tôi thì hỏi cám của anh chị nặng bao nhiêu kg mỗi khối, vì cùng cái bồn này, loại cám này đổ đầy được, loại kia phải chừa lại."
+   ],
+   "ten_hop": "Nên mua khi",
+   "hop": [
+    "Trại có silo, mỗi lần nhận từ 6 tới 7,5 tấn",
+    "Nhà máy cám giao nhiều trại trong bán kính ngắn",
+    "Muốn chở hai loại cám một chuyến, mỗi ngăn một loại"
+   ],
+   "ten_khong": "Khoan mua khi",
+   "khong": [
+    "Trại còn dùng cám bao, chưa có silo",
+    "Mỗi chuyến phải giao trên 8 tấn, nên hỏi xe 3 chân",
+    "Cổng, mái che trên đường vào thấp hơn 4 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cám 570 kg một khối thì đầy bồn, cám 650 kg thì không",
+   "doan": [
+    "Lấy 7.700 kg chia cho 13 khối ra 592 kg. Đó là mốc của chiếc xe này: cám nhẹ hơn 592 kg/m³ được đổ đầy, nặng hơn thì phải dừng sớm. Đổ đủ 13 khối, cân ra như sau:"
+   ],
+   "thanh": [
+    {
+     "so": 6760,
+     "nhan": "6.760 kg",
+     "chu": "cám nhẹ, khoảng 520 kg/m³, còn dư 940 kg",
+     "mau": "#d6c8ee"
+    },
+    {
+     "so": 7410,
+     "nhan": "7.410 kg",
+     "chu": "cám 570 kg/m³ như hồ sơ xe, còn dư 290 kg",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 7800,
+     "nhan": "7.800 kg",
+     "chu": "cám khoảng 600 kg/m³, đã quá 100 kg",
+     "mau": "#e08e8e"
+    },
+    {
+     "so": 8450,
+     "nhan": "8.450 kg",
+     "chu": "cám viên nén chặt khoảng 650 kg/m³, quá 750 kg",
+     "mau": "#c0392b"
+    }
+   ],
+   "sau": [
+    "Với loại 650 kg/m³, chỉ nên đổ chừng 11,8 khối là chạm 7.700 kg. Hơn một khối bồn phía trên để không, đúng luật và đỡ hại nhíp.",
+    "Cách biết cám nhà mình nặng bao nhiêu: đong đầy một thùng 100 lít, gạt phẳng, cân rồi nhân mười. Làm lúc cám mới ra lò, vì cám nằm lâu và rung đường dài sẽ lèn chặt hơn."
+   ],
+   "nguon": "Tải 7.700 kg và mức 570 kg/m³ lấy từ hồ sơ xe. Các mức 520, 600, 650 kg/m³ là ước lượng để so sánh, mỗi công thức cám một khác."
+  },
+  {
+   "loai": "goi",
+   "cau": "Cho biết loại cám và cỡ silo, chúng tôi tính ngay mỗi chuyến giao được bao nhiêu tấn.",
+   "zalo": "Gửi loại cám, cỡ silo"
+  },
+  {
+   "loai": "thanh",
+   "h2": "16 tấn trên đường gồm những gì",
+   "doan": "Cộng ba phần lại vừa đúng tổng tải, không dư kg nào để đổ thêm:",
+   "thanh": [
+    {
+     "so": 8105,
+     "nhan": "8.105 kg",
+     "chu": "xe nền, bồn và cụm xả",
+     "mau": "#1a3c6e"
+    },
+    {
+     "so": 7700,
+     "nhan": "7.700 kg",
+     "chu": "cám",
+     "mau": "#f9a825"
+    },
+    {
+     "so": 195,
+     "nhan": "195 kg",
+     "chu": "ba người trên cabin",
+     "mau": "#8fb4da"
+    }
+   ],
+   "sau": "Xe chở gần bằng chính cân nặng của nó. Lắp thêm đồ như máy nén hơi, thùng dụng cụ, bậc sắt thì phần cám bị trừ đi tương ứng. Vì vậy chốt đồ lắp thêm trước khi làm hồ sơ, đừng hàn vào sau.",
+   "nguon": "8.105 + 7.700 + 195 = 16.000 kg, theo hồ sơ xe."
+  },
+  {
+   "loai": "chu",
+   "h2": "Một chuyến nuôi được đàn heo mấy ngày?",
+   "doan": [
+    "Heo thịt lớn ăn khoảng 2 tới 2,5 kg cám mỗi ngày. Chuyến 7.410 kg như vậy đủ cho trại 1.000 con trong chừng 3 ngày. Trại 3.000 con thì gần như ngày nào cũng phải có xe tới.",
+    "Quy ra bao 25 kg là khoảng 296 bao. Ai từng đứng bốc chừng đó bao giữa trưa sẽ hiểu vì sao trại lớn chuyển sang silo.",
+    "Nhìn vào hai con số này để quyết định mua mấy xe. Trại đông mà cách nhà máy xa thì thêm xe, hoặc lên xe 3 chân, có lợi hơn là ép xe này chở nặng."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Bồn, khung và máy",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-isuzu-b_n-ch_-c_m-13-kh_i-fvr-e5__6__8619025fdf5244f48a5cf6821301662a.jpg",
+     "alt": "Phía sau xe bồn chở cám Isuzu FVR với cụm xả và thang lên nóc bồn",
+     "h3": "Đáy bồn dốc, xả ra phía sau",
+     "doan": [
+      "Thành bồn thu nhỏ dần xuống đáy để cám tự trôi. Lòng bồn dài 4.100, rộng 2.390 mm, cao 1.700 mm ở chỗ sâu và 1.005 mm ở chỗ nông.",
+      "Có thang và lan can để lên mở nắp nạp. Khi xem xe, trèo thử lên nóc, đứng có chắc chân không là biết."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/fvr34le4a_1024x1024.jpg",
+     "alt": "Xe nền Isuzu FVR 2 chân chưa đóng bồn",
+     "h3": "Khung ngắn, dễ xoay trong trại",
+     "doan": [
+      "Hai trục cách nhau 4.300 mm, cả xe dài 7.630 mm. Đường trong trại thường hẹp và nhiều góc cua, xe ngắn đỡ phải lùi nhiều lần.",
+      "Đổi lại xe cao tới 3.850 mm. Đo mái cổng khử trùng trước, đây là chỗ hay vướng nhất."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/h_-th_ng-phun-nhi_n-li_u-di_n-t_-common-rail-_p-su_t-cao-fvr34le4a_1024x1024.jpg",
+     "alt": "Hệ thống phun dầu điện tử common rail sáu kim phun trên máy Isuzu",
+     "h3": "Phun dầu điện tử, sáu kim",
+     "doan": [
+      "Máy 7.790 cm³, sáu xi lanh thẳng hàng, tăng áp. Kim phun loại này kỵ dầu bẩn và nước lẫn trong dầu. Xả nước ở lọc đều đặn rẻ hơn nhiều so với thay kim."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng số của xe FVR chở cám",
+   "ten": "Isuzu FVR34LE4A, bồn chở cám 13 m³",
+   "nhom": [
+    [
+     "KHỐI LƯỢNG",
+     [
+      [
+       "Khối lượng bản thân",
+       "8.105 kg"
+      ],
+      [
+       "Khối lượng cám cho phép",
+       "7.700 kg"
+      ],
+      [
+       "Số người",
+       "3 người"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "16.000 kg"
+      ]
+     ]
+    ],
+    [
+     "KÍCH THƯỚC",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "7.630 × 2.500 × 3.850 mm"
+      ],
+      [
+       "Lòng bồn",
+       "4.100 × 2.390 × 1.700/1.005 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "4.300 mm"
+      ],
+      [
+       "Số ngăn",
+       "2 ngăn"
+      ],
+      [
+       "Khối lượng riêng cám khi tính hồ sơ",
+       "570 kg/m³"
+      ]
+     ]
+    ],
+    [
+     "MÁY VÀ TRUYỀN ĐỘNG",
+     [
+      [
+       "Động cơ",
+       "6HK1E4NC, 4 kỳ, 6 xi lanh, tăng áp"
+      ],
+      [
+       "Dung tích",
+       "7.790 cm³"
+      ],
+      [
+       "Công suất",
+       "241 PS (177 kW) tại 2.400 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "706 Nm tại 1.450 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "MZW6P, 6 số tiến, 1 số lùi"
+      ],
+      [
+       "Lốp trước / sau",
+       "11.00R20 / 11.00R20"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp; máy, lốp, trục và tổng tải khớp trang Isuzu Việt Nam cho FVR 4×2 chuyên dùng.",
+   "sau": [
+    "Hồ sơ trên ghi mã FVR34LE4A, máy Euro 4. Xe giao đời Euro 5 thì mã khung, tự trọng và tải cám có thể lệch vài chục kg tới vài trăm kg. Anh chị yêu cầu gửi giấy chứng nhận của đúng chiếc sắp nhận rồi hãy tính tải."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn nơi hay dùng xe này",
+   "the": [
+    [
+     "Trại heo, trại gà có silo",
+     "Chia hai ngăn cho hai lứa tuổi. Ngăn nào xả silo nào thì ghi bằng phấn lên thành bồn trước khi rời nhà máy."
+    ],
+    [
+     "Nhà máy cám giao tận trại",
+     "Xe quay đầu nhanh, ngày chạy nhiều chuyến ngắn. Bớt được tiền bao và công xếp."
+    ],
+    [
+     "Đơn vị chở thuê cho nhiều trại",
+     "Vệ sinh lốp, gầm và bồn giữa hai trại. Dịch bệnh theo xe cám đi rất nhanh."
+    ],
+    [
+     "Kho nguyên liệu rời",
+     "Chở bắp nghiền, bã đậu được nhưng phải cân thử. Hàng nặng hơn 592 kg/m³ thì chừa bồn."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Hỏi người bán bốn điều này",
+   "cau": [
+    "Bồn làm bằng thép gì, bên trong sơn loại nào, có an toàn cho thức ăn chăn nuôi không?",
+    "Cụm xả với cao tới miệng silo của trại mình không? Đo silo rồi mới hỏi.",
+    "Xả hết một ngăn mất bao nhiêu phút, xin xem chạy thử với cám thật.",
+    "Trong bồn có góc nào đọng cám không, người chui vào quét được không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn việc dễ gây tai nạn quanh bồn cám",
+   "muc": [
+    "Chui vào bồn khi cụm xả chưa tắt máy và rút chìa khóa.",
+    "Thò tay gỡ cám kẹt ở chỗ đang quay.",
+    "Vươn cần xả gần dây điện trần của trại.",
+    "Để cám cũ nằm qua đêm trời nồm. Cám vón, mốc, lần sau xả tắc và heo bỏ ăn."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xe Isuzu và đồ đi kèm",
+   "link": [
+    [
+     "/collections/xe-cho-thuc-an-chan-nuoi",
+     "Nhóm xe cùng công việc",
+     "Xe chở thức ăn chăn nuôi"
+    ],
+    [
+     "/collections/isuzu",
+     "Các xe nền Nhật khác",
+     "Xe chuyên dùng Isuzu"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-isuzu-13-4-khoi",
+     "Cũng cỡ 13 khối, chở nước",
+     "Xe phun nước Isuzu 13,4 khối"
+    ],
+    [
+     "/products/bo-trich-cong-suat-pto-hyva-isuzu",
+     "Bộ phận lấy lực từ hộp số",
+     "Bộ trích công suất Hyva cho Isuzu"
+    ],
+    [
+     "/products/bo-phu-tung-xe-tai-isuzu",
+     "Khi tới kỳ thay thế",
+     "Phụ tùng xe tải Isuzu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Trại và nhà máy cám hay hỏi",
+   "cau": [
+    [
+     "Vậy 13 khối cám là mấy tấn?",
+     "Với cám 570 kg/m³ là 7.410 kg. Cám nhẹ hơn thì ít hơn, cám viên nén chặt có thể vượt mức 7.700 kg được chở."
+    ],
+    [
+     "Chở hai loại cám cùng lúc có lẫn không?",
+     "Bồn chia hai ngăn nên chở riêng được. Chỗ dễ lẫn là đường xả chung, nên cho chạy sạch rồi mới mở ngăn kia."
+    ],
+    [
+     "Tài xế có bằng C1 chạy được không?",
+     "Không, phải hạng C, vì xe nặng 16 tấn, vượt mức 7.500 kg của hạng C1."
+    ],
+    [
+     "Xe đang bán là Euro 4 hay Euro 5?",
+     "Bảng số ở đây theo hồ sơ FVR34LE4A, Euro 4. Đời xe thực giao phải xem giấy tờ từng chiếc, chúng tôi gửi trước khi anh chị đặt cọc."
+    ],
+    [
+     "Có đóng bồn cỡ khác không?",
+     "Có thể trao đổi khi đặt đóng. Bồn to hơn mà tải vẫn 7.700 kg thì chỉ có ích với cám nhẹ, đừng chọn theo số khối cho oai."
+    ],
+    [
+     "Bán giá nào, có trả góp không?",
+     "Giá theo xe nền và bộ xả anh chị chọn, gọi 0918 666 480 để nhận báo giá. Có hỗ trợ thủ tục vay mua xe."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cân thử một thùng cám rồi gọi cho chúng tôi",
+   "phu": "Có số kg mỗi khối, cỡ silo và quãng đường, chúng tôi tính được số chuyến mỗi ngày và cấu hình bồn hợp trại.",
+   "ly_do": [
+    "Tính tải theo đúng loại cám của khách",
+    "Gửi giấy chứng nhận của xe trước khi đặt cọc",
+    "Tư vấn thủ tục vay, đăng ký, đăng kiểm",
+    "Bảo hành và hỗ trợ kỹ thuật sau bán"
+   ],
+   "tags": "xe bồn chở cám Isuzu FVR 13 khối | xe chở thức ăn chăn nuôi | FVR34LE4A | xe cám rời 7,7 tấn",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

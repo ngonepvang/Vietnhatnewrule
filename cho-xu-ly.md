@@ -30,11 +30,14 @@
 - GKS28 bản ô tô: xác nhận cần hợp kim nhôm, giỏ xoay 360°, Euro 5 hay Euro 6; biểu đồ tầm với, tự trọng, chân chống. Ảnh đầu thư viện là infographic AI, nên thay.
 - GKS18: biểu đồ tầm với, tự trọng, ảnh thật không có logo khác.
 - XLC150: bảng tải cần tháp HW. Link Drive cũ là catalogue XCA130, đã gỡ khỏi bài.
-- QY130KH: bài cũ ghi cần 60 m, tài liệu XCMG bản 4/2021 ghi 75 m. Xác nhận đang bán đúng bản này.
-- XCT110: đang bán bản 4 trục (XCT110_M) hay 5 trục? Bài viết theo bản 4 trục, ảnh trên web là xe 5 trục.
 - Ảnh thật cho QY95KH (chưa có ảnh nào), QY85KH, XCT110, XCA130.
-- Liugong LTC350L5: ảnh thật trên web là xe 3 trục, catalogue là bản 4 trục. Đang bán bản nào?
 - Liugong LTC800L6, LTC1000L5: cần bảng tải đọc rõ; LTC1000L5 thiếu kích thước, trọng lượng. Cần ảnh thật cho LTC450L5, 550L5, 800L6.
+- Liugong LTC350L5: thư viện ảnh sản phẩm còn ảnh xe 3 trục, nên thay bằng ảnh bản 4 trục.
+- Bồn cám Isuzu FVR: tên trang ghi E5, hồ sơ là FVR34LE4A Euro 4. Cần giấy của xe đang bán; ảnh xe thật.
+- Bồn xăng dầu UD 22 khối: tự trọng xe đã đóng bồn, tải ghi trên giấy; bảo hành 24 tháng/300.000 km còn áp dụng không?
+- Isuzu NPR 400: ảnh xe thật (ảnh trên web đều là AI).
+- Dongfeng B180 thùng dài: giấy chứng nhận (tự trọng, tải, kích thước), ảnh thật không lộ biển tạm.
+- Chenglong 6x4 thùng lửng: khách Công ty Minh Vạn (Thạch Thất) trong bài cũ, có thật thì gửi số lượng, năm giao.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
@@ -42,6 +45,7 @@
 - `/collections/xe-mt`: ghi xe phun nước 2–17 khối, đang bán tới 21 khối.
 - `/pages/xe-tuoi-nuoc-rua-duong`: ảnh Isuzu 13,4 khối lặp tiền tố https://cdn…, xem có vỡ không.
 - `/pages/cau-lop-liugong`: ghi nhóm 35–55 tấn là 3 trục, tài liệu hãng ghi 4 trục.
+- `/products/chenglong-gan-kanglim-ks2056t-s`: ghi 6x2, các trang Chenglong LZ1250 khác ghi 6x4, đối chiếu giấy.
 - `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: LTC550L5 đúng là 80 km/h, 40.800 kg, ra cần 95 giây; breadcrumb trỏ nhầm sang Cẩu Soosan.
 - `/blogs/news/quy-dinh-dang-kiem-va-mua-xe-phun-nuoc-rua-duong-tra-gop`: đoạn bằng lái C1/C chưa rõ, đối chiếu luật hiện hành.
 - `/collections/xe-hyundai`: chưa có nội dung.
