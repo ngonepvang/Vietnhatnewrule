@@ -1,13 +1,13 @@
 # VIỆC CHỜ XỬ LÝ
 
 ## Chờ chủ web trả lời
-- XGC180 đang bán bản động cơ Shangchai 215 kW hay Cummins? Cần catalogue đúng máy, file bài cũ gắn là `xca130.pdf`. Đã tra web 27/12/2026: tài liệu XCMG tìm được đều ghi 250/242 kW, cần 19–82 m, không thấy nguồn nào cho bản 215 kW. Nhiều khả năng số trên trang là đời cũ.
 - Chenglong L3 nâng đầu: tự trọng 5.905 + tải 6.350 + người 195 không bằng 12.990 kg. Cần giấy chứng nhận.
 - Dongfeng 3 chức năng: xe mới hay cũ, đời nào? Số khung trong bài cũ gợi ý đời 2019.
 - Isuzu cứu hộ NQR75ME5: cần giấy chứng nhận đúng xe, giấy trong bài cũ là của FRR90NE5.
 - Dongfeng sàn trượt càng kéo: ảnh tem càng, sức nâng và sức kéo.
 - Xe rác Isuzu 5 khối: bảo hành 12 tháng hay 3 năm. Công suất đã rõ: 120 PS (88 kW) tại 2.900 vòng/phút theo isuzu-vietnam.com, trang chassis QLR77FE5.
-- Ảnh xe thật cho: Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu, XGC65/85/100A/180.
+- (XCMG: không cần hỏi hàng, giá, catalogue. Viết lấy tương tác, xem SKILL_Cach_Viet mục 9B.)
+- Ảnh xe thật cho: Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
 - `/products/xe-cuu-ho-giao-thong-2-chuc-nang-isuzu-frr650`: số lệch với giấy 10127/NVICC09-01/26-00 (dài 9.300 mm, tự trọng 6.305 kg, chở 4.500 kg, vừa kéo vừa chở 2.430 kg).

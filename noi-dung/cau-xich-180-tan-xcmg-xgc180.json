@@ -12,35 +12,35 @@
  "khoi": [
   {
    "loai": "hero",
-   "cau": "Ba kiểu lắp cần trên một thân máy, đưa móc lên tới 120 mét",
+   "cau": "Đứng gần nâng 180 tấn, đứng xa 70 mét còn 2 tấn",
    "so": [
     [
      "180",
      "tấn",
-     "Sức nâng định mức lớn nhất"
+     "Nâng tối đa, ở tầm 5 m"
     ],
     [
-     "81",
+     "82",
      "m",
      "Cần chính nối hết"
     ],
     [
-     "120",
-     "m",
-     "Chiều cao nâng với cần phụ tự nâng"
+     "170",
+     "tấn",
+     "Cả máy, cần 19 m và đủ đối trọng"
     ],
     [
-     "70",
-     "tấn",
-     "Đối trọng tiêu chuẩn"
+     "1,3",
+     "km/h",
+     "Tốc độ bò tối đa"
     ]
    ]
   },
   {
    "loai": "mo",
    "doan": [
-    "<strong>Cẩu bánh xích 180 tấn XCMG XGC180</strong> dành cho công trường lắp dựng lớn: nhà máy điện, cầu, giàn thép nặng. Cần chính nối từ 19 m đến 81 m, thêm được cần phụ cố định hoặc cần phụ tự nâng.",
-    "Chi phí của cỡ máy này nằm nhiều ở phần chở tới, lắp lên và chuẩn bị nền. Nếu chỉ có một cục hàng nặng, nhấc trong một buổi, thuê thường lợi hơn mua."
+    "<strong>Cẩu bánh xích 180 tấn XCMG XGC180</strong> dùng cần giàn nối từ 19 m đến 82 m, thêm được cần phụ cố định hoặc cần phụ tự nâng. Máy cỡ này hay gặp ở nhà máy điện, cầu lớn, giàn thép nặng.",
+    "Ở đây chúng tôi lấy bảng tải gốc của XCMG ra đọc từng ô, kể cả ý nghĩa ba màu đỏ, vàng, trắng hãng tô trên đó."
    ],
    "ten_hop": "Hợp với đơn vị",
    "hop": [
@@ -54,6 +54,175 @@
     "Mặt bằng không đủ chỗ ráp cần trên đất",
     "Chưa có người tính nền đỡ máy"
    ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Từ 180 tấn xuống 2 tấn, chỉ vì đứng xa hơn",
+   "doan": [
+    "Tên máy là 180 tấn nhưng con số đó chỉ nằm ở đúng một ô trong bảng. Cùng chiếc XGC180, lấy vài tầm với ra so:"
+   ],
+   "thanh": [
+    {
+     "so": 180,
+     "nhan": "180 tấn",
+     "chu": "tầm 5 m, cần 19 m"
+    },
+    {
+     "so": 90.8,
+     "nhan": "90,8 tấn",
+     "chu": "tầm 10 m, cần 19 m",
+     "mau": "#9b7fd1"
+    },
+    {
+     "so": 34.2,
+     "nhan": "34,2 tấn",
+     "chu": "tầm 20 m, cần 40 m",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 2,
+     "nhan": "2 tấn",
+     "chu": "tầm 70 m, cần 82 m",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Lùi từ 5 m ra 10 m, sức nâng mất gần một nửa. Vì vậy khi ai đó nói “cần cẩu 180 tấn”, hãy hỏi lại: hàng nặng bao nhiêu, đặt cách tâm máy mấy mét?"
+   ],
+   "nguon": "Theo tài liệu kỹ thuật XGC180 của XCMG."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tải XGC180, đọc thử vài ô",
+   "doan": "Số tính bằng tấn. Dấu gạch là chỗ hãng không cho cẩu hoặc cần không với tới.",
+   "ten": "Sức nâng cần chính XGC180 (tấn)",
+   "cot": [
+    "Tầm với",
+    "Cần 19 m",
+    "40 m",
+    "61 m",
+    "82 m"
+   ],
+   "hang": [
+    [
+     "5 m",
+     "180",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "10 m",
+     "90,8",
+     "88,3",
+     "–",
+     "–"
+    ],
+    [
+     "12 m",
+     "69,5",
+     "69,2",
+     "50",
+     "–"
+    ],
+    [
+     "14 m",
+     "56",
+     "55,7",
+     "48,2",
+     "24,8"
+    ],
+    [
+     "16 m",
+     "46,4",
+     "46,4",
+     "45,2",
+     "23,8"
+    ],
+    [
+     "20 m",
+     "–",
+     "34,2",
+     "33,1",
+     "21,6"
+    ],
+    [
+     "30 m",
+     "–",
+     "19,5",
+     "18,3",
+     "17"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "11,6",
+     "10,2"
+    ],
+    [
+     "50 m",
+     "–",
+     "–",
+     "7,6",
+     "6,3"
+    ],
+    [
+     "60 m",
+     "–",
+     "–",
+     "–",
+     "3,8"
+    ],
+    [
+     "70 m",
+     "–",
+     "–",
+     "–",
+     "2"
+    ]
+   ],
+   "nguon": "Trích tài liệu kỹ thuật XCMG, bảng ghi mã XGC180K. Dùng để tham khảo, khi cẩu phải theo bảng tải đi kèm đúng số máy.",
+   "sau": [
+    "Nhìn hàng 16 m: cần 19 m và cần 40 m nâng bằng nhau, đều 46,4 tấn. Vậy lắp sẵn cần 40 m thường lợi hơn, vừa cao vừa không mất sức."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Ô đỏ, ô vàng, ô trắng: máy sẽ hỏng chỗ nào trước?",
+   "doan": "Trong bảng gốc, XCMG tô màu từng ô để báo thứ gì giới hạn sức nâng ở vị trí đó. Hiểu màu là hiểu vì sao không được “cố thêm một tí”.",
+   "the": [
+    [
+     "Ô đỏ: máy lật trước",
+     "Sức nâng do độ ổn định quyết định. Quá tải là gầm xích nhấc lên, máy đổ về phía hàng. Đa số ô ở tầm xa là màu này."
+    ],
+    [
+     "Ô trắng: cần gãy trước",
+     "Sức nâng do độ bền cần quyết định. Nguy hiểm ở chỗ máy vẫn đứng vững, không có dấu hiệu bập bênh để báo trước."
+    ],
+    [
+     "Ô vàng: mâm quay chịu trước",
+     "Gặp ở tầm 7–9 m với cần ngắn. Cố quá thì hỏng vòng bi mâm quay, thứ vừa đắt vừa khó thay."
+    ],
+    [
+     "Rút ra điều gì?",
+     "Cảm giác “máy còn vững” không nói lên điều gì ở ô trắng và ô vàng. Chỉ có bảng tải và đồng hồ báo tải mới đáng tin."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Ba bài toán nhỏ, thử tra trước khi xem đáp án",
+   "doan": [
+    "<strong>Bài 1.</strong> Khối dầm 30 tấn, đặt cách tâm máy 20 m, cần 61 m. Được không? Bảng cho 33,1 tấn. Còn dư 3,1 tấn để gánh móc và cáp, quá sát. Nên đưa máy vào tầm 16 m, lúc đó là 45,2 tấn.",
+    "<strong>Bài 2.</strong> Hàng 20 tấn ở tầm 30 m, cần 40 m. Không được. Bảng chỉ cho 19,5 tấn, chưa trừ móc.",
+    "<strong>Bài 3.</strong> Thiết bị 5 tấn ở tầm 50 m, cần 82 m. Bảng cho 6,3 tấn. Tính trên giấy thì qua, nhưng phải cân đúng trọng lượng móc, dây và xem gió trước."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Có bài toán cẩu khó? Nhắn trọng lượng, tầm với, chiều cao. Chúng tôi tra bảng tải và trả lời.",
+   "zalo": "Gửi bài toán"
   },
   {
    "loai": "anh",
@@ -83,218 +252,137 @@
    ]
   },
   {
-   "loai": "tim",
-   "h2": "Đổi kiểu cần, chiều cao vượt xa con số 81 mét",
-   "doan": [
-    "Nối hết cần chính, đầu cần cũng chỉ quanh mức 81 m. Lắp cần phụ tự nâng dài 23–56 m thì phần cần trên gập được riêng, móc lên cao hơn hẳn:"
-   ],
+   "loai": "thanh",
+   "h2": "Cần càng dài, càng phải nghỉ sớm vì gió",
+   "doan": "XCMG đặt hai mức gió theo chiều dài cần. Qua mốc 50 m là mức cho phép tụt hẳn:",
    "thanh": [
     {
-     "so": 120,
-     "nhan": "120 m",
-     "chu": "chiều cao nâng lớn nhất, có cần phụ tự nâng"
+     "so": 13.8,
+     "nhan": "13,8 m/s",
+     "chu": "cần từ 50 m trở xuống"
     },
     {
-     "so": 81,
-     "nhan": "81 m",
-     "chu": "chiều dài lớn nhất của cần chính"
+     "so": 8.3,
+     "nhan": "8,3 m/s",
+     "chu": "cần dài trên 50 m",
+     "mau": "#f9a825"
     }
    ],
    "sau": [
-    "Lợi thứ hai là với vào trong. Thân cần chính đứng gần thẳng sát tường, cần phụ vươn qua mép mái. Cần thẳng một đoạn mà với vào sâu thì dễ vướng góc nhà. Đổi lại, cần phụ tự nâng là đồ tùy chọn, phải ghi trong báo giá."
+    "8,3 m/s mới khoảng cấp 5, gió chiều ven biển đã dễ chạm mức này. Tấm tường, bồn rỗng, cánh quạt hứng gió mạnh hơn cần, gặp loại đó thì dừng sớm hơn nữa."
    ],
-   "nguon": "Theo thông số XGC180 đang công bố cho cấu hình 215 kW. Càng lên cao, sức nâng càng giảm, phải có bảng tải đúng cấu hình."
+   "nguon": "Mục điều kiện làm việc, tài liệu kỹ thuật XGC180. Nền nghiêng dưới 1%, nhiệt độ -20°C đến 40°C."
   },
   {
    "loai": "bang",
-   "h2": "Bảng thông số XGC180, bản 215 kW",
+   "h2": "Thông số kỹ thuật XGC180",
    "ten": "Cẩu bánh xích 180 tấn XCMG XGC180",
    "nhom": [
     [
      "PHẦN NÂNG",
      [
       [
-       "Sức nâng định mức lớn nhất",
-       "180 tấn"
+       "Sức nâng lớn nhất, cần chính",
+       "180 tấn / 5 m"
+      ],
+      [
+       "Sức nâng lớn nhất, cần phụ cố định",
+       "33,5 tấn"
+      ],
+      [
+       "Sức nâng lớn nhất, cần phụ tự nâng",
+       "50 tấn"
+      ],
+      [
+       "Mô-men tải lớn nhất",
+       "975,8 tấn·m"
       ],
       [
        "Cần chính",
-       "19 – 81 m"
+       "19 – 82 m, góc 30° – 83°"
       ],
       [
        "Cần phụ cố định",
-       "13 – 31 m, tùy chọn"
+       "13 – 31 m"
       ],
       [
        "Cần phụ tự nâng",
-       "23 – 56 m, tùy chọn"
+       "20 – 59 m"
       ],
       [
-       "Chiều cao nâng lớn nhất",
-       "120 m, với cần phụ tự nâng"
+       "Tốc độ cáp nâng hàng",
+       "138 hoặc 120 m/phút, dây đơn không tải"
       ],
       [
-       "Đối trọng tiêu chuẩn",
-       "70 tấn"
+       "Quay toa",
+       "2,0 hoặc 1,5 vòng/phút"
+      ]
+     ]
+    ],
+    [
+     "PHẦN MÁY VÀ GẦM",
+     [
+      [
+       "Công suất động cơ",
+       "242 kW (cấu hình nhập khẩu) hoặc 250 kW (cấu hình nội địa Trung Quốc)"
+      ],
+      [
+       "Tốc độ bò",
+       "1,3 km/h"
+      ],
+      [
+       "Leo dốc",
+       "30%"
+      ],
+      [
+       "Áp lực trung bình lên nền",
+       "0,095 MPa"
+      ],
+      [
+       "Dải xích",
+       "Dài 8,4 m, guốc rộng 1,1 m"
+      ],
+      [
+       "Bề ngang gầm khi làm việc",
+       "6,86 m"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG, VẬN CHUYỂN",
+     [
+      [
+       "Toàn máy",
+       "170 tấn, cần 19 m, móc chính, đủ đối trọng"
+      ],
+      [
+       "Kiện nặng nhất khi chở",
+       "37 tấn"
+      ],
+      [
+       "Kích thước kiện đó",
+       "11,5 × 3,0 × 3,3 m"
       ],
       [
        "Tháo lắp",
        "Tự tháo lắp đối trọng và cần chính"
-      ]
-     ]
-    ],
-    [
-     "PHẦN MÁY",
-     [
-      [
-       "Động cơ",
-       "Shangchai SC11CB215.1G2B1"
-      ],
-      [
-       "Công suất",
-       "215 kW tại 2.100 vòng/phút"
-      ],
-      [
-       "Khí thải",
-       "China II / EU II"
-      ],
-      [
-       "Di chuyển",
-       "1,3 km/h"
-      ],
-      [
-       "Truyền động xích",
-       "Hộp số hành tinh, phanh đĩa"
-      ],
-      [
-       "Cơ cấu quay",
-       "Vòng bi con lăn kép"
-      ],
-      [
-       "Điều khiển",
-       "Thủy lực điều khiển điện tử, màn hình cảm ứng"
-      ]
-     ]
-    ],
-    [
-     "ĐIỀU KIỆN LÀM VIỆC VÀ AN TOÀN",
-     [
-      [
-       "Gió cho phép",
-       "Không quá 7,9 m/s"
-      ],
-      [
-       "Nhiệt độ",
-       "-20°C đến 40°C"
       ],
       [
        "Thiết bị an toàn",
-       "Giới hạn mô-men, chống quá tải, còi báo, hộp đen ghi dữ liệu"
+       "Giới hạn mô-men, chống quá tải, còi báo, hộp ghi dữ liệu"
       ]
      ]
     ]
    ],
-   "nguon": "Nguồn: thông số VietNhatCorp đang công bố cho bản động cơ Shangchai. Đối chiếu catalogue theo số máy trước khi ký."
-  },
-  {
-   "loai": "luoi",
-   "h2": "Cùng tên XGC180 nhưng có hai cấu hình",
-   "doan": "Trên sàn bán hàng của XCMG có một bản XGC180 chạy động cơ Cummins, vài kích thước khác bản ở bảng trên. Khi so hai báo giá, xem dòng động cơ trước.",
-   "ten": "Hai bản XGC180",
-   "cot": [
-    "Mục",
-    "Bản Shangchai",
-    "Bản Cummins"
-   ],
-   "hang": [
-    [
-     "Công suất",
-     "215 kW",
-     "250 hoặc 242 kW"
-    ],
-    [
-     "Cần chính",
-     "19–81 m",
-     "19–82 m"
-    ],
-    [
-     "Cần phụ cố định",
-     "13–31 m",
-     "13–31 m"
-    ],
-    [
-     "Cần phụ tự nâng",
-     "23–56 m",
-     "20–59 m"
-    ],
-    [
-     "Di chuyển",
-     "1,3 km/h",
-     "1,3 km/h"
-    ],
-    [
-     "Khí thải",
-     "China II",
-     "China III"
-    ]
-   ],
-   "nguon": "Cột Cummins theo trang sản phẩm XGC180 trên Machmall, sàn thương mại của XCMG.",
-   "sau": [
-    "Machmall còn ghi cho bản Cummins: 180 tấn ở tầm 5 m, mô-men 1.043,8 tấn·m, toàn máy 162,5 tấn khi lắp cần 19 m và đủ đối trọng, kiện chở nặng nhất 39 tấn. Đừng lấy các số này áp cho bản Shangchai khi chưa có giấy của hãng."
-   ]
-  },
-  {
-   "loai": "goi",
-   "cau": "Cho biết cao độ đặt hàng và khoảng cách từ tường tới tâm cẩu. Chúng tôi xem nên lắp kiểu cần nào.",
-   "zalo": "Hỏi cách lắp cần"
-  },
-  {
-   "loai": "the",
-   "h2": "Chọn kiểu cần theo việc",
-   "the": [
-    [
-     "Chỉ dùng cần chính",
-     "Việc nặng, hàng đặt gần máy, không vướng công trình bên cạnh. Lắp nhanh nhất trong ba kiểu."
-    ],
-    [
-     "Thêm cần phụ cố định",
-     "Hàng nhẹ hơn, cần vươn qua mép mái hoặc lan can. Góc cần phụ giữ nguyên trong lúc làm."
-    ],
-    [
-     "Thêm cần phụ tự nâng",
-     "Đưa hàng lên cao rồi với sâu vào giữa nhà. Tốn chỗ ráp cần và thời gian lắp hơn."
-    ],
-    [
-     "Đặt ống, đặt cấu kiện hố đào",
-     "Ưu tiên cần ngắn, đứng vững. Chiều cao lúc này không quan trọng bằng nền."
-    ]
-   ]
-  },
-  {
-   "loai": "so",
-   "h2": "Hỏi bên bán bốn câu này",
-   "cau": [
-    "Máy đang chào chạy động cơ Shangchai hay Cummins, số máy bao nhiêu?",
-    "Có bảng tải đúng cấu hình cần và đối trọng 70 tấn không?",
-    "Cần phụ tự nâng có trong giá hay tính riêng?",
-    "Bộ máy đi mấy xe, kiện nặng nhất bao nhiêu tấn?"
-   ]
-  },
-  {
-   "loai": "chu",
-   "h2": "Gió là thứ hay làm dừng việc nhất",
-   "doan": [
-    "Mức gió cho phép là 7,9 m/s, tức hết cấp 4. Ngoài bờ biển hoặc trên đồi điện gió, nhiều buổi chiều đã vượt mức này. Khi lập tiến độ, hãy chừa ngày chờ gió, đừng xếp việc kín tuần.",
-    "Hàng bản rộng như tấm tường, bồn rỗng, cánh quạt còn hứng gió mạnh hơn cần cẩu. Gặp loại này, dừng sớm hơn mức của máy là việc nên làm."
-   ]
+   "nguon": "Nguồn: tài liệu kỹ thuật XGC180 của XCMG. Hai số cách nhau chữ “hoặc” là của hai cấu hình. Thông số có thể đổi theo đời máy."
   },
   {
    "loai": "do",
-   "h2": "Không làm những việc này",
+   "h2": "Bốn cách nhanh nhất để làm đổ một chiếc cẩu xích",
    "muc": [
-    "Lấy 180 tấn làm sức nâng ở tầm xa hoặc khi đã lắp cần phụ.",
-    "Dùng bảng tải của bản Cummins cho máy Shangchai và ngược lại.",
-    "Cho máy bò lên đất vừa san mà chưa trải tấm thép hoặc chưa có người tính nền.",
+    "Lấy tên máy làm sức nâng. 180 tấn chỉ đúng ở tầm 5 m với cần 19 m.",
+    "Bò có tải trên nền vừa san. Máy 170 tấn cộng hàng ép xuống hai dải xích không đều nhau.",
+    "Quay nhanh rồi phanh gấp. Hàng văng ra là tầm với tăng, ô đang trắng thành ô đỏ.",
     "Để cần dựng cao qua đêm khi dự báo có giông."
    ]
   },
@@ -346,39 +434,45 @@
   },
   {
    "loai": "faq",
-   "h2": "Trước khi gọi, anh chị hay thắc mắc",
+   "h2": "Người mê máy hay hỏi về XGC180",
    "cau": [
     [
-     "XGC180 nâng được cao nhất bao nhiêu?",
-     "120 m khi lắp cần phụ tự nâng. Chỉ dùng cần chính thì chiều dài cần tối đa là 81 m, móc nằm thấp hơn đầu cần."
+     "180 tấn là nâng ở tầm mấy mét?",
+     "Ở tầm 5 m, cần ngắn nhất 19 m. Ra 10 m còn 90,8 tấn, ra 20 m với cần 40 m còn 34,2 tấn."
     ],
     [
-     "180 tấn là ở tầm mấy mét?",
-     "Trang bán hàng của XCMG ghi tầm 5 m cho bản Cummins. Với bản Shangchai, hãy yêu cầu bảng tải theo đúng số máy đi kèm báo giá."
+     "XGC180 nặng bao nhiêu tấn?",
+     "Khoảng 170 tấn khi lắp cần 19 m, móc chính và đủ đối trọng. Kiện nặng nhất lúc chở là 37 tấn."
     ],
     [
-     "Có phải thuê cẩu khác để lắp máy này không?",
-     "Máy có hệ thống tự tháo lắp đối trọng và cần chính. Dù vậy, ngày lắp vẫn nên có một cẩu nhỏ phụ ráp các đốt cần cho nhanh."
+     "Vì sao có nơi ghi máy 215 kW?",
+     "Có tài liệu ghi 215 kW cho một cấu hình khác. Tài liệu XCMG dùng trong bài ghi 242 và 250 kW, nên hãy nhìn tem động cơ của đúng chiếc máy."
     ],
     [
-     "Mất mấy ngày để lắp xong?",
-     "Tùy chiều dài cần, mặt bằng và đội lắp, nên chúng tôi không ghi con số chung. Hãy hỏi thời gian theo đúng cấu hình đặt mua."
+     "Cần phụ tự nâng khác cần phụ cố định chỗ nào?",
+     "Loại cố định giữ nguyên góc trong lúc làm. Loại tự nâng gập lên xuống riêng được, vươn qua mép mái dễ hơn và nâng tối đa 50 tấn so với 33,5 tấn."
     ],
     [
-     "Máy có chạy đường như cẩu lốp được không?",
-     "Không. Máy bò tối đa 1,3 km/h và phải tháo ra chở bằng xe chuyên dụng khi đổi công trường."
+     "Cẩu xích 180 tấn đi 1 km mất bao lâu?",
+     "Khoảng 46 phút nếu chạy tối đa 1,3 km/h. Vì vậy ra khỏi công trường là phải tháo ra chở."
     ],
     [
-     "Thuê hay mua thì hợp hơn?",
-     "Lấy số ngày máy thật sự nhấc hàng trong năm nhân với giá thuê, rồi so với tiền góp, tiền lái và tiền chở. Số ngày ít thì nên thuê."
+     "So với cẩu lốp cùng cỡ thì chọn loại nào?",
+     "Làm lâu một chỗ, nền yếu, cần bò có tải thì chọn xích. Việc một hai ngày, nhiều địa điểm thì cẩu lốp nhanh hơn."
     ]
    ]
   },
   {
    "loai": "chot",
-   "cau": "Máy lớn thì hỏi giấy tờ trước, hỏi giá sau",
-   "phu": "Gửi yêu cầu lắp dựng. Chúng tôi đối chiếu cấu hình, bảng tải rồi mới báo giá XGC180.",
-   "tags": "cẩu bánh xích 180 tấn XCMG | XGC180 | cẩu xích 180 tấn | cần phụ tự nâng | cẩu nâng cao 120 m",
+   "cau": "Thích đọc bảng tải? Gửi chúng tôi một ca cẩu khó",
+   "phu": "Hàng nặng mấy tấn, xa mấy mét, cao bao nhiêu. Chúng tôi tra giúp và nói rõ nên dùng cỡ máy nào.",
+   "ly_do": [
+    "Tra bảng tải theo tài liệu của hãng",
+    "Tư vấn miễn phí theo trọng lượng, tầm với và nền đất",
+    "So cẩu bánh xích với cẩu bánh lốp cho cùng một việc",
+    "Đội ngũ làm nghề trên 10 năm"
+   ],
+   "tags": "cẩu bánh xích 180 tấn XCMG | XGC180 | bảng tải cẩu 180 tấn | cẩu xích 180 tấn | cách đọc bảng tải cẩu",
    "ngay": "27/12/2026"
   }
  ]

@@ -141,6 +141,18 @@ Ví dụ:
 - Tiêu đề trong `mau-product.html` chỉ thuộc về bài đó. Bài khác phải đặt tiêu đề theo mẫu xe của mình.
 - Thông tin công ty giữ nguyên: thành lập 2019, đội ngũ trên 10 năm kinh nghiệm.
 
+## 9B. Nhóm XCMG: viết để kéo người đọc
+
+Chủ web chốt 27/12/2026: các dòng XGC và sản phẩm XCMG nói chung viết **chủ yếu lấy tương tác**, không phải chốt bán ngay. Bài mẫu: `noi-dung/cau-xich-180-tan-xcmg-xgc180.json`.
+
+- Mở bằng một con số gây tò mò, có thật. Ví dụ "Đứng gần nâng 180 tấn, đứng xa 70 mét còn 2 tấn".
+- Có ít nhất hai thứ khiến khách ở lại: bảng tải tra được, giải thích ký hiệu trên catalogue, bài toán nhỏ kèm đáp án, so hai cỡ máy, lỗi gây tai nạn.
+- Trả lời câu người ta gõ Google: nặng bao nhiêu, cao mấy mét, tầm 10 m nâng mấy tấn, khác bản kia chỗ nào.
+- Nút gọi mời **hỏi đáp**: "Gửi bài toán cẩu", "Nhờ tra bảng tải". Không ép báo giá, không nói sẵn hàng, không ghi lịch về.
+- Khối chốt dùng `ly_do` riêng, bỏ dòng "kho xe đa dạng", "đại lý chính hãng", vay, đăng ký.
+- Link sang bài cùng nhóm và bài kiến thức để khách đọc tiếp ít nhất một trang.
+- Thiếu catalogue thì tra tài liệu của hãng trên web, không hỏi chủ web về hàng, giá. Số vẫn phải đúng nguồn, không giật tít sai.
+
 ## 10. Kiểm trước khi giao
 
 1. Đọc to đoạn mở và một đoạn giữa bài. Chỗ nào nhân viên bán hàng không nói vậy thì sửa.
