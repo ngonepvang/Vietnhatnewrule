@@ -179,8 +179,8 @@ Trang chủ → Collection tổng → Collection tải / Collection hãng → Pr
 | --- | --- | --- |
 | `/blogs/news/xe-cuu-hoa-khu-cong-nghiep-dongfeng` | `/blogs/news/xe-chua-chay-danh-cho-khu-cong-nghiep` | Cùng ý "chọn xe theo diện tích KCN"; 1 click so với 15 |
 | `/products/dau-keo-faw-460hp-jh6-cau-dau-model-2026` | `/collections/xe-faw` | Đang trỏ sai về đầu kéo gắn cẩu |
-| `/products/xe-o-to-nang-nguoi-28m-xcmg` | `/products/xe-o-to-nang-nguoi-28m-xcmg-gks28` | ✅ Người dùng xác nhận 27/12/2026: cùng 1 sản phẩm. Ẩn trang cũ + 301 |
-| `/products/hyundai-ex8-3-tan-tadano` | `/products/3-tan-hyundai-tadano-tm-ze304` | ✅ Người dùng xác nhận 27/12/2026: cùng 1 sản phẩm. Trang cũ đã ẩn, còn thiếu 301 |
+| `/products/xe-o-to-nang-nguoi-28m-xcmg` | `/products/xe-o-to-nang-nguoi-28m-xcmg-gks28` | ✅ Người dùng xác nhận 27/12/2026: cùng 1 sản phẩm. **Đã ẩn và 301 cùng ngày** |
+| `/products/hyundai-ex8-3-tan-tadano` | `/products/3-tan-hyundai-tadano-tm-ze304` | ✅ Người dùng xác nhận 27/12/2026: cùng 1 sản phẩm. **Đã ẩn và 301 cùng ngày** |
 
 ### Tạo mới, chỉ khi đủ dữ liệu
 
@@ -204,6 +204,8 @@ Trang chủ → Collection tổng → Collection tải / Collection hãng → Pr
 | --- | --- |
 | Mốc áp dụng Mẫu PC24 | Nguồn ghi khác nhau (15/9/2026 và 01/3/2027) |
 | Thông số xe nâng người 28m XCMG | Mã "GKS28" và "XGS5040JGKJ6" cho thông số khác nhau ở các nguồn ngoài; cần catalogue hoặc ảnh tem xe |
+
+**Công cụ (thử thật 27/12/2026):** API Haravan không đổi được Title/Meta SEO; đổi tên sản phẩm chỉ đổi H1, không đổi Title SEO. 301 và ẩn trang làm được bằng `url_merge`.
 
 **Đã chốt 27/12/2026:** sản phẩm tư vấn hiện "Liên hệ" (ô Price để `0`); hai cặp ở mục 6 là cùng 1 sản phẩm.
 
