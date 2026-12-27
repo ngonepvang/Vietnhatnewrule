@@ -1,0 +1,524 @@
+{
+ "url": "/products/cau-lop-70-tan-xcmg-qy70kh",
+ "type": "product",
+ "id": "1069345471",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu bánh lốp 70 tấn XCMG QY70KH"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Số 70 trong bảng tải có dấu sao. Ô có số thật lớn nhất là 55 tấn",
+   "anh": {
+    "src": "https://file.hstatic.net/200000335365/file/c_u_l_p_70_t_n_xcmg_qy70kh__6__grande.jpg",
+    "alt": "Cẩu bánh lốp 70 tấn XCMG QY70KH đậu ở bãi, nhìn từ đầu cần"
+   },
+   "so": [
+    [
+     "70",
+     "tấn",
+     "Tải danh nghĩa, ở tầm 3 m"
+    ],
+    [
+     "46,5",
+     "m",
+     "Cần chính 5 đốt ra hết"
+    ],
+    [
+     "62,5",
+     "m",
+     "Chiều cao nâng khi lắp cần phụ"
+    ],
+    [
+     "43,9",
+     "tấn",
+     "Cả xe khi chạy đường"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh lốp 70 tấn XCMG QY70KH</strong> là xe cẩu 4 trục, cần chính từ 12 m tới 46,5 m, đối trọng tối đa 12 tấn. Mở bảng tải của hãng ra, ô đầu tiên ghi “70*”. Dấu sao nhỏ đó làm nhiều người tính nhầm.",
+    "Bài này gỡ từng ký hiệu trên catalogue, rồi cho anh chị tự thử vài ca cẩu. Đọc xong, cầm bảng tải của hãng nào cũng xem được."
+   ],
+   "ten_hop": "Vừa sức QY70KH",
+   "hop": [
+    "Hàng 10–18 tấn ở tầm 10–12 m",
+    "Lắp mái, thiết bị trên cao 30–45 m",
+    "Xe phải tự chạy từ công trình này sang công trình khác"
+   ],
+   "ten_khong": "Đừng kỳ vọng",
+   "khong": [
+    "Nhấc 70 tấn mỗi ngày",
+    "Trên 20 tấn ở tầm xa hơn 10 m",
+    "Chui vào bãi hẹp hơn 8 m bề ngang"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Dấu sao cạnh số 70 nói điều gì?",
+   "anh": {
+    "src": "https://file.hstatic.net/200000335365/file/c_u_l_p_70_t_n_xcmg_qy70kh__8__grande.jpg",
+    "alt": "Đuôi xe cẩu XCMG QY70KH với khối đối trọng sơn số 4,2 tấn"
+   },
+   "doan": [
+    "Dưới bảng tải, XCMG chú thích dấu sao là tải danh nghĩa, tức con số dùng để xếp hạng máy. Các ô không có sao mới là số để làm việc. Đặt cạnh nhau, đều với cần 12 m ngắn nhất:"
+   ],
+   "thanh": [
+    {
+     "so": 70,
+     "nhan": "70 tấn",
+     "chu": "tầm 3 m, đối trọng 12 tấn, có dấu sao"
+    },
+    {
+     "so": 55,
+     "nhan": "55 tấn",
+     "chu": "tầm 3 m, đối trọng 4,2 hoặc 10 tấn, không có sao",
+     "mau": "#9b7fd1"
+    },
+    {
+     "so": 52,
+     "nhan": "52 tấn",
+     "chu": "lùi ra 3,5 m, đối trọng 12 tấn, không có sao",
+     "mau": "#b9a3dd"
+    }
+   ],
+   "sau": [
+    "Móc đi kèm xe cũng nói điều tương tự: móc lớn nhất theo tiêu chuẩn là loại 55 tấn. Muốn dùng QY70KH cho chuẩn thì cứ coi nó là máy 50 tấn ở tầm gần, và mạnh hơn hẳn các cỡ dưới khi ra xa."
+   ],
+   "nguon": "Theo catalogue XCMG QY70KH, bản tháng 5/2021."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Lùi từng mét, xem sức nâng còn lại",
+   "doan": "Đối trọng 12 tấn, chân mở 6,3 × 7,9 m, quay đủ vòng. Đơn vị là tấn.",
+   "ten": "Bảng tải cần chính QY70KH (tấn)",
+   "cot": [
+    "Tầm với",
+    "Cần 12 m",
+    "20,6 m",
+    "33,6 m",
+    "46,5 m"
+   ],
+   "hang": [
+    [
+     "3 m",
+     "70*",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "3,5 m",
+     "52",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "5 m",
+     "43",
+     "32,5",
+     "–",
+     "–"
+    ],
+    [
+     "6 m",
+     "37",
+     "29,3",
+     "24,5",
+     "–"
+    ],
+    [
+     "8 m",
+     "26,8",
+     "25",
+     "21,2",
+     "–"
+    ],
+    [
+     "10 m",
+     "–",
+     "19,2",
+     "18,2",
+     "11"
+    ],
+    [
+     "12 m",
+     "–",
+     "14,6",
+     "16,1",
+     "10,3"
+    ],
+    [
+     "16 m",
+     "–",
+     "8,1",
+     "9,9",
+     "8,7"
+    ],
+    [
+     "20 m",
+     "–",
+     "–",
+     "6,4",
+     "7,1"
+    ],
+    [
+     "26 m",
+     "–",
+     "–",
+     "3,5",
+     "4,2"
+    ],
+    [
+     "30 m",
+     "–",
+     "–",
+     "–",
+     "3"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "–",
+     "1,1"
+    ]
+   ],
+   "nguon": "Trích catalogue XCMG QY70KH, bản tháng 5/2021. Dấu * là tải danh nghĩa. Khi cẩu theo bảng tải trong cabin.",
+   "sau": [
+    "Ở tầm 20 m, cần 46,5 m nâng 7,1 tấn, còn cần 33,6 m chỉ 6,4 tấn. Ra xa thì cần dài lại khỏe hơn, vì cần đứng dốc và ít bị bẻ ngang hơn."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "4,2 tấn hay 12 tấn ở đuôi xe?",
+   "doan": "Đối trọng chia ba miếng 4,2, 2 và 5,8 tấn, ghép ra ba mức. Cùng cần 46,5 m ra hết, cùng tầm 20 m:",
+   "thanh": [
+    {
+     "so": 7.1,
+     "nhan": "7,1 tấn",
+     "chu": "đủ 12 tấn đối trọng"
+    },
+    {
+     "so": 6.4,
+     "nhan": "6,4 tấn",
+     "chu": "10 tấn đối trọng"
+    },
+    {
+     "so": 4.5,
+     "nhan": "4,5 tấn",
+     "chu": "chỉ 4,2 tấn đối trọng"
+    }
+   ],
+   "sau": [
+    "Miếng 4,2 tấn là miếng thấy trong ảnh đuôi xe ở trên. Hai miếng kia thường phải chở riêng. Thuê hay mua, nhớ hỏi: xe tới công trường đang đeo mức nào?"
+   ],
+   "nguon": "So ba bảng tải 4,2 tấn, 10 tấn và 12 tấn trong catalogue QY70KH."
+  },
+  {
+   "loai": "goi",
+   "cau": "Thử QY70KH với ca cẩu của anh chị xem sao. Nhắn hàng nặng mấy tấn, xa mấy mét, cao bao nhiêu.",
+   "zalo": "Gửi ca cẩu 70 tấn"
+  },
+  {
+   "loai": "anh",
+   "h2": "Mỗi góc xe kể một chuyện",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/c_u_l_p_70_t_n_xcmg_qy70kh__3__grande.jpg",
+     "alt": "Mặt trước xe cẩu QY70KH, bên trái đầu cần là cần phụ giàn",
+     "h3": "Cần phụ đeo lệch một bên",
+     "doan": "Khối giàn màu vàng bên hông là cần phụ, dài 9,5 m hoặc 16 m, gập được 0°, 15° và 30°. Đeo lệch như vậy nên phía đó dễ quệt cành cây, biển báo. Lắp vào thì tối đa chỉ nâng 5 tấn."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/c_u_l_p_70_t_n_xcmg_qy70kh__5__grande.jpg",
+     "alt": "Xe cẩu bánh lốp XCMG QY70KH nhìn ngang, đủ 4 trục",
+     "h3": "14,47 mét từ mũi cần tới đuôi",
+     "doan": "Chỗ quay đầu cần đường kính 24 m theo bánh xe, 29 m tính cả mũi cần. Hai trục trước lái, hai trục sau kéo, treo sau bằng cao su. Mỗi trục sau gánh 12,9 tấn, nên hỏi giấy phép lưu hành trước khi chạy tuyến mới."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/c_u_l_p_70_t_n_xcmg_qy70kh__1__grande.jpg",
+     "alt": "Hông xe cẩu 70 tấn XCMG, thấy thùng dầu và bốn trục bánh",
+     "h3": "Thùng dầu 350 lít đi được bao xa?",
+     "doan": "Hãng ghi 40 lít cho 100 km, vậy đầy thùng chạy khoảng 875 km trên giấy. Trên công trường thì tính theo giờ nổ máy, vì bơm thủy lực lấy lực từ chính động cơ xe."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/c_u_l_p_70_t_n_xcmg_qy70kh__7__grande.jpg",
+     "alt": "Xe cẩu XCMG QY70KH đậu bên lề đường, đầu cần nhô trước cabin",
+     "h3": "Đầu cần nhô trước cabin hơn 2 mét",
+     "doan": "Phần cần thò ra trước mũi xe khoảng 2,35 m. Tài xế mới quen xe tải rất hay quên đoạn này khi dừng đèn đỏ hoặc rẽ. Đậu qua đêm nên đặt cọc tiêu ngay dưới đầu cần."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Tự chấm điểm: làm được hay không?",
+   "doan": [
+    "<strong>Câu 1.</strong> Dầm 15 tấn, tầm 12 m. Chọn cần 33,6 m vì bảng cho 16,1 tấn. Trừ móc 55 tấn nặng 550 kg còn 15,55 tấn. Làm được nếu dây buộc nhẹ, nhưng không còn dư để lùi xa thêm.",
+    "<strong>Câu 2.</strong> Máy lạnh 3 tấn đưa lên mái cao 50 m bằng cần phụ 16 m. Bảng cho đúng 3 tấn ở góc cần 78–80°, trừ móc 5 tấn nặng 100 kg là thiếu. Đổi cần phụ 9,5 m thì có 5 tấn, móc với tới khoảng 55 m.",
+    "<strong>Câu 3.</strong> Tầm đo được 11 m, bảng chỉ có dòng 10 m và 12 m. Lấy dòng nào? Dòng 12 m. Hãng dặn rõ trong phần lưu ý: rơi vào giữa hai số thì dùng số nhỏ hơn."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số QY70KH đủ dòng",
+   "ten": "Cẩu bánh lốp 70 tấn XCMG QY70KH",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Tải danh nghĩa",
+       "70 tấn / 3 m"
+      ],
+      [
+       "Mô-men nâng",
+       "2.176 kN·m cần ngắn, 1.394 kN·m cần ra hết"
+      ],
+      [
+       "Cần chính",
+       "5 đốt, 12 – 46,5 m, tiết diện chữ U"
+      ],
+      [
+       "Cần phụ",
+       "9,5 m hoặc 16 m, góc 0° / 15° / 30°"
+      ],
+      [
+       "Chiều cao nâng",
+       "47 m cần chính, 62,5 m khi có cần phụ"
+      ],
+      [
+       "Puly đơn đầu cần",
+       "Tối đa 5 tấn"
+      ],
+      [
+       "Móc",
+       "55 tấn và 5 tấn, móc 35 tấn là tùy chọn"
+      ],
+      [
+       "Đối trọng",
+       "4,2 / 10 / 12 tấn"
+      ],
+      [
+       "Chân chống dọc × ngang",
+       "6,3 × 7,9 m, tấm kê 435 × 435 mm"
+      ],
+      [
+       "Tời chính, tời phụ",
+       "Lực kéo 51 kN, cáp 18 mm, dài 208 m và 140 m"
+      ],
+      [
+       "Cáp nâng hàng",
+       "130 m/phút, dây đơn không tải"
+      ],
+      [
+       "Nâng cần / Ra hết cần",
+       "45 giây / 107 giây"
+      ],
+      [
+       "Quay toa",
+       "1,6 vòng/phút, đủ 360°"
+      ],
+      [
+       "An toàn",
+       "Báo quá tải, chống cuốn móc, chống nhả hết cáp, đèn ba màu, van cân bằng"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE",
+     [
+      [
+       "Động cơ chọn 1",
+       "D10.38-50, 276 kW, 1.560 N·m, China V"
+      ],
+      [
+       "Động cơ chọn 2",
+       "MC11.36-60, 268 kW, 1.807 N·m, China VI"
+      ],
+      [
+       "Hộp số",
+       "Fast Gear, 9 số tiến, 1 số lùi"
+      ],
+      [
+       "Trục và lốp",
+       "Trục Hande, lốp 325/95R24, 12 lốp và 1 dự phòng"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "14.470 × 2.800 × 3.770 mm"
+      ],
+      [
+       "Trọng lượng toàn bộ",
+       "43.900 kg"
+      ],
+      [
+       "Tải trục",
+       "9,05 tấn trục 1 và 2, 12,9 tấn trục 3 và 4"
+      ],
+      [
+       "Tốc độ / leo dốc",
+       "90 km/h / 45%"
+      ],
+      [
+       "Đường kính quay vòng",
+       "24 m theo bánh, 29 m theo đầu cần"
+      ],
+      [
+       "Khoảng sáng gầm",
+       "314 mm"
+      ],
+      [
+       "Tiêu hao, thùng dầu",
+       "40 lít/100 km, thùng 350 lít"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: catalogue XCMG QY70KH, bản thứ 2, tháng 5/2021. Động cơ và trang bị thay đổi theo lô, xem tem máy khi nhận."
+  },
+  {
+   "loai": "the",
+   "h2": "Một ngày của chiếc cẩu 70 tấn",
+   "the": [
+    [
+     "Sáng: đặt dầm thép",
+     "Dầm 15 tấn, cẩu đứng cách 12 m. Chân ra hết 7,9 m, kê gỗ hoặc thép tấm dưới bốn chân trước khi thử tải."
+    ],
+    [
+     "Trưa: dỡ máy khỏi rơ moóc",
+     "Khối 25 tấn thì đứng trong tầm 8 m với cần 12 m. Bảng cho 26,8 tấn, trừ móc là vừa khít."
+    ],
+    [
+     "Chiều: đưa tôn lên mái",
+     "Hàng nhẹ mà xa. Tầm 26 m, cần 46,5 m còn 4,2 tấn. Tôn hứng gió nên bó nhỏ, giữ dây lái hai đầu."
+    ],
+    [
+     "Tối: chạy sang tỉnh khác",
+     "Thu cần, thu chân, gài chốt mâm quay. Xe cao 3,77 m, soi lại các cầu vượt thấp trên tuyến."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn cách làm hỏng một ca cẩu tốt",
+   "muc": [
+    "Tính theo 70 tấn ngay từ đầu. Hãy tính theo ô không có dấu sao.",
+    "Bỏ qua tấm kê. Khi nâng nặng nhất, một chân ép xuống tới 605 kN, hơn 60 tấn lực, trên đế chỉ 435 × 435 mm.",
+    "Hạ cần thấp quá góc cho phép dù móc đang trống. Hãng cảnh báo xe vẫn lật được.",
+    "Cố làm khi gió từ cấp 5, tức giật tới 14,1 m/s."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Gọi hỏi cẩu 70 tấn thì chuẩn bị gì?",
+   "cau": [
+    "Trọng lượng hàng ghi trên tem hay chỉ là ước chừng?",
+    "Khoảng cách từ tâm mâm quay tới chỗ đặt, đo bằng thước chứ không ước bằng mắt?",
+    "Chỗ đứng có đủ 7,9 m ngang, bên dưới có đường ống ngầm không?",
+    "Cần mức đối trọng nào, ai lo chở phần đối trọng rời?"
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Giải đáp thêm về QY70KH",
+   "cau": [
+    [
+     "Cẩu 70 tấn ở tầm 10 mét nâng được bao nhiêu?",
+     "19,2 tấn với cần 20,6 m, đủ đối trọng 12 tấn và chân mở hết. Kéo cần ra 46,5 m thì còn 11 tấn."
+    ],
+    [
+     "Bỏ thêm tiền từ 50 lên 70 tấn thì được gì?",
+     "Cần dài hơn 3 m, đối trọng 12 tấn so với 6,5 tấn. Ở tầm 20 m với cần ra hết, 7,1 tấn so với 4,5 tấn."
+    ],
+    [
+     "Chữ QY và chữ KH nghĩa là gì?",
+     "QY là cách XCMG gọi cẩu bánh lốp trên khung xe tải, 70 là hạng tải. KH là ký hiệu phiên bản, nên khi mua phụ tùng phải đọc đủ cả mã."
+    ],
+    [
+     "Chọn động cơ China V hay China VI?",
+     "Bản China VI yếu hơn 8 kW nhưng mô-men cao hơn, 1.807 so với 1.560 N·m. Trước khi chọn, hỏi mức khí thải đang được đăng kiểm chấp nhận."
+    ],
+    [
+     "Bánh xe có phải nhấc khỏi đất khi cẩu không?",
+     "Có, với bảng tải ở trên. Máy đứng bằng bốn chân chống trên nền phẳng và cứng, bảng không lập cho trường hợp đứng bằng lốp."
+    ],
+    [
+     "Ra hết 46,5 mét cần mất bao lâu?",
+     "Khoảng 107 giây. Dựng cần từ nằm lên 80° mất chừng 45 giây nữa, nên công chuẩn bị chủ yếu là kê chân và lắp đối trọng."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So với hàng xóm cùng hãng",
+   "link": [
+    [
+     "/products/cau-60-tan-xcmg-qy60kh",
+     "Nhỏ hơn một nấc",
+     "Cẩu bánh lốp 60 tấn XCMG QY60KH"
+    ],
+    [
+     "/products/cau-lop-85-tan-xcmg-qy85kh",
+     "Lớn hơn một nấc",
+     "Cẩu bánh lốp 85 tấn XCMG QY85KH"
+    ],
+    [
+     "/blogs/news/xcmg-xct85-va-qy85kh",
+     "Hai mẫu 85 tấn khác gì nhau",
+     "So sánh XCT85_M và QY85KH"
+    ],
+    [
+     "/products/cau-lop-50-tan-xcmg",
+     "Đủ cho hàng dưới 10 tấn",
+     "Cẩu bánh lốp 50 tấn XCMG QY50KD"
+    ],
+    [
+     "/products/cau-30-tan-xcmg-xcr30h",
+     "Đường xấu, bãi lầy nhẹ",
+     "Cẩu địa hình 30 tấn XCMG XCR30H"
+    ],
+    [
+     "/products/cau-lop-25-tan-xcmg-qy25kc",
+     "Xe 3 chân gọn hơn",
+     "Cẩu bánh lốp 25 tấn XCMG QY25KC"
+    ],
+    [
+     "/collections/cau-lop",
+     "Đủ các cỡ",
+     "Danh mục cẩu bánh lốp"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Mức giá từng dòng",
+     "Bảng giá các sản phẩm XCMG"
+    ],
+    [
+     "https://drive.google.com/file/d/1X7mK3ogIKkVo1Q4IhLqYPArpR-6JXoTx/view?usp=sharing",
+     "22 trang, có bảng cần phụ",
+     "Catalogue XCMG QY70KH"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Còn ký hiệu nào trong bảng tải chưa hiểu?",
+   "phu": "Chụp trang đó gửi qua Zalo. Chúng tôi giải thích, rồi thử luôn với hàng thật của anh chị.",
+   "ly_do": [
+    "Giải thích bảng tải bằng việc cụ thể của từng khách",
+    "Báo trước chỗ máy hụt sức để khỏi thuê nhầm",
+    "So QY70KH với cỡ trên, cỡ dưới cho cùng một ca",
+    "Làm nghề xe cẩu trên 10 năm"
+   ],
+   "tags": "cẩu bánh lốp 70 tấn XCMG | QY70KH | bảng tải cẩu 70 tấn | tải danh nghĩa là gì | catalogue QY70KH",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

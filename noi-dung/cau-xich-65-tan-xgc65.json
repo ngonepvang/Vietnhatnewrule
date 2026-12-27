@@ -84,21 +84,17 @@
    "nguon": "Theo mục vận chuyển trong catalogue XGC65, XGC85 và XGC100A của XCMG."
   },
   {
+   "loai": "chu",
+   "h2": "Đứng cạnh XGC65, nhìn chỗ nào trước?",
+   "doan": [
+    "Mỗi dải có 63 guốc, bản rộng 760 mm. Cộng với gầm dài 5,85 m, máy ép lên nền 0,06 MPa, khoảng 6 tấn trên mỗi mét vuông. Guốc mòn, nứt mép hay thiếu bu lông cho biết máy đã đi nhiều chưa.",
+    "Khối đen ở đuôi nặng 18,2 tấn, gồm mâm 4,3 tấn, bốn khối 2 tấn và ba khối 1,95 tấn. Ra bãi xem máy, đếm đủ tám khối rồi hãy nói chuyện khác."
+   ]
+  },
+  {
    "loai": "anh",
-   "h2": "Máy thật nhìn gần",
+   "h2": "Hình dáng XGC65",
    "muc": [
-    {
-     "src": "https://cdn.hstatic.net/products/200000335365/xe-cau-xich-65-tan-xcmg-xgc65_a392e90337544f4fb0ef993aca2e421e.jpg",
-     "alt": "Đuôi cẩu bánh xích 65 tấn XCMG XGC65 với các khối đối trọng ghi 2,0 tấn và 1,95 tấn",
-     "h3": "Đọc số ngay trên đuôi máy",
-     "doan": "Mâm dưới cùng ghi 4,3 tấn, bốn khối hai bên mỗi khối 2 tấn, ba khối giữa 1,95 tấn. Cộng lại khoảng 18,2 tấn, đúng như catalogue. Xem máy ở bãi, cứ đếm tám khối này trước."
-    },
-    {
-     "src": "https://file.hstatic.net/200000335365/file/xe-cau-xich-65-tan-xcmg_grande.jpg",
-     "alt": "Cẩu bánh xích XCMG XGC65 đậu tại bãi, nhìn từ phía dải xích",
-     "h3": "Guốc xích rộng 760 mm",
-     "doan": "Mỗi dải có 63 guốc. Bản rộng cộng với gầm dài 5,85 m giúp máy ép lên nền 0,06 MPa, khoảng 6 tấn trên mỗi mét vuông. Nhìn guốc mòn, nứt mép hay thiếu bu lông là biết máy đã đi nhiều chưa."
-    },
     {
      "src": "https://file.hstatic.net/200000335365/file/cau-banh-xich-65-tan__1__grande.png",
      "alt": "Cẩu bánh xích 65 tấn XGC65 với móc chính và móc phụ đầu cần",
@@ -197,8 +193,8 @@
   },
   {
    "loai": "goi",
-   "cau": "Muốn biết XGC65 vào được công trình của mình không? Chụp đường vào và chỗ đặt máy gửi chúng tôi.",
-   "zalo": "Gửi ảnh mặt bằng"
+   "cau": "Đố anh chị: hàng 12 tấn ở tầm 12 m, XGC65 có nhấc được không? Nhắn đáp án hoặc gửi ca thật, chúng tôi tra bảng cùng.",
+   "zalo": "Gửi đáp án"
   },
   {
    "loai": "the",
@@ -447,10 +443,16 @@
   },
   {
    "loai": "chot",
-   "cau": "Sắp chuyển bãi hay sắp mua máy đầu tiên?",
-   "phu": "Kể đường vào, loại nền và cấu kiện nặng nhất. Chúng tôi nói rõ XGC65 làm được tới đâu.",
+   "cau": "Muốn thử sức XGC65 với việc của mình?",
+   "phu": "Kể đường vào, loại nền, cấu kiện nặng nhất và tầm với. Chúng tôi dò bảng tải rồi nói rõ máy làm được tới đâu.",
    "tags": "cẩu bánh xích 65 tấn XCMG | XGC65 | bảng tải XGC65 | cẩu xích 65 tấn | catalogue XGC65",
-   "ngay": "27/12/2026"
+   "ngay": "27/12/2026",
+   "ly_do": [
+    "Dò bảng tải XGC65 theo tài liệu 22 trang của hãng",
+    "Tính giúp số xe chở cho mỗi lần chuyển bãi",
+    "So với XGC50, XGC75, XGC85 cho cùng một ca",
+    "Đội ngũ trên 10 năm kinh nghiệm"
+   ]
   }
  ]
 }

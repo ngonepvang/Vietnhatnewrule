@@ -1,0 +1,514 @@
+{
+ "url": "/products/xe-cau-lop-xcmg-xct130",
+ "type": "product",
+ "id": "1069769676",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu bánh lốp 130 tấn XCMG XCT130"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cùng cây cần 43,9 mét: ra cần kiểu này khỏe ở gần, ra kiểu kia khỏe ở xa",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-130-tan-xct-130__4__e826bd18bdab4c34b3098262fd1da527.jpg",
+    "alt": "Xe cẩu bánh lốp XCMG XCT130 năm trục, nhìn chéo đầu xe"
+   },
+   "so": [
+    [
+     "130",
+     "tấn",
+     "Nâng tối đa, tầm 3 m"
+    ],
+    [
+     "61",
+     "m",
+     "Cần chính ra hết"
+    ],
+    [
+     "85,3",
+     "m",
+     "Cao nhất khi có cần phụ"
+    ],
+    [
+     "55",
+     "tấn",
+     "Cả xe khi chạy đường"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh lốp 130 tấn XCMG XCT130</strong> dài cần 61 m, tự chạy đường với 55 tấn. Bảng tải của nó có một chỗ đọc lướt là sai: cách ra cần khỏe nhất khi đứng gần lại thua khi đứng xa.",
+    "Bài này chỉ cách đọc dãy 5 chữ số dưới chân bảng tải để không chọn nhầm. Ai đang tìm máy để làm cầu, dựng nhà xưởng lớn thì đọc thêm phần kích thước, chân chống và đối trọng ở dưới."
+   ],
+   "ten_hop": "Vừa sức XCT130",
+   "hop": [
+    "Dựng nhà thép nhịp lớn, lắp dầm và cấu kiện bê tông",
+    "Hạ thiết bị nặng ở nhà máy, trạm điện, cảng nội địa",
+    "Đội cho thuê có xe chở đối trọng đi kèm"
+   ],
+   "ten_khong": "Nên tìm máy khác",
+   "khong": [
+    "Bãi lầy, chưa lu lèn: xem cẩu xích hoặc cẩu địa hình",
+    "Hàng nặng ở tầm xa quá bảng tải: lên cỡ 220 – 300 tấn",
+    "Không mở nổi bề ngang chân chống 7,9 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Thắng ở gần, thua ở xa",
+   "doan": [
+    "Một xi lanh đẩy từng đốt cần rồi chốt lại, nên có nhiều cách ra cùng một chiều dài. Lấy cần 43,9 m, so hai cách: mã 22111 cho đốt lớn ra nhiều, mã 11122 cho đốt nhỏ ra nhiều."
+   ],
+   "thanh": [
+    {
+     "so": 29,
+     "nhan": "29 tấn",
+     "chu": "tầm 10 m, mã 22111"
+    },
+    {
+     "so": 23,
+     "nhan": "23 tấn",
+     "chu": "tầm 10 m, mã 11122",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 8.5,
+     "nhan": "8,5 tấn",
+     "chu": "tầm 34 m, mã 11122"
+    },
+    {
+     "so": 7.1,
+     "nhan": "7,1 tấn",
+     "chu": "tầm 34 m, mã 22111",
+     "mau": "#b9a3dd"
+    }
+   ],
+   "sau": [
+    "Ở gần, cần dễ gãy trước khi máy lật, nên để đốt dày gánh hàng là lợi. Ra xa thì ngược lại, thứ kéo đổ máy có cả sức nặng của chính cây cần. Đốt lớn nằm sát gốc thì cần nhẹ đầu hơn.",
+    "Chỗ giao nhau nằm quanh tầm 24 – 28 m. Qua đó mà vẫn giữ mã cũ là tự bỏ phí hơn một tấn."
+   ],
+   "nguon": "Bảng tải trong tài liệu kỹ thuật XCT130 của XCMG, bản tháng 7/2020, đối trọng 45 tấn, chân 7,7 × 7,9 m. Phần giải thích là của chúng tôi."
+  },
+  {
+   "loai": "the",
+   "h2": "Đọc dãy số 11122 trong một phút",
+   "doan": "Mỗi chữ số là một đốt cần. Tính ngược từ chiều dài cần trong bảng thì ra:",
+   "the": [
+    [
+     "Số 0: đốt nằm yên",
+     "00000 là cả 5 đốt thu vào, cần ngắn nhất 13,1 m, nâng khỏe nhất ở tầm gần."
+    ],
+    [
+     "Số 1: ra gần nửa đốt",
+     "Mỗi số 1 thêm khoảng 4,4 m. Mã 01000 cho 17,5 m, hai số 1 cho 21,9 m."
+    ],
+    [
+     "Số 2: ra gần hết",
+     "Mỗi số 2 thêm khoảng 8,8 m. Mã 11122 cộng lại đúng 43,9 m."
+    ],
+    [
+     "Số 3: ra hết cỡ",
+     "Chỉ gặp ở mã 33333, cần 61 m. Muốn thêm nữa phải lắp cần phụ."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Một ca hai lần nâng, chọn mã nào?",
+   "doan": [
+    "<strong>Đề bài.</strong> Sáng hạ khối máy 20 tấn cách xe 14 m. Chiều đưa bó xà gồ 6 tấn lên mái, cách xe 32 m. Xe không dời chỗ, cần để 43,9 m.",
+    "<strong>Buổi sáng.</strong> Mã 22111 cho 25 tấn, mã 11122 chỉ 19 tấn. Phải dùng 22111, trừ móc 90 tấn nặng 795 kg vẫn còn dư.",
+    "<strong>Buổi chiều.</strong> Đổi sang mã 11122 được 9,4 tấn, để nguyên 22111 còn 8,1 tấn. Cả hai đều nâng nổi, nhưng đổi mã thì dư nhiều hơn khi có gió hoặc bó hàng nặng hơn phiếu cân.",
+    "Đổi mã phải thu cần, tháo chốt rồi ra lại, mất vài phút. Xếp việc cùng tầm vào một buổi thì đỡ phải đổi."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tải rút gọn, kèm mã ra cần",
+   "doan": "Đơn vị tấn, đối trọng đủ 45 tấn, chân mở hết, quay 360°. Dấu gạch là vị trí không có trong bảng của hãng.",
+   "ten": "Sức nâng cần chính XCT130 (tấn)",
+   "cot": [
+    "Tầm với",
+    "13,1 m (00000)",
+    "26,3 m (11100)",
+    "43,9 m (22111)",
+    "61 m (33333)"
+   ],
+   "hang": [
+    [
+     "3 m",
+     "130",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "5 m",
+     "100",
+     "75",
+     "–",
+     "–"
+    ],
+    [
+     "8 m",
+     "63",
+     "61",
+     "30,5",
+     "–"
+    ],
+    [
+     "10 m",
+     "48,5",
+     "50,5",
+     "29",
+     "–"
+    ],
+    [
+     "14 m",
+     "–",
+     "31,7",
+     "25",
+     "13,3"
+    ],
+    [
+     "20 m",
+     "–",
+     "17,8",
+     "18,8",
+     "11,5"
+    ],
+    [
+     "28 m",
+     "–",
+     "–",
+     "10,4",
+     "8,5"
+    ],
+    [
+     "36 m",
+     "–",
+     "–",
+     "6,3",
+     "6,9"
+    ],
+    [
+     "44 m",
+     "–",
+     "–",
+     "–",
+     "4,6"
+    ],
+    [
+     "54 m",
+     "–",
+     "–",
+     "–",
+     "2,7"
+    ]
+   ],
+   "nguon": "Trích tài liệu kỹ thuật XCMG XCT130, bản tháng 7/2020. Dùng để hình dung, khi cẩu phải theo bảng tải gắn trên máy.",
+   "sau": [
+    "Các số trên gồm cả móc và dây. Móc 90 tấn nặng 795 kg, móc 30 tấn nặng 423 kg. Ở tầm 54 m bảng cho 2,7 tấn, trừ móc 30 tấn thì hàng còn chưa tới 2,3 tấn."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Một ngày nhiều lần nâng ở nhiều tầm khác nhau? Gửi danh sách, chúng tôi xếp thứ tự giúp cho đỡ phải đổi cần.",
+   "zalo": "Gửi danh sách nâng"
+  },
+  {
+   "loai": "thanh",
+   "h2": "45 tấn sắt đi xe riêng, thiếu nó thì sao?",
+   "doan": "Xe chạy đường nặng 55 tấn, đối trọng 45 tấn chở riêng rồi lắp tại chỗ. Cần 61 m, tầm 20 m:",
+   "thanh": [
+    {
+     "so": 11.5,
+     "nhan": "11,5 tấn",
+     "chu": "đủ 45 tấn đối trọng"
+    },
+    {
+     "so": 10.3,
+     "nhan": "10,3 tấn",
+     "chu": "lắp 23 tấn"
+    },
+    {
+     "so": 3.2,
+     "nhan": "3,2 tấn",
+     "chu": "không lắp quả nào",
+     "mau": "#f9a825"
+    }
+   ],
+   "sau": [
+    "Bớt một nửa đối trọng chỉ mất khoảng một phần mười ở tầm này, ra xa hơn thì mất nhiều hơn. Bỏ hết thì gần như không làm được gì. Có 5 mức lắp: 0, 13, 23, 33 và 45 tấn. Hỏi kỹ bài toán trước, có khi bớt được một chuyến xe chở."
+   ],
+   "nguon": "Tài liệu kỹ thuật XCT130, các bảng đối trọng 45 tấn, 23 tấn và 0 tấn."
+  },
+  {
+   "loai": "anh",
+   "h2": "Soi máy theo từng góc",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-130-tan-xct-130__3__1a5c44d5e4f64c098e79f5773068ea30.jpg",
+     "alt": "Cẩu XCMG XCT130 kê chân chống và nâng cần trong bãi nhà máy",
+     "h3": "Kê chân xong mới tới lượt cần",
+     "doan": "Chân mở dọc 7,7 m, ngang 7,9 m, bàn chân 480 × 615 mm. Bàn chân bé hơn mặt bàn học nên luôn phải có tấm kê. Nâng cần từ nằm lên dựng mất khoảng 65 giây."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-130-tan-xct-130__5__25cd63afc90b4d39a8a15f76bc80d9ec.jpg",
+     "alt": "Đầu xe XCT130 với cần phụ dạng giàn gấp bên hông cần chính",
+     "h3": "Cần phụ đi theo xe",
+     "doan": "Hai đốt giàn gấp cạnh cần chính, lắp ra được 11,55 m hoặc 20 m, bẻ góc 0°, 15° hoặc 30°. Thêm đốt nối 8 m là đồ chọn thêm, khi đó phần nối dài tới 28 m."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-130-tan-xct-130__9__73a5896c8cbd4af283ace519b2b5a1b3.jpg",
+     "alt": "Hông phải xe cẩu XCMG XCT130, cửa cabin ghi tổng trọng lượng 55000 kg",
+     "h3": "55.000 kg sơn trên cửa cabin",
+     "doan": "Năm trục chia nhau: 9,99 – 10 – 13 – 13 – 9 tấn. Trục 2, 3, 4 kéo xe, trục 1, 2, 5 bẻ lái. Trục 13 tấn là thứ cần soi khi tuyến đường có biển hạn chế tải trọng trục."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số đầy đủ của XCT130",
+   "ten": "Cẩu bánh lốp 130 tấn XCMG XCT130",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "130 tấn, tầm 3 m"
+      ],
+      [
+       "Mô-men nâng",
+       "5.116 kN·m cần cơ sở, 2.506 kN·m cần 61 m"
+      ],
+      [
+       "Cần chính",
+       "6 đốt chữ U, 13,1 – 61 m"
+      ],
+      [
+       "Cần phụ",
+       "11,55 / 20 m, chọn thêm đốt 8 m thành 28 m"
+      ],
+      [
+       "Chiều cao nâng",
+       "60,7 m cần chính, 85,3 m khi có cần phụ"
+      ],
+      [
+       "Chân chống dọc × ngang",
+       "7,7 × 7,9 m"
+      ],
+      [
+       "Đối trọng",
+       "45 tấn, lắp 0 / 13 / 23 / 33 / 45 tấn"
+      ],
+      [
+       "Bán kính đuôi quay",
+       "4,8 m tại đối trọng"
+      ],
+      [
+       "Dựng cần / Ra hết cần",
+       "65 giây / 460 giây"
+      ],
+      [
+       "Quay toa",
+       "2,0 vòng/phút"
+      ],
+      [
+       "Tốc độ cáp",
+       "135 m/phút, dây đơn không tải"
+      ],
+      [
+       "Động cơ phần cẩu",
+       "WP6G240E330, 176 kW, thùng dầu 280 lít"
+      ],
+      [
+       "An toàn",
+       "Giới hạn mô-men, chống cuốn móc, giữ 3 vòng cáp, đo gió"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE",
+     [
+      [
+       "Động cơ",
+       "Weichai WP12.430E50, 316 kW, 2.060 Nm, chuẩn khí thải V"
+      ],
+      [
+       "Động cơ chọn thêm",
+       "MC11.44-50, 327 kW, 2.100 Nm"
+      ],
+      [
+       "Hộp số",
+       "Tự động 6 tiến 1 lùi, Allison hoặc FC Tây An"
+      ],
+      [
+       "Số trục / Lốp",
+       "5 trục, 14 lốp 12.00R24 và 1 dự phòng"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "15.195 × 3.000 × 3.970 mm"
+      ],
+      [
+       "Trọng lượng toàn bộ",
+       "54.990 kg"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "Khoảng 80 – 90 km/h"
+      ],
+      [
+       "Leo dốc",
+       "45%"
+      ],
+      [
+       "Đường kính quay vòng",
+       "23 m, tính cả đầu cần 26 m"
+      ],
+      [
+       "Tiêu hao nhiên liệu",
+       "70 lít/100 km"
+      ],
+      [
+       "Thùng nhiên liệu",
+       "360 lít"
+      ],
+      [
+       "Cabin",
+       "Hai cabin có điều hòa, ghế lái đệm hơi, cabin cẩu ngả được 20°"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu kỹ thuật XCMG XCT130, bản tháng 7/2020. Tốc độ ghi 80 ở trang này, 90 ở trang khác của cùng tài liệu. Đối chiếu tem máy khi nhận xe."
+  },
+  {
+   "loai": "so",
+   "h2": "Tự hỏi bốn câu, đỡ chọn nhầm cỡ máy",
+   "cau": [
+    "Hàng nặng nhất và tầm xa nhất có rơi vào cùng một lần cẩu không?",
+    "Dùng cần phụ 20 m là đủ, hay phải thêm đốt nối cho đủ 28 m?",
+    "Xe chạy đường nhựa là chính, hay phải bò vào đồi dốc? Đồi dốc thì xem dòng XCA.",
+    "Có xe chở 45 tấn đối trọng và chỗ để dỡ nó xuống không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn lỗi hay gặp với cẩu nhiều đốt",
+   "muc": [
+    "Cài mã ra cần trên màn hình một kiểu, ngoài thực tế ra kiểu khác. Máy tính sai tải mà không ai biết.",
+    "Kéo thêm đốt khi đang treo hàng nặng, chốt giữa các đốt dễ kẹt hoặc hỏng.",
+    "Quên đuôi đối trọng quay ra 4,8 m, quẹt vào giàn giáo hoặc người đứng sau.",
+    "Kê chân sát mép taluy hoặc nắp hố ga, không lót tấm chống lún."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đọc tiếp hoặc so với cỡ khác",
+   "link": [
+    [
+     "/products/xe-cau-130-tan-qy130kh",
+     "Cũng 130 tấn, dòng QY",
+     "Xe cẩu bánh lốp 130 tấn XCMG QY130KH"
+    ],
+    [
+     "/products/cau-banh-lop-xcmg-xca130",
+     "130 tấn nhưng đi địa hình",
+     "Cẩu địa hình 130 tấn XCMG XCA130"
+    ],
+    [
+     "/products/xe-cau-lop-xcmg-100-tan",
+     "Nhỏ hơn một cỡ",
+     "Xe cẩu bánh lốp 100 tấn XCMG XCA100"
+    ],
+    [
+     "/products/cau-banh-lop-220-tan-xcmg",
+     "Khi 130 tấn không với tới",
+     "Cẩu bánh lốp 220 tấn XCMG XCA220H"
+    ],
+    [
+     "/products/xe-cau-banh-lop-300-tan",
+     "Việc rất nặng",
+     "Xe cẩu bánh lốp 300 tấn XCMG XCA300H"
+    ],
+    [
+     "/pages/cau-banh-lop-cau-banh-xich",
+     "Kiến thức nền",
+     "Phân biệt cẩu bánh lốp và cẩu bánh xích"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+     "Giấy tờ, kiểm định",
+     "Kiểm định an toàn và pháp lý xe cẩu"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Giá các dòng",
+     "Bảng giá các sản phẩm XCMG"
+    ],
+    [
+     "/collections/cau-lop",
+     "Toàn bộ danh mục",
+     "Các mẫu cẩu bánh lốp"
+    ],
+    [
+     "https://drive.google.com/file/d/1ahwbLOWRrIwX0ylN618UCKdrbysBYtR6/view?usp=sharing",
+     "File PDF, đủ mọi bảng tải",
+     "Tài liệu kỹ thuật XCMG XCT130"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Về XCT130, còn gì chưa rõ?",
+   "cau": [
+    [
+     "Cẩu 130 tấn mà ở tầm 20 m nâng được bao nhiêu?",
+     "Từ 11,5 tấn với cần 61 m tới 19,8 tấn với cần 39,5 m mã 11112, khi đủ 45 tấn đối trọng. Nhớ trừ móc và dây."
+    ],
+    [
+     "XCT, XCA và QY khác nhau ra sao?",
+     "QY và XCT đều là cẩu trên khung kiểu xe tải, hợp đường nhựa và bãi cứng. XCA là cẩu đi mọi địa hình, nhiều trục lái, đắt hơn. Chúng tôi có bài riêng về cách đọc mã."
+    ],
+    [
+     "Ra hết cần 61 m mất bao lâu?",
+     "Khoảng 460 giây, tức gần 8 phút, vì xi lanh phải đẩy và chốt từng đốt. Nên ra cần sẵn trước khi xe hàng tới."
+    ],
+    [
+     "Chạy đường tốn dầu cỡ nào?",
+     "Hãng ghi 70 lít cho 100 km. Bình 360 lít đi được khoảng 500 km trên lý thuyết. Phần cẩu dùng máy riêng và bình riêng 280 lít."
+    ],
+    [
+     "Lắp cần phụ 28 m rồi còn cẩu được gì?",
+     "Rất nhẹ: với cần 61 m, tầm 28 m, cần phụ thẳng góc 0° bảng cho 2,4 tấn, chưa trừ móc. Hợp tấm lợp, máy lạnh, vật tư mái."
+    ],
+    [
+     "Mua XCT130 thì hồ sơ gồm những gì?",
+     "Cần chứng từ xuất xứ, chất lượng, đăng kiểm phần xe và kiểm định an toàn phần nâng. Chúng tôi hỗ trợ kiểm định và hồ sơ vay, mức vay tùy từng khách."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "XCT130 có vừa công trình của anh chị không?",
+   "phu": "Gửi danh sách các lần nâng trong ngày. Chúng tôi chỉ ra lần nào khó nhất, dùng cần dài mấy mét.",
+   "ly_do": [
+    "Dò bảng tải theo từng mã ra cần",
+    "Tính cả móc, dây và đối trọng cần mang theo",
+    "Nói rõ khi máy nhỏ hơn đã đủ",
+    "Người tư vấn có trên 10 năm trong nghề"
+   ],
+   "tags": "cẩu bánh lốp 130 tấn XCMG | XCT130 | bảng tải XCT130 | mã ra cần cẩu | xe cẩu 130 tấn cần 61 m",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

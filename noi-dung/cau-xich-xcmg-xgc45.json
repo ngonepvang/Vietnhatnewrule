@@ -1,0 +1,457 @@
+{
+ "url": "/products/cau-xich-xcmg-xgc45",
+ "type": "product",
+ "id": "1074574964",
+ "breadcrumb": [
+  [
+   "/collections/cau-xich",
+   "Cẩu bánh xích"
+  ],
+  "Cẩu bánh xích 45 tấn XCMG XGC45"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Nặng 36 tấn mà mỗi mét vuông đất chỉ gánh khoảng 5 tấn",
+   "so": [
+    [
+     "45",
+     "tấn",
+     "Nâng tối đa bằng cần chính"
+    ],
+    [
+     "37",
+     "m",
+     "Cần chính khi nối hết"
+    ],
+    [
+     "36",
+     "tấn",
+     "Cả máy, cần 10 m và móc 35 tấn"
+    ],
+    [
+     "0,05",
+     "MPa",
+     "Áp lực trung bình lên nền"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh xích 45 tấn XCMG XGC45</strong> có cần giàn 10–37 m, động cơ Weichai 129 kW. Máy bò được trên nền mà cẩu bánh lốp cùng cỡ phải trải thép tấm mới dám vào.",
+    "Đổi lại, 45 tấn chỉ có khi hàng sát máy. Phía dưới có cách tính nhẩm bằng một phép chia, để anh chị biết ngay ca nào chắc chắn không làm được."
+   ],
+   "ten_hop": "Đúng việc của nó",
+   "hop": [
+    "Bãi bồi, ruộng, nền mới san",
+    "Cầu nông thôn, kè, trạm bơm, nhà xưởng nhỏ",
+    "Hàng vài tấn, làm nhiều ngày một khu"
+   ],
+   "ten_khong": "Đừng ép nó",
+   "khong": [
+    "Hàng 25 tấn mà phải với quá 6 m",
+    "Cần móc lên cao hơn 37 m",
+    "Mỗi ngày một địa điểm khác nhau"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đứng nhẹ chân nhất trong bốn máy XGC",
+   "doan": [
+    "Áp lực lên nền là trọng lượng máy chia cho diện tích hai dải xích chạm đất. Càng nhỏ thì càng khó lún. Đặt XGC45 cạnh ba máy cùng dòng:"
+   ],
+   "thanh": [
+    {
+     "so": 0.05,
+     "nhan": "0,05 MPa",
+     "chu": "XGC45, máy nặng 36 tấn"
+    },
+    {
+     "so": 0.06,
+     "nhan": "0,06 MPa",
+     "chu": "XGC65, máy nặng 49,2 tấn",
+     "mau": "#9b7fd1"
+    },
+    {
+     "so": 0.092,
+     "nhan": "0,092 MPa",
+     "chu": "XGC150-I, máy nặng 136 tấn",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 0.095,
+     "nhan": "0,095 MPa",
+     "chu": "XGC180, máy nặng 170 tấn",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "0,05 MPa tương đương khoảng 5 tấn trên một mét vuông. Nhưng đây là số trung bình khi máy đứng không. Treo hàng lên, một đầu xích phải gánh nhiều hơn hẳn. Đất nhão vẫn phải kê tấm thép hoặc đắp đường tạm."
+   ],
+   "nguon": "XGC65, XGC150-I, XGC180 theo tài liệu XCMG; XGC45 theo hồ sơ máy tại VietNhatCorp. Quy đổi ra tấn trên mét vuông là phép tính của chúng tôi."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Một phép chia để loại ca không làm được",
+   "doan": [
+    "Mô-men nâng lớn nhất của XGC45 là 150,4 tấn·m. Lấy số đó chia cho tầm với, ra mức trần. Vượt trần là chắc chắn không được. Dưới trần thì mới mở bảng tải ra xem tiếp."
+   ],
+   "ten": "Mức trần theo mô-men, XGC45",
+   "cot": [
+    "Tầm với",
+    "Phép tính",
+    "Trần"
+   ],
+   "hang": [
+    [
+     "4 m",
+     "150,4 : 4",
+     "37,6 tấn"
+    ],
+    [
+     "6 m",
+     "150,4 : 6",
+     "25 tấn"
+    ],
+    [
+     "8 m",
+     "150,4 : 8",
+     "18,8 tấn"
+    ],
+    [
+     "10 m",
+     "150,4 : 10",
+     "15 tấn"
+    ],
+    [
+     "12 m",
+     "150,4 : 12",
+     "12,5 tấn"
+    ],
+    [
+     "16 m",
+     "150,4 : 16",
+     "9,4 tấn"
+    ],
+    [
+     "20 m",
+     "150,4 : 20",
+     "7,5 tấn"
+    ]
+   ],
+   "nguon": "Số tự tính từ mô-men lớn nhất, không phải bảng tải của hãng. Không dùng bảng này để cẩu.",
+   "sau": [
+    "Sức nâng thật luôn thấp hơn trần, càng xa càng hụt nhiều. Lấy XGC65 làm ví dụ: trần ở 10 m là 22,7 tấn, bảng tải của hãng chỉ cho 15,5 tấn. Ở 20 m, trần 11,4 tấn, thật còn 6,1 tấn. Vì thế ca nào sát trần XGC45 thì coi như không được."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Muốn biết ca của mình còn cách mức trần bao xa? Gửi cân nặng và tầm với, chúng tôi tính cùng anh chị.",
+   "zalo": "Nhờ tính thử"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Luồn thêm nhánh cáp, móc bớt đường chạy",
+   "doan": "Tời chính quấn 150 m cáp. Nâng nặng phải luồn nhiều nhánh, mà cáp chia cho càng nhiều nhánh thì móc càng đi được ít. Tính tròn, chưa trừ đoạn cáp nằm dọc theo cần:",
+   "thanh": [
+    {
+     "so": 150,
+     "nhan": "150 m",
+     "chu": "1 nhánh, dùng với móc 8 tấn"
+    },
+    {
+     "so": 50,
+     "nhan": "50 m",
+     "chu": "3 nhánh, dùng với móc 16 tấn"
+    },
+    {
+     "so": 25,
+     "nhan": "25 m",
+     "chu": "6 nhánh, dùng với móc 35 tấn"
+    }
+   ],
+   "sau": [
+    "Thấy vấn đề chưa? Cần 37 m mà luồn 6 nhánh thì móc không xuống nổi tới đất. Nối cần dài thì thường phải bớt nhánh, và hàng cũng phải nhẹ đi. Đây là lỗi hay gặp khi đội máy đổi việc gấp."
+   ],
+   "nguon": "Ước lượng từ chiều dài cáp 150 m và số nhánh ghi cho từng móc."
+  },
+  {
+   "loai": "anh",
+   "h2": "Soi máy ở bãi",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-xich-45-tan-xgc45__2__master.jpeg",
+     "alt": "Cẩu bánh xích XCMG 45 tấn quay ngang mâm trong bãi, phía trước là các khối đối trọng",
+     "h3": "Quay ngang thì gầm ngắn lại",
+     "doan": "Trong ảnh, mâm đang quay vuông góc với hai dải xích. Hướng này thường kém vững hơn hướng dọc xích, vì điểm tựa gần tâm hơn. Ca nặng thì nên đặt máy sao cho hàng nằm dọc theo chiều dài xích."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-xich-45-tan-xgc45__4__master.jpeg",
+     "alt": "Hông cẩu bánh xích XGC45 trên nền ướt cạnh trụ cầu",
+     "h3": "Khối đen ở đuôi nặng 10,5 tấn",
+     "doan": "Đối trọng gồm một khay 3 tấn và hai khối 3,75 tấn, tháo rời được để chở. Lắp thiếu một khối thì mọi con số trong bảng tải đều không còn đúng."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-xich-45-tan-xgc45__3__master.jpeg",
+     "alt": "Người thợ đứng cạnh dải xích của cẩu bánh xích XGC45 tại sân nhà máy",
+     "h3": "Lấy người thợ làm thước",
+     "doan": "Nhìn người thợ là đoán được dải xích cao cỡ nào. Leo lên cabin phải bám đúng tay vịn, nhất là khi xích dính bùn. Trong cabin có điều hòa, ghế chỉnh nhiều hướng, các tay điều khiển nằm trong tầm với."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Hai câu nhiều người trả lời sai",
+   "doan": [
+    "<strong>Dầm cầu 25 tấn, XGC45 lao được không?</strong> Chỉ khi dầm nằm trong khoảng 6 m tính từ tâm máy, và đó mới là mức trần. Thực tế phải gần hơn nữa hoặc dùng hai máy. Với dầm 40 tấn thì trần đã tụt về chưa tới 3,8 m, coi như bỏ.",
+    "<strong>Móc ghi 8 tấn thì nhấc được 8 tấn?</strong> Không, nếu chỉ luồn một nhánh. Tời kéo mỗi nhánh tối đa 6,5 tấn, nên cả cụm chỉ còn 6,5 tấn. Số nhỏ nhất trong ba thứ móc, cáp và bảng tải mới là số được dùng."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Toàn bộ thông số XGC45",
+   "ten": "Cẩu bánh xích 45 tấn XCMG XGC45",
+   "nhom": [
+    [
+     "SỨC NÂNG, CẦN VÀ MÓC",
+     [
+      [
+       "Sức nâng lớn nhất, cần chính",
+       "45 tấn"
+      ],
+      [
+       "Sức nâng lớn nhất, puly phụ đầu cần",
+       "6,5 tấn"
+      ],
+      [
+       "Mô-men nâng lớn nhất",
+       "150,4 tấn·m cần chính, 89,6 tấn·m puly phụ"
+      ],
+      [
+       "Cần chính",
+       "10 – 37 m, góc 0° – 80°"
+      ],
+      [
+       "Móc 35 tấn",
+       "Nặng 0,35 tấn, 3 puly, 6 nhánh cáp"
+      ],
+      [
+       "Móc 16 tấn",
+       "Nặng 0,28 tấn, 1 puly, 3 nhánh cáp"
+      ],
+      [
+       "Móc 8 tấn",
+       "Nặng 0,14 tấn, 1 nhánh cáp"
+      ]
+     ]
+    ],
+    [
+     "TỜI VÀ TỐC ĐỘ",
+     [
+      [
+       "Tời chính / tời phụ",
+       "Lực kéo 6,5 tấn, cáp chống xoắn 20 mm, dài 150 m / 90 m"
+      ],
+      [
+       "Tời nâng hạ cần",
+       "Cáp 20 mm × 70 m, có chốt bánh cóc giữ cần"
+      ],
+      [
+       "Cáp nâng hàng",
+       "125 m/phút"
+      ],
+      [
+       "Cáp nâng hạ cần",
+       "87 m/phút"
+      ],
+      [
+       "Quay toa",
+       "1,8 vòng/phút"
+      ],
+      [
+       "Di chuyển / leo dốc",
+       "1,3 km/h / 30%"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ, THỦY LỰC, ĐIỆN",
+     [
+      [
+       "Động cơ",
+       "Weichai WP4.1NG175E300, diesel, làm mát bằng nước"
+      ],
+      [
+       "Công suất",
+       "129 kW tại 2.300 vòng/phút"
+      ],
+      [
+       "Nhiên liệu",
+       "Phun điện tử common rail, thùng 400 lít"
+      ],
+      [
+       "Khí thải",
+       "Off-road Trung Quốc giai đoạn III"
+      ],
+      [
+       "Thủy lực",
+       "LUDV cảm biến tải, quạt làm mát dầu chạy mô-tơ riêng"
+      ],
+      [
+       "Điện",
+       "24 V, 2 ắc quy 180 Ah, điều khiển CAN-bus PLC"
+      ]
+     ]
+    ],
+    [
+     "TRỌNG LƯỢNG, VẬN CHUYỂN",
+     [
+      [
+       "Trọng lượng máy",
+       "36 tấn, cần 10 m và móc 35 tấn"
+      ],
+      [
+       "Áp lực trung bình lên nền",
+       "0,05 MPa"
+      ],
+      [
+       "Kiện nặng nhất",
+       "24,4 tấn, phần thân máy"
+      ],
+      [
+       "Kích thước kiện đó",
+       "10,42 × 3,45 × 3,4 m"
+      ],
+      [
+       "Đối trọng",
+       "1 khay 3 tấn và 2 khối 3,75 tấn"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ thông số XGC45 tại VietNhatCorp. Đối chiếu lại với tem và sổ của đúng chiếc máy khi nhận."
+  },
+  {
+   "loai": "the",
+   "h2": "Máy tự canh chừng những gì?",
+   "the": [
+    [
+     "Canh quá tải",
+     "Bộ giới hạn tải báo rồi ngắt khi vượt mức. Máy có hộp đen ghi lại thao tác, xem được ai đã cố và cố lúc nào."
+    ],
+    [
+     "Canh sợi cáp",
+     "Có chặn cuốn quá và xả quá. Cáp trên tang luôn phải còn vài vòng, xả hết là tuột."
+    ],
+    [
+     "Canh cây cần",
+     "Giới hạn góc, chốt cơ khí chống lật cần ra sau, thêm khóa bánh cóc nhiều lớp ở tời nâng cần."
+    ],
+    [
+     "Canh gió",
+     "Đo gió trên máy và còi báo khi vượt ngưỡng. Ngoài ra có nút dừng khẩn cấp, thợ phụ cũng nên biết vị trí nút này."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Đi xem bãi nhớ ghi lại",
+   "cau": [
+    "Tầm với xa nhất và cân nặng ở đúng tầm đó, đừng ghi riêng từng số.",
+    "Móc cần hạ xuống sâu bao nhiêu, có xuống hố hay kênh không?",
+    "Đường vào rộng hơn 3,45 m chưa, cầu tạm chịu được kiện 24,4 tấn không?",
+    "Nền có mạch nước, đất đắp mới hoặc cống ngầm ở đâu?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Thói quen nên bỏ",
+   "muc": [
+    "Bò ngang dốc khi đang treo hàng. 30% là khả năng leo dốc của máy, không phải lúc có tải.",
+    "Nối thêm đốt cần mà quên tính lại số nhánh cáp và chiều dài cáp.",
+    "Tin vào chữ 35 tấn trên móc mà bỏ qua tầm với.",
+    "Đậu qua đêm sát mép nước. Nền khô buổi chiều có thể mềm đi khi nước lên."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi gì đáp nấy về XGC45",
+   "cau": [
+    [
+     "Cẩu xích 45 tấn ở tầm 10 mét nâng được mấy tấn?",
+     "Trần theo mô-men là 15 tấn, sức nâng thật thấp hơn. Số chính xác phải tra bảng tải của hãng theo đúng chiều dài cần đang lắp."
+    ],
+    [
+     "45 tấn nâng ở tầm bao nhiêu?",
+     "Lấy 150,4 chia 45 ra khoảng 3,3 m, tức hàng gần như sát trước xích. Danh sách móc ở trên lớn nhất là 35 tấn, muốn dùng hết 45 tấn phải hỏi thêm loại móc."
+    ],
+    [
+     "LUDV là gì mà nơi nào cũng nhắc?",
+     "Là kiểu van chia dầu theo tay điều khiển, ít bị ảnh hưởng bởi hàng nặng nhẹ. Nhờ vậy vừa nâng vừa quay vẫn êm, không cơ cấu nào giành hết dầu."
+    ],
+    [
+     "Chở XGC45 sang công trình khác cần xe gì?",
+     "Kiện thân máy 24,4 tấn, rộng 3,45 m, nên dùng đầu kéo và rơ moóc sàn chở từ 30 tấn. Đối trọng và đốt cần đi xe khác, hàng quá khổ phải xin phép."
+    ],
+    [
+     "Có lắp được cần phụ không?",
+     "Có thể lắp thêm để với cao hơn, tùy cấu hình đặt. Bản thông số này chưa có bảng tải cần phụ, nên hỏi trước khi tính phương án."
+    ],
+    [
+     "Chọn XGC45 hay XGC50?",
+     "Nền yếu và hàng nhẹ thì XGC45 là đủ. Nếu hàng nặng nhất đã sát trần ở bảng trên thì xem XGC50 hoặc XGC65."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đi tiếp từ đây",
+   "link": [
+    [
+     "/products/can-cau-banh-xich-xgc50",
+     "Lên một nấc",
+     "Cẩu bánh xích 50 tấn XCMG XGC50"
+    ],
+    [
+     "/products/cau-xich-65-tan-xgc65",
+     "Có bảng tải đầy đủ để so",
+     "Cẩu bánh xích 65 tấn XCMG XGC65"
+    ],
+    [
+     "/products/cau-xich-180-tan-xcmg-xgc180",
+     "Cách đọc ba màu trong bảng tải",
+     "Cẩu bánh xích 180 tấn XCMG XGC180"
+    ],
+    [
+     "/pages/cau-banh-lop-cau-banh-xich",
+     "Bánh lốp hay bánh xích",
+     "Hai loại gầm khác nhau thế nào?"
+    ],
+    [
+     "/blogs/news/phan-biet-cac-loai-cau-xcmg",
+     "Giải mã tên máy",
+     "Cách đọc mã QY, XCA, XGC"
+    ],
+    [
+     "/collections/cau-xich",
+     "Các cỡ còn lại",
+     "Danh mục cẩu bánh xích"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Nền yếu, hàng nặng, chưa biết đặt máy ở đâu?",
+   "phu": "Chụp mặt bằng, ghi cân nặng và tầm với. Chúng tôi cùng tính xem XGC45 đứng được không và đứng chỗ nào.",
+   "ly_do": [
+    "Tính thử miễn phí trước khi anh chị quyết định",
+    "Nói thẳng khi ca vượt sức máy 45 tấn",
+    "Hướng dẫn chọn móc và số nhánh cáp theo từng việc",
+    "Đội ngũ trên 10 năm làm xe chuyên dùng"
+   ],
+   "tags": "cẩu bánh xích 45 tấn XCMG | XGC45 | áp lực lên nền | mô-men nâng cẩu | cẩu xích 45 tấn",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
