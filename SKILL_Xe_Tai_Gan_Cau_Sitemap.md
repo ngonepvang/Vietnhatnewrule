@@ -275,7 +275,7 @@ Bản đầy đủ có GSC và cột "CẤM nhắm" ở sheet `2_Registry_TuKhoa
 | C14 | Product mở Title bằng "Xe cẩu N tấn" | Trung bình | 4 Product SS3506/SS2725LB (chenglong-5-chan…, chenglong-lz1310…, dongfeng-kl-340hp…, dongfeng-l315-cau-dongyang-ss2725lb…) | Từ khoá "xe cẩu N tấn" thuộc Collection tải trọng. Đổi Title theo mẫu "{xe nền} gắn cẩu {hãng} {mã} {N tấn}". |
 | C15 | Nhiều URL cùng nhắm "xe cẩu 12/8/15 tấn" | Trung bình | Collection tải trọng ↔ Cluster giá theo tải ↔ ~17 Product 8 tấn | Phân bằng từ bổ nghĩa: "xe tải gắn cẩu N tấn" (Collection) · "bảng giá xe cẩu N tấn" (Cluster) · "{xe nền} gắn cẩu {mã} N tấn" (Product). |
 | C16 | "giỏ nâng người" | Thấp | Cluster huong-dan-mua-gio-nang-nguoi… ↔ Product xe-tai-isuzu-gan-cau-ro-nang-nguoi-3-tan-14m ↔ Product xe-o-to-nang-nguoi-28m-xcmg-gks28 | Cluster = tư vấn/giá giỏ; Product Isuzu = xe cụ thể; xe nâng người 28m = ngoài cụm. |
-| C17 | Tadano 3 tấn: 2 Product nghi trùng cấu hình | Trung bình | 3-tan-hyundai-tadano-tm-ze304 (Hyundai EX8L) ↔ hyundai-ex8-3-tan-tadano (Hyundai EX8) | Kiểm tra cùng xe nền → gộp Product mỏng (870 từ) về Product dày (1.070 từ), 301. |
+| C17 | Tadano 3 tấn: 2 Product trùng (người dùng xác nhận 27/12/2026) | Trung bình | 3-tan-hyundai-tadano-tm-ze304 (Hyundai EX8L) ↔ hyundai-ex8-3-tan-tadano (Hyundai EX8) | Cùng 1 sản phẩm → gộp Product mỏng (870 từ) về Product dày (1.070 từ), 301. |
 | C18 | Xe tải gắn cẩu cũ | Trung bình | LOAD-2.5 loại xe tải gắn cẩu khỏi 6.6; 6.4/6.6 vẫn xếp HD320 + KS5206 cũ vào 6.6; GSC có nhu cầu "giá xe cẩu tự hành 3.5 tấn cũ" (194 impr), "bán xe cẩu tự hành 15 tấn cũ" | Chốt ranh giới (D1). Khuyến nghị: Product xe tải gắn cẩu cũ ở lại cụm hãng + Cluster giá cũ thuộc SKILL tổng; cẩu lốp/xích cũ ở 6.6. |
 
 ---
@@ -308,7 +308,7 @@ Chỉ tạo khi bản con tương ứng có đủ 3 số cốt lõi của model 
 | `/pages/sieu-pham-xe-tai-gan-cau-xcmg` | `/pages/cau-tu-hanh-xcmg` | 301 nếu đã live | D3 |
 | `/pages/can-cau-xcmg-gan-xe-tai` | `/pages/cau-tu-hanh-xcmg` | không tạo / 301 nếu đã live | D3 |
 | `/collections/catalogue-xe-chuyen-dung-xe-cau` | `/pages/catalog-san-pham` | Đã 301 (chiều ngược với bản cũ) | D6 |
-| `/products/hyundai-ex8-3-tan-tadano` | `/products/3-tan-hyundai-tadano-tm-ze304` | kiểm tra rồi 301 | C17 |
+| `/products/hyundai-ex8-3-tan-tadano` | `/products/3-tan-hyundai-tadano-tm-ze304` | ✅ Duyệt 301 (27/12/2026) | C17 |
 | `cau-kanglim-15-tan-ks5206` | — | **không 301**: sửa Map 6.4 theo URL live | 6.4 |
 
 ---

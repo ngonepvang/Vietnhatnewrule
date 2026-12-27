@@ -179,8 +179,8 @@ Trang chủ → Collection tổng → Collection tải / Collection hãng → Pr
 | --- | --- | --- |
 | `/blogs/news/xe-cuu-hoa-khu-cong-nghiep-dongfeng` | `/blogs/news/xe-chua-chay-danh-cho-khu-cong-nghiep` | Cùng ý "chọn xe theo diện tích KCN"; 1 click so với 15 |
 | `/products/dau-keo-faw-460hp-jh6-cau-dau-model-2026` | `/collections/xe-faw` | Đang trỏ sai về đầu kéo gắn cẩu |
-| `/products/xe-o-to-nang-nguoi-28m-xcmg` | `/products/xe-o-to-nang-nguoi-28m-xcmg-gks28` | Nghi trùng, **xác nhận cùng xe trước** |
-| `/products/hyundai-ex8-3-tan-tadano` | `/products/3-tan-hyundai-tadano-tm-ze304` | Nghi trùng, **xác nhận cùng xe nền trước** |
+| `/products/xe-o-to-nang-nguoi-28m-xcmg` | `/products/xe-o-to-nang-nguoi-28m-xcmg-gks28` | ✅ Người dùng xác nhận 27/12/2026: cùng 1 sản phẩm. Ẩn trang cũ + 301 |
+| `/products/hyundai-ex8-3-tan-tadano` | `/products/3-tan-hyundai-tadano-tm-ze304` | ✅ Người dùng xác nhận 27/12/2026: cùng 1 sản phẩm. Trang cũ đã ẩn, còn thiếu 301 |
 
 ### Tạo mới, chỉ khi đủ dữ liệu
 
@@ -203,8 +203,9 @@ Trang chủ → Collection tổng → Collection tải / Collection hãng → Pr
 | Việc | Vì sao chưa sửa |
 | --- | --- |
 | Mốc áp dụng Mẫu PC24 | Nguồn ghi khác nhau (15/9/2026 và 01/3/2027) |
-| Giá 0đ khi chưa công bố giá | AGENTS và sitemap xe cứu hoả cho phép; v6.0-core mục 12 cấm |
-| Hai cặp sản phẩm nghi trùng (mục 6) | Cần xác nhận có cùng một xe không |
+| Thông số xe nâng người 28m XCMG | Mã "GKS28" và "XGS5040JGKJ6" cho thông số khác nhau ở các nguồn ngoài; cần catalogue hoặc ảnh tem xe |
+
+**Đã chốt 27/12/2026:** sản phẩm tư vấn hiện "Liên hệ" (ô Price để `0`); hai cặp ở mục 6 là cùng 1 sản phẩm.
 
 ---
 
