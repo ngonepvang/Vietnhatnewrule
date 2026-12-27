@@ -30,6 +30,9 @@
 - GKS28 bản ô tô: xác nhận cần hợp kim nhôm, giỏ xoay 360°, Euro 5 hay Euro 6; biểu đồ tầm với, tự trọng, chân chống. Ảnh đầu thư viện là infographic AI, nên thay.
 - GKS18: biểu đồ tầm với, tự trọng, ảnh thật không có logo khác.
 - XLC150: bảng tải cần tháp HW. Link Drive cũ là catalogue XCA130, đã gỡ khỏi bài.
+- QY130KH: bài cũ ghi cần 60 m, tài liệu XCMG bản 4/2021 ghi 75 m. Xác nhận đang bán đúng bản này.
+- XCT110: đang bán bản 4 trục (XCT110_M) hay 5 trục? Bài viết theo bản 4 trục, ảnh trên web là xe 5 trục.
+- Ảnh thật cho QY95KH (chưa có ảnh nào), QY85KH, XCT110, XCA130.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)

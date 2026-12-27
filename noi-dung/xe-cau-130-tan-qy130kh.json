@@ -1,0 +1,532 @@
+{
+ "url": "/products/xe-cau-130-tan-qy130kh",
+ "type": "product",
+ "id": "1069648747",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu bánh lốp 130 tấn XCMG QY130KH"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cũng gọi là 130 tấn, nhưng cây cần này dài hơn anh em cùng cỡ tới 14 mét",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/c_u_l_p_130_t_n_xcmg__2__5cdbd8ace36e4f859507ad78b3ce9cd0.jpg",
+    "alt": "Cẩu bánh lốp 130 tấn XCMG QY130KH năm trục, cần bảy đốt thu gọn trên đầu xe"
+   },
+   "so": [
+    [
+     "130",
+     "tấn",
+     "Hạng tải, tầm 3 m"
+    ],
+    [
+     "75",
+     "m",
+     "Cần chính ra hết"
+    ],
+    [
+     "100,8",
+     "m",
+     "Cao nhất khi nối đủ đồ"
+    ],
+    [
+     "54,6",
+     "tấn",
+     "Cả xe khi chạy đường"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh lốp 130 tấn XCMG QY130KH</strong> là xe 5 trục, cần chính bảy đốt từ 13,8 m ra tới 75 m. XCMG có ba chiếc cùng mang số 130: QY130KH, XCT130 và XCA130. Khách hay hỏi giá cả ba rồi chọn chiếc rẻ nhất, trong khi mỗi chiếc giỏi một việc khác nhau.",
+    "QY130KH sinh ra để với cao. Bài này chỉ ra lúc nào 14 mét dư đó đáng tiền, lúc nào nó thành gánh nặng."
+   ],
+   "ten_hop": "Nên lấy QY130KH",
+   "hop": [
+    "Mái, tháp, silo cao 60 – 70 m mà ngại lắp cần phụ",
+    "Hàng 5 – 8 tấn, đứng cách công trình 16 – 30 m",
+    "Chạy đường nhựa, bãi đã lu cứng"
+   ],
+   "ten_khong": "Nên lấy máy khác",
+   "khong": [
+    "Việc thấp dưới 55 m: XCT130 ra cần nhanh hơn",
+    "Đường đất dốc, cổng hẹp: XCA130 vừa hơn",
+    "Một ngày đổi chiều dài cần liên tục"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "75 mét, khỏi phải nối cần phụ",
+   "doan": [
+    "Móc của cần chính lên tới 74,3 m. Hai máy cùng cỡ muốn cao như vậy phải dừng lại, mở cần phụ, chốt, luồn cáp. Chiều dài cần chính của ba chiếc 130 tấn:"
+   ],
+   "thanh": [
+    {
+     "so": 75,
+     "nhan": "75 m",
+     "chu": "QY130KH, bảy đốt"
+    },
+    {
+     "so": 64,
+     "nhan": "64 m",
+     "chu": "XCA130, sáu đốt"
+    },
+    {
+     "so": 61,
+     "nhan": "61 m",
+     "chu": "XCT130, sáu đốt"
+    }
+   ],
+   "sau": [
+    "Cái giá phải trả nằm ở đồng hồ: ra hết 75 m mất khoảng 780 giây, tức 13 phút. XCT130 chỉ cần 460 giây để ra 61 m. Cần dài cũng nặng hơn, nên ra hết cỡ ở tầm 20 m máy này nâng 8,7 tấn, thua 11,5 tấn của XCT130.",
+    "Nói gọn: mua chiều cao thì chọn QY130KH, mua sức nâng ở tầm vừa thì đừng."
+   ],
+   "nguon": "Tài liệu kỹ thuật XCMG: QY130KH bản 4/2021, XCT130 bản 7/2020, XCA130. Đều tính với đối trọng 44,5 – 45 tấn."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Ba chiếc 130 tấn, mỗi chiếc một nghề",
+   "doan": "Dán bảng này cạnh ba báo giá rồi hãy so tiền.",
+   "ten": "QY130KH, XCT130 và XCA130",
+   "cot": [
+    "Mục",
+    "QY130KH",
+    "XCT130",
+    "XCA130"
+   ],
+   "hang": [
+    [
+     "Cần chính",
+     "75 m",
+     "61 m",
+     "64 m"
+    ],
+    [
+     "Móc cao, cần chính",
+     "74,3 m",
+     "60,7 m",
+     "63,5 m"
+    ],
+    [
+     "Móc cao, nối đủ đồ",
+     "100,8 m",
+     "85,3 m",
+     "94,5 m"
+    ],
+    [
+     "Ra hết cần mất",
+     "780 giây",
+     "460 giây",
+     "650 giây"
+    ],
+    [
+     "Ra hết cần, tầm 20 m",
+     "8,7 tấn",
+     "11,5 tấn",
+     "11,1 tấn"
+    ],
+    [
+     "Bề rộng xe",
+     "3 m",
+     "3 m",
+     "2,75 m"
+    ],
+    [
+     "Trục nặng nhất",
+     "13 tấn",
+     "13 tấn",
+     "12 tấn"
+    ],
+    [
+     "Leo dốc",
+     "45%",
+     "45%",
+     "60%"
+    ],
+    [
+     "Hợp nhất với",
+     "Việc cao",
+     "Việc nặng, tầm vừa",
+     "Đường khó, hay chuyển bãi"
+    ]
+   ],
+   "nguon": "Số lấy từ tài liệu kỹ thuật của XCMG cho từng máy. Dòng cuối là nhận xét của chúng tôi.",
+   "sau": [
+    "Việc thấp dưới 55 m, đường tốt: xem <a href=\"/products/xe-cau-lop-xcmg-xct130\" style=\"color:#1a3c6e;\">XCT130</a>. Hay chui vào mỏ, đồi, cổng hẹp: xem <a href=\"/products/cau-banh-lop-xcmg-xca130\" style=\"color:#1a3c6e;\">XCA130</a>."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đố anh chị: cục máy lạnh 6 tấn lên mái 65 mét",
+   "doan": [
+    "<strong>Đề.</strong> Mái cao 65 m. Xe chỉ đứng được cách chỗ đặt 20 m. Trong ba chiếc 130 tấn, chiếc nào làm được mà không phải nối thêm gì?",
+    "<strong>Đáp án.</strong> Chỉ QY130KH. Cần 75 m ở tầm 20 m cho 8,7 tấn, trừ móc 75 tấn nặng 640 kg còn khoảng 8 tấn cho hàng và dây. Theo biểu đồ của hãng, đầu móc lúc này ở độ cao chừng 73 m, còn chỗ cho dây buộc.",
+    "XCT130 với XCA130 thì cần chính không tới. XCA130 lắp cần phụ 11 m vào cần 64 m vẫn được 7,2 tấn ở tầm 20 m, có điều mất thêm công lắp và cần bãi trống để mở cần phụ."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Sức nâng QY130KH ở từng chỗ đứng",
+   "doan": "Đơn vị tấn, đủ 45 tấn đối trọng, chân mở 8,59 × 7,9 m, quay 360°. Ô gạch là chỗ hãng để trống hoặc không có trong bảng.",
+   "ten": "Bảng tải rút gọn QY130KH (tấn)",
+   "cot": [
+    "Tầm với",
+    "13,8 m",
+    "32,6 m",
+    "46,6 m",
+    "60,7 m",
+    "75 m"
+   ],
+   "hang": [
+    [
+     "5 m",
+     "89",
+     "67",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "10 m",
+     "45",
+     "46",
+     "32,8",
+     "–",
+     "–"
+    ],
+    [
+     "14 m",
+     "–",
+     "31",
+     "26",
+     "17",
+     "–"
+    ],
+    [
+     "20 m",
+     "–",
+     "18,3",
+     "18",
+     "13,6",
+     "8,7"
+    ],
+    [
+     "26 m",
+     "–",
+     "11,7",
+     "11,4",
+     "10,7",
+     "7,9"
+    ],
+    [
+     "32 m",
+     "–",
+     "–",
+     "7,6",
+     "7,7",
+     "6,1"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "–",
+     "4,6",
+     "4,5"
+    ],
+    [
+     "50 m",
+     "–",
+     "–",
+     "–",
+     "2,1",
+     "2,7"
+    ],
+    [
+     "60 m",
+     "–",
+     "–",
+     "–",
+     "–",
+     "1,2"
+    ]
+   ],
+   "nguon": "Trích tài liệu kỹ thuật XCMG QY130KH bản tháng 4/2021. Cột 32,6 m theo mã 011110, 46,6 m mã 211111, 60,7 m mã 222211. Số gồm cả móc. Khi cẩu phải theo bảng tải trên máy.",
+   "sau": [
+    "Nhìn cột cuối: ở 60 m còn 1,2 tấn, trừ móc 8 tấn nặng 256 kg thì hàng chỉ khoảng 0,9 tấn. Con số 130 tấn trên tên máy có dấu sao, là hạng tải. Lùi ra 3,5 m bảng ghi 105 tấn."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Đang có ba báo giá 130 tấn trên tay? Gửi chiều cao mái và chỗ đặt xe, chúng tôi chỉ ra chiếc nào vừa.",
+   "zalo": "Nhờ so ba máy 130 tấn"
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn chỗ cây cần dài phát huy",
+   "the": [
+    [
+     "Nhà cao, thiết bị trên mái",
+     "Chiller, tháp giải nhiệt, cụm quạt 5 – 8 tấn. Cần 75 m với qua lan can và mái hắt mà khỏi mở cần phụ."
+    ],
+    [
+     "Silo, tháp, ống khói",
+     "Lắp từng đoạn 5 – 7 tấn ở độ cao 60 m trở lên. Xe đứng lùi 16 – 24 m để khỏi vướng chân tháp."
+    ],
+    [
+     "Cầu vượt, dầm và lan can",
+     "Việc thấp thì thu cần lại. Ở tầm 10 m, cần 32,6 m cho 46 tấn, vẫn là máy 130 tấn đúng nghĩa."
+    ],
+    [
+     "Bảo trì trên 80 m",
+     "Nối cần phụ 18,5 m và hai đốt 8 m thì móc lên tới 100,8 m. Ở chiều cao đó máy chỉ còn 2,5 tấn, dành cho đồ nhẹ."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "QY130KH trên giấy của hãng",
+   "ten": "Cẩu bánh lốp 130 tấn XCMG QY130KH",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Hạng tải",
+       "130 tấn, tầm 3 m"
+      ],
+      [
+       "Mô-men nâng",
+       "4.733 kN·m cần cơ sở, 2.019 kN·m cần 75 m"
+      ],
+      [
+       "Cần chính",
+       "7 đốt chữ U, 13,8 – 75 m"
+      ],
+      [
+       "Cần phụ",
+       "11 / 18,5 m, góc 0° / 15° / 30°"
+      ],
+      [
+       "Đốt nối",
+       "2 đốt, mỗi đốt 8 m"
+      ],
+      [
+       "Chiều cao nâng",
+       "74,3 m cần chính, 100,8 m khi nối đủ"
+      ],
+      [
+       "Chân chống dọc × ngang",
+       "8,59 × 7,9 m"
+      ],
+      [
+       "Đối trọng",
+       "45 tấn, lắp 0 / 12 / 24 / 36 / 45 tấn"
+      ],
+      [
+       "Đuôi quay",
+       "5,11 m tính từ tâm"
+      ],
+      [
+       "Dựng cần / Ra hết cần",
+       "65 giây / 780 giây"
+      ],
+      [
+       "Quay toa",
+       "1,5 vòng/phút"
+      ],
+      [
+       "Tời chính / tời phụ",
+       "135 / 90 m/phút, dây đơn không tải"
+      ],
+      [
+       "Móc",
+       "75 tấn và 8 tấn theo xe, móc 130 tấn chọn thêm"
+      ],
+      [
+       "Cabin cẩu",
+       "Ngả sau khoảng 20°"
+      ],
+      [
+       "An toàn",
+       "Giới hạn mô-men, chống cuốn móc, đo gió, giám sát tời"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE",
+     [
+      [
+       "Động cơ",
+       "Weichai WP10.5H460E50, 338 kW, 2.100 Nm, khí thải V"
+      ],
+      [
+       "Hộp số",
+       "Số cơ khí tự động, 12 tiến 1 lùi"
+      ],
+      [
+       "Trục",
+       "5 trục. Trục 1, 2, 5 lái; trục 3, 4, 5 kéo"
+      ],
+      [
+       "Lốp",
+       "325/95R24 hoặc 12.00R24, 14 lốp và 1 dự phòng"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "15.675 × 3.000 × 3.935 mm"
+      ],
+      [
+       "Trọng lượng toàn bộ",
+       "54.600 kg, chưa mang móc, cần phụ, đối trọng"
+      ],
+      [
+       "Chia tải trục",
+       "9,6 – 9,6 – 13 – 13 – 9,4 tấn"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "80 km/h"
+      ],
+      [
+       "Leo dốc",
+       "45%"
+      ],
+      [
+       "Đường kính quay vòng",
+       "23 m, tính cả đầu cần 28,2 m"
+      ],
+      [
+       "Tiêu hao nhiên liệu",
+       "65 lít/100 km"
+      ],
+      [
+       "Thùng nhiên liệu",
+       "500 lít"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu kỹ thuật XCMG QY130KH, bản tháng 4/2021. Từng lô xe có thể khác, đối chiếu tem máy khi nhận."
+  },
+  {
+   "loai": "so",
+   "h2": "Xem máy 130 tấn, hỏi cho ra bốn điều",
+   "cau": [
+    "Tem máy ghi QY130KH hay một mã gần giống? Bản KH có 5 trục, thấy xe 6 trục là đang xem máy khác.",
+    "Hai đốt nối 8 m có trong giá không, hay chỉ có cần phụ 18,5 m?",
+    "45 tấn đối trọng đi mấy xe, tới bãi dỡ ở đâu?",
+    "Việc cao nhất trong năm là bao nhiêu mét? Dưới 55 m thì đừng trả tiền cho cần 75 m."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Cần càng dài càng phải giữ mấy điều này",
+   "muc": [
+    "Không ra cần 75 m khi gió giật tới 14,1 m/s. Cần dài hứng gió nhiều hơn hàng.",
+    "Không mang móc 75 tấn, cần phụ và 12 tấn đối trọng chạy đường xa. Hãng ghi cấu hình đó nặng 70,3 tấn, hai trục đầu mỗi trục 15,1 tấn.",
+    "Không lắp cần phụ lên cần 75 m. Hãng chỉ cho lắp khi cần chính ở 60,7 – 70,1 m.",
+    "Không quên đuôi đối trọng quét ra 5,11 m, dài hơn một chiếc ô tô con."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đi tiếp từ chiếc QY130KH",
+   "link": [
+    [
+     "/products/xe-cau-lop-xcmg-xct130",
+     "130 tấn, ra cần nhanh",
+     "Cẩu bánh lốp 130 tấn XCMG XCT130"
+    ],
+    [
+     "/products/cau-banh-lop-xcmg-xca130",
+     "130 tấn, đường khó",
+     "Cẩu địa hình 130 tấn XCMG XCA130"
+    ],
+    [
+     "/products/cau-banh-lop-110-tan-xcmg",
+     "Nhỏ hơn, 4 trục",
+     "Cẩu bánh lốp 110 tấn XCMG XCT110"
+    ],
+    [
+     "/products/xe-cau-lop-xcmg-100-tan",
+     "Địa hình cỡ 100 tấn",
+     "Cẩu bánh lốp 100 tấn XCMG XCA100"
+    ],
+    [
+     "/products/xe-cau-lop-145-tan-tadano-gr-1450ex-cu-2016",
+     "Máy Nhật cũ gần cỡ",
+     "Cẩu 145 tấn Tadano GR-1450EX đời 2016"
+    ],
+    [
+     "/pages/cau-banh-lop-cau-banh-xich",
+     "Đọc cho chắc nền",
+     "Cẩu bánh lốp và cẩu bánh xích khác nhau ra sao"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+     "Hồ sơ, kiểm định",
+     "Pháp lý và kiểm định xe cẩu chuyên dùng"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Tham khảo giá",
+     "Bảng giá các dòng cẩu XCMG"
+    ],
+    [
+     "/collections/cau-lop",
+     "Còn mẫu nào nữa",
+     "Danh mục cẩu bánh lốp"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người ta hay tra gì về QY130KH?",
+   "cau": [
+    [
+     "QY130KH cần dài 60 hay 75 mét?",
+     "75 mét, theo tài liệu XCMG bản tháng 4/2021. Con số 60 mét còn thấy ở vài nơi không khớp tài liệu của mã KH này, nên khi xem máy hãy đọc bảng tải gắn trong cabin."
+    ],
+    [
+     "Xe 5 trục quay đầu cần đường rộng bao nhiêu?",
+     "Đường kính vòng quay 23 m tính theo bánh, 28,2 m nếu tính cả đầu cần nhô ra. Nhiều nơi ghi 12 m là bán kính, rất dễ đọc nhầm thành đường kính."
+    ],
+    [
+     "Ở tầm 30 mét QY130KH nâng mấy tấn?",
+     "8,8 tấn với cần 60,7 m, 6,7 tấn nếu ra hết 75 m. Đủ 45 tấn đối trọng, chưa trừ móc."
+    ],
+    [
+     "Chưa có đối trọng thì làm được gì?",
+     "Hãng có bảng riêng cho mức 0 tấn. Cần 60,7 m ở tầm 20 m còn tối đa 3 tấn, so với 13,6 tấn khi đủ bộ."
+    ],
+    [
+     "Sao cần dài mà tên máy vẫn chỉ 130 tấn?",
+     "Vì số 130 tính ở tầm 3 m với cần ngắn nhất. Chiều dài cần không đi vào tên máy, phải mở bảng thông số mới thấy."
+    ],
+    [
+     "Bảo hành máy thế nào?",
+     "Thường 12 – 24 tháng, ghi rõ trong hợp đồng. Nên hỏi kỹ phần cáp, phớt thủy lực và điện có nằm trong bảo hành không."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Mái của anh chị cao bao nhiêu mét?",
+   "phu": "Nhắn chiều cao, cân nặng và chỗ xe đứng được. Chúng tôi dò biểu đồ rồi trả lời QY130KH, XCT130 hay XCA130.",
+   "ly_do": [
+    "Đọc biểu đồ chiều cao cùng khách, không đoán bằng mắt",
+    "So thẳng ba mẫu 130 tấn, chỉ luôn điểm yếu từng mẫu",
+    "Tính đủ móc, dây, đối trọng và xe chở đi kèm",
+    "Theo nghề xe chuyên dùng trên 10 năm"
+   ],
+   "tags": "cẩu bánh lốp 130 tấn XCMG | QY130KH | cẩu cần 75 m | so sánh QY130KH XCT130 XCA130 | bảng tải QY130KH",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
