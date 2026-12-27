@@ -104,7 +104,7 @@ graph TD
 
 | Mã | URL Blog (`/blogs/news/...`) | ID Haravan | GSC 90d | Vai trò & Lỗi nghiêm trọng cần sửa |
 | :-: | :--- | :---: | :---: | :--- |
-| **D-B1** | `/blogs/news/cau-dongyang-co-tot-khong` | `1003069773` | **317 imp** (`9 clk`, pos `4.6`) | **Bài EEAT thương hiệu chủ lực.** Giữ làm trang đáp `cẩu Dongyang là gì / có tốt không / xuất xứ Hàn Quốc`; xóa năm cũ trong thân bài, bổ sung link về Hub `SS3506` & `SS2036/2037`. |
+| **D-B1** | `/blogs/news/cau-dongyang-co-tot-khong` | `1003069773` | **317 imp** (`9 clk`, pos `4.6`) | **Bài EEAT thương hiệu chủ lực.** Chỉ đáp `cẩu Dongyang có tốt không`; `là gì / xuất xứ` thuộc `/pages/cau-dongyang`; xóa năm cũ trong thân bài, bổ sung link về Hub `SS3506` & `SS2036/2037`. |
 | **D-B2** | `/blogs/news/bang-gia-xe-cau-dongyang-2026` | `1003164286` | `0` | **Trục giá theo hãng.** ❌ **LỖI LỚN:** H2 ghi nhầm `"▶️ Tham khảo xe tải gắn cẩu Soosan thực tế"` và thẻ tag trỏ sang Kanglim (`bieu-do-tai-ks1256g-ii`, `ks2056t-s`, `ks2825`). Cần thay link trỏ xuống **14 Product Dongyang**. |
 | **D-B3** | `/blogs/news/bieu-do-tai-cau-dongyang` | `1003164288` | `0` | **Trục kỹ thuật đọc biểu đồ tải.** ❌ **LỖI LỚN:** Dính lỗi copy-paste y hệt D-B2 (H2 `"Soosan"`, tag `Kanglim`). Bổ sung bảng tải mẫu thực của `SS1416`, `SS1926`, `SS2036`, `SS2037`, `SS2725LB`, `SS3506`. |
 | **D-B4** | `/blogs/news/trai-nghiem-dongyang-15-tan` | `1002773144` | `37 imp` (pos `7.6`) | Bài cũ chuyên kể về **Dongfeng/Dongyang SS3506 15 tấn**, còn link 301 `/products/xe-cau-tu-hanh-15-tan-dongyang` và năm `2025`. **[ĐÃ CHỐT] Tạo 301 Redirect sang Blog Hub mới `/blogs/news/cau-dongyang-ss3506-15-tan` (D-B5)** để giữ sức mạnh URL và gom trọn truy vấn `SS3506`. |
@@ -130,7 +130,7 @@ graph TD
 | **1. Pillar Ngành** | `/pages/xe-tai-gan-cau` | `"xe tải gắn cẩu là gì"`, `"cẩu tự hành"` | Tên hãng `Dongyang`, mã `SS…`, `"báo giá"` |
 | **2. Collection Tải** | `/collections/xe-tai-gan-cau-{X}-tan` | `"xe tải gắn cẩu {6/7/8/12/15} tấn"`, `"mua xe cẩu {X} tấn"` | Tên hãng `Dongyang` làm từ khóa chính, mã model `SS…` đơn lẻ |
 | **3. Collection Hãng** | `/collections/dongyang` | `"cẩu Dongyang"`, `"xe tải gắn cẩu Dongyang"`, `"xe cẩu Dongyang"` | Nhắm sâu 1 model đơn lẻ (`dongyang ss3506`, `dongyang ss2037`) làm Title chính |
-| **4A. Blog EEAT Hãng** | `/blogs/news/cau-dongyang-co-tot-khong` | `"cẩu Dongyang có tốt không"`, `"cẩu Dongyang của nước nào"`, `"ưu nhược điểm cẩu Dongyang"` | Giá chi tiết từng cấu hình xe nền |
+| **4A. Blog EEAT Hãng** | `/blogs/news/cau-dongyang-co-tot-khong` | `"cẩu Dongyang có tốt không"`, `"ưu nhược điểm cẩu Dongyang"` | `"là gì"`, `"của nước nào"` (thuộc `/pages/cau-dongyang`) · Giá chi tiết từng cấu hình xe nền |
 | **4B. Blog Giá Hãng** | `/blogs/news/bang-gia-xe-cau-dongyang-2026` | `"giá xe cẩu Dongyang"`, `"bảng giá xe tải gắn cẩu Dongyang"` | Giá xe cẩu 8T/12T/15T chung toàn thị trường |
 | **4C. Blog Kỹ Thuật Chung** | `/blogs/news/bieu-do-tai-cau-dongyang` | `"biểu đồ tải cẩu Dongyang"`, `"cách đọc bảng tải cẩu Dongyang"` | Đánh giá từng mẫu xe nền cụ thể |
 | **4D. Blog Hub Model** | `D-B5` → `D-B8` *(Mục 6)* | `"cẩu Dongyang {SS3506 / SS2036 / SS2037 / SS2725LB / SS1416 / SS1926}"`, thông số, so sánh model | Tên 1 xe nền cụ thể làm tiêu đề chính |
@@ -149,6 +149,8 @@ graph TD
 ---
 
 ## 6. CÁC BÀI VIẾT BỔ TRỢ (ĐÃ DUYỆT TRIỂN KHAI — ĐỦ 100% CATALOG VIPEC/DY)
+
+> **27/12/2026:** các bài SS3506, SS2036/SS2037, SS2725LB, SS1416/SS1926 **đã live, CẤM viết lại**.
 
 | Mã | Ưu tiên | Slug (`/blogs/news/...`) | Tiêu đề SEO đề xuất (< 65 ký tự) | Từ khóa mục tiêu & Vấn đề giải quyết |
 | :-: | :-: | :--- | :--- | :--- |

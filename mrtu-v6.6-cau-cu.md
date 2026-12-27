@@ -23,7 +23,7 @@ Kết luận chính: 62 Product không trùng nội dung với nhau (độ trùn
 ├── /collections/cau-xich
 ├── /collections/tadano · /sany · /xcmg · /zoomlion   ← lọc hãng
 │
-├── Pillar giá:    /pages/bang-gia-xe-cau-cu-cap-nhat-2026      (đã có)
+├── Pillar giá:    /pages/bang-gia-xe-cau-cu-cap-nhat      (đã có)
 ├── Pillar đa hãng: /blogs/news/danh-sach-xe-cau-banh-lop-banh-xich-vietnhatcorp (đã có)
 │
 ├── Cluster
@@ -38,13 +38,13 @@ Kết luận chính: 62 Product không trùng nội dung với nhau (độ trùn
 2. Tầng trên — vai và việc cần làm
 URL	Vai	Hiện trạng	Việc cần làm	Ưu tiên
 /collections/cau-cu	Collection — “xe cẩu cũ, mua cẩu cũ, cẩu đã qua sử dụng”	~1.690 từ, kiêm luôn tổng quan, lợi ích, giá; câu “giá cũ bằng 50–70% giá mới” không có nguồn; lẫn máy khoan + trang dịch vụ	Rút mô tả về vai danh mục (phân loại + cách lọc + quy trình kiểm tra/mua). Bỏ/dẫn nguồn câu 50–70%. Chuyển phần giá sang Pillar giá bằng link. Gỡ 5 máy khoan + trang hoán cải	🔴 1
-/pages/bang-gia-xe-cau-cu-cap-nhat-2026	Pillar giá — “giá xe cẩu cũ, bảng giá cẩu cũ”	~5.580 từ	Giữ. Nhận bảng giá theo đời từ Product Zoomlion 80 tấn. Link sang từng Product đang bán	🟡 2
+/pages/bang-gia-xe-cau-cu-cap-nhat	Pillar giá — “giá xe cẩu cũ, bảng giá cẩu cũ”	~5.580 từ	Giữ. Nhận bảng giá theo đời từ Product Zoomlion 80 tấn. Link sang từng Product đang bán	🟡 2
 /blogs/news/danh-sach-xe-cau-banh-lop-banh-xich-vietnhatcorp	Pillar đa hãng (mới + cũ)	~3.700 từ	Giữ. Không nhắm “cẩu cũ” trần. Link về collection cau-cu ở phần cũ	🟢 3
 /blogs/news/ban-xe-cau-banh-lop-cu-25-4000-tan-toan-quoc	Đang tranh “bán xe cẩu bánh lốp cũ” với collection	Blog dạng bán hàng, ~2.110 từ	Đổi vai thành Cluster “chọn cẩu lốp cũ theo tải trọng”: bỏ “Bán” khỏi title/H1, giữ URL, link về cau-cu và Product. Không 301 khi chưa có GSC	🔴 1
 /blogs/news/ban-cho-thue-cau-xich-moi-cu	Trùng intent “bán & cho thuê cẩu xích”	~2.200 từ	⚠️ Ứng viên gộp vào bài 35–1200 tấn (bài dài hơn). Chọn bài thắng theo GSC, gộp nội dung riêng, 301 bài thua	🟡 2
 /blogs/news/ban-cho-thue-cau-xich-35-1200-tan-toan-quoc	Như trên	~3.070 từ	Xem dòng trên	🟡 2
 /blogs/news/tong-hop-gia-ban-gia-thue-cau-xich-tham-khao	Cluster giá cẩu xích (cũ & thuê)	~3.720 từ	Giữ. Owner “giá cẩu xích cũ”	🟢 3
-/collections/tadano	Collection hãng — “cẩu Tadano (cũ)”	~250 từ, mỏng	Nhận nội dung từ Product xe-cau-banh-lop-tadano-cu	🔴 1
+/collections/tadano	Collection cẩu tự hành Tadano (sửa 27/12/2026), không nhận cẩu lốp cũ	~250 từ, mỏng	Gỡ sản phẩm cẩu bánh lốp khỏi danh mục này	🔴 1
 /collections/khoan-coc-nhoi	Collection máy khoan	Đã chứa đủ 5 máy khoan	Giữ, là nơi duy nhất liệt kê máy khoan	🔴 1
 ⚠️ v6.3 đang dùng /blogs/news/phap-ly-dang-kiem-xe-cau-2026 (xe tải gắn cẩu, QCVN 09:2024) làm cluster pháp lý cho cẩu lốp. Với cẩu lốp/xích (xe máy chuyên dùng) nên link /blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung. Cần Mr Tú chốt.
 
@@ -98,7 +98,7 @@ Chuẩn title Product: {Loại cẩu} {X} tấn {Hãng} {Model} đời {Năm} đ
 44	4	cau-xich-cu-50-tan-sumitomo-sc500-doi-1995	Cẩu Xích Cũ 50 Tấn Sumitomo SC500 Đời 1995: Đánh Giá Chuyên Sâu & Báo Giá	Cẩu xích	✏️ GIỮ + SỬA TITLE	Đổi title/H1 về dạng Product: loại · hãng · model · tải · đời · tình trạng; bỏ cụm kiểu blog.	🟡 2
 45	4	cau-xich-ong-long-30-tan-zoomlion-zct300v-2021	Cẩu Xích Ống Lồng 30 Tấn Zoomlion ZCT300V – Đời 2021 / Giá 1,860 Tỷ	Cẩu xích	✅ GIỮ	Giữ title; chỉ chuẩn hoá theo mẫu khi sửa nội dung. Chưa gán /collections/cau-xich ⇒ gán.	🟢 3
 46	4	cau-banh-beo-25-tan-doi-1991-kobelco-rk250-2	Đánh Giá Chi Tiết Cẩu Bánh Béo 25 Tấn Đời 1991 Kobelco RK250-2	Cẩu lốp	✏️ GIỮ + SỬA TITLE	Đổi title/H1 về dạng Product: loại · hãng · model · tải · đời · tình trạng; bỏ cụm kiểu blog.	🟡 2
-47	4	cau-lop-80-tan-zoomlion-doi-2018-2022	Giá bán Cẩu Lốp 80 Tấn Zoomlion Đời 2018 - Cập nhật mới nhất.	Cẩu lốp	✏️ GIỮ + THU HẸP	Đang ôm “giá cẩu lốp 80 tấn” nhiều đời. Thu về 1 máy (đời, model ZTC800V532-1); chuyển bảng giá theo đời sang /pages/bang-gia-xe-cau-cu-cap-nhat-2026. Sửa tag STC800V (mã Sany).	🔴 1
+47	4	cau-lop-80-tan-zoomlion-doi-2018-2022	Giá bán Cẩu Lốp 80 Tấn Zoomlion Đời 2018 - Cập nhật mới nhất.	Cẩu lốp	✏️ GIỮ + THU HẸP	Đang ôm “giá cẩu lốp 80 tấn” nhiều đời. Thu về 1 máy (đời, model ZTC800V532-1); chuyển bảng giá theo đời sang /pages/bang-gia-xe-cau-cu-cap-nhat. Sửa tag STC800V (mã Sany).	🔴 1
 48	4	kato-kr-500-rough-terrain-crane-50-tan-thong-so	Giá cẩu Kato 50 tấn 1995 - 2012 Nhật bản - Thông số và Catalogue chi tiết	Hub dòng (giả Product)	🔀 CHUYỂN VAI	Không phải 1 máy cụ thể (tag Catalogue, title “1995–2012”). Nếu có máy thật ⇒ viết lại thành Product 1 máy; nếu không ⇒ chuyển thành blog tổng quan các đời Kato 50 tấn (CẦN TẠO) + 301.	🔴 1
 49	5	khoan-xi-mang-dat-dh508-105m-cu-1990-nhap-han-quoc	Khoan Xi Măng Đất DH508-105M Cũ Đời 1990 Nhập Hàn Quốc / Máy đóng cọc toàn phần	Máy khoan	✅ GIỮ + GỠ KHỎI cau-cu	Giữ Product; gỡ khỏi cau-cu, giữ ở /collections/khoan-coc-nhoi (đã gán). Không redirect.	🔴 1
 50	5	khoan-xi-mang-dat-nippon-sharyo-dh558-110m	Khoan xi măng đất NIPPON SHARYO DH558-110M: Hiệu Suất & Ổn Định Vượt Trội cho Nền Móng	Máy khoan	✅ GIỮ + GỠ KHỎI cau-cu	Giữ Product; gỡ khỏi cau-cu, giữ ở /collections/khoan-coc-nhoi (đã gán). Không redirect.	🔴 1
@@ -108,7 +108,7 @@ Chuẩn title Product: {Loại cẩu} {X} tấn {Hãng} {Model} đời {Năm} đ
 54	5	xe-cau-25-tan-xcmg-qy25k-doi-2021	Xe Cẩu 25 tấn XCMG QY25K Đời 2021 Giá Bao Nhiêu?	Cẩu lốp	✏️ GIỮ + SỬA TITLE	Đổi title/H1 về dạng Product: loại · hãng · model · tải · đời · tình trạng; bỏ cụm kiểu blog.	🟡 2
 55	5	xe-cau-kobelco-rk250-7-25-tan-2013	Xe Cẩu Bánh Béo 25 Tấn Kobelco RK250-7 Đời 2013: Giải Pháp Nâng Hạ Tối Ưu Cho Mọi Công Trình	Cẩu lốp	✏️ GIỮ + SỬA TITLE	Đổi title/H1 về dạng Product: loại · hãng · model · tải · đời · tình trạng; bỏ cụm kiểu blog.	🟡 2
 56	5	xe-cau-kobelco-rk500-2-50-tan-2005	Xe Cẩu Bánh Lốp 50 Tấn Kobelco RK500-2 (2005) – Nhập Khẩu Nhật /Hàng sẵn giao luôn	Cẩu lốp	✅ GIỮ	Giữ title; chỉ chuẩn hoá theo mẫu khi sửa nội dung. Chưa gán /collections/cau-lop ⇒ gán.	🟢 3
-57	5	xe-cau-banh-lop-tadano-cu	Xe Cẩu Bánh Lốp Tadano Cũ Nhập Nhật – Tổng Quan 2026	Hub hãng (giả Product)	🔀 CHUYỂN VAI → 301	Chuyển nội dung tổng quan sang /collections/tadano (hiện ~250 từ), rồi 301 Product → /collections/tadano. Kiểm GSC trước.	🔴 1
+57	5	xe-cau-banh-lop-tadano-cu	Xe Cẩu Bánh Lốp Tadano Cũ Nhập Nhật – Tổng Quan 2026	Hub hãng (giả Product)	✅ GIỮ (sửa 27/12/2026, KHÔNG 301)	BỎ HƯỚNG CŨ: /collections/tadano nay là cẩu tự hành. Hướng cũ từng ghi: chuyển nội dung tổng quan sang /collections/tadano (hiện ~250 từ), rồi 301 Product → /collections/tadano. Kiểm GSC trước.	🔴 1
 58	5	xe-cau-banh-xich-100-tan-sumitomo-sc1000-1995	Xe cẩu bánh xích 100 tấn Sumitomo SC1000 (1995) nhập khẩu từ Hàn Quốc	Cẩu xích	✅ GIỮ	Giữ title; chỉ chuẩn hoá theo mẫu khi sửa nội dung.	🟢 3
 59	5	cau-banh-xich-ihi-cch800-80-tan-doi-1993	Xe Cẩu Bánh Xích IHI CCH800 80 Tấn – Giá Tốt, Cần Dài / Vietnhatcorp.net	Cẩu xích	✏️ GIỮ + SỬA TITLE	Đổi title/H1 về dạng Product: loại · hãng · model · tải · đời · tình trạng; bỏ cụm kiểu blog.	🟡 2
 60	5	xe-cau-lop-145-tan-tadano-gr-1450ex-cu-2016	Xe Cẩu Lốp 145 Tấn Tadano GR-1450EX Cũ 2016 – Nhập Nhật	Cẩu lốp	✅ GIỮ	Giữ title; chỉ chuẩn hoá theo mẫu khi sửa nội dung. Chưa gán /collections/cau-lop ⇒ gán.	🟢 3
@@ -133,11 +133,11 @@ Các Product cẩu đang chỉ nằm ở cau-cu, chưa nằm ở cau-lop/cau-xic
 5. Registry từ khoá và luật phân vai
 Từ khoá	Intent	URL sở hữu
 xe cẩu cũ, mua cẩu cũ, cẩu đã qua sử dụng	Thương mại	/collections/cau-cu
-giá xe cẩu cũ, bảng giá cẩu cũ	Giá	/pages/bang-gia-xe-cau-cu-cap-nhat-2026
+giá xe cẩu cũ, bảng giá cẩu cũ	Giá	/pages/bang-gia-xe-cau-cu-cap-nhat
 giá cẩu xích cũ	Giá	/blogs/news/tong-hop-gia-ban-gia-thue-cau-xich-tham-khao
 bán / cho thuê cẩu xích	Thương mại – dịch vụ	Chờ chọn 1 trong 2 bài mục 2
 chọn cẩu lốp cũ theo tải trọng	Tư vấn	/blogs/news/ban-xe-cau-banh-lop-cu-25-4000-tan-toan-quoc
-cẩu Tadano cũ	Thương mại – hãng	/collections/tadano
+cẩu bánh lốp Tadano cũ	Thương mại – hãng	/products/xe-cau-banh-lop-tadano-cu
 các đời Kato 25 tấn	Tìm hiểu	/blogs/news/tong-quan-cac-doi-xe-cau-kato-25-tan
 {hãng} {model} {X} tấn đời {năm} cũ	Thương mại – 1 máy	Product tương ứng
 hoán cải xe tải	Pháp lý	/blogs/news/hoan-cai-xe-tai-quy-dinh-thu-tuc-cap-nhat-moi-nhat-2026

@@ -1,5 +1,5 @@
 # INSTRUCTION v6.0 — BẢN TỔNG (content layer) · vietnhatcorp.net
-Phiên bản: v6.0.13 · 23/12/2026
+Phiên bản: v6.0.14 · 27/12/2026
 Tầng trình bày nằm ở `Haravan.md` (v6.H). Bộ nạp nằm ở `00-LOAD-mrtu.md`.
 
 ## ▶️ 0. Vai của file này
@@ -73,6 +73,8 @@ Nguyên tắc: nội dung không giúp ra quyết định mua model đó → kh�
 ## ▶️ 5. Chống ăn thịt từ khoá & audit
 
 ### ✔️ 5.1 Sổ đăng ký từ khoá
+**Sổ chính là `phan-vai-url.csv`** (toàn web). Registry trong sitemap và bản con chỉ là chi tiết cụm; khác nhau thì CSV thắng. Đổi chủ từ khoá phải theo 3 nấc ở `PHAN_VAI_TU_KHOA_VIETNHATCORP.md` mục 2, và sửa CSV cùng lúc.
+
 Mỗi cụm từ khoá = **đúng 1 URL** sở hữu. Trước khi viết/sửa bất kỳ bài xe tải gắn cẩu nào, **bắt buộc** tra `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` (Sổ đăng ký tổng & Ma trận 10 tầng) và bản con 6.x tương ứng; đã có URL sở hữu → không viết bài mới, chỉ nâng cấp URL cũ. Registry lưu: `Từ khoá | Intent | Loại trang | URL sở hữu | Trạng thái | Ghi chú`.
 
 **Ba luật chống ăn thịt bắt buộc (bổ sung 14/12/2026):**
@@ -224,6 +226,8 @@ Lưu ý trụ Trust: minh bạch dữ liệu thể hiện bằng **ghi tên tài
 
 ## ▶️ 13. Quy trình làm việc
 
+**An toàn dữ liệu (bắt buộc):** đọc bản live → sao lưu → soạn → chạy `kiem_tra.py noi-dung` → ghi → đọc lại. Đầy đủ ở `LUAT_AN_TOAN_DU_LIEU.md`. Không ghi đè bài từ trí nhớ hoặc từ bản tóm tắt.
+
 **Trước khi viết:** chốt 4 điểm (mục 6) → tra registry bản con (mục 5) → nghiên cứu Top 3–5 Google + AI Overview, trích cấu trúc heading/thông số/bảng/FAQ/độ dài, ghi điểm học hỏi · content gap · cơ hội vượt.
 
 **Sau khi viết:** xuất bài + khối Thông tin biên tập (mục 16) ngay trong chat. Lệnh HTML xuất 1 file thân bài sạch theo `Haravan.md` H9.
@@ -234,7 +238,7 @@ Lưu ý trụ Trust: minh bạch dữ liệu thể hiện bằng **ghi tên tài
 
 Toàn bộ tầng hình thức thuộc `Haravan.md`: luật thẻ & CSS inline (H1) · bảng màu (H2) · typography & khoảng cách (H3) · thư viện HTML từng khối (H4) · CTA (H5) · khối chốt cuối trang 5 phần (H6) · khối biên tập (H7) · định mức số chữ (H8) · quy cách file đầu ra (H9) · bảng kiểm P1–P22 (H10).
 
-Bản `Haravan.md` hiện hành là **6.H.3 (SKILL)**. Trước khi xuất HTML phải **kiểm vai file** theo `00-LOAD-mrtu.md` mục **L2.1** — đã có sự cố `Haravan.md` bị ghi đè bằng nội dung của chính file này, hệ mất tầng trình bày mà không ai biết.
+Bản `Haravan.md` hiện hành là **6.H.6 (SKILL)**. Trước khi xuất HTML phải **kiểm vai file** theo `00-LOAD-mrtu.md` mục **L2.1** — đã có sự cố `Haravan.md` bị ghi đè bằng nội dung của chính file này, hệ mất tầng trình bày mà không ai biết.
 
 Luật nạp và dòng xác nhận: `00-LOAD-mrtu.md` mục L3–L5. Xung đột: L6. Sửa quy tắc trình bày dùng `~~6.H`, **không** sửa ở file này.
 
@@ -278,6 +282,9 @@ Không đạt bất kỳ dòng nào → ghi `⚠️ Chưa đủ điều kiện x
 - **C20** Lệnh HTML: đã nạp v6.H và **đã kiểm vai file** (L2.1), đã ghi dòng xác nhận nạp, đã chạy bảng kiểm **P1–P22** và không còn mã lỗi.
 - **C21** Thân bài không chứa bất kỳ chuỗi cấm nào ở 10.1 (Đang cập nhật · CẦN BỔ SUNG · CẦN TẠO · cần xác minh · chờ catalog · theo Map · TBD · N/A · `[ ]` · `…` thay số · ô bảng trống).
 - **C22** Thân bài không chứa câu nào nói với biên tập/nội bộ: lý do viết lại, ghi chú SEO, hướng dẫn dán, nhắc slug/tên file/Map, trạng thái URL. Toàn bộ chuyển sang mục 16. (Lớp kiểm hình thức tương ứng: P13/P14/P20 của v6.H.)
+- **C23** Đã đọc bản live và có bản sao lưu trước khi ghi; `kiem_tra.py noi-dung` không còn dòng CHẶN, hoặc mục bị bỏ đã ghi rõ lý do và nơi chuyển tới.
+- **C24** URL có trong `phan-vai-url.csv`; Title, H1 và 100 từ đầu không chứa từ ở cột `cam_nham`.
+- **C25** Đã đọc lại sau khi ghi: slug, trạng thái hiển thị, giá, SKU không đổi ngoài ý muốn.
 
 ## ▶️ 18. Khung tạo bản con 6.x
 
@@ -322,6 +329,7 @@ Không cần sửa `mrtu-v6.1-everdigm.md`, `mrtu-v6.2-soosan.md`, `mrtu-v6.3-ma
 
 ## ▶️ 21. Nhật ký
 
+- **27/12/2026 — v6.0.14.** Thêm luật an toàn dữ liệu (mục 13, C23–C25) trỏ về `LUAT_AN_TOAN_DU_LIEU.md`; chốt `phan-vai-url.csv` là sổ từ khoá chính (mục 5.1); đồng bộ số bản `Haravan.md` 6.H.6 ở mục 14.
 - **23/12/2026 — v6.0.13.** Bổ sung luật **cấm dùng ảnh trùng lặp** tại mục 10 và `C17` Quality Gate: trong thân bài tuyệt đối không dùng 1 ảnh gốc quá 1 lần (kể cả khác URL `/files/` vs `/products/` hoặc ảnh lật mirror); đồng bộ ALT ảnh theo thông số chuẩn catalogue.
 - **14/12/2026 — v6.0.12.** Bổ sung 3 luật chống ăn thịt bắt buộc tại mục 5.1 (Luật từ đồng nghĩa `xe tải gắn cẩu = xe cẩu tự hành = xe cẩu thùng = xe tải cẩu`; Luật ranh giới thương mại `Collection tải trọng` vs kiến thức `Pillar phân khúc`; Luật anchor text tự nhiên cấm lọt chữ `"Pillar..."` lên web) và dẫn chiếu bắt buộc tới `SKILL_Xe_Tai_Gan_Cau_Sitemap.md`.
 - **09/09/2026 — v6.0.11.** Đồng bộ mã bảng kiểm hình thức `P1–P20` → **P1–P22** tại mục 0, mục 14, C20 và mục 20 (v6.H đã lên 6.H.3 với P21 quét chuỗi cấm, P22 quét placeholder chưa điền). Mục 14 thêm dòng phiên bản `Haravan.md` hiện hành + bắt buộc **kiểm vai file theo L2.1** sau sự cố `Haravan.md` bị ghi đè bằng nội dung file này; C20 thêm điều kiện tương ứng. Mục 2 thêm **luật URL canonical sản phẩm** (chỉ `/products/{slug}`, cấm nhánh lồng collection) — phát hiện khi rà cụm 6.3; C14 cập nhật chéo. Mục 18 thêm **luật số cốt lõi của cụm** (3 số chặn xuất bản / số còn lại bỏ dòng) để bản con không tự đặt luật "thiếu là ghi Đang cập nhật". Mục 19 điểm 6 đổi thành **đầu ra mặc định là nguyên file để dán đè**, bỏ lối trả lời tìm–thay từng dòng. Mục 20 thêm 4 dòng vô hiệu/quy đổi: C1–C20 → C1–C22, "Luật 4 con số", "nút copy"; sửa tên file 6.3 thành `mrtu-v6.3-mam-quay-toa.md` (gist đã đổi tên, có đuôi `.md`). Ảnh hưởng file khác: `00-LOAD-mrtu.md` → LOAD-2.3 · `Haravan.md` → chỉ frontmatter · bản con đã đồng bộ ở 6.1.3, 6.2.3, 6.3.5. Không đổi kiến trúc, không đổi khung Quality Gate.
