@@ -1,0 +1,587 @@
+{
+ "url": "/products/cau-lop-liugong-ltc450l5-45-tan",
+ "type": "product",
+ "id": "1077223532",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  [
+   "/collections/liugong",
+   "LiuGong"
+  ],
+  "LiuGong LTC450L5 45 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Đặt hàng ở tầm 20 mét, sức nâng gấp hơn hai lần bản 35 tấn",
+   "so": [
+    [
+     "45",
+     "tấn",
+     "Nâng lớn nhất, tầm 3–4 m"
+    ],
+    [
+     "45",
+     "m",
+     "Chiều dài cần chính"
+    ],
+    [
+     "61",
+     "m",
+     "Độ cao khi thêm cần phụ 16 m"
+    ],
+    [
+     "40,8",
+     "tấn",
+     "Cả xe khi ra đường"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu lốp LiuGong LTC450L5 45 tấn</strong> có cần chính 5 đốt 11,6–45 m, cần phụ 9 m hoặc 16 m, động cơ Cummins 251 kW. Đối trọng 10 tấn, chân chống mở rộng 7,5 m.",
+    "Nhiều người hỏi mẫu này xong lại băn khoăn có nên thêm tiền lấy bản 55 tấn. Hai xe cùng khung, cùng cần. Theo bảng tải, chúng chỉ khác nhau khi hàng nằm trong khoảng 3–4 m quanh tâm máy. Việc của anh chị ít khi sát như vậy thì bản 45 tấn là đủ."
+   ],
+   "ten_hop": "Đúng việc của bản 45 tấn",
+   "hop": [
+    "Dựng cột, kèo nhà xưởng, hàng 4–10 tấn",
+    "Đặt thiết bị ở tầm 12–20 m",
+    "Đang có máy 25–35 tấn, hay phải từ chối ca xa"
+   ],
+   "ten_khong": "Chưa đúng việc",
+   "khong": [
+    "Chỗ đứng hẹp hơn 7,5 m, không mở hết chân",
+    "Tuyến hay đi có cầu không cho xe 40,8 tấn",
+    "Nâng 46–55 tấn sát máy: xem LTC550L5"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Thêm 10 tấn trên tên, ra xa được hơn gấp đôi",
+   "doan": [
+    "Cùng ra hết cần, cùng đặt hàng cách tâm máy 20 m. Máy 35 tấn dùng cần 41 m, máy 45 tấn dùng cần 45 m:"
+   ],
+   "thanh": [
+    {
+     "so": 5.4,
+     "nhan": "5,4 tấn",
+     "chu": "LTC450L5, cần 45 m"
+    },
+    {
+     "so": 2.4,
+     "nhan": "2,4 tấn",
+     "chu": "LTC350L5, cần 41 m"
+    }
+   ],
+   "sau": [
+    "Lý do nằm ở phần đế: chân ngang rộng 7,5 m thay vì 6,42 m, cả xe nặng hơn gần 11 tấn, đuôi máy dài hơn. Lúc với xa, thứ giữ máy khỏi lật là phần đế đó chứ không phải cây cần.",
+    "Kiện 4 tấn, thêm móc và cáp chừng nửa tấn, đặt ở 20 m: bản 45 tấn nhận được, bản 35 tấn thì không."
+   ],
+   "nguon": "Theo bảng tải trong brochure LiuGong LTC450L5 và LTC350L5, chân mở hết. Móc và cáp nửa tấn là ước lượng."
+  },
+  {
+   "loai": "luoi",
+   "h2": "LTC450L5 nâng mấy tấn ở từng tầm?",
+   "doan": "Bảng này dùng khi nhóm đốt cần thứ nhất để yên (ký hiệu I 0%), ra dần nhóm thứ hai. Đơn vị tấn.",
+   "ten": "LTC450L5, chân 7,5 m, đối trọng 10 tấn",
+   "cot": [
+    "Tầm với",
+    "11,6 m",
+    "17,86 m",
+    "24,13 m",
+    "30,39 m",
+    "36,65 m"
+   ],
+   "hang": [
+    [
+     "3 m",
+     "45",
+     "27",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "3,5 m",
+     "45",
+     "27",
+     "25",
+     "–",
+     "–"
+    ],
+    [
+     "4 m",
+     "45",
+     "27",
+     "25",
+     "–",
+     "–"
+    ],
+    [
+     "4,5 m",
+     "44,5",
+     "27",
+     "25",
+     "–",
+     "–"
+    ],
+    [
+     "5 m",
+     "39,3",
+     "27",
+     "25",
+     "17,6",
+     "–"
+    ],
+    [
+     "5,5 m",
+     "35",
+     "26",
+     "25",
+     "16,9",
+     "–"
+    ],
+    [
+     "6 m",
+     "31,5",
+     "25",
+     "25",
+     "16",
+     "–"
+    ],
+    [
+     "6,5 m",
+     "28,5",
+     "24,5",
+     "24",
+     "15,2",
+     "12,1"
+    ],
+    [
+     "7 m",
+     "26",
+     "24",
+     "22,6",
+     "14,5",
+     "12"
+    ],
+    [
+     "8 m",
+     "22",
+     "23",
+     "20,3",
+     "13,2",
+     "11,1"
+    ],
+    [
+     "9 m",
+     "18,8",
+     "19,8",
+     "18,4",
+     "11,9",
+     "10,2"
+    ],
+    [
+     "10 m",
+     "–",
+     "17,4",
+     "16,7",
+     "10,8",
+     "9,5"
+    ],
+    [
+     "12 m",
+     "–",
+     "12,9",
+     "13,5",
+     "9,2",
+     "8,1"
+    ],
+    [
+     "14 m",
+     "–",
+     "9,8",
+     "10,4",
+     "7,9",
+     "6,9"
+    ],
+    [
+     "16 m",
+     "–",
+     "–",
+     "8,3",
+     "6,85",
+     "6"
+    ],
+    [
+     "18 m",
+     "–",
+     "–",
+     "6,7",
+     "6,1",
+     "5,35"
+    ],
+    [
+     "20 m",
+     "–",
+     "–",
+     "5,5",
+     "5,45",
+     "4,8"
+    ],
+    [
+     "22 m",
+     "–",
+     "–",
+     "–",
+     "4,9",
+     "4,3"
+    ],
+    [
+     "24 m",
+     "–",
+     "–",
+     "–",
+     "4,1",
+     "3,8"
+    ],
+    [
+     "26 m",
+     "–",
+     "–",
+     "–",
+     "3,5",
+     "3,5"
+    ],
+    [
+     "28 m",
+     "–",
+     "–",
+     "–",
+     "–",
+     "3,1"
+    ],
+    [
+     "30 m",
+     "–",
+     "–",
+     "–",
+     "–",
+     "2,75"
+    ]
+   ],
+   "nguon": "Brochure LiuGong LTC450L5, mã LG-PB-WW-LTC450L5-072023-ENG. Tải đã gồm móc và dây treo.",
+   "sau": [
+    "Cần ra hết 45 m thì tra bảng khác: 10,1 tấn ở tầm 9 m và 5,4 tấn ở tầm 20 m. Tài liệu hãng có năm bảng theo cách ra cần, lái máy phải biết mình đang đứng ở bảng nào."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn chỗ bản 45 tấn hơn hẳn máy nhỏ",
+   "the": [
+    [
+     "Kèo giữa nhịp rộng",
+     "Đứng một bên vẫn đưa được kèo vào giữa. Ở tầm 16 m, cần 24,13 m nâng 8,3 tấn."
+    ],
+    [
+     "Tấm tường đúc sẵn",
+     "Tấm nặng thì dựng gần. Lùi từ 6 m ra 12 m với cần 24,13 m, sức nâng từ 25 còn 13,5 tấn."
+    ],
+    [
+     "Trạm điện, máy công nghiệp",
+     "Xin trọng lượng vận chuyển trên tem máy, gồm cả dầu và đế gỗ, rồi mới tra bảng."
+    ],
+    [
+     "Đưa đồ nhẹ lên cao",
+     "Cần phụ 16 m để thẳng, cần chính dựng 80° thì nâng 2,7 tấn. Bẻ góc cần phụ hoặc ngả cần xuống là số này giảm."
+    ]
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Có bản vẽ mặt bằng thì gửi luôn. Chúng tôi đánh dấu chỗ đứng máy và ghi sức nâng LTC450L5 ở từng điểm đặt.",
+   "zalo": "Gửi bản vẽ mặt bằng"
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn dáng xe khi đang nâng cần",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ltc450l5-3_160k_96dcb1d45cd04289a222677594422ee5.jpg",
+     "alt": "Minh họa cẩu lốp LiuGong LTC450L5 45 tấn đang nâng cần",
+     "h3": "Cần vàng, cần xám",
+     "doan": [
+      "Đoạn vàng là đốt gốc 11,6 m, các đốt xám luồn bên trong. Ra hết mất 95 giây, thu về 130 giây.",
+      "Giàn thép gấp dưới bụng cần là cần phụ. Mang theo hay để ở kho thì phải khai đúng trong máy tính tải, vì nó cũng là trọng lượng treo trên cần."
+     ],
+     "chu_thich": "Ảnh minh họa. Trước khi cọc, xin ảnh chụp đúng chiếc xe và tem máy."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Mở chân đủ rồi, đuôi máy vẫn có thể quệt",
+   "doan": [
+    "Chân ngang mở 7,5 m, tức mỗi bên khoảng 3,75 m tính từ tâm. Đuôi máy lại quay với bán kính 3,945 m. Vậy khi xoay, đuôi thò ra ngoài hàng chân chừng 20 cm.",
+    "Vì thế đừng căng dây cảnh báo sát tấm kê chân. Chừa ra khỏi vòng đuôi, không để ai đứng giữa đuôi máy và tường. Đây là lỗi rất dễ gặp ở sân xưởng chật."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số kỹ thuật LTC450L5",
+   "ten": "Cẩu lốp LiuGong LTC450L5 45 tấn",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "14.025 × 2.665 × 3.700 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "1.450 + 4.200 + 1.350 mm, 4 trục"
+      ],
+      [
+       "Trọng lượng khi di chuyển",
+       "40.800 kg"
+      ],
+      [
+       "Cụm trục trước / sau",
+       "14.800 / 26.000 kg"
+      ],
+      [
+       "Động cơ",
+       "Cummins ISL9.5-340E51A"
+      ],
+      [
+       "Công suất",
+       "251 kW ở 1.900 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.500 N·m ở 1.300 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "FAST 9 cấp"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "80 km/h"
+      ],
+      [
+       "Đường kính quay vòng nhỏ nhất",
+       "24 m (bán kính 12 m)"
+      ],
+      [
+       "Khoảng sáng gầm",
+       "245 mm"
+      ],
+      [
+       "Góc thoát",
+       "13°"
+      ],
+      [
+       "Quãng phanh ở 30 km/h",
+       "Không quá 10 m"
+      ]
+     ]
+    ],
+    [
+     "CẦN VÀ TỜI",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "45 tấn"
+      ],
+      [
+       "Tầm với nhỏ nhất",
+       "3 m"
+      ],
+      [
+       "Mô-men nâng cần gốc / cần dài nhất",
+       "1.962 / 1.111 kN·m"
+      ],
+      [
+       "Cần chính",
+       "5 đốt, 11,6 – 45 m"
+      ],
+      [
+       "Cần phụ",
+       "9 m hoặc 16 m, góc 0°, 15°, 30°"
+      ],
+      [
+       "Chiều cao nâng",
+       "45 m, có cần phụ 61 m"
+      ],
+      [
+       "Chân chống ngang × dọc",
+       "7,5 × 6,18 m"
+      ],
+      [
+       "Đối trọng",
+       "10 tấn"
+      ],
+      [
+       "Bán kính quay đuôi",
+       "3.945 mm"
+      ],
+      [
+       "Nâng cần / Hạ cần",
+       "45 / 80 giây"
+      ],
+      [
+       "Ra cần / Thu cần",
+       "95 / 130 giây"
+      ],
+      [
+       "Quay toa",
+       "Tối đa 2 vòng/phút"
+      ],
+      [
+       "Tời chính, tời phụ",
+       "125 m/phút, dây đơn, không tải"
+      ]
+     ]
+    ],
+    [
+     "AN TOÀN",
+     [
+      [
+       "Trên máy",
+       "Giới hạn mô-men tải, giới hạn chiều cao móc, chống cuộn và xả cáp quá mức"
+      ],
+      [
+       "Quan sát",
+       "Camera lùi, màn hình xem tời, đèn báo ba vòng, nivo dùng ban đêm"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Brochure LiuGong LTC450L5 bản 07/2023. Số liệu có thể đổi theo lô, lấy tem máy làm chuẩn."
+  },
+  {
+   "loai": "do",
+   "h2": "Chỗ hay tính sai với máy 45 tấn",
+   "muc": [
+    "Tra bảng cần 24,13 m trong khi máy đang ra cần kiểu khác. Cùng chiều dài mà ra khác nhóm đốt thì sức nâng khác.",
+    "Tin rằng máy 45 tấn thì ở 9 m vẫn nâng 30 tấn. Cần gốc ở tầm đó còn 18,8 tấn.",
+    "Quay hàng ngang qua đầu xe khi không có chân chống thứ năm.",
+    "Dùng bảng tải của mẫu khác cùng hãng cho phần cần phụ."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu để biết nên dừng ở 45 tấn hay không",
+   "cau": [
+    "Trong năm qua có ca nào nâng trên 45 tấn, sát máy 3–4 m không?",
+    "Chủ đầu tư ghi yêu cầu theo tên máy hay theo sức nâng ở tầm với cụ thể?",
+    "Bãi nhà có chỗ đậu xe dài hơn 14 m không?",
+    "Cần phụ lấy loại 9 m hay 16 m, có hay làm việc trên 45 m không?"
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cùng hãng, khác cỡ",
+   "link": [
+    [
+     "/collections/liugong",
+     "Tất cả các cỡ",
+     "Cẩu LiuGong tại VietNhatCorp"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc350l5-35-tan",
+     "Nhẹ hơn, chạy phố",
+     "LTC350L5 35 tấn"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc550l5-55-tan",
+     "Cùng khung, khỏe hơn sát máy",
+     "LTC550L5 55 tấn"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc800l6-80-tan",
+     "Với cao không cần cần phụ",
+     "LTC800L6 80 tấn"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc1000l5-100-tan",
+     "Nặng và cao",
+     "LTC1000L5 100 tấn"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc1300l7-130-tan",
+     "Cần 71,5 m",
+     "LTC1300L7 130 tấn"
+    ],
+    [
+     "/pages/cau-lop-liugong",
+     "Bài tổng quan",
+     "Cẩu lốp LiuGong 35–130 tấn"
+    ],
+    [
+     "/pages/catalog-san-pham",
+     "Xin tài liệu",
+     "Thư viện catalogue sản phẩm"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+     "Trước khi đưa máy đi làm",
+     "Kiểm định an toàn xe cẩu"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Xe tải gắn cẩu thì khác",
+     "Hồ sơ đăng kiểm xe tải gắn cẩu"
+    ],
+    [
+     "/blogs/news/danh-sach-xe-cau-banh-lop-banh-xich-vietnhatcorp",
+     "So với máy đang có",
+     "Danh sách cẩu bánh lốp, bánh xích"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách cân nhắc LTC450L5 hay hỏi gì?",
+   "cau": [
+    [
+     "45 tấn đổi ra bao nhiêu kg?",
+     "45.000 kg. Đó là sức nâng lớn nhất khi hàng cách tâm máy 3–4 m và cần để ngắn 11,6 m, không phải trọng lượng xe."
+    ],
+    [
+     "Ra hết cần 45 m thì nâng được bao nhiêu?",
+     "10,1 tấn ở tầm 9 m, 5,4 tấn ở tầm 20 m, chân mở hết và đủ đối trọng 10 tấn."
+    ],
+    [
+     "Vì sao xe nặng bằng bản 55 tấn?",
+     "Hai mẫu cùng kích thước, cùng 40.800 kg và cùng chân chống. Mua bản 45 tấn thì chi phí đường sá không giảm so với bản 55 tấn."
+    ],
+    [
+     "Có cần chân chống thứ năm không?",
+     "Nên có nếu hay phải quay hàng qua phía đầu xe. Thiếu chân này thì chỉ được nâng hai bên và phía sau."
+    ],
+    [
+     "Hãng nói máy êm hơn 2–5 dB, có tin được không?",
+     "Đó là lời hãng tự công bố. Muốn chắc thì đo tiếng ồn khi chạy thử, nhất là lúc nhận việc ban đêm trong phố."
+    ],
+    [
+     "Vay mua cẩu này được không?",
+     "Có hỗ trợ hồ sơ vay 70–80%, tối đa 60 tháng, tùy hồ sơ từng khách. Gọi 0918 666 480 để được báo giá và tính trước số trả hằng tháng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Hay từ chối ca vì máy với không tới?",
+   "phu": "Kể hai ba ca đã phải bỏ. Chúng tôi tra xem LTC450L5 có làm được không rồi mới báo giá.",
+   "tags": "cẩu lốp LiuGong LTC450L5 45 tấn | LiuGong LTC450L5 | cẩu LiuGong 45 tấn | bảng tải LTC450L5 | cẩu 45 tấn cần phụ 16 m",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

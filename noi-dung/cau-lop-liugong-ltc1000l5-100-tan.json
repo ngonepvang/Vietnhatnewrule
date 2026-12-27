@@ -1,0 +1,404 @@
+{
+ "url": "/products/cau-lop-liugong-ltc1000l5-100-tan",
+ "type": "product",
+ "id": "1077270606",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  [
+   "/collections/liugong",
+   "LiuGong"
+  ],
+  "LiuGong LTC1000L5 100 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cần đã ra hết 49,5 mét mà vẫn nâng được tới 17,7 tấn",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-lop-liugong-ltc1000l-100-tan__3__72b48c0f04bc46798765d8d6bfc410df.jpg",
+    "alt": "Cẩu lốp LiuGong LTC1000L5 100 tấn, 4 trục, cần chính 5 đốt"
+   },
+   "so": [
+    [
+     "17,7",
+     "tấn",
+     "Nâng tối đa khi ra hết cần"
+    ],
+    [
+     "49,5",
+     "m",
+     "Cần chính 5 đốt"
+    ],
+    [
+     "31,5",
+     "tấn",
+     "Đối trọng khi lắp đủ"
+    ],
+    [
+     "8,1",
+     "m",
+     "Chân chống mở ngang"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu lốp LiuGong LTC1000L5 100 tấn</strong> dành cho hàng nặng đưa lên cao vừa phải: máy biến áp, bồn, dầm, cột thép lớn. Cần chính 12,7–49,5 m, cần phụ 9 m theo tiêu chuẩn, đặt thêm được tới 16 m.",
+    "Có một điều nên biết trước khi so giá. Bản này không cao bằng LTC800L6, dù tên lớn hơn. Ai cần móc lên 55–60 m bằng cần chính thì lấy bản 80 tấn. Ai cần giữ hàng nặng khi cần đã ra dài thì đọc tiếp."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu tách 80 tấn với 100 tấn",
+   "doan": "Trả lời nhanh, chưa cần bản vẽ:",
+   "cau": [
+    "Điểm đặt cao nhất trên hay dưới 45 m? Dưới 45 m thì nghiêng về bản 100 tấn.",
+    "Món nặng nhất ở trên cao có quá 10 tấn không? Có thì nghiêng về bản 100 tấn.",
+    "Có thường xuyên làm trên 50 m không? Có thì nghiêng về bản 80 tấn.",
+    "Chủ đầu tư có đòi máy 100 tấn trong hồ sơ không? Có thì khỏi bàn."
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Ngắn hơn bản 80 tấn 10,5 mét, đầu cần khỏe hơn gần 6 tấn",
+   "doan": [
+    "Cả hai máy đều ra hết cần chính. Đây là mức nâng cao nhất hãng công bố cho lúc đó:"
+   ],
+   "thanh": [
+    {
+     "so": 17.7,
+     "nhan": "17,7 tấn",
+     "chu": "LTC1000L5, cần 49,5 m"
+    },
+    {
+     "so": 11.9,
+     "nhan": "11,9 tấn",
+     "chu": "LTC800L6, cần 60 m"
+    }
+   ],
+   "sau": [
+    "Cần ít đốt hơn thì ngắn hơn, bớt được phần sắt phải tự gánh ở trên cao. Phần dôi ra dành cho hàng.",
+    "Hai số này là mức cao nhất, lúc cần dựng và hàng ở gần. Ngả cần ra xa thì cả hai cùng giảm."
+   ],
+   "nguon": "Theo catalogue LTC1000L5 (mã LTC1000L5-CN6-20250410) và LTC800L6. Chiều dài cần khác nhau, xem cùng nhau để chọn máy chứ không phải so cùng điều kiện."
+  },
+  {
+   "loai": "chu",
+   "h2": "Vì sao mô-men lại không hơn bản 80 tấn?",
+   "doan": [
+    "Mô-men nâng cần gốc của LTC1000L5 là 3.583 kN·m, của LTC800L6 là 3.637 kN·m. Hai số gần như bằng nhau, bản 100 tấn còn thấp hơn một chút.",
+    "Mô-men là tải nhân với tầm với. Số tấn trên tên máy chỉ lấy ở một điểm rất sát tâm quay, nên máy tên lớn hơn chưa chắc hơn ở mọi tầm. Vì vậy khi nhận báo giá, hỏi thẳng: 100 tấn đạt ở tầm mấy mét, cần trang bị thêm gì, và ở đúng tầm mình làm thì còn bao nhiêu."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Cho biết máy biến áp, bồn hay dầm nặng bao nhiêu và đặt xa mấy mét. Chúng tôi mở bảng tải LTC1000L5 tra giúp.",
+   "zalo": "Nhờ tra tải LTC1000L5"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Mang bao nhiêu đối trọng thì vừa?",
+   "doan": "Đối trọng lắp theo từng khối: 1 tấn cố định, cộng 8, 7 và 6,5 tấn tháo được. Muốn thêm thì chọn một trong hai cặp gắn bên hông, không lắp cả hai cùng lúc.",
+   "thanh": [
+    {
+     "so": 22.5,
+     "nhan": "22,5 tấn",
+     "chu": "đủ bộ tiêu chuẩn"
+    },
+    {
+     "so": 27.5,
+     "nhan": "27,5 tấn",
+     "chu": "thêm cặp 2 × 2,5 tấn"
+    },
+    {
+     "so": 31.5,
+     "nhan": "31,5 tấn",
+     "chu": "thêm cặp 2 × 4,5 tấn"
+    }
+   ],
+   "sau": [
+    "Bảng tải hãng đưa ra tính với 22,5 tấn. Lắp ít hơn mà vẫn tra bảng đó là sai. Có điều khiển từ xa không dây hỗ trợ tháo lắp, nhưng xe chở khối rời và chỗ đặt xuống thì mình phải lo."
+   ],
+   "nguon": "Catalogue LTC1000L5. Mức 27,5 tấn là phép cộng từ các khối hãng liệt kê."
+  },
+  {
+   "loai": "the",
+   "h2": "Hàng nào hợp với máy này?",
+   "the": [
+    [
+     "Máy biến áp, tủ điện lớn",
+     "Lấy trọng lượng vận chuyển trên tem, hỏi đã có dầu chưa. Khác nhau vài tấn là đổi cả tầm đứng máy."
+    ],
+    [
+     "Dầm, cấu kiện cầu",
+     "Dầm dài phải tính hai đầu có vướng cần không, trước cả chuyện nặng bao nhiêu."
+    ],
+    [
+     "Bồn, tháp trong nhà máy",
+     "Lúc dựng bồn từ nằm sang đứng, tải dồn dần về một móc. Tính cho lúc nặng nhất."
+    ],
+    [
+     "Cột, kèo xưởng khẩu độ lớn",
+     "Kèo nhẹ mà cao thì chưa cần tới 100 tấn. Cột thép nặng, đứng xa mới đáng gọi máy này."
+    ]
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Khung xe và tay cẩu",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/liugong_100t_nen_cong_truong_160k_71e47110c24b4dbbaa110e93d1ece982.jpg",
+     "alt": "Minh họa cẩu LiuGong 100 tấn đậu ở bãi thi công",
+     "h3": "Bốn trục, hai trục kéo",
+     "doan": [
+      "Khung 8×4, trước treo nhíp lá, sau treo cao su và thanh giằng chữ V. Bốn lốp trước cỡ 385/95R25, tám lốp sau cỡ 12.00R24. Hỏi giá lốp trước từ đầu, cỡ này không phải tiệm nào cũng có.",
+      "Cabin cẩu ngửa được tới 20 độ, có điều hòa hai chiều, ghế giảm chấn khí nén. Màn hình 8 inch báo tải, tự báo lỗi và cài được vùng cấm quay để khỏi chạm dây điện, tường nhà."
+     ],
+     "chu_thich": "Ảnh minh họa. Xin ảnh chụp đúng xe đang chào khi hỏi giá."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Cấu hình LTC1000L5",
+   "ten": "Cẩu lốp LiuGong LTC1000L5 100 tấn",
+   "nhom": [
+    [
+     "CẦN CẨU",
+     [
+      [
+       "Phân khúc",
+       "100 tấn"
+      ],
+      [
+       "Mô-men nâng cần gốc",
+       "3.583 kN·m"
+      ],
+      [
+       "Nâng tối đa khi ra hết cần chính",
+       "17,7 tấn"
+      ],
+      [
+       "Cần chính",
+       "5 đốt chữ U, 12,7 – 49,5 m"
+      ],
+      [
+       "Cần phụ",
+       "9 m tiêu chuẩn, tùy chọn tới 16 m"
+      ],
+      [
+       "Chiều cao nâng lớn nhất",
+       "66 m, có cần phụ, chưa trừ độ võng"
+      ],
+      [
+       "Tầm với xa nhất",
+       "44 m"
+      ],
+      [
+       "Chân chống ngang × dọc",
+       "8,1 × 6,54 m, có khóa thủy lực"
+      ],
+      [
+       "Cáp nâng",
+       "Chống xoắn 35W×7, đường kính 20 mm"
+      ],
+      [
+       "Tời chậm nhất còn chạy đều",
+       "1,5 m/phút"
+      ]
+     ]
+    ],
+    [
+     "ĐỐI TRỌNG",
+     [
+      [
+       "Cố định",
+       "1 tấn"
+      ],
+      [
+       "Tháo được",
+       "8 + 7 + 6,5 tấn"
+      ],
+      [
+       "Cặp bên hông, tùy chọn",
+       "2 × 2,5 tấn hoặc 2 × 4,5 tấn"
+      ],
+      [
+       "Tiêu chuẩn / tối đa",
+       "22,5 / 31,5 tấn"
+      ]
+     ]
+    ],
+    [
+     "XE",
+     [
+      [
+       "Khung",
+       "4 trục, 8×4"
+      ],
+      [
+       "Động cơ",
+       "DCEC L9NS6B400, 400 mã lực"
+      ],
+      [
+       "Hộp số",
+       "FAST 10 cấp, có đồng tốc"
+      ],
+      [
+       "Tốc độ tối đa",
+       "85 km/h"
+      ],
+      [
+       "Leo dốc",
+       "47%"
+      ],
+      [
+       "Thùng dầu",
+       "430 lít, hợp kim nhôm"
+      ],
+      [
+       "Lốp",
+       "4 lốp 385/95R25, 8 lốp 12.00R24"
+      ]
+     ]
+    ],
+    [
+     "AN TOÀN",
+     [
+      [
+       "Chống quá tải",
+       "Giới hạn mô-men, cảm biến góc cần"
+      ],
+      [
+       "Tời và cần",
+       "Giới hạn chiều cao, chống xả hết cáp, van cân bằng"
+      ],
+      [
+       "Khi chạy đường",
+       "ABS, camera lùi"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Catalogue LiuGong LTC1000L5, mã LTC1000L5-CN6-20250410. Tài liệu đang có không ghi kích thước và trọng lượng xe, cần hỏi kèm báo giá."
+  },
+  {
+   "loai": "do",
+   "h2": "Trước ngày cẩu hàng nặng, rà lại",
+   "muc": [
+    "Trọng lượng xe chưa có trên giấy mà đã chốt đường đi. Xin số tổng và từng trục trước, rồi mới xin phép qua cầu.",
+    "Cộng thiếu đồ treo. Móc, cáp, ma ní, dầm treo đều tính vào tải.",
+    "Tin 66 m là độ cao đặt được hàng. Đó là độ cao tính trên lý thuyết, có cần phụ.",
+    "Quay hàng ra phía trước khi máy không có chân chống thứ năm."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi quanh cẩu LiuGong 100 tấn",
+   "cau": [
+    [
+     "Máy 100 tấn mà ở tầm 20 m nâng được mấy tấn?",
+     "Phải mở bảng tải theo đúng chiều dài cần và đối trọng. Trang này chưa đăng bảng vì chưa có bản đọc rõ từng ô. Gọi chúng tôi tra giúp."
+    ],
+    [
+     "LTC1000L5 cao tối đa bao nhiêu?",
+     "66 m khi có cần phụ. Chỉ dùng cần chính thì cần dài 49,5 m."
+    ],
+    [
+     "Động cơ có giống bản 80 tấn không?",
+     "Cùng mã L9NS6B400, 400 mã lực, và cùng hộp số FAST 10 cấp. Đội xe có cả hai máy thì dự trữ lọc, phụ tùng động cơ đỡ phải chia hai loại."
+    ],
+    [
+     "Đối trọng 31,5 tấn có đi theo xe không?",
+     "Tài liệu không nói rõ phần nào được để trên xe khi chạy đường. Hỏi kỹ điểm này, vì nó quyết định có phải thuê thêm xe chở hay không."
+    ],
+    [
+     "Có nên lấy cẩu xích 100 tấn thay thế?",
+     "Đứng một chỗ nhiều tháng, nền yếu thì cẩu xích hợp hơn. Chuyển công trình liên tục thì bánh lốp lợi hơn."
+    ],
+    [
+     "Báo giá gồm những khoản nào?",
+     "Xe, cần phụ, bộ đối trọng, chân thứ năm, hồ sơ và đăng ký. Gọi 0918 666 480, chúng tôi ghi tách từng khoản."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Các máy nên đặt cạnh LTC1000L5",
+   "link": [
+    [
+     "/products/cau-lop-liugong-ltc800l6-80-tan",
+     "Cao hơn 10,5 m, đầu cần nâng ít hơn",
+     "LTC800L6 cần 60 m"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc1300l7-130-tan",
+     "Vừa cao vừa nặng",
+     "LTC1300L7 cần 71,5 m"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc550l5-55-tan",
+     "Việc thường ngày",
+     "LTC550L5 cần 45 m"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc450l5-45-tan",
+     "Hàng 4–10 tấn",
+     "LTC450L5 cần 45 m"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc350l5-35-tan",
+     "Xe phụ chạy việc nhỏ",
+     "LTC350L5 cần 41 m"
+    ],
+    [
+     "/collections/liugong",
+     "Xem theo hãng",
+     "Tất cả cẩu LiuGong"
+    ],
+    [
+     "/collections/cau-xich",
+     "Làm lâu một chỗ",
+     "Cẩu bánh xích các cỡ"
+    ],
+    [
+     "/pages/cau-lop-liugong",
+     "Kiến thức chung",
+     "Cẩu lốp LiuGong: mã máy và cách chọn"
+    ],
+    [
+     "/pages/catalog-san-pham",
+     "Xem tài liệu",
+     "Catalogue sản phẩm"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+     "Đưa máy vào công trường",
+     "Pháp lý và kiểm định xe cẩu"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Có thêm xe tải gắn cẩu",
+     "Hồ sơ, chu kỳ đăng kiểm"
+    ],
+    [
+     "/blogs/news/danh-sach-xe-cau-banh-lop-banh-xich-vietnhatcorp",
+     "Xem máy khác",
+     "Danh sách cẩu lốp, cẩu xích"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Có món hàng nặng sắp phải đưa lên cao?",
+   "phu": "Gửi tem trọng lượng và vị trí đặt. Chúng tôi chọn mức đối trọng, tầm đứng máy rồi báo giá LTC1000L5.",
+   "tags": "cẩu lốp LiuGong LTC1000L5 100 tấn | LiuGong LTC1000L5 | cẩu LiuGong 100 tấn | đối trọng 31,5 tấn | cẩu 100 tấn cần 49,5 m",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
