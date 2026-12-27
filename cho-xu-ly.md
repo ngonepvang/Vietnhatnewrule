@@ -41,14 +41,17 @@
 - Sunhunk H8280: catalogue, bảng tải; giấy xe (cửa xe sơn 55.000 kg, hồ sơ ghi tự trọng 55.200 kg).
 - Sunhunk K2680: catalogue, bảng tải cần chính, tải được chở. H7280: bảng tải đối trọng 0/10/20 tấn.
 - Thư viện ảnh Sunhunk: trang H7280 toàn ảnh H8280, trang K2680 lẫn ảnh H8280 và H5280, trang H3480 có 3 ảnh AI. Nên thay trong Haravan.
+- Isuzu NQR75E phun nước 5 khối: khối lượng bản thân, tổng tải, mã và lưu lượng bơm; ảnh thật.
+- Dongfeng Captain 9 khối: ảnh sạch (ảnh trên web có logo đơn vị khác, lộ số tạm); giấy ghi 2 hay 3 người; mã bơm.
+- Chenglong 21 khối: giấy chứng nhận, mã xe, bơm, số chỗ. Howo 16 khối: mã xe, giấy chứng nhận, ảnh đuôi xe không có chữ đơn vị khác.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
-- `/products/xe-phun-nuoc-rua-duong-chenglong-21-khoi`: 13.000 + 21.000 = 34.000 kg, chưa có chỗ cho 2 người (130 kg).
 - `/collections/xe-mt`: ghi xe phun nước 2–17 khối, đang bán tới 21 khối.
 - `/pages/xe-tuoi-nuoc-rua-duong`: ảnh Isuzu 13,4 khối lặp tiền tố https://cdn…, xem có vỡ không.
 - `/pages/cau-lop-liugong`: ghi nhóm 35–55 tấn là 3 trục, tài liệu hãng ghi 4 trục.
 - `/products/chenglong-gan-kanglim-ks2056t-s`: ghi 6x2, các trang Chenglong LZ1250 khác ghi 6x4, đối chiếu giấy.
+- `/products/xe-phun-nuoc-rua-duong-howo-12-5-khoi`: áp suất bơm 8 MPa và 1.880 vòng/phút vô lý; ghi hai mã máy WP10.350E53 và D10.34-50; tự trọng + tải = 23.850 kg, tổng tải 24.000 kg.
 - `/blogs/news/cau-gap-sieu-trong-40-220-tan`: "120 tấn ở 9,9 m" là độ cao đẩy cần, dễ hiểu nhầm thành tầm với.
 - `/collections/cau-gap-sieu-trong`: kiểm link kiểu /products/sunhunk-h3480, mục H8280 trỏ nhầm H7280.
 - `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: LTC550L5 đúng là 80 km/h, 40.800 kg, ra cần 95 giây; breadcrumb trỏ nhầm sang Cẩu Soosan.
