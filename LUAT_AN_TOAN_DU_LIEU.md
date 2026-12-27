@@ -82,3 +82,6 @@ Số mới xuất hiện mà bản cũ không có được báo `CẢNH BÁO`: p
 
 ## Nhật ký
 - 27/12/2026, v1.0. Tạo mới trước đợt sửa nội dung toàn web.
+- 27/12/2026. Đổi tác giả 31 bài từ "Antigravity MCP" sang "Cao Hà".
+- 27/12/2026. Thay "thành lập 2013, hơn 10 năm…" bằng "thành lập 2019, đội ngũ trên 10 năm…" ở toàn bộ sản phẩm, bài viết, trang, danh mục còn sót. Quét lại 594 mục: 0 chỗ còn "thành lập 2013". Mỗi trang có bản sao lưu riêng.
+- 27/12/2026. Viết lại `/products/cau-xcmg-8-tan-sqs200-6`. Bỏ câu "chương trình khuyến mãi", "cứu hộ phương tiện" và lời khen chung chung của bản cũ. Bản sao lưu: `2026-12-27T14-39-29-690Z_product_1045951638.json`.

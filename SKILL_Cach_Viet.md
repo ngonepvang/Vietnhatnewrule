@@ -65,9 +65,9 @@ Viết như người bán xe lâu năm đang nói chuyện với khách tại b�
 
 **Mạch bài:** ảnh lớn kèm 4 con số → vì sao người ta chọn mẫu này và lúc nào không cần → hợp / không hợp → Purple Cow có hình so sánh → thông số quan trọng nhất đổi ra việc thật → nút gọi → nhìn gần từng bộ phận (ảnh xen chữ) → lắp xe nào, thùng nào → bảng thông số → 4 việc hay dùng → 4 câu trước khi đặt cọc → việc không được làm → các bước mua → mẫu khác nếu chưa hợp → FAQ → khối chốt.
 
-**Purple Cow:** chọn một khác biệt khiến khách đổi quyết định, đo được, vẽ được. Tiêu đề nói luôn khác biệt đó: "Cùng 8 tấn, nhưng với xa hơn bản 4 đốt hơn 5 mét". Không đặt "Điều khiến xe X khác biệt". Mỗi Product một điểm khác nhau.
+**Purple Cow:** chọn một khác biệt khiến khách đổi quyết định, đo được, vẽ được. Tiêu đề nói luôn khác biệt đó: "Thu lại chưa tới 5 mét, ra hết cần gần 20 mét". Không đặt "Điều khiến xe X khác biệt". Mỗi Product một điểm khác nhau.
 
-So sánh trong Product chỉ với **bản khác cùng hãng**. So đa hãng thì link sang Cluster.
+So sánh trong Product chỉ với **bản khác cùng hãng đang bán ở Việt Nam**. Không lấy mẫu nước ngoài không bán ở Việt Nam ra so. So đa hãng thì link sang Cluster.
 
 ## 5. Cluster (`~ssc`): trả lời trọn một câu hỏi
 
