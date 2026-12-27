@@ -275,6 +275,42 @@
    ]
   },
   {
+   "loai": "bang",
+   "h2": "Đồ lắp thêm, món nào đáng tiền?",
+   "ten": "Tùy chọn cho KS3105",
+   "nhom": [
+    [
+     "MÓN LẮP THÊM VÀ CÔNG DỤNG",
+     [
+      [
+       "Tời phụ 3,5 tấn",
+       "Có móc thứ hai để lật cột, xoay kèo trên không"
+      ],
+      [
+       "Cần phụ 4 m",
+       "Lên cao thêm khi hàng nhẹ, ví dụ tấm lợp, xà sứ"
+      ],
+      [
+       "Két làm mát dầu thủy lực",
+       "Cẩu liên tục nhiều giờ trong mùa nóng"
+      ],
+      [
+       "Cảnh báo ngắt quá tải",
+       "Nhà máy, tổng thầu lớn thường yêu cầu khi duyệt thiết bị"
+      ],
+      [
+       "Cảnh báo chạm cần",
+       "Làm việc ở nơi có vật cản phía trên"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Danh mục tùy chọn trong hồ sơ xe DFH1310A3 gắn KS3105 tại VietNhatCorp. Riêng tời phụ có giá niêm yết, các món khác báo theo cấu hình.",
+   "sau": [
+    "Chân chống trước của KS3105 mở 6,3 m, rộng hơn mức 5,7 m của KS2825. Đang quen đỗ xe cẩu 12 tấn thì phải chừa thêm 60 cm bề ngang."
+   ]
+  },
+  {
    "loai": "goi",
    "cau": "Phân vân có nên lắp tời phụ? Tả cho chúng tôi cách đội của anh chị đang dựng cột, dựng kèo.",
    "zalo": "Hỏi bản có tời phụ"
