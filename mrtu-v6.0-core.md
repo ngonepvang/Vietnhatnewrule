@@ -238,7 +238,7 @@ Lưu ý trụ Trust: minh bạch dữ liệu thể hiện bằng **ghi tên tài
 
 Toàn bộ tầng hình thức thuộc `Haravan.md`: luật thẻ & CSS inline (H1) · bảng màu (H2) · typography & khoảng cách (H3) · thư viện HTML từng khối (H4) · CTA (H5) · khối chốt cuối trang 5 phần (H6) · khối biên tập (H7) · định mức số chữ (H8) · quy cách file đầu ra (H9) · bảng kiểm P1–P22 (H10).
 
-Bản `Haravan.md` hiện hành là **6.H.6 (SKILL)**. Trước khi xuất HTML phải **kiểm vai file** theo `00-LOAD-mrtu.md` mục **L2.1** — đã có sự cố `Haravan.md` bị ghi đè bằng nội dung của chính file này, hệ mất tầng trình bày mà không ai biết.
+Bản `Haravan.md` hiện hành là **6.H.7 (SKILL)**. Trước khi xuất HTML phải **kiểm vai file** theo `00-LOAD-mrtu.md` mục **L2.1** — đã có sự cố `Haravan.md` bị ghi đè bằng nội dung của chính file này, hệ mất tầng trình bày mà không ai biết.
 
 Luật nạp và dòng xác nhận: `00-LOAD-mrtu.md` mục L3–L5. Xung đột: L6. Sửa quy tắc trình bày dùng `~~6.H`, **không** sửa ở file này.
 

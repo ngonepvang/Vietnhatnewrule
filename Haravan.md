@@ -1,5 +1,5 @@
 INSTRUCTION v6.H — HARAVAN PRESENTATION LAYER (SKILL)
-Phiên bản 6.H.6 · Cập nhật 23/12/2026
+Phiên bản 6.H.7 · Cập nhật 27/12/2026
 Tách từ Instruction v6.0 (mục 14, 14B, 15 + các dòng checklist/Quality Gate về hình thức).
 File này tự chứa: đọc một mình là làm được HTML Haravan đúng chuẩn.
 
@@ -19,7 +19,7 @@ Thứ tự nạp khi viết bài HTML: v6.0 (quy tắc) → v6.H (trình bày) �
 
 Xác nhận nạp: trước khi xuất bài HTML, ghi đúng 1 dòng trong chat:
 
-Đã nạp: v6.0 + v6.H (6.H.6) + 6.x — loại trang: … — định mức chữ: …
+Đã nạp: v6.0 + v6.H (6.H.7) + 6.x — loại trang: … — định mức chữ: …
 Xác nhận đầu ra: ngay sau khi xuất file, ghi đúng 1 dòng trong chat:
 
 Đầu ra: 1 file [slug].html — khối biên tập trên cùng + nút 📋 Copy HTML + xem trước; nút chỉ copy thân bài sạch.
@@ -283,7 +283,7 @@ Chưa có giá thật: CTA là chỗ hứng nhu cầu giá. Viết "Nhận báo 
 
 <div style="border-top:1px solid rgba(255,255,255,0.2);padding-top:16px;">
 <p style="font-weight:bold;margin:0 0 10px;">Tại sao chọn VietNhatCorp</p>
-<p style="margin:0 0 10px;opacity:0.92;line-height:1.7;">Công ty TNHH Ô tô Chuyên dùng Việt Nhật — thành lập 2013, hơn 10 năm kinh nghiệm, 40 Ngô Gia Tự, Long Biên, Hà Nội.</p>
+<p style="margin:0 0 10px;opacity:0.92;line-height:1.7;">Công ty TNHH Ô tô Chuyên dùng Việt Nhật — thành lập 2019, đội ngũ trên 10 năm kinh nghiệm, 40 Ngô Gia Tự, Long Biên, Hà Nội.</p>
 <p style="margin:4px 0;">✅ Đại lý/đơn vị lắp chính hãng, CO/CQ đầy đủ</p>
 <p style="margin:4px 0;">✅ Kho xe đa dạng, sẵn giao theo từng thời điểm</p>
 <p style="margin:4px 0;">✅ Tư vấn miễn phí đúng model/cấu hình</p>
@@ -487,6 +487,8 @@ Mục H1–H10 áp dụng cho mọi Instruction con 6.x (6.1 Everdigm, 6.2 Soosa
 Tương thích tên mục cũ: bản con ghi "v6.0 mục 14 / 14B / 15 — Design System, màu, CTA, HTML" ⇒ đọc thành H1–H10 bản này. Bản con ghi "Quality Gate lỗi 11–14 (hình thức)" ⇒ đọc thành P1–P22.
 
 ▶️ H12. Nhật ký cập nhật
+27/12/2026 — v6.H.7. Sửa thông tin công ty ở khối chốt (H6): **thành lập 2019, đội ngũ trên 10 năm kinh nghiệm**. Cấm ghi "thành lập 2013" hoặc viết công ty có trên 10 năm; 10 năm là kinh nghiệm của đội ngũ.
+
 23/12/2026 — v6.H.6. Bổ sung luật **cấm dùng ảnh trùng lặp trong thân bài** tại H4.13, cổng quét H9.5 và tiêu chuẩn P18 (H10): trong cùng một bài viết tuyệt đối không dùng 1 ảnh quá 1 lần, kể cả khi tồn tại ở hai đường dẫn `/files/` và `/products/` hoặc dưới dạng ảnh lật ngang (mirror). Cập nhật phiên bản 6.H.5 → 6.H.6.
 
 03/11/2026 — v6.H.5. Theo yêu cầu người dùng: đầu ra ~ss* trở lại 1 file có nút Copy + khối biên tập trên cùng, thay cho mô hình "file thân bài trơn + khối biên tập trong chat" của 6.H.2. Giữ bài học Dongfeng B180 bằng cách tách vỏ file và chuỗi thân bài: nút Copy chỉ lấy chuỗi thân bài trong textarea src, mọi luật sạch (P13–P15, P19–P22) áp lên chuỗi đó; cấm Ctrl+A cả trang. Viết lại H7 (vị trí đầu file, mẫu hộp vàng HTML 9 trường, vẫn in tóm tắt trong chat) và H9 (cấu trúc 3 lớp, quy cách chuỗi thân bài, dòng hướng dẫn dùng, cổng quét trên chuỗi thân bài + lượt kiểm link ảnh). Lượt kiểm link ảnh thêm sau lỗi thật bài Tadano GR-120NL-1 (03/11/2026): ghép URL ảnh thiếu một dấu _ (__8_1024x1024 thay vì __8__1024x1024) ⇒ 6 ảnh không hiện. Cập nhật chéo: frontmatter (version, updated, companions thêm mrtu-v6.6-cau-cu.md, LOAD-2.4), H0.1 (~~6.6, dòng xác nhận đầu ra mới), H1 (cảnh báo áp lên chuỗi copy), H2 (màu khối biên tập), H10 (sửa P13, P15, P18, P19, P20), H11 (thêm 6.6). Ảnh hưởng file khác: 00-LOAD-mrtu.md → LOAD-2.4; mrtu-v6.0-core.md mục 3, 13 và mục 20 dòng "nút copy" còn ghi theo mô hình cũ — chờ sửa bằng ~~6.0 (đến khi sửa, theo L6 điểm 1: quy cách file đầu ra → Haravan.md thắng). Phiên bản: 6.H.4 → 6.H.5.

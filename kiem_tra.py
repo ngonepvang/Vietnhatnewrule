@@ -22,8 +22,9 @@ def noi_dung(cu, moi):
     a, b = (pathlib.Path(p).read_text(encoding="utf-8-sig") for p in (cu, moi))
     la, lb = attr(a, "a", "href"), attr(b, "a", "href")
     noi = lambda s: {re.sub(r"^https?://(www\.)?vietnhatcorp\.net", "", x) for x in s if re.match(r"(https?://(www\.)?vietnhatcorp\.net)?/(products|collections|pages|blogs)/", x)}
+    anh = lambda s: {re.sub(r"^(https?:)?//", "", x) for x in s}
     tl = lambda s: {x for x in s if re.search(r"\.pdf|drive\.google", x, re.I)}
-    for ten, mat in (("mất ảnh", attr(a, "img", "src") - attr(b, "img", "src")), ("mất video", attr(a, "iframe", "src") - attr(b, "iframe", "src")),
+    for ten, mat in (("mất ảnh", anh(attr(a, "img", "src")) - anh(attr(b, "img", "src"))), ("mất video", attr(a, "iframe", "src") - attr(b, "iframe", "src")),
                      ("mất catalogue", tl(la) - tl(lb)), ("mất link nội bộ", noi(la) - noi(lb)), ("mất thông số", so(a) - so(b))):
         if mat: chan(f"{ten} ({len(mat)}): {ds(mat)}")
     n, m = len(chu(a)), len(chu(b))

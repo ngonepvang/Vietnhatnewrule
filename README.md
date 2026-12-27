@@ -40,7 +40,7 @@
 | `kiem_tra.py` | Kiểm bài trước khi ghi web, kiểm repo trước khi gộp |
 | `00-LOAD-mrtu.md` | Bộ nạp & luật ưu tiên khi xung đột giữa các file |
 | `mrtu-v6.0-core.md` | Quy chuẩn nội dung Mr Tú v6.0.15 (intent, chống ăn thịt, luật khuyết dữ liệu 10.1, Quality Gate C1–C25) |
-| `Haravan.md` | Quy chuẩn HTML inline CSS Haravan v6.H.6 (bảng màu, khối HTML, định mức chữ, bảng kiểm P1–P22) |
+| `Haravan.md` | Quy chuẩn HTML inline CSS Haravan v6.H.7 (bảng màu, khối HTML, định mức chữ, bảng kiểm P1–P22) |
 | `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` | Sitemap 10 tầng, Ma trận phân vai, Sổ đăng ký từ khóa & Danh sách xung đột cụm Xe tải gắn cẩu |
 | `nghien-cuu-tu-khoa-xe-tai-gan-cau.md` | Báo cáo nghiên cứu từ khóa tổng thể (GSC + Google Suggest VN + phân vai đồng nghĩa) |
 | `bo_tu_khoa_xe_tai_gan_cau.csv` | Bảng hạt giống từ khóa kèm số GSC thực tế để nạp Keyword Planner / Spineditor / Ahrefs |
