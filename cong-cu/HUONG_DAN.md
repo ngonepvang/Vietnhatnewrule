@@ -6,6 +6,7 @@ Dùng cho Claude khi chạy theo lịch hoặc khi chủ web nhắn "làm tiếp
 - **Không giới hạn số trang mỗi đêm** (chủ web chốt 27/12/2026). Làm hết lô 5 trang này thì sang lô 5 trang kế tiếp, tới khi máy tắt, hết việc hoặc hết hạn mức.
 - Mỗi lô đăng, kiểm tra, ghi sổ và gộp vào main xong rồi mới sang lô sau, để tắt máy giữa chừng không mất việc.
 - Trang có `trang_manh` = CÓ làm **sau cùng**, khi các trang khác đã hết. Đã sửa thì 14 ngày sau mới đụng lại.
+- Dòng nào trong `phan-vai-url.csv` ghi "CẤM viết lại", "ĐÃ XONG", "đã gộp" hoặc trang đang ẩn, đang 301: bỏ qua.
 - Không hạ chất lượng để chạy nhanh. Trang thiếu số liệu thì viết ngắn, không độn chữ.
 - Không xoá, ẩn, 301, đổi slug, đổi giá. Không dùng `force=true`. Gặp trang cần các việc này thì ghi vào danh sách chờ hỏi.
 - Không bịa số, dự án, khách hàng, giá. Số chỉ lấy từ bài cũ, catalogue PDF gắn trong bài cũ, hoặc trang hãng.
@@ -14,6 +15,9 @@ Dùng cho Claude khi chạy theo lịch hoặc khi chủ web nhắn "làm tiếp
 
 ## Khoá chạy
 File `dang-chay.txt` ở nhánh main, một dòng giờ UTC dạng ISO. Đầu lượt: nếu giờ trong file mới hơn 75 phút thì lượt khác đang chạy, **dừng ngay, không làm gì**. Nếu không thì ghi giờ hiện tại, gộp vào main rồi làm. Cập nhật lại giờ sau mỗi lô. Kết thúc thì xoá trắng nội dung file.
+
+## Viết song song
+Chủ web đồng ý viết nhiều bài cùng lúc. Dùng tối đa 4 trợ lý (Agent), mỗi trợ lý 4 trang **cùng một cụm** để không trùng ý, trùng câu. Trợ lý chỉ đọc, soạn `noi-dung/<slug>.json` và dựng thử. Trợ lý **không đăng, không commit, không sửa file khác**. Lượt chính soát từng bài rồi mới commit và đăng.
 
 ## Các bước
 1. `git pull` main. Đọc `SKILL_Cach_Viet.md`, `LUAT_AN_TOAN_DU_LIEU.md`, file này và một JSON mẫu trong `noi-dung/`.
