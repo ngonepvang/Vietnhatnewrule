@@ -68,6 +68,14 @@ Chủ web đồng ý viết nhiều bài cùng lúc. Dùng tối đa 4 trợ lý
 
 Tiêu đề, câu hỏi, câu dẫn không chép giữa các trang. Đổi thứ tự khối cho khác nhau.
 
+## Thứ tự và mức kỹ (chủ web chốt 28/12/2026)
+
+- **Đưa hết bài lên trước, ảnh tính sau.** Không dừng, không chờ, không hỏi vì thiếu ảnh. Ảnh đang có mà sạch và đúng xe thì dùng, còn lại bỏ khối `anh`. Chủ web tự bổ sung ảnh sau. Các luật cấm về ảnh vẫn giữ.
+- **Catalogue tự tìm:** hungtrieu.vn hoặc file catalogue của hãng trên mạng, đúng mã máy là dùng được. Không tìm thấy thì viết theo số trong bài cũ, không để trang nằm chờ.
+- **Trang cẩu XCMG** chỉ để lấy tương tác: làm gọn, xếp sau các nhóm khác.
+- **Thứ tự:** xe tải gắn cẩu (xtgc) theo `hien_thi_90n` từ cao xuống, xe chữa cháy, cẩu cũ, cẩu gập, phun nước, mâm quay và phụ tùng, xe điện, rác điện, nền móng, bê tông, nâng người, rồi cẩu XCMG. Trang mạnh sau cùng.
+- Xe tải gắn cẩu gom theo hãng cẩu để dùng chung một bảng tải đúng mã. Các trang chung mã cẩu phải khác Purple Cow, khác câu, khác FAQ: khai thác phần xe nền (tải còn lại, chiều dài thùng, trục, đường đi được).
+
 ## Danh sách chờ đăng (làm đầu tiên)
 
 `cho-dang.csv` là các bài đã soạn và đã soát, chưa đăng vì máy chủ web tắt. Đầu mỗi lượt:
