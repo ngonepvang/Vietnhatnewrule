@@ -11,13 +11,14 @@
 - Xe rác Hino 22 khối: tải cho phép, tự trọng, đời xe (hồ sơ ghi Euro 4).
 - Xe rác Chenglong 22 khối: mô-men máy (số cũ 1.300 Nm sai, đã bỏ), tự trọng. Thư viện ảnh còn 2 ảnh có logo MTC, cần thay.
 - Xe rác Isuzu 6 khối: tự trọng, bảo hành.
+- JAC N900 Plus: bài cũ ghi lẫn 170 PS và 154 kW. Bài mới dùng 154 kW theo mã máy B4.5EV210. Xác nhận theo giấy; bảo hành mấy năm, có tời không?
+- Isuzu FRR650 nâng đầu: xe đang bán dùng máy 4HK1E4CC 140 kW hay 4HK1E5S 150 kW?
+- Isuzu FRR650 cứu hộ: chiều cao, khoảng cách trục theo giấy, sức kéo tời, bảo hành.
+- Chenglong 3 chân nóc thấp: mã động cơ, lốp, hộp số, khối lượng toàn bộ. Thư viện ảnh còn ảnh lộ biển số, nên gỡ.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
-- `/products/xe-cuu-ho-giao-thong-2-chuc-nang-isuzu-frr650`: số lệch với giấy 10127/NVICC09-01/26-00 (dài 9.300 mm, tự trọng 6.305 kg, chở 4.500 kg, vừa kéo vừa chở 2.430 kg).
-- `/products/xe-nang-dau-jac-n750-plus-e5-7-tan`: bỏ lời khách anh Thục, anh Long nếu không có căn cứ.
-- `/products/xe-nang-dau-isuzu-frr650-6-tan`: bỏ lời khách "Ông Trần Văn A".
-- `/products/xe-nang-dau-cho-may-9-tan-jac-n900-plus`: gọi 9 tấn nhưng tải 8.000 kg, phải nói rõ.
+- `/products/xe-nang-dau-cho-may-chenglong-4-chan` (trang mạnh, chỉ sửa nhẹ): ghi N900 3 chân 9.000 kg (đúng 2 chân, 8.000 kg), Isuzu 6.000 kg (đúng 5.500 kg); "từ năm 2012, hơn 500 xe" không có căn cứ.
 - `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: số STC550T lệch trang sản phẩm.
 - `/blogs/news/cau-hyundai-everdigm-hlc-12015-12-tan`: ảnh AI chưa ghi "Ảnh minh họa".
 
