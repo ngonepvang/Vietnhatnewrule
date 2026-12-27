@@ -24,7 +24,7 @@ Chủ web đồng ý viết nhiều bài cùng lúc. Dùng tối đa 4 trợ lý
 
 ## Các bước
 1. `git pull` main. Đọc `SKILL_Cach_Viet.md`, `LUAT_AN_TOAN_DU_LIEU.md`, file này và một JSON mẫu trong `noi-dung/`.
-2. Chọn trang trong `phan-vai-url.csv`: bỏ trang đã có trong `da-lam.csv`; bỏ tạm trang mạnh; ưu tiên `uu_tien` = 1, rồi `hien_thi_90n` cao, loại Product trước. Trong cùng mức, làm trước bài kiểu cũ (chữ bọc `color:#000000`, tiêu đề ✅ 🔰, văn mẫu). Bài đã có đủ bảng thông số chuẩn từ tháng 11/2026 thì làm sau.
+2. Làm mục "Lượt sau làm sớm" trong `cho-xu-ly.md` trước. Sau đó chọn trang trong `phan-vai-url.csv`: bỏ trang đã có trong `da-lam.csv`; bỏ tạm trang mạnh; ưu tiên `uu_tien` = 1, rồi `hien_thi_90n` cao, loại Product trước. Trong cùng mức, làm trước bài kiểu cũ (chữ bọc `color:#000000`, tiêu đề ✅ 🔰, văn mẫu). Bài đã có đủ bảng thông số chuẩn từ tháng 11/2026 thì làm sau.
 3. `haravan_get_by_url` (`include_html=false`) lấy `id`; `read_many` lấy nội dung và `updated_at`.
 4. Có link catalogue Drive thì đọc bằng connector Google Drive. File scan thì tải về, đổi sang ảnh và đọc bằng mắt. Lấy bảng tải thật.
 5. Xem ảnh trước khi dùng. Ảnh có dấu sao Gemini là ảnh AI: ghi "Ảnh minh họa", không làm ảnh đầu bài. Không dùng ảnh lộ biển số.
@@ -33,7 +33,7 @@ Chủ web đồng ý viết nhiều bài cùng lúc. Dùng tối đa 4 trợ lý
 8. Commit lên nhánh mới, push, lấy mã commit 40 ký tự.
 9. `publish_from_repo` với commit, sha256 và `updated_at` vừa đọc. Đọc `warnings`.
 10. Mở trang thật kiểm tra ảnh, link. Ghi `da-lam.csv`, nhật ký, rồi PR và gộp vào main.
-11. Báo chủ web: tên trang đã đăng, lỗi đã sửa, số liệu còn thiếu. Ngắn gọn.
+11. Ghi câu hỏi và lỗi phát hiện ở trang khác vào `cho-xu-ly.md`. Báo chủ web: tên trang đã đăng, lỗi đã sửa, số liệu còn thiếu. Ngắn gọn.
 
 ## Khối trong JSON (`khoi`)
 | loai | Trường | Ghi chú |
