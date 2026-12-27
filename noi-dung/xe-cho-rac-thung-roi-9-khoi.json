@@ -1,0 +1,354 @@
+{
+ "url": "/products/xe-cho-rac-thung-roi-9-khoi",
+ "type": "product",
+ "id": "1068966181",
+ "breadcrumb": [
+  [
+   "/collections/xe-mt",
+   "Xe môi trường"
+  ],
+  "Xe chở rác thùng rời 9 khối"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Một xe, một lái, luân phiên tới ba thùng 9 khối",
+   "so": [
+    [
+     "9",
+     "khối",
+     "Mỗi thùng rời"
+    ],
+    [
+     "5.000",
+     "kg",
+     "Tải trọng cho phép"
+    ],
+    [
+     "11",
+     "tấn",
+     "Tổng tải trọng"
+    ],
+    [
+     "150",
+     "kW",
+     "Công suất, Euro 5"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe chở rác thùng rời 9 khối</strong> dùng cần móc thủy lực, dân trong nghề gọi là hooklift hoặc amroll. Xe thả thùng rỗng xuống, móc thùng đầy lên rồi đi. Lái ngồi trong cabin điều khiển, không cần người đứng đuôi.",
+    "Khác với xe cuốn ép đi gom từng nhà, xe này phục vụ những chỗ rác ra đều một nơi. Thùng nằm tại chỗ hứng rác cả ngày, xe chỉ tới lúc cần đổi."
+   ],
+   "ten_hop": "Đúng việc",
+   "ten_khong": "Sai việc",
+   "hop": [
+    "Chợ, nhà máy, khu chung cư có sân đặt thùng",
+    "Điểm tập kết cho xe gom đẩy tay",
+    "Xà bần, phế liệu, trong mức 5.000 kg"
+   ],
+   "khong": [
+    "Gom rác từng nhà dọc phố",
+    "Nơi không có nền cứng để hạ thùng",
+    "Chỗ vướng mái che, dây điện phía trên"
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Cần móc làm việc thế nào",
+   "doan": "Hai ảnh dưới là lúc thùng nằm trên khung và lúc dựng lên đổ.",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/xe_hooklift_9_kh_i_grande.jpg",
+     "alt": "Xe hooklift chở rác thùng rời Isuzu, thùng xanh nằm trên khung xe",
+     "h3": "Thùng nằm trên khung, khóa lại mới chạy",
+     "doan": "Đuôi thùng có bánh lăn để tì xuống đất khi kéo lên, hạ xuống. Nền đất mềm thì bánh này lún, nên chỗ đặt thùng cần đổ bê tông hoặc lót tấm thép.",
+     "chu_thich": "Xe trong ảnh lắp trên nền Isuzu FVR 900, khác nền xe 11 tấn trong bảng thông số."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/xe_ch__r_c_th_ng_r_i_b1a6539d62d84db9bc0caca90428814d_grande.jpg",
+     "alt": "Xe chở rác thùng rời đang nâng thùng đổ rác, cửa sau mở",
+     "h3": "Tới bãi thì đổ như xe ben",
+     "doan": "Cùng một cần móc, xe dựng thùng lên cho rác tuột ra cửa sau. Thùng trong ảnh có nắp đậy phía trên, đi đường rác nhẹ không bay ra ngoài.",
+     "chu_thich": "Kiểu thùng, nắp và cửa đóng theo yêu cầu, chốt bản vẽ khi đặt."
+    }
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Mua thêm thùng, khoan mua thêm xe",
+   "doan": [
+    "Xe cuốn ép đi về bãi thì tuyến gom phải chờ. Với thùng rời, xe vắng mặt mà rác vẫn có chỗ chứa. Tổng sức chứa đi theo số thùng:"
+   ],
+   "thanh": [
+    {
+     "so": 27,
+     "nhan": "27 khối",
+     "chu": "1 xe với 3 thùng"
+    },
+    {
+     "so": 18,
+     "nhan": "18 khối",
+     "chu": "1 xe với 2 thùng"
+    },
+    {
+     "so": 9,
+     "nhan": "9 khối",
+     "chu": "1 xe với 1 thùng"
+    }
+   ],
+   "sau": [
+    "Dùng ba thùng thì xe đang chở một, hai thùng còn lại nằm hứng rác ở hai điểm. Giới hạn nằm ở số chuyến lái chạy nổi trong ca. Bãi càng xa, thùng thứ ba càng dễ phải nằm đầy mà chờ."
+   ],
+   "nguon": "Phép nhân từ thùng 9 m³. Số thùng 1–3 theo cách dùng ghi trong hồ sơ xe."
+  },
+  {
+   "loai": "thanh",
+   "h2": "5 tấn cho 9 khối: chịu được rác nặng",
+   "doan": "Tổng tải trọng 11.000 kg chia ra:",
+   "thanh": [
+    {
+     "so": 5805,
+     "nhan": "khoảng 5.805 kg",
+     "chu": "xe nền, cần móc và phần chuyên dùng"
+    },
+    {
+     "so": 5000,
+     "nhan": "5.000 kg",
+     "chu": "tải trọng cho phép"
+    },
+    {
+     "so": 195,
+     "nhan": "195 kg",
+     "chu": "ba người trên cabin"
+    }
+   ],
+   "sau": [
+    "Lấy 5.000 kg chia 9 khối được khoảng 555 kg mỗi khối. Rác sinh hoạt đổ rời ít khi nặng tới vậy, nên thường đầy thùng trước. Xà bần thì ngược lại, chưa được nửa thùng đã đủ 5 tấn, phải kẻ vạch bên trong để người xúc biết điểm dừng."
+   ],
+   "nguon": "11.000 và 5.000 kg theo hồ sơ xe. 5.805 kg là phần còn lại khi tính ba người 195 kg, số chính thức xem giấy đăng kiểm."
+  },
+  {
+   "loai": "goi",
+   "cau": "Có mấy điểm đặt thùng, mỗi điểm bao lâu thì đầy? Chúng tôi tính giúp nên mua hai hay ba thùng.",
+   "zalo": "Tính số thùng"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số xe hooklift 9 khối",
+   "ten": "Xe chở rác thùng rời 9 khối, tổng tải 11 tấn",
+   "nhom": [
+    [
+     "XE VÀ TẢI",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "6.060 × 2.280 × 2.810 mm"
+      ],
+      [
+       "Tổng tải trọng",
+       "11.000 kg"
+      ],
+      [
+       "Tải trọng cho phép",
+       "5.000 kg"
+      ],
+      [
+       "Khoảng sáng gầm xe",
+       "210 mm"
+      ],
+      [
+       "Số chỗ ngồi",
+       "3 người"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ",
+     [
+      [
+       "Loại",
+       "Diesel, 4 xi lanh thẳng hàng, tăng áp, phun điện tử"
+      ],
+      [
+       "Dung tích xi lanh",
+       "5.193 cc"
+      ],
+      [
+       "Công suất",
+       "150 kW (205 PS) tại 2.600 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "637 Nm tại 1.600 vòng/phút"
+      ],
+      [
+       "Khí thải",
+       "Euro 5"
+      ],
+      [
+       "Hộp số",
+       "6 số tiến, 1 số lùi"
+      ],
+      [
+       "Vận tốc tối đa",
+       "91,7 km/h"
+      ],
+      [
+       "Khả năng vượt dốc",
+       "35%"
+      ],
+      [
+       "Bình nhiên liệu",
+       "100 lít"
+      ]
+     ]
+    ],
+    [
+     "PHẦN THÙNG",
+     [
+      [
+       "Dung tích",
+       "9 m³"
+      ],
+      [
+       "Cơ cấu nâng hạ",
+       "Hooklift (amroll), điều khiển trong cabin"
+      ],
+      [
+       "Hệ thống ép",
+       "Ép rác cưỡng bức kiểu trượt"
+      ],
+      [
+       "Thủy lực",
+       "Van điều khiển thủy lực độc lập"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp. Công suất, mô-men trùng với dòng Isuzu FRR90 Euro 5 mà Isuzu Việt Nam công bố. Khi nhận xe đối chiếu giấy đăng kiểm.",
+   "sau": [
+    "Hồ sơ này ghi thùng có hệ thống ép, còn xe trong ảnh dùng thùng nắp lật không ép. Hai kiểu khác nhau về giá và trọng lượng, nên nói rõ cần kiểu nào trước khi nhận báo giá."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Đặt thùng ở đâu thì tiện",
+   "the": [
+    [
+     "Chợ",
+     "Rác dồn vào cuối buổi. Thả thùng từ sáng, chiều móc đi, sân chợ không phải chất đống chờ xe."
+    ],
+    [
+     "Nhà máy",
+     "Mỗi loại rác một thùng riêng: bao bì, phế liệu, rác sinh hoạt. Phân loại sẵn thì bán phế liệu cũng dễ."
+    ],
+    [
+     "Công trình đô thị",
+     "Chứa xà bần, gỗ vụn trong lúc phá dỡ. Nhớ canh vạch tải, không canh miệng thùng."
+    ],
+    [
+     "Điểm tập kết của phường",
+     "Xe gom đẩy tay lên bệ rồi trút xuống thùng. Làm bệ cao ngang miệng thùng thì công nhân đỡ phải xúc."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Đo sân trước khi đặt xe",
+   "cau": [
+    "Từ mép thùng tới tường còn bao nhiêu mét để xe lùi vào móc và kéo thùng lên?",
+    "Khoảng trống phía trên có đủ cho cần móc và thùng khi dựng đổ không?",
+    "Tải 5.000 kg đã trừ trọng lượng vỏ thùng chưa? Mỗi vỏ thùng nặng bao nhiêu?",
+    "Thùng mua thêm sau này có cùng cỡ móc và khoảng cách ray với thùng đầu không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Nguy hiểm nằm ở lúc móc và lúc đổ",
+   "muc": [
+    "Không đứng giữa thùng và đuôi xe khi cần móc đang kéo.",
+    "Không dựng thùng dưới đường dây điện. Nhìn lên trước, bấm nút sau.",
+    "Chưa thấy khóa thùng vào hết thì chưa được lăn bánh.",
+    "Không hạ thùng trên dốc, thùng có bánh lăn sẽ tự trôi."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nếu cần gom dọc tuyến",
+   "link": [
+    [
+     "/products/xe-cuon-ep-rac-6-khoi-isuzu",
+     "Đi từng phố, gắp thùng 240–660 lít",
+     "Xe cuốn ép rác Isuzu 6 khối"
+    ],
+    [
+     "/products/xe-cho-rac-5-khoi-isuzu",
+     "Xe nhỏ cho đường khu dân cư",
+     "Xe chở rác Isuzu 5 khối"
+    ],
+    [
+     "/products/chenglong-cuon-ep-rac-22-khoi",
+     "Chở 10 tấn một chuyến",
+     "Xe cuốn ép rác Chenglong 22 khối"
+    ],
+    [
+     "/products/xe-cuon-ep-rac-22-khoi-hino",
+     "Bãi đổ xa, xe 3 chân",
+     "Xe cuốn ép rác Hino 22 khối"
+    ],
+    [
+     "/collections/xe-mt",
+     "Các dòng xe vệ sinh",
+     "Danh mục xe môi trường"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Giải đáp về xe thùng rời",
+   "cau": [
+    [
+     "Hooklift và amroll có phải một loại xe?",
+     "Phải. Đều là xe có cần móc kéo thùng lên lưng. Tên khác nhau do thói quen gọi."
+    ],
+    [
+     "Đổi một thùng mất bao lâu?",
+     "Thường vài phút nếu sân đủ rộng và thùng đặt thẳng. Lùi chỉnh nhiều lần mới là chỗ mất thời gian, nên kẻ vạch sẵn vị trí đặt thùng."
+    ],
+    [
+     "Có thể mua một xe trước, thêm thùng sau không?",
+     "Được. Giữ lại bản vẽ thùng đầu, nhất là cỡ móc, chiều cao móc và khoảng cách ray, để thùng sau lắp vừa."
+    ],
+    [
+     "Xe thùng rời hay xe ép rác kinh tế hơn?",
+     "Rác tập trung một chỗ thì thùng rời ít người, ít chờ. Rác rải dọc phố thì xe ép hơn hẳn, vì xe thùng rời không tự gắp thùng nhựa."
+    ],
+    [
+     "Thùng 9 khối chở đất đá được không?",
+     "Về cân thì trong mức 5.000 kg. Đất đá nặng hơn rác nhiều lần nên chỉ xúc một phần thùng, và nên đặt thùng thép dày hơn loại chở rác."
+    ],
+    [
+     "Đặt thùng ngoài vỉa hè có cần xin phép không?",
+     "Có, vỉa hè và lòng đường do địa phương quản lý, nên hỏi phường trước. Đặt trong khuôn viên của mình thì chỉ cần giữ lối cho xe chữa cháy."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Bắt đầu với một xe và mấy thùng?",
+   "phu": "Gửi ảnh sân đặt thùng, loại rác và quãng đường tới bãi. Chúng tôi góp ý kiểu thùng, số thùng và chỗ xoay xe.",
+   "ly_do": [
+    "Đóng thùng theo loại rác và mặt bằng",
+    "Động cơ Euro 5, chứng từ và kiểm định khi giao xe",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Hướng dẫn lái móc, hạ và đổ thùng"
+   ],
+   "tags": "xe chở rác thùng rời 9 khối | xe hooklift 9 khối | xe amroll chở rác | xe chở rác thùng rời Isuzu | xe rác 9m3",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

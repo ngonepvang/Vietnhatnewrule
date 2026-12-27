@@ -1,0 +1,343 @@
+{
+ "url": "/products/xe-cuon-ep-rac-22-khoi-hino",
+ "type": "product",
+ "id": "1069079040",
+ "breadcrumb": [
+  [
+   "/collections/xe-mt",
+   "Xe môi trường"
+  ],
+  "Xe cuốn ép rác Hino 22 khối"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Xe 3 chân cho tuyến bãi xa: 22 khối một chuyến, máy 280 PS",
+   "so": [
+    [
+     "22",
+     "khối",
+     "Thùng chứa rác"
+    ],
+    [
+     "24",
+     "tấn",
+     "Tổng tải trọng"
+    ],
+    [
+     "280",
+     "PS",
+     "Động cơ J08E-WD"
+    ],
+    [
+     "15.000",
+     "kgf",
+     "Lực ép lớn nhất"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Bãi rác càng dời xa phố, tiền dầu càng ăn vào đơn giá thu gom. <strong>Xe cuốn ép rác Hino 22 khối</strong> sinh ra cho đúng bài toán đó: gom một lần cho nhiều, chạy đường dài ít chuyến hơn.",
+    "Đổi lại, xe dài 8,7 m, nặng tối đa 24 tấn. Nó hợp đứng ở trạm trung chuyển hay trục đường lớn, còn việc luồn khu dân cư nên để xe nhỏ làm rồi sang rác lại."
+   ],
+   "ten_hop": "Nên lấy khi",
+   "ten_khong": "Đừng lấy khi",
+   "hop": [
+    "Bãi đổ cách điểm gom vài chục cây số",
+    "Có trạm trung chuyển hoặc đội xe nhỏ gom trước",
+    "Khu công nghiệp, nhà máy đường nội bộ rộng"
+   ],
+   "khong": [
+    "Cả tuyến là đường cấm tải, cầu yếu",
+    "Mỗi ngày chỉ vài tấn rác",
+    "Chưa có bãi đậu và chỗ rửa cho xe 3 chân"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Bãi cách 30 km: chạy 60 km thay vì 240 km",
+   "doan": [
+    "Lấy lượng rác đầy một thùng 22 khối, chở về bãi cách điểm gom 30 km. Quãng đường đi về của xe lớn và xe 6 khối:"
+   ],
+   "thanh": [
+    {
+     "so": 240,
+     "nhan": "240 km",
+     "chu": "xe 6 khối, chạy 4 chuyến"
+    },
+    {
+     "so": 60,
+     "nhan": "60 km",
+     "chu": "Hino 22 khối, chạy 1 chuyến"
+    }
+   ],
+   "sau": [
+    "Xe lớn tốn dầu trên mỗi cây số hơn, nhưng không tốn gấp bốn. Bãi càng gần thì khoảng lợi này càng teo. Dưới chừng 10 km, thời gian đứng ép và chờ cân có khi mới là thứ quyết định."
+   ],
+   "nguon": "Ước lượng theo thể tích: 22 ÷ 6 = 3,67, làm tròn 4 chuyến, coi như hai xe ép chặt bằng nhau. Rác nặng thì tính lại theo tải ghi trên giấy đăng kiểm."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Rác của anh chị nặng cỡ nào thì 22 khối là vừa?",
+   "doan": "Xe hết chỗ hay hết tải trước, tùy rác nặng hay nhẹ. Cân một chuyến đang chạy, chia cho số khối rồi dò bảng:",
+   "ten": "Đầy 22 khối thì nặng bao nhiêu",
+   "cot": [
+    "Rác sau khi ép",
+    "Đầy thùng nặng"
+   ],
+   "hang": [
+    [
+     "250 kg/m³",
+     "5,5 tấn"
+    ],
+    [
+     "350 kg/m³",
+     "7,7 tấn"
+    ],
+    [
+     "450 kg/m³",
+     "9,9 tấn"
+    ],
+    [
+     "550 kg/m³",
+     "12,1 tấn"
+    ]
+   ],
+   "nguon": "Phép nhân để dò, không phải tải trọng cho phép của xe.",
+   "sau": [
+    "Xe ép rác 24 tấn hay gặp mức tải cho phép quanh 10 tấn. Vì vậy hai dòng đầu dư sức chở, dòng 450 đã sát mức, còn dòng 550 thì phải dừng khi thùng chưa đầy. Trước khi ký, yêu cầu người bán ghi tải cho phép của đúng chiếc xe vào hợp đồng."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Bãi đổ cách bao xa, mỗi ngày mấy tấn? Nhắn hai con số này để so xe 22 khối với đội xe nhỏ đang có.",
+   "zalo": "So phương án xe"
+  },
+  {
+   "loai": "anh",
+   "h2": "Hình dáng xe và bộ phận sau đuôi",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/xe_ch__r_c_22_kh_i_hino__2__grande.jpg",
+     "alt": "Minh họa xe cuốn ép rác Hino 22 khối nhìn ngang, hai cầu sau",
+     "h3": "Hai cầu sau đỡ phần đuôi nặng",
+     "doan": "Bộ cuốn ép dồn hết sức nặng ra sau cùng, nên xe cỡ này cần hai cầu sau. Khi xem xe, đo khoảng từ gầm máng cuốn tới mặt đường: lên dốc bãi rác, chỗ đó chạm trước tiên.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/xe__p_r_c_22_kh_i_hino__2__grande.jpg",
+     "alt": "Minh họa máng nạp và xi lanh ép phía sau xe rác Hino 22 khối",
+     "h3": "Máng nạp mở rộng ở đuôi",
+     "doan": "Xe nhỏ có thể đổ rác thẳng vào máng, hoặc lắp càng gắp để nhấc thùng nhựa. Càng gắp là món tùy chọn, không mặc nhiên có, nên chốt loại thùng cần gắp ngay lúc đặt xe.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Thùng Perform 700 hay inox 304?",
+   "doan": [
+    "Đây là lựa chọn làm giá thùng chênh nhiều nhất. Perform 700 là thép cường độ cao, chịu va và chịu mài tốt, hợp rác lẫn vật cứng. Điểm yếu là vẫn gỉ khi lớp sơn bong.",
+    "Inox 304 chịu nước rác tốt hơn hẳn, hợp rác chợ, rác thực phẩm, vùng ven biển. Bù lại đắt hơn và mềm hơn, gạch đá cọ lâu ngày sẽ xước, móp.",
+    "Ngân sách eo hẹp thì hỏi thêm phương án trộn: inox ở sàn và máng hứng nước, thép ở phần vách. Làm được hay không còn tùy bản vẽ thùng."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng số liệu Hino FM8JN7A cuốn ép rác",
+   "ten": "Xe cuốn ép rác Hino 22 khối",
+   "nhom": [
+    [
+     "PHẦN THÙNG",
+     [
+      [
+       "Dung tích",
+       "22 m³"
+      ],
+      [
+       "Vật liệu",
+       "Thép Perform 700 hoặc inox 304"
+      ],
+      [
+       "Lực ép",
+       "Đến 15.000 kgf"
+      ],
+      [
+       "Cấu tạo",
+       "Bàn đẩy rác, lưỡi cuốn ép, bàn trượt, cửa xả rác"
+      ],
+      [
+       "Hệ thủy lực",
+       "Nhập khẩu châu Âu"
+      ],
+      [
+       "Điều khiển",
+       "Bằng tay hoặc tự động, tùy chọn"
+      ],
+      [
+       "Lắp thêm",
+       "Camera lùi, hệ thống khử mùi, càng gắp đa năng"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE NỀN",
+     [
+      [
+       "Xe cơ sở",
+       "Hino FM8JN7A, hai cầu sau"
+      ],
+      [
+       "Động cơ",
+       "Diesel J08E-WD, 6 xi lanh thẳng hàng, tăng áp"
+      ],
+      [
+       "Dung tích xi lanh",
+       "7.684 cc"
+      ],
+      [
+       "Công suất",
+       "280 PS tại 2.500 vòng/phút"
+      ],
+      [
+       "Khí thải",
+       "Euro 4"
+      ],
+      [
+       "Hộp số",
+       "9 số tiến, 1 số lùi"
+      ],
+      [
+       "Tổng tải trọng",
+       "24.000 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "8.700 × 2.490 × 3.110 mm"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp. Tự trọng và tải cho phép thay đổi theo vật liệu thùng, xem giấy đăng kiểm của từng xe."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn cách bố trí xe 22 khối",
+   "the": [
+    [
+     "Đứng ở trạm trung chuyển",
+     "Xe điện, xe nhỏ gom trong ngõ rồi đổ sang. Xe lớn chỉ lo chạy đường trường, lái không phải len phố."
+    ],
+    [
+     "Gom dọc trục đường lớn",
+     "Đi ban đêm, dừng ở các cụm thùng to. Kiểm tra giờ cấm tải của từng tuyến trước khi xếp lịch."
+    ],
+    [
+     "Khu công nghiệp",
+     "Đi một vòng các nhà máy rồi về bãi. Rác công nghiệp nguy hại phải tách riêng, không đổ chung vào máng."
+    ],
+    [
+     "Tăng cường dịp lễ, Tết",
+     "Rác tăng dồn dập vài ngày. Một xe lớn đỡ được nhiều chuyến phát sinh cho đội xe nhỏ."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn điều phải ghi vào hợp đồng",
+   "cau": [
+    "Tải trọng cho phép chở là bao nhiêu kg, theo đúng vật liệu thùng đã chọn?",
+    "Xe đời nào, giấy kiểm định ghi mức khí thải mấy? Hồ sơ chúng tôi đang có ghi Euro 4.",
+    "Vách, sàn, máng cuốn dày bao nhiêu mm mỗi chỗ?",
+    "Bơm, van thủy lực hiệu gì, gioăng và lọc dầu mua ở đâu?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Xe càng to, điểm mù càng rộng",
+   "muc": [
+    "Lùi vào điểm gom phải có người ra hiệu, đứng ở chỗ tài xế nhìn thấy qua gương.",
+    "Đổ ở bãi rác thì chọn nền cứng, phẳng. Nền rác lún một bên, nâng cửa sau là xe nghiêng.",
+    "Không ép cố khi đồng hồ áp suất đã lên cao mà tấm ép đứng yên. Dừng lại, tìm vật kẹt.",
+    "Không chạy khi cửa sau chưa khóa hết chốt."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So với xe khác trong bãi",
+   "link": [
+    [
+     "/products/chenglong-cuon-ep-rac-22-khoi",
+     "Cùng cỡ, có sẵn số tải 10 tấn và độ dày inox",
+     "Xe cuốn ép rác Chenglong 22 khối"
+    ],
+    [
+     "/products/xe-cuon-ep-rac-6-khoi-isuzu",
+     "Xe gom trong phố, đi cặp với xe lớn",
+     "Xe cuốn ép rác Isuzu 6 khối"
+    ],
+    [
+     "/products/xe-cho-rac-thung-roi-9-khoi",
+     "Đặt thùng chờ ở nhà máy, chợ",
+     "Xe chở rác thùng rời 9 khối"
+    ],
+    [
+     "/collections/xe-thu-gom-rac-dien",
+     "Gom ngõ rồi đổ sang xe 22 khối",
+     "Xe thu gom rác điện"
+    ],
+    [
+     "/collections/xe-mt",
+     "Nhóm xe vệ sinh môi trường",
+     "Danh mục xe môi trường"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Trước khi trình duyệt mua xe",
+   "cau": [
+    [
+     "Xe Hino 22 khối chở được mấy tấn rác?",
+     "Tổng tải trọng là 24 tấn, đã gồm cả xe. Phần rác được chở tùy thùng thép hay inox nặng bao nhiêu, nên lấy số trên giấy đăng kiểm của xe sẽ nhận. Chúng tôi gửi khi báo giá."
+    ],
+    [
+     "Chọn Hino hay Chenglong cùng cỡ 22 khối?",
+     "Hino ngắn hơn, 8,7 m so với 9,58 m, và cho chọn thùng thép Perform 700 hoặc inox 304. Chenglong dùng inox 430, máy chuẩn Euro 5. Hỏi thêm giá và nơi bảo dưỡng gần đơn vị rồi hãy chốt."
+    ],
+    [
+     "Xe có vào được khu dân cư không?",
+     "Vào được đường ô tô tránh nhau thoải mái. Xe rộng gần 2,5 m, cao 3,11 m, nên dây điện, mái che và cành cây thấp là thứ phải khảo sát trước."
+    ],
+    [
+     "Có lắp được càng gắp thùng 240 và 660 lít không?",
+     "Càng gắp đa năng là món tùy chọn. Gửi ảnh và kích thước vành thùng đang dùng để đặt đúng loại."
+    ],
+    [
+     "Khử mùi trên xe rác có tác dụng không?",
+     "Bớt mùi lúc nạp và lúc chạy, không thay được việc rửa thùng cuối ca. Nước rác đọng ở máng mới là nguồn mùi chính."
+    ],
+    [
+     "Lái chính cần hạng bằng nào?",
+     "Xe tải trên 7,5 tấn cần bằng hạng C. Nên cho lái chạy thử xe 3 chân không tải vài buổi trước khi giao tuyến."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đang tính thay mấy xe nhỏ bằng một xe Hino?",
+   "phu": "Gửi số tấn rác mỗi ngày, cự ly tới bãi và loại thùng muốn đóng. Chúng tôi lập bảng so số chuyến.",
+   "ly_do": [
+    "Đóng thùng theo yêu cầu: thép Perform 700 hoặc inox 304",
+    "Chứng từ, kiểm định đầy đủ khi giao xe",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Hướng dẫn vận hành hệ thủy lực khi giao xe"
+   ],
+   "tags": "xe cuốn ép rác Hino 22 khối | xe ép rác Hino 22m3 | xe chở rác Hino | Hino FM8JN7A ép rác | xe ép rác 3 chân",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

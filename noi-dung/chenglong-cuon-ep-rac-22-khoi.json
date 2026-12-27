@@ -1,0 +1,396 @@
+{
+ "url": "/products/chenglong-cuon-ep-rac-22-khoi",
+ "type": "product",
+ "id": "1071552706",
+ "breadcrumb": [
+  [
+   "/collections/xe-mt",
+   "Xe môi trường"
+  ],
+  "Xe cuốn ép rác Chenglong 22 khối"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Chở 10 tấn rác, tới bãi xả sạch thùng trong 18 giây",
+   "so": [
+    [
+     "10.000",
+     "kg",
+     "Khối lượng cho phép chở"
+    ],
+    [
+     "23",
+     "m³",
+     "Thể tích thùng theo hồ sơ"
+    ],
+    [
+     "18",
+     "giây",
+     "Thời gian xả rác"
+    ],
+    [
+     "270",
+     "mã lực",
+     "Yuchai Euro 5"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe cuốn ép rác Chenglong 22 khối</strong> là tên quen gọi. Mở hồ sơ ra, thùng ghi 23 m³ và tải cho phép 10.000 kg. Khi làm dự toán hay hồ sơ thầu, anh chị dùng hai số này, đừng lấy số 22 trong tên.",
+    "Xe 3 chân 6x4, sản xuất năm 2025 tại Việt Nam, thùng inox 430. Người mua thường đã có đội xe nhỏ và cần một chiếc chở nặng về bãi. Nếu chưa có trạm trung chuyển, xe dài 9,58 m sẽ rất khó xoay trong phố cũ."
+   ],
+   "ten_hop": "Đơn vị nên xem",
+   "ten_khong": "Nên bỏ qua nếu",
+   "hop": [
+    "Công ty môi trường chở từ trạm về bãi",
+    "Khu công nghiệp, khu chế xuất nhiều nhà máy",
+    "Tuyến có thùng xe gom đẩy tay, cần càng gắp"
+   ],
+   "khong": [
+    "Phố hẹp, ngã ba xe 9,58 m không cua nổi",
+    "Lượng rác chưa đủ nửa thùng mỗi ngày",
+    "Gói thầu chỉ định thùng inox 304"
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu để đưa vào hồ sơ",
+   "ten": "Ô tô chở rác Chenglong, sản xuất 2025",
+   "nhom": [
+    [
+     "KÍCH THƯỚC, KHỐI LƯỢNG",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "9.580 × 2.500 × 3.430 mm"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "24.000 kg"
+      ],
+      [
+       "Khối lượng cho phép chở",
+       "10.000 kg"
+      ],
+      [
+       "Thể tích thùng ép rác",
+       "23 m³"
+      ],
+      [
+       "Công thức bánh xe",
+       "6x4"
+      ],
+      [
+       "Khoảng sáng gầm xe",
+       "295 mm"
+      ],
+      [
+       "Lốp",
+       "11.00R20"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ, TRUYỀN ĐỘNG",
+     [
+      [
+       "Động cơ",
+       "Yuchai YC6A270-50, 6 xi lanh thẳng hàng, tăng áp, Euro 5"
+      ],
+      [
+       "Dung tích xi lanh",
+       "7.520 cm³"
+      ],
+      [
+       "Công suất",
+       "199 kW (270 mã lực) tại 2.300 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "9 số tiến, 1 số lùi, đồng tốc số 1 đến 9"
+      ],
+      [
+       "Tốc độ tối đa",
+       "111 km/h"
+      ],
+      [
+       "Bình nhiên liệu",
+       "250 lít"
+      ]
+     ]
+    ],
+    [
+     "CUỐN ÉP VÀ XẢ RÁC",
+     [
+      [
+       "Nguyên lý",
+       "Cuốn ép trực tiếp qua lưỡi cuốn và tấm ép"
+      ],
+      [
+       "Chu kỳ ép",
+       "10 – 20 giây"
+      ],
+      [
+       "Xả rác",
+       "Xi lanh 4 tầng đẩy trực tiếp, 18 giây"
+      ],
+      [
+       "Lực đẩy xả lớn nhất",
+       "18 tấn"
+      ],
+      [
+       "Càng gắp xe gom",
+       "Tải tối đa 500 kg, nạp dưới 10 giây"
+      ],
+      [
+       "Góc lật thùng thu gom",
+       "125 – 140 độ"
+      ],
+      [
+       "Điều khiển",
+       "Cơ khí, đặt sau thùng ép, từng thao tác riêng"
+      ]
+     ]
+    ],
+    [
+     "THỦY LỰC",
+     [
+      [
+       "Bơm",
+       "Piston HYVA/OMFB, Italia, 130 cc"
+      ],
+      [
+       "Áp suất làm việc",
+       "Đến 190 bar"
+      ],
+      [
+       "Van phân phối",
+       "BLB, Italia"
+      ],
+      [
+       "Xi lanh ép, cuốn, nâng đuôi, nâng càng",
+       "1 tầng, tác động 2 chiều"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "160 lít"
+      ],
+      [
+       "Phụ kiện thủy lực",
+       "Van xả tràn, van cân bằng áp, lọc dầu"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp. Đối chiếu giấy đăng kiểm khi nhận xe."
+  },
+  {
+   "loai": "tim",
+   "h2": "Inox dày nhất nằm ở máng cuốn, không phải vách thùng",
+   "doan": [
+    "Hỏi \"thùng inox dày mấy ly\" là hỏi thiếu. Mỗi chỗ mòn một kiểu, nên xe này dùng bốn độ dày khác nhau:"
+   ],
+   "thanh": [
+    {
+     "so": 16,
+     "nhan": "16 mm",
+     "chu": "thành bàn ép, thép chịu lực Q345b"
+    },
+    {
+     "so": 8,
+     "nhan": "8 mm",
+     "chu": "lòng máng cuốn, inox 430"
+    },
+    {
+     "so": 5,
+     "nhan": "5 mm",
+     "chu": "mặt sàn thùng, inox 430"
+    },
+    {
+     "so": 3,
+     "nhan": "từ 3 mm",
+     "chu": "vách và các phần inox mỏng nhất"
+    }
+   ],
+   "sau": [
+    "Máng cuốn bị lưỡi thép cào hàng trăm lượt mỗi ca, sàn thì ngâm nước rác. Vách gần như chỉ đứng chịu ép. Báo giá nào chỉ ghi một con số độ dày, anh chị hỏi lại ngay số ở lòng máng."
+   ],
+   "nguon": "Độ dày theo hồ sơ phần chuyên dùng của xe. Lúc nghiệm thu có thể đo lại bằng máy siêu âm chiều dày."
+  },
+  {
+   "loai": "anh",
+   "h2": "Xe ngoài bãi và khối máy",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/xe_chenglong_cu_n__p_r_c_22_kh_i__7__1024x1024.jpg",
+     "alt": "Minh họa xe cuốn ép rác Chenglong H5 thùng xanh, xe 3 chân",
+     "h3": "Cabin H5, thùng vách cong",
+     "doan": "Vách thùng cong nên cứng hơn vách phẳng cùng độ dày, lại ít góc đọng rác. Thang leo ở đầu thùng giúp thợ lên kiểm tra phía trên mà không phải trèo qua cabin.",
+     "chu_thich": "Ảnh minh họa đã qua xử lý, chữ trên cabin có thể khác xe thật."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/xe_chenglong_cu_n__p_r_c_22_kh_i__3__1024x1024.jpg",
+     "alt": "Minh họa động cơ Yuchai YC6A dùng trên xe rác Chenglong",
+     "h3": "Máy Yuchai 7,5 lít",
+     "doan": "Xe rác nổ máy cả lúc đứng ép, nên số giờ máy chạy nhanh hơn số cây số. Thay dầu, lọc theo giờ hoạt động thì sát thực tế hơn là chỉ nhìn đồng hồ km.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Đang làm hồ sơ thầu xe ép rác 3 chân? Gửi yêu cầu kỹ thuật, chúng tôi đối chiếu từng dòng với xe này.",
+   "zalo": "Gửi yêu cầu kỹ thuật"
+  },
+  {
+   "loai": "thanh",
+   "h2": "10 tấn rác nằm trên 14 tấn xe",
+   "doan": "Khối lượng toàn bộ 24.000 kg được chia gọn thành hai phần:",
+   "thanh": [
+    {
+     "so": 14,
+     "nhan": "14.000 kg",
+     "chu": "xe, thùng, bộ cuốn ép và người ngồi cabin"
+    },
+    {
+     "so": 10,
+     "nhan": "10.000 kg",
+     "chu": "rác được phép chở"
+    }
+   ],
+   "sau": [
+    "Chia 10.000 kg cho 23 khối, mỗi khối rác đã ép nặng khoảng 435 kg là vừa đầy vừa đủ tải. Rác khô nén chưa tới mức đó thì xe đầy trước. Rác chợ sũng nước vượt mức đó thì phải về sớm, dù ngó vào thùng vẫn còn chỗ."
+   ],
+   "nguon": "24.000 và 10.000 kg theo hồ sơ xe. 14.000 kg là hiệu số, chưa tách riêng trọng lượng người."
+  },
+  {
+   "loai": "chu",
+   "h2": "18 giây ở bãi đổ có ích gì?",
+   "doan": [
+    "Xe này không nâng thùng lên đổ như xe ben. Xi lanh 4 tầng đẩy tấm chắn từ đầu thùng về đuôi với lực tới 18 tấn, rác trôi ra khối. Thùng nằm yên nên đứng trên nền bãi mềm cũng đỡ lo lật hơn xe phải dựng ben.",
+    "Cái lợi thứ hai là bãi đông xe. Xe xả lâu thì cả hàng phía sau chờ. Xả nhanh còn giúp lái đi khỏi nền rác sớm, lốp đỡ dính đinh, sắt vụn.",
+    "Sau khi xả, cho tấm đẩy chạy hết hành trình thêm một lượt, rồi rửa ray trượt. Rác khô bám ở ray là lý do tấm đẩy hay bị giật."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Ai dùng hết sức chiếc xe này",
+   "the": [
+    [
+     "Công ty vệ sinh đô thị",
+     "Xe gom đẩy tay tập kết về một điểm, càng gắp nhấc đổ từng xe dưới 10 giây. Mỗi xe gom không quá 500 kg."
+    ],
+    [
+     "Ban quản lý khu công nghiệp",
+     "Nhiều nhà máy, đường rộng, rác bao bì nén tốt. Một vòng có thể đầy thùng."
+    ],
+    [
+     "Cụm chung cư lớn",
+     "Chỉ hợp khi có sân tập kết ngoài trời. Xe cao 3,43 m, phần lớn hầm không vào được."
+    ],
+    [
+     "Tuyến gom đêm",
+     "Có đèn làm việc, đèn quay và còi báo hiệu. Vẫn nên đặt cọc phản quang sau xe khi đứng ép lâu."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Ngày nghiệm thu, làm bốn việc",
+   "cau": [
+    "Đo chiều dày lòng máng và sàn thùng ở vài điểm, có đủ 8 mm và 5 mm không?",
+    "Bấm giờ một lần xả không tải, tấm đẩy đi có êm và gần 18 giây không?",
+    "Bấm nút dừng khẩn cấp lúc lưỡi cuốn đang chạy, có dừng ngay không?",
+    "Đọc tem bơm, tem van: có đúng hiệu HYVA/OMFB và BLB như báo giá không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn lỗi khiến xe ép rác nằm xưởng",
+   "muc": [
+    "Nhấc xe gom quá 500 kg. Càng cong thì mọi thùng sau đó đều đổ lệch.",
+    "Để nút dừng khẩn cấp hỏng mà vẫn chạy. Đây là thứ cứu người, không phải phụ kiện.",
+    "Quên rửa máng hứng nước cuối ca. Inox 430 vẫn ố và rỗ khi ngâm lâu.",
+    "Bỏ qua lọc dầu thủy lực. Cặn vào van phân phối thì cần gạt nặng, xi lanh giật."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Các xe rác khác đang bán",
+   "link": [
+    [
+     "/products/xe-cuon-ep-rac-22-khoi-hino",
+     "Cùng cỡ, xe ngắn hơn, có lựa chọn inox 304",
+     "Xe cuốn ép rác Hino 22 khối"
+    ],
+    [
+     "/products/xe-cuon-ep-rac-6-khoi-isuzu",
+     "Gom trong nội thành",
+     "Xe cuốn ép rác Isuzu 6 khối"
+    ],
+    [
+     "/products/xe-cho-rac-thung-roi-9-khoi",
+     "Thùng để lại, xe đi việc khác",
+     "Xe chở rác thùng rời 9 khối"
+    ],
+    [
+     "/products/xe-cho-rac-5-khoi-isuzu",
+     "Khu dân cư, rác nhẹ",
+     "Xe chở rác Isuzu 5 khối"
+    ],
+    [
+     "/collections/xe-mt",
+     "Xem thêm xe phun nước, hút chất thải",
+     "Danh mục xe môi trường"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi hay gặp khi mua xe Chenglong ép rác",
+   "cau": [
+    [
+     "Rốt cuộc thùng 22 hay 23 khối?",
+     "Hồ sơ xe ghi 23 m³. Thị trường quen gọi nhóm này là xe 22 khối nên tên trang giữ theo cách gọi đó."
+    ],
+    [
+     "Xe Chenglong ép rác 22 khối giá bao nhiêu?",
+     "Giá theo thời điểm và cấu hình càng gắp. Gọi 0918 666 480, báo giá sẽ ghi kèm độ dày inox và hiệu bơm để anh chị so được với nơi khác."
+    ],
+    [
+     "Inox 430 khác inox 304 chỗ nào?",
+     "430 rẻ hơn, chịu gỉ kém hơn 304 một bậc. Rửa đều cuối ca thì dùng tốt cho rác sinh hoạt. Nơi gần biển hoặc rác nhiều nước muối thì nên hỏi phương án 304."
+    ],
+    [
+     "Một chu kỳ ép mất bao lâu?",
+     "Từ 10 đến 20 giây. Thao tác gạt tay từng bước, nên người đứng đuôi quen việc sẽ nhanh hơn hẳn người mới."
+    ],
+    [
+     "Bình dầu 250 lít chạy được bao xa?",
+     "Tùy số giờ đứng ép, vì khi đó xe vẫn đốt dầu mà không đi. Ghi lại lượng dầu đổ trong hai tuần đầu, anh chị sẽ có định mức riêng cho tuyến của mình."
+    ],
+    [
+     "So với xe Hino cùng cỡ thì chọn thế nào?",
+     "Cần Euro 5, tải 10 tấn ghi rõ thì xem Chenglong. Cần xe ngắn hơn gần 0,9 m hoặc thùng inox 304 thì xem Hino. Cả hai đều cần bãi đậu và lối ra vào cho xe 3 chân."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cần xe chở rác 10 tấn, có đủ số liệu để nộp hồ sơ?",
+   "phu": "Gửi yêu cầu kỹ thuật hoặc loại xe gom đang dùng. Chúng tôi trả lời mục nào đạt, mục nào phải chỉnh.",
+   "ly_do": [
+    "Xe sản xuất năm 2025, động cơ chuẩn Euro 5",
+    "Chứng từ, xuất xứ bơm và van rõ ràng",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Bảo hành chính hãng, có phụ tùng thay thế"
+   ],
+   "tags": "xe cuốn ép rác Chenglong 22 khối | xe ép rác Chenglong 23m3 | xe ép rác 3 chân | xe rác Yuchai Euro 5 | xe chở rác 10 tấn",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

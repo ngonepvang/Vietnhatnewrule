@@ -7,7 +7,11 @@
 - Dongfeng sàn trượt càng kéo: ảnh tem càng, sức nâng và sức kéo.
 - Xe rác Isuzu 5 khối: bảo hành 12 tháng hay 3 năm. Công suất đã rõ: 120 PS (88 kW) tại 2.900 vòng/phút theo isuzu-vietnam.com, trang chassis QLR77FE5.
 - (XCMG: không cần hỏi hàng, giá, catalogue. Viết lấy tương tác, xem SKILL_Cach_Viet mục 9B.)
-- Ảnh xe thật cho: Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
+- Xe rác thùng rời 9 khối: ảnh là FVR 900 nhưng bảng số là xe 11 tấn; hồ sơ ghi "thùng ép kiểu trượt" còn ảnh là thùng nắp lật. Bán đúng nền nào, dài bao nhiêu, bình dầu mấy lít, tải 5.000 kg đã trừ vỏ thùng chưa?
+- Xe rác Hino 22 khối: tải cho phép, tự trọng, đời xe (hồ sơ ghi Euro 4).
+- Xe rác Chenglong 22 khối: mô-men máy (số cũ 1.300 Nm sai, đã bỏ), tự trọng. Thư viện ảnh còn 2 ảnh có logo MTC, cần thay.
+- Xe rác Isuzu 6 khối: tự trọng, bảo hành.
+- Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
 - `/products/xe-cuu-ho-giao-thong-2-chuc-nang-isuzu-frr650`: số lệch với giấy 10127/NVICC09-01/26-00 (dài 9.300 mm, tự trọng 6.305 kg, chở 4.500 kg, vừa kéo vừa chở 2.430 kg).
