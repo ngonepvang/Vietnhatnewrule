@@ -33,12 +33,16 @@
 - QY130KH: bài cũ ghi cần 60 m, tài liệu XCMG bản 4/2021 ghi 75 m. Xác nhận đang bán đúng bản này.
 - XCT110: đang bán bản 4 trục (XCT110_M) hay 5 trục? Bài viết theo bản 4 trục, ảnh trên web là xe 5 trục.
 - Ảnh thật cho QY95KH (chưa có ảnh nào), QY85KH, XCT110, XCA130.
+- Liugong LTC350L5: ảnh thật trên web là xe 3 trục, catalogue là bản 4 trục. Đang bán bản nào?
+- Liugong LTC800L6, LTC1000L5: cần bảng tải đọc rõ; LTC1000L5 thiếu kích thước, trọng lượng. Cần ảnh thật cho LTC450L5, 550L5, 800L6.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
 - `/products/xe-phun-nuoc-rua-duong-chenglong-21-khoi`: 13.000 + 21.000 = 34.000 kg, chưa có chỗ cho 2 người (130 kg).
 - `/collections/xe-mt`: ghi xe phun nước 2–17 khối, đang bán tới 21 khối.
 - `/pages/xe-tuoi-nuoc-rua-duong`: ảnh Isuzu 13,4 khối lặp tiền tố https://cdn…, xem có vỡ không.
+- `/pages/cau-lop-liugong`: ghi nhóm 35–55 tấn là 3 trục, tài liệu hãng ghi 4 trục.
+- `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: LTC550L5 đúng là 80 km/h, 40.800 kg, ra cần 95 giây; breadcrumb trỏ nhầm sang Cẩu Soosan.
 - `/blogs/news/quy-dinh-dang-kiem-va-mua-xe-phun-nuoc-rua-duong-tra-gop`: đoạn bằng lái C1/C chưa rõ, đối chiếu luật hiện hành.
 - `/collections/xe-hyundai`: chưa có nội dung.
 - `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: số STC550T lệch trang sản phẩm.

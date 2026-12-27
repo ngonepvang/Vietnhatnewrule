@@ -1,0 +1,457 @@
+{
+ "url": "/products/cau-lop-liugong-ltc800l6-80-tan",
+ "type": "product",
+ "id": "1077272149",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  [
+   "/collections/liugong",
+   "LiuGong"
+  ],
+  "LiuGong LTC800L6 80 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Móc lên 60 mét chỉ bằng cần chính, chưa phải lắp cần phụ",
+   "so": [
+    [
+     "60",
+     "m",
+     "Cần chính 6 đốt ra hết"
+    ],
+    [
+     "78",
+     "m",
+     "Độ cao nâng khi có cần phụ"
+    ],
+    [
+     "11,9",
+     "tấn",
+     "Nâng tối đa lúc cần ra hết"
+    ],
+    [
+     "50",
+     "tấn",
+     "Trọng lượng cả máy"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu lốp LiuGong LTC800L6 80 tấn</strong> sinh ra cho việc trên cao: cần chính 6 đốt, dài 12,7–60 m. Có thêm cần phụ thì tổng chiều dài 76 m. Động cơ Dongfeng Cummins 294 kW, hộp số FAST 10 cấp.",
+    "Công trình cao 45–55 m mà dùng bản 45 hay 55 tấn thì phải lắp cần phụ, tải chỉ còn vài tấn. Máy này bỏ được bước lắp đó. Bù lại nó nặng 50 tấn và ra cần rất chậm, nên đừng mua để chạy ca ngắn."
+   ],
+   "ten_hop": "Máy này để làm",
+   "hop": [
+    "Lắp thiết bị, kết cấu ở độ cao 45–60 m",
+    "Việc đứng một chỗ từ nửa ngày trở lên",
+    "Nhà máy điện, tuyến ống, cầu đường"
+   ],
+   "ten_khong": "Đừng lấy nếu",
+   "khong": [
+    "Một ngày chạy ba bốn điểm",
+    "Bãi không đủ 8,1 m ngang để mở chân",
+    "Cần nâng nặng nhất có thể ở dưới 50 m: xem LTC1000L5"
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Cần chính của từng cỡ LiuGong dài bao nhiêu?",
+   "thanh": [
+    {
+     "so": 41,
+     "nhan": "41 m",
+     "chu": "LTC350L5, 5 đốt"
+    },
+    {
+     "so": 45,
+     "nhan": "45 m",
+     "chu": "LTC450L5 và LTC550L5, 5 đốt"
+    },
+    {
+     "so": 49.5,
+     "nhan": "49,5 m",
+     "chu": "LTC1000L5, 5 đốt"
+    },
+    {
+     "so": 60,
+     "nhan": "60 m",
+     "chu": "LTC800L6, 6 đốt",
+     "mau": "#f9a825"
+    },
+    {
+     "so": 71.5,
+     "nhan": "71,5 m",
+     "chu": "LTC1300L7, 7 đốt"
+    }
+   ],
+   "sau": [
+    "Bản 80 tấn với cao hơn cả bản 100 tấn. Tên máy nói về sức nâng sát xe, còn độ cao phải nhìn con số cuối: L6 là 6 đốt, L5 là 5 đốt."
+   ],
+   "nguon": "Theo catalogue LiuGong của từng mẫu."
+  },
+  {
+   "loai": "tim",
+   "h2": "Ra hết 60 mét cần mất 8 phút rưỡi",
+   "doan": [
+    "Catalogue ghi LTC800L6 ra hết cần trong 510 giây, thu về 500 giây. Đem so với các mẫu nhỏ cùng hãng:"
+   ],
+   "thanh": [
+    {
+     "so": 510,
+     "nhan": "510 giây",
+     "chu": "LTC800L6, ra tới 60 m"
+    },
+    {
+     "so": 95,
+     "nhan": "95 giây",
+     "chu": "LTC450L5 và LTC550L5, ra tới 45 m"
+    },
+    {
+     "so": 70,
+     "nhan": "70 giây",
+     "chu": "LTC350L5, ra tới 41 m"
+    }
+   ],
+   "sau": [
+    "Máy này dùng một xi lanh chốt lần lượt từng đốt, đẩy xong đốt này mới quay lại lấy đốt kia. Bớt được xi lanh nằm trong cần, đổi lại tốn thời gian.",
+    "Một ngày ra vào hết cần ba lần là hơn 50 phút chỉ để chờ. Hãy gom các món cùng độ cao làm một lượt, đặt máy ở chỗ khỏi phải thu cần khi quay lấy hàng."
+   ],
+   "nguon": "Thời gian theo catalogue từng mẫu. Phép cộng 50 phút là chúng tôi tự tính từ hai con số trên."
+  },
+  {
+   "loai": "goi",
+   "cau": "Điểm lắp cao mấy mét, hàng nặng mấy tấn, đứng máy được ở đâu? Có ba số này là dò được LTC800L6 có làm nổi không.",
+   "zalo": "Gửi độ cao và tải"
+  },
+  {
+   "loai": "the",
+   "h2": "Việc trên cao, chia theo độ cao móc",
+   "the": [
+    [
+     "Dưới 45 m",
+     "Bản 45 tấn hoặc 55 tấn làm được, đi đường nhẹ hơn 9 tấn. Chỉ lấy bản 80 tấn khi hàng nặng."
+    ],
+    [
+     "Từ 45 tới 60 m",
+     "Đúng chỗ của LTC800L6. Cần chính tới nơi, không mất công lắp cần phụ. Trừ hao phần dây treo và chiều cao kiện hàng."
+    ],
+    [
+     "Từ 60 tới 78 m",
+     "Phải lắp cần phụ. Tải nhỏ, gió mạnh hơn dưới đất nhiều, nên có người đo gió trên đầu cần."
+    ],
+    [
+     "Trên 78 m",
+     "Quá tầm máy này. Xem LTC1300L7 hoặc cẩu bánh xích cần dàn."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "80 tấn, 11,9 tấn và phần nằm giữa",
+   "doan": [
+    "80 tấn là sức nâng tổng lớn nhất, cần để ngắn và hàng sát máy. 11,9 tấn là mức cao nhất khi cần đã ra đủ 60 m. Giữa hai số đó còn cả một bảng tải, thay đổi theo tầm với và chiều dài cần.",
+    "Bảng tải của máy này tính với đối trọng 28 tấn, chân mở hết 8,1 m. Tài liệu chúng tôi đang có in bảng dạng ảnh, chưa đọc chắc từng ô nên không chép lên đây. Cần số ở tầm cụ thể thì gọi, kỹ thuật mở đúng trang tài liệu trả lời. Tầm với xa nhất hãng ghi là 50 m, ở đó tải còn rất ít."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Tay lái máy ngồi ngả để nhìn lên cao",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ltc800l6_nen_trang_160k_2530b72f0c0f4bf280a19f75c7f744ba.jpg",
+     "alt": "Hình minh họa cẩu lốp LiuGong LTC800L6 80 tấn",
+     "h3": "Cabin cẩu nâng ngửa được 20 độ",
+     "doan": [
+      "Theo dõi móc ở độ cao 60 m cả buổi rất mỏi cổ. Cabin ngửa ra thì người lái nhìn thẳng theo cần. Trong cabin có màn hình cảm ứng 10,4 inch gợi ý điều kiện làm việc.",
+      "Lúc đặt hàng vào chỗ, mâm quay giữ được tốc độ ổn định rất chậm, từ 0,1 độ mỗi giây, còn động cơ tời từ 1 vòng mỗi phút. Hai số này đáng thử khi xem máy: quay thật chậm xem có giật không."
+     ],
+     "chu_thich": "Ảnh minh họa, không phải ảnh chụp xe tại bãi."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng số liệu LTC800L6",
+   "ten": "Cẩu lốp LiuGong LTC800L6 80 tấn",
+   "nhom": [
+    [
+     "CẦN VÀ SỨC NÂNG",
+     [
+      [
+       "Sức nâng tổng lớn nhất",
+       "80 tấn"
+      ],
+      [
+       "Mô-men nâng cần gốc / ra hết cần",
+       "3.637 / 1.848 kN·m"
+      ],
+      [
+       "Nâng tối đa khi ra hết cần",
+       "11,9 tấn"
+      ],
+      [
+       "Cần chính",
+       "6 đốt chữ U, 12,7 – 60 m"
+      ],
+      [
+       "Cần chính + cần phụ",
+       "76 m"
+      ],
+      [
+       "Chiều cao nâng",
+       "60 m, có cần phụ 78 m"
+      ],
+      [
+       "Tầm với xa nhất",
+       "50 m"
+      ],
+      [
+       "Chân chống ngang × dọc",
+       "8,1 × 6,54 m"
+      ],
+      [
+       "Đối trọng",
+       "23 tấn tiêu chuẩn, tối đa 28 tấn"
+      ],
+      [
+       "Bán kính quay đuôi",
+       "4,28 m"
+      ]
+     ]
+    ],
+    [
+     "TỐC ĐỘ LÀM VIỆC",
+     [
+      [
+       "Nâng / hạ cần",
+       "65 / 120 giây"
+      ],
+      [
+       "Ra / thu cần",
+       "510 / 500 giây"
+      ],
+      [
+       "Quay toa",
+       "0 – 1,5 vòng/phút"
+      ],
+      [
+       "Tời chính",
+       "0 – 130 m/phút, cáp 20 mm dài 220 m"
+      ],
+      [
+       "Tời phụ",
+       "0 – 130 m/phút, cáp 20 mm dài 145 m"
+      ],
+      [
+       "Chân dọc, mở / thu",
+       "40 / 50 giây"
+      ],
+      [
+       "Chân ngang, mở / thu",
+       "16 / 10 giây"
+      ]
+     ]
+    ],
+    [
+     "XE",
+     [
+      [
+       "Động cơ",
+       "Dongfeng Cummins L9NS6B400, 294 kW"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.800 N·m ở 1.000 – 1.400 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "FAST 10 cấp, có đồng tốc"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "15.000 × 2.800 × 3.950 mm"
+      ],
+      [
+       "Khối lượng toàn máy",
+       "50.000 kg"
+      ],
+      [
+       "Trục 1 và 2 / trục 3 và 4",
+       "24.000 / 26.000 kg"
+      ],
+      [
+       "Tốc độ tối đa",
+       "85 km/h"
+      ],
+      [
+       "Leo dốc",
+       "47%"
+      ],
+      [
+       "Bán kính quay vòng nhỏ nhất",
+       "12 m (đường kính 24 m)"
+      ],
+      [
+       "Lốp",
+       "385/95R25 và 12.00R24"
+      ],
+      [
+       "Treo trước / sau",
+       "Nhíp lá / cao su và thanh đẩy chữ V"
+      ]
+     ]
+    ],
+    [
+     "MÓC",
+     [
+      [
+       "Móc 55 tấn",
+       "4 puly, nặng 435 kg"
+      ],
+      [
+       "Móc 7 tấn",
+       "1 puly, nặng 120 kg"
+      ],
+      [
+       "Móc 80 tấn, tùy chọn",
+       "6 puly, nặng 805 kg"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Catalogue tiếng Việt LTC800L6. Khoảng cách chân dọc lấy theo bảng và bản vẽ trong tài liệu. Chiều cao nâng chưa trừ độ võng của cần.",
+   "sau": [
+    "Đối trọng 28 tấn gồm 23 tấn tiêu chuẩn và 5 tấn tùy chọn. Tháo lắp bằng điều khiển từ xa, một người làm được. Khi hỏi giá, hỏi luôn 5 tấn thêm này đã nằm trong báo giá chưa."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi thuê hoặc mua máy cần 60 mét",
+   "cau": [
+    "Điểm cao nhất phải đặt hàng là bao nhiêu mét, đã cộng chiều cao kiện và dây treo chưa?",
+    "Mỗi ngày phải thu cần, dời máy mấy lần?",
+    "Bảng tải mình tra là của đối trọng 23 tấn hay 28 tấn?",
+    "Có việc nào nâng trên 55 tấn không? Nếu có thì phải đặt thêm móc 80 tấn."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Cần dài thì sai một chút cũng nặng",
+   "muc": [
+    "Quên độ võng: cần 60 m có tải sẽ cong xuống, móc ra xa hơn lúc chưa nâng. Đo lại tầm với khi hàng vừa rời đất.",
+    "Để cần dựng đứng qua đêm lúc trời dông. Xem dự báo gió rồi hãy về.",
+    "Đậu máy cạnh hố móng. Chân ngang 8,1 m, mép đất dưới tấm kê phải còn đủ chắc.",
+    "Cho xe 50 tấn lên đường mà chưa hỏi giấy phép lưu hành và tải trọng cầu."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Thấp hơn, nặng hơn hoặc cao hơn nữa",
+   "link": [
+    [
+     "/products/cau-lop-liugong-ltc1000l5-100-tan",
+     "Cần 49,5 m, khỏe hơn ở đầu cần",
+     "LiuGong LTC1000L5"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc1300l7-130-tan",
+     "Cần chính 71,5 m",
+     "LiuGong LTC1300L7"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc550l5-55-tan",
+     "Dưới 45 m, đi đường nhẹ hơn",
+     "LiuGong LTC550L5"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc450l5-45-tan",
+     "Cần 45 m, hàng dưới 45 tấn",
+     "LiuGong LTC450L5"
+    ],
+    [
+     "/products/cau-lop-liugong-ltc350l5-35-tan",
+     "Việc nhỏ, chạy nhiều điểm",
+     "LiuGong LTC350L5"
+    ],
+    [
+     "/collections/liugong",
+     "Xem các cỡ khác",
+     "Cẩu LiuGong"
+    ],
+    [
+     "/collections/cau-xich",
+     "Đứng lâu, nền yếu",
+     "Cẩu bánh xích"
+    ],
+    [
+     "/pages/cau-lop-liugong",
+     "Đọc trước khi chọn",
+     "Tổng quan cẩu lốp LiuGong"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+     "Hồ sơ máy",
+     "Kiểm định, pháp lý cẩu chuyên dùng"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Dành cho xe tải gắn cẩu",
+     "Quy định đăng kiểm mới"
+    ],
+    [
+     "/blogs/news/danh-sach-xe-cau-banh-lop-banh-xich-vietnhatcorp",
+     "Tìm theo loại máy",
+     "Danh sách cẩu tại VietNhatCorp"
+    ],
+    [
+     "/pages/catalog-san-pham",
+     "Tải tài liệu",
+     "Kho catalogue"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi về LTC800L6, trả lời ngắn",
+   "cau": [
+    [
+     "Vì sao máy 80 tấn lại có cần dài hơn máy 100 tấn?",
+     "LTC800L6 chia cần thành 6 đốt nên ra tới 60 m. LTC1000L5 chỉ 5 đốt, ngắn hơn 10,5 m nhưng nâng khỏe hơn khi ra hết."
+    ],
+    [
+     "Cần 60 m còn nâng được 11,9 tấn ở mọi tầm không?",
+     "Không. Đó là mức cao nhất khi cần dựng, hàng ở gần. Ngả cần ra xa là giảm ngay, phải tra bảng."
+    ],
+    [
+     "Bán kính quay vòng 12 m khác gì đường kính 24 m?",
+     "Là một. Tài liệu bản 80 tấn ghi bán kính, tài liệu bản nhỏ ghi đường kính. So hai máy nhớ quy về cùng một kiểu."
+    ],
+    [
+     "Quay đủ 360 độ khi có tải được không?",
+     "Được khi hạ chân chống thứ năm. Hỏi xe đang chào có chân này chưa."
+    ],
+    [
+     "Máy 50 tấn có tự chạy đi tỉnh không?",
+     "Tự chạy được, tối đa 85 km/h. Tuyến có cầu yếu hoặc hạn chế tải trọng trục thì phải xin phép hoặc đổi đường."
+    ],
+    [
+     "Muốn có báo giá thì cần gửi gì?",
+     "Mức đối trọng, có cần phụ hay không, có lấy móc 80 tấn không. Nhắn Zalo 0918 666 480."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Công trình cao trên 45 mét, đang tính máy nào?",
+   "phu": "Gửi độ cao đặt hàng và trọng lượng. Chúng tôi so LTC800L6 với bản 55 và 100 tấn rồi báo giá mẫu hợp nhất.",
+   "tags": "cẩu lốp LiuGong LTC800L6 80 tấn | LiuGong LTC800L6 | cẩu LiuGong 80 tấn | cẩu cần 60 m | cẩu 6 đốt LiuGong",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
