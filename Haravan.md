@@ -1,5 +1,5 @@
 INSTRUCTION v6.H — HARAVAN PRESENTATION LAYER (SKILL)
-Phiên bản 6.H.7 · Cập nhật 27/12/2026
+Phiên bản 6.H.8 · Cập nhật 27/12/2026
 Tách từ Instruction v6.0 (mục 14, 14B, 15 + các dòng checklist/Quality Gate về hình thức).
 File này tự chứa: đọc một mình là làm được HTML Haravan đúng chuẩn.
 
@@ -19,7 +19,7 @@ Thứ tự nạp khi viết bài HTML: v6.0 (quy tắc) → v6.H (trình bày) �
 
 Xác nhận nạp: trước khi xuất bài HTML, ghi đúng 1 dòng trong chat:
 
-Đã nạp: v6.0 + v6.H (6.H.7) + 6.x — loại trang: … — định mức chữ: …
+Đã nạp: v6.0 + v6.H (6.H.8) + 6.x — loại trang: … — định mức chữ: …
 Xác nhận đầu ra: ngay sau khi xuất file, ghi đúng 1 dòng trong chat:
 
 Đầu ra: 1 file [slug].html — khối biên tập trên cùng + nút 📋 Copy HTML + xem trước; nút chỉ copy thân bài sạch.
@@ -55,15 +55,15 @@ JavaScript, onclick, mọi thuộc tính sự kiện
 FontAwesome, Tabler, SVG CDN, icon ngoài, webfont
 Schema JSON-LD (Haravan đã xử lý)
 <span style="color:#000000"> bọc chữ — màu chữ đặt trực tiếp trên thẻ khối
-Được dùng: <div> <p> <h2> <h3> <table> <tr> <td> <ul> <ol> <li> <a> <img> <strong> <em> <blockquote> <br>. Icon = Emoji Unicode.
+Được dùng: <div> <p> <h2> <h3> <table> <tr> <td> <ul> <ol> <li> <a> <img> <strong> <em> <blockquote> <br>. Emoji chỉ dùng ở khối chốt cuối trang (H6).
 
 Toàn bộ CSS inline trong style="..." của từng thẻ. Không có ngoại lệ.
 
-Heading: không H1 trong nội dung, bắt đầu từ Breadcrumb. H2 tiền tố ▶️, H3 tiền tố ✔️. Không dùng ✅/🔰 làm tiền tố tiêu đề. Không đánh số heading.
+Heading: không H1 trong nội dung, bắt đầu từ Breadcrumb. H2 có gạch dọc màu bên trái, H3 chữ xanh đậm (mục H3). Không đặt emoji ở tiêu đề. Không đánh số heading.
 
 Responsive: mọi flex phải có flex-wrap:wrap; bảng rộng bọc trong div overflow-x:auto + min-width trên <table>; card dùng flex-wrap với flex-basis theo số cột (4 card: calc(50% - 8px), 6 card: calc(33.333% - 11px)) và min-width:min(100%,280px) để không bị rớt lẻ 3+1 trên desktop.
 
-Nút bấm: luôn là <a> inline style, chữ trắng in đậm, min-height:44px, bo 6px, có padding rõ.
+Nút bấm: luôn là <a> inline style, chữ trắng in đậm, min-height:44px, bo 6–8px, có padding rõ.
 
 Cảnh báo quan trọng: Haravan không lọc <div>/<p> + inline CSS. Nghĩa là mọi khối phụ trợ (khối biên tập, nhãn tên file, khung xem trước) nếu lọt vào chuỗi được dán sẽ hiển thị nguyên trên web; chỉ <style> và JavaScript bị lọc, biến nút bấm thành chữ tĩnh nằm lại trang. Vì vậy chuỗi thân bài mà nút Copy lấy ra phải sạch từ gốc, và chỉ được lấy bài bằng nút Copy — xem H7 và H9.
 
@@ -88,21 +88,21 @@ Purple Cow	nền #f3e8ff, viền 4px solid #7c3aed, tiêu đề #5b21b6
 Giới hạn / cảnh báo	nền #fef3f2, viền 4px solid #dc3545, tiêu đề #dc3545
 Khối biên tập (đầu file giao, ngoài chuỗi thân bài được copy)	nền #fff8e1, viền 2px solid #f9a825, chữ ≥ 15px
 Card ứng dụng — 4 cặp luân phiên	#e3f2fd/#1976d2 · #e8f5e9/#388e3c · #fff8e1/#f9a825 · #fce4ec/#c2185b
-Cấm: CTA hộp xanh lá nhạt chỉ có chữ không nút; khối nội dung để chữ trôi trên nền trắng không viền không nền.
+Cấm: CTA hộp xanh lá nhạt chỉ có chữ không nút.
 
 ▶️ H3. Typography & khoảng cách
 Thành phần	Quy chuẩn
-H2	font-size:19px;font-weight:bold;color:#1a3c6e;margin:0 0 12px; + tiền tố ▶️
-H3	font-size:16px;font-weight:bold;color:#1a3c6e;margin:0 0 8px; + tiền tố ✔️
+H2	font-size:22px;line-height:1.35;font-weight:bold;color:#1a3c6e;border-left:5px solid #ffc107;padding:2px 0 2px 12px;margin:0 0 16px; Không emoji, không dải nền. Trong khối tím: chữ #5b21b6, gạch #7c3aed. Trong khối đỏ: chữ #b3261e, gạch #dc3545; khối đã có H2 gạch dọc thì bỏ viền trái của cả khối
+H3	font-size:18px;line-height:1.4;font-weight:bold;color:#1a3c6e;margin:0 0 8px; không emoji. Câu hỏi FAQ dùng 17px
 Thân bài	font-size:16px;line-height:1.7;color:#333;
 Bảng	font-size:14px;
 Ghi chú nguồn	font-size:12px;color:#888;
 Bullet list	line-height:1.8;
 Danh sách tự chẩn đoán	line-height:2;
-Mỗi section	bọc <div style="margin-bottom:24px;">
+Mỗi section	bọc <div style="margin-bottom:40px;">
 Khối chốt	margin-top:32px;
-Bo góc	khung lớn 8px–10px, nút 6px, khối màu chức năng 6px
-Nguyên tắc gốc: mỗi khối nội dung là một thẻ có nền/viền/bo góc riêng.
+Bo góc	khung và khối màu 12px–16px, nút 8px
+Nguyên tắc gốc: chữ thường chạy trên nền trắng; chỉ khối cần nổi (Purple Cow, giới hạn, CTA, thẻ, bảng) mới có nền hoặc viền. Các mẫu H4 ghi bo góc 6–8px là mức tối thiểu cũ, bài mới theo `mau-product.html`.
 
 ▶️ H4. Thư viện khối — HTML chuẩn
 ✔️ H4.1. Breadcrumb
@@ -143,14 +143,14 @@ Một câu định vị: xe này dành cho ai, giải quyết bài toán gì.
 </div>
 ✔️ H4.5. Purple Cow
 <div style="background:#f3e8ff;border-left:4px solid #7c3aed;border-radius:6px;padding:16px 20px;margin-bottom:24px;">
-<p style="font-weight:bold;margin:0 0 8px;color:#5b21b6;">🐄 Điều khiến [tên xe] khác biệt</p>
+<p style="font-weight:bold;margin:0 0 8px;color:#5b21b6;">[Nói thẳng điểm khác biệt, có con số]</p>
 <p style="margin:0;color:#3b0764;line-height:1.7;">[Tuyên bố khác biệt + 2–3 bằng chứng kiểm chứng được]</p>
 </div>
 Không đủ 4 tiêu chí của v6.0 mục 9 ⇒ bỏ khối, không viết câu sáo, không ghi "cần bổ sung dữ liệu khác biệt" trong bài.
 
 ✔️ H4.6. Box highlight tóm tắt (Cluster / Blog)
 <div style="background:#f5f7fa;border:1px solid #e0e0e0;border-radius:8px;padding:16px 20px;margin-bottom:24px;">
-<p style="font-weight:bold;color:#1a3c6e;margin:0 0 8px;">📌 Trả lời nhanh</p>
+<p style="font-weight:bold;color:#1a3c6e;margin:0 0 8px;">Trả lời nhanh</p>
 <ul style="margin:0;padding-left:20px;color:#333;line-height:1.8;">
 <li>Ý chốt 1</li>
 <li>Ý chốt 2</li>
@@ -159,12 +159,12 @@ Không đủ 4 tiêu chí của v6.0 mục 9 ⇒ bỏ khối, không viết câu
 ✔️ H4.7. Điểm nổi bật
 <div style="margin-bottom:24px;">
 <ul style="margin:0;padding-left:20px;color:#333;line-height:1.8;">
-<li>✅ <strong>Nhãn:</strong> nội dung cụ thể, có số.</li>
+<li><strong>Nhãn:</strong> nội dung cụ thể, có số.</li>
 </ul>
 </div>
 ✔️ H4.8. Giới hạn cần biết
 <div style="background:#fef3f2;border-left:4px solid #dc3545;border-radius:6px;padding:16px 20px;margin-bottom:24px;">
-<p style="font-weight:bold;margin:0 0 8px;color:#dc3545;">⚠️ Giới hạn cần biết trước khi mua</p>
+<p style="font-weight:bold;margin:0 0 8px;color:#dc3545;">[Tên khối, vd: Những việc không được làm với cẩu này]</p>
 <ul style="margin:0;padding-left:20px;color:#333;line-height:1.8;">
 <li>Giới hạn 1 — nêu thẳng, không né.</li>
 </ul>
@@ -173,7 +173,7 @@ Không đủ 4 tiêu chí của v6.0 mục 9 ⇒ bỏ khối, không viết câu
 
 ✔️ H4.9. 4 câu tự chẩn đoán
 <div style="background:#f5f7fa;border-radius:8px;padding:16px 20px;margin-bottom:24px;">
-<p style="font-weight:bold;color:#1a3c6e;margin:0 0 8px;">🧭 4 câu tự kiểm trước khi chốt</p>
+<p style="font-weight:bold;color:#1a3c6e;margin:0 0 8px;">[Tên khối, vd: Trả lời được 4 câu này rồi hãy đặt cọc]</p>
 <ol style="margin:0;padding-left:22px;color:#333;line-height:2;">
 <li>Câu hỏi 1?</li><li>Câu hỏi 2?</li><li>Câu hỏi 3?</li><li>Câu hỏi 4?</li>
 </ol>
@@ -181,21 +181,21 @@ Không đủ 4 tiêu chí của v6.0 mục 9 ⇒ bỏ khối, không viết câu
 ✔️ H4.10. Card ứng dụng — flex cân đối (2×2 hoặc 3×2), mỗi thẻ một màu
 <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:stretch;margin-bottom:24px;">
 <div style="flex:1 1 calc(50% - 8px);min-width:min(100%,280px);box-sizing:border-box;background:#e3f2fd;border-top:4px solid #1976d2;border-radius:8px;padding:16px;display:flex;flex-direction:column;">
-<div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;"><span style="background:#fff;border-radius:50%;width:40px;height:40px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:20px;">🏗️</span><strong>Tên lĩnh vực</strong></div>
-<p style="text-align:justify;color:#333;margin:0;line-height:1.7;">Mô tả ứng dụng.</p>
+<h3 style="margin:0 0 6px;font-size:18px;line-height:1.4;font-weight:bold;color:#1a3c6e;">Tên lĩnh vực</h3>
+<p style="color:#333;margin:0;line-height:1.7;">Mô tả ứng dụng.</p>
 </div>
 </div>
-Luân phiên 4 cặp màu ở H2. Icon emoji trong vòng tròn trắng 40px (bắt buộc có `flex-shrink:0` để không bị méo hình bầu dục khi tiêu đề xuống dòng). Số card chọn để không lẻ bố cục: 4 (2×2 dùng `flex:1 1 calc(50% - 8px)`), 6 (3×2 dùng `flex:1 1 calc(33.333% - 11px)`), 8 (4×2 hoặc 2×4). Cấm dùng `grid-template-columns:repeat(auto-fit,minmax(280px,1fr))` cho 4 card vì trên khung Haravan desktop (1100–1200px) sẽ tự chia 3+1 bị lẻ 1 hộp.
+Luân phiên 4 cặp màu ở H2. Không dùng icon emoji trên thẻ. Số card chọn để không lẻ bố cục: 4 (2×2 dùng `flex:1 1 calc(50% - 8px)`), 6 (3×2 dùng `flex:1 1 calc(33.333% - 11px)`), 8 (4×2 hoặc 2×4). Cấm dùng `grid-template-columns:repeat(auto-fit,minmax(280px,1fr))` cho 4 card vì trên khung Haravan desktop (1100–1200px) sẽ tự chia 3+1 bị lẻ 1 hộp.
 
 ✔️ H4.11. Phụ kiện / an toàn kèm theo
 <div style="margin-bottom:24px;">
 <ul style="margin:0;padding-left:20px;color:#333;line-height:1.8;">
-<li>🛡️ Tên phụ kiện — công dụng ngắn.</li>
+<li>Tên phụ kiện — công dụng ngắn.</li>
 </ul>
 </div>
 ✔️ H4.12. Dự án thực tế
 <div style="background:#f5f7fa;border-radius:8px;padding:16px 20px;margin-bottom:24px;">
-<p style="font-weight:bold;color:#1a3c6e;margin:0 0 8px;">📌 Đã bàn giao thực tế</p>
+<p style="font-weight:bold;color:#1a3c6e;margin:0 0 8px;">Đã bàn giao</p>
 <ul style="margin:0;padding-left:20px;color:#333;line-height:1.8;">
 <li>Công ty Thành Hưng — 02 xe — 2025 — Hà Nội, vận chuyển thiết bị công trình</li>
 </ul>
@@ -211,7 +211,7 @@ Mỗi dòng phải đủ tên · số lượng · năm. Thiếu một trong ba �
 
 ✔️ H4.14. Mục lục (Pillar)
 <div style="background:#f5f7fa;border:1px solid #e0e0e0;border-radius:8px;padding:16px 20px;margin-bottom:24px;">
-<p style="font-weight:bold;color:#1a3c6e;margin:0 0 8px;">📑 Nội dung chính</p>
+<p style="font-weight:bold;color:#1a3c6e;margin:0 0 8px;">Nội dung chính</p>
 <ul style="margin:0;padding-left:20px;line-height:1.9;">
 <li><a href="#muc-1" style="color:#1a3c6e;">Tên mục 1</a></li>
 </ul>
@@ -226,7 +226,7 @@ Link theo slug đã chốt trong bản con 6.x kể cả khi URL chưa live. Kh�
 
 ✔️ H4.16. FAQ — từng câu một dòng có kẻ dưới
 <div style="border-bottom:1px solid #eee;padding:12px 0;">
-<p style="font-weight:bold;color:#333;margin:0 0 6px 0;">✔️ Câu hỏi?</p>
+<p style="font-weight:bold;color:#333;margin:0 0 6px 0;">Câu hỏi?</p>
 <p style="color:#555;margin:0;line-height:1.7;">Câu trả lời ngắn, trực tiếp.</p>
 </div>
 Câu cuối bỏ border-bottom.
@@ -236,11 +236,11 @@ Mọi trang Pillar (`/pages/…`) khi cụm đã có sản phẩm live bắt bu�
 
 <div id="danh-muc-san-pham" style="margin:36px 0;background:#ffffff;border:1px solid #e0e6ed;border-radius:12px;padding:24px 28px;box-shadow:0 4px 16px rgba(0,0,0,0.04);">
 <div style="border-bottom:2px solid #1a3c6e;padding-bottom:12px;margin-bottom:24px;">
-<h2 style="margin:0;font-size:19px;font-weight:bold;color:#1a3c6e;display:flex;align-items:center;"><span style="display:inline-block;width:10px;height:22px;background:#ef6c00;border-radius:3px;margin-right:12px;flex-shrink:0;"></span>▶️ DANH MỤC CÁC MẪU [TÊN CỤM] SẴN HÀNG TẠI VIETNHATCORP</h2>
+<h2 style="margin:0;font-size:19px;font-weight:bold;color:#1a3c6e;display:flex;align-items:center;"><span style="display:inline-block;width:10px;height:22px;background:#ef6c00;border-radius:3px;margin-right:12px;flex-shrink:0;"></span>DANH MỤC CÁC MẪU [TÊN CỤM] SẴN HÀNG TẠI VIETNHATCORP</h2>
 <p style="margin:8px 0 0;font-size:14px;color:#666;">Bấm vào từng model để xem thông số kỹ thuật chi tiết, biểu đồ tải và nhận báo giá xuất xưởng:</p>
 </div>
 <div style="margin-bottom:24px;">
-<h3 style="font-size:16px;color:#2e7d32;margin:0 0 14px;font-weight:bold;display:flex;align-items:center;">✔️ 1. Tên phân nhóm dòng / tải trọng</h3>
+<h3 style="font-size:16px;color:#2e7d32;margin:0 0 14px;font-weight:bold;display:flex;align-items:center;">Tên phân nhóm dòng / tải trọng</h3>
 <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:stretch;">
 <div style="flex:1 1 calc(50% - 6px);min-width:min(100%,280px);box-sizing:border-box;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:12px 14px;display:flex;align-items:center;gap:12px;">
 <img src="URL-ANH-THAT-TU-HARAVAN" alt="Tên sản phẩm thật" style="width:72px;height:54px;object-fit:cover;border-radius:6px;flex-shrink:0;background:#eee;">
@@ -258,15 +258,27 @@ Quy tắc: chỉ đưa vào các `/products/…` đang published và có ảnh t
 Lỗi thường gặp: CTA giữa bài chỉ là một dòng chữ trong hộp vàng. Bắt buộc hộp vàng viền #ffc107, canh giữa, một dòng dẫn in đậm gắn tên model thật, hai nút Zalo + Gọi.
 
 <div style="background:#fff3cd;border:1px solid #ffc107;border-radius:8px;padding:16px 20px;margin-bottom:24px;text-align:center;">
-<p style="margin:0 0 12px 0;font-weight:bold;color:#333;">📞 Nhận báo giá [TÊN MODEL] — Giá cập nhật theo đợt</p>
-<a href="https://zalo.me/0918666480" style="display:inline-block;background:#0068ff;color:#fff;text-decoration:none;padding:10px 20px;border-radius:6px;font-weight:bold;margin:4px;min-height:44px;line-height:24px;">💬 Zalo tư vấn</a>
-<a href="tel:0918666480" style="display:inline-block;background:#28a745;color:#fff;text-decoration:none;padding:10px 20px;border-radius:6px;font-weight:bold;margin:4px;min-height:44px;line-height:24px;">📞 0918 666 480</a>
+<p style="margin:0 0 12px 0;font-weight:bold;color:#333;">[Hỏi đúng nhu cầu, có TÊN MODEL. Vd: Nhắn hai con số: kiện nặng nhất và chỗ xa nhất, chúng tôi báo SQS200-6 có kham được không.]</p>
+<a href="https://zalo.me/0918666480" style="display:inline-block;background:#0068ff;color:#fff;text-decoration:none;padding:10px 20px;border-radius:6px;font-weight:bold;margin:4px;min-height:44px;line-height:24px;">Nhắn Zalo</a>
+<a href="tel:0918666480" style="display:inline-block;background:#28a745;color:#fff;text-decoration:none;padding:10px 20px;border-radius:6px;font-weight:bold;margin:4px;min-height:44px;line-height:24px;">Gọi 0918 666 480</a>
 </div>
 [TÊN MODEL] là ô điền — phải thay bằng tên thật (P22).
 
 Dòng dẫn biến thể theo loại trang: Product = chọn đúng cấu hình · Collection = so sánh các dòng · Cluster giá = báo giá theo cấu hình thực tế · Cluster pháp lý = kiểm tra hồ sơ, đăng kiểm · Pillar = tư vấn chọn nhóm xe · Blog = giải đáp tình huống.
 
 Chưa có giá thật: CTA là chỗ hứng nhu cầu giá. Viết "Nhận báo giá … theo cấu hình thực tế", không viết "giá đang cập nhật".
+
+✔️ H4.18. Khối trực quan (mẫu đã duyệt 27/12/2026)
+Mã HTML đầy đủ lấy ở `mau-product.html`, thay chữ, số và ảnh theo bài.
+
+Khối	Dùng khi	Quy cách
+Ảnh mở bài + 4 con số	Product	Khung nền #1a3c6e bo 16px, ảnh trên, vạch vàng 6px, dưới là 4 số lớn 28px có gạch vàng bên trái. Thay được cho mini-table H4.3
+Hợp / Không hợp	Product, Collection, Cluster chọn mua	2 thẻ #e8f5e9 và #fdecea, mỗi thẻ 3 dòng
+Thanh so sánh	Tầm với, tải, dung tích	Thanh cao 24px, độ rộng % đúng tỉ lệ số thật, số ghi ngay trên thanh
+Ảnh xen chữ	Từng bộ phận, từng bước	Flex 2 cột ảnh 4:3 bo 14px, đổi bên bằng flex-direction:row-reverse; điện thoại tự về 1 cột, ảnh nằm trên
+Thẻ có ảnh	Kiểu thùng, mẫu xe, gợi ý sản phẩm	Khung viền #dfe6ee bo 14px, ảnh 16:11 trên, chữ và link dưới
+Các bước	Pháp lý, hướng dẫn, quy trình	Số thứ tự trong vòng tròn 36px nền #1a3c6e
+Thẻ dẫn hướng	Collection, cuối Product	Thẻ link 3 cột: dòng nhỏ là nhu cầu, dòng đậm là trang đích
 
 ▶️ H6. Khối chốt cuối trang — đủ 5 phần, không rút gọn
 Đặt liền sau FAQ. Nền #1a3c6e, bo 10px, margin-top:32px.
@@ -329,10 +341,10 @@ Năm luật cứng:
 
 Vị trí: khối biên tập đặt trên cùng file [slug].html, phía trên nút 📋 Copy HTML và khung xem trước. Khối này không bao giờ nằm trong chuỗi thân bài mà nút Copy lấy ra (H9.1). Lọt vào chuỗi copy ⇒ lỗi chặn xuất bản (P13).
 Lý do kỹ thuật, phải nhớ: Haravan chỉ lọc <style> và JavaScript, không lọc <div>/<p> + inline CSS. Nếu biên tập bôi cả trang (Ctrl+A) rồi copy, hộp vàng sẽ lên web nguyên vẹn và để lại chữ tĩnh "📋 Copy HTML" — lỗi thật bài Dongfeng B180 HLC-5014 (30/08/2026). Vì vậy: chỉ lấy bài bằng nút Copy, không Ctrl+A. Dòng nhắc này được ghi ngay trong tiêu đề khối biên tập.
-Đồng thời in trong chat: sau khi giao file, in lại tóm tắt khối biên tập (9 trường) + bảng 16.3 trong chat để người dùng đọc nhanh không cần mở file.
+Đồng thời in trong chat: sau khi giao file, in lại tóm tắt khối biên tập (10 trường) + bảng 16.3 trong chat để người dùng đọc nhanh không cần mở file.
 Không viết bất kỳ lưu ý, ghi chú, cảnh báo, checklist hay chỉ dẫn biên tập vào nội dung bài viết. Các câu như "bài này viết lại…", "bỏ tên…", "theo Map…", "số cũ thiếu nguồn…", "cần sửa SEO…" chỉ đặt ở khối biên tập. Xuất hiện trong thân bài ⇒ lỗi chặn xuất bản (P14).
 Khối biên tập là nơi DUY NHẤT được viết CẦN BỔ SUNG · CẦN TẠO · cần xác minh · Đang cập nhật (v6.0 mục 16.3). Trong thân bài, các chuỗi này là lỗi P21.
-Mẫu chuẩn — hộp vàng HTML đầu file, đủ 9 trường:
+Mẫu chuẩn — hộp vàng HTML đầu file, đủ 10 trường:
 
 <div style="background:#fff8e1;border:2px solid #f9a825;border-radius:10px;padding:18px 22px;margin-bottom:20px;font-size:15px;line-height:1.9;color:#333;">
 <p style="font-weight:bold;font-size:17px;color:#1a3c6e;margin:0 0 12px;">📝 PHẦN DÀNH CHO BIÊN TẬP — không dán lên web · chỉ lấy bài bằng nút Copy</p>
@@ -340,13 +352,14 @@ Mẫu chuẩn — hộp vàng HTML đầu file, đủ 9 trường:
 <p style="margin:4px 0;"><strong>Title (số ký tự):</strong> …</p>
 <p style="margin:4px 0;"><strong>Meta Description (số ký tự):</strong> …</p>
 <p style="margin:4px 0;"><strong>Sapo / Excerpt:</strong> …</p>
-<p style="margin:4px 0;"><strong>SKU · Giá:</strong> … · nhập số thật, không để 0</p>
+<p style="margin:4px 0;"><strong>SKU · Giá:</strong> … · có giá chốt thì nhập số thật; chưa có thì để 0, web tự hiện "Liên hệ"</p>
 <p style="margin:4px 0;"><strong>ALT ảnh chính:</strong> …</p>
+<p style="margin:4px 0;"><strong>Tác giả:</strong> Cao Hà (Cluster, Blog) · Không áp dụng (loại khác)</p>
 <p style="margin:4px 0;"><strong>Tồn kho / Variants:</strong> …</p>
 <p style="margin:4px 0;"><strong>URL chưa live cần theo dõi:</strong> …</p>
 <p style="margin:4px 0;"><strong>Cập nhật:</strong> DD/MM/YYYY — lý do bản này · đã bỏ gì vì thiếu dữ liệu · cần xác minh gì</p>
 </div>
-Bắt buộc đủ 9 trường, chữ ≥ 15px. Không áp dụng thì ghi Không áp dụng; thiếu dữ liệu ghi CẦN BỔ SUNG. Loại trang không phải Product: SKU/Giá/Tồn kho/Variants ghi Không áp dụng. Placeholder …/DD/MM/YYYY trong mẫu là ô điền, phải thay bằng dữ liệu thật.
+Bắt buộc đủ 10 trường, chữ ≥ 15px. Không áp dụng thì ghi Không áp dụng; thiếu dữ liệu ghi CẦN BỔ SUNG. Loại trang không phải Product: SKU/Giá/Tồn kho/Variants ghi Không áp dụng. Placeholder …/DD/MM/YYYY trong mẫu là ô điền, phải thay bằng dữ liệu thật.
 
 Kèm theo khối này (trong chat) là bảng "Đã bỏ khỏi bài vì thiếu dữ liệu" theo v6.0 mục 16.3: Khối/dòng đã bỏ | Dữ liệu cần | Nguồn cần lấy | Chỗ chèn lại khi có dữ liệu.
 
@@ -355,12 +368,13 @@ Mục quyết định "nạp là ra giống nhau". Đếm từ không tính bả
 
 ✔️ H8.1. Tổng thể theo loại trang
 Loại trang	Tổng số từ	Số H2	Số khối màu chức năng	CTA
-Product	2.000–3.000	10–14	≥ 4 (Purple Cow, blockquote, giới hạn, tự chẩn đoán)	1 giữa + khối chốt
-Cluster	2.000–4.000	6–10	≥ 2	1–2 giữa + khối chốt
+Product	1.500–3.000	9–14	≥ 3 (Purple Cow, giới hạn, tự chẩn đoán)	1 giữa + khối chốt
+Cluster	1.500–4.000	6–10	≥ 2	1–2 giữa + khối chốt
 Pillar	4.000–8.000	8–12	≥ 2	CTA mềm + khối chốt
 Collection	300–800	3–5	1–2	1 CTA + liên hệ ngắn
 Blog	1.000–2.000	4–7	≥ 2	1 giữa + khối chốt
 ✔️ H8.2. Product — định mức từng khối
+Định mức là khoảng tham khảo. Khối trùng ý thì gộp (vd "Điểm nổi bật" đã nằm trong ảnh xen chữ), không viết lặp cho đủ. Cách viết theo `SKILL_Cach_Viet.md`.
 Khối	Số từ	Số phần tử
 Breadcrumb	—	3–4 cấp
 Hero (là gì · dùng khi nào · không phù hợp khi nào)	150–250	3 đoạn
@@ -433,7 +447,7 @@ Mọi chuỗi cấm ở v6.0 mục 10.1 và mọi placeholder chưa điền ([ ]
 <style>/JS/onclick/<!DOCTYPE> chỉ được phép ở vỏ file (lớp 2–3), không bao giờ ở chuỗi thân bài.
 
 ✔️ H9.2. Khối biên tập giao ở đâu
-Trong file: lớp 1 (H7). Trong chat: in lại tóm tắt 9 trường + bảng 16.3 ngay dưới file.
+Trong file: lớp 1 (H7). Trong chat: in lại tóm tắt 10 trường + bảng 16.3 ngay dưới file.
 
 ✔️ H9.3. Cách dùng — ghi 1 dòng trong chat khi giao
 Mở file → bấm 📋 Copy HTML → dán vào "Mã HTML" Haravan. Không Ctrl+A cả trang.
@@ -457,17 +471,17 @@ Còn 1 chỗ ⇒ không giao bài, sửa rồi giao lại.
 Mã	Nội dung kiểm
 P1	Mọi bảng có thanh tiêu đề xanh #1a3c6e; không còn <table> trần không style
 P2	Bảng dài gộp bằng hàng nhóm xám, không tách nhiều bảng rời
-P3	Mini-table cốt lõi dạng thẻ flex có header xanh, 4–6 dòng có số thật
+P3	Có mini-table H4.3 (4–6 dòng) hoặc ảnh mở bài kèm 4 con số H4.18, đều là số thật
 P4	CTA giữa bài canh giữa, hộp #fff3cd viền #ffc107, đủ 2 nút Zalo + Gọi, dòng dẫn có tên model thật
-P5	Đủ 4 khối màu: Purple Cow tím, blockquote xám, giới hạn đỏ nhạt, hộp tự chẩn đoán xám (khối nào bị bỏ theo v6.0 mục 10.1 thì đã khai ở 16.3)
-P6	Card ứng dụng flex-wrap cân đối (4 card dùng flex:1 1 calc(50% - 8px);min-width:min(100%,280px) để luôn 2×2; 6 card dùng calc(33.333% - 11px)), mỗi thẻ một cặp màu + icon tròn trắng 40px có flex-shrink:0; không phải bảng 2 cột; không lẻ card (3+1)
-P7	FAQ từng câu kẻ dưới #eee, câu hỏi bold #333, đáp án #555; câu cuối bỏ kẻ
-P8	Khối chốt xanh bo 10px, 2 nút canh giữa, 3 đường phân cách trắng mờ, liên hệ 6 dòng vàng #ffd700, đủ 5 phần
-P9	Mọi nút min-height:44px, bo 6px, chữ trắng in đậm
-P10	Mọi section margin-bottom:24px; thân bài line-height:1.7; H2 ▶️ 19px, H3 ✔️ 16px, cả hai #1a3c6e
-P11	Không <span style="color:#000000">; không dùng ✅/🔰 làm tiền tố tiêu đề
+P5	Đủ 3 khối: Purple Cow tím, giới hạn đỏ nhạt, hộp tự chẩn đoán xám; blockquote tuỳ bài (khối nào bị bỏ theo v6.0 mục 10.1 thì đã khai ở 16.3)
+P6	Card ứng dụng flex-wrap cân đối (4 card dùng flex:1 1 calc(50% - 8px);min-width:min(100%,280px) để luôn 2×2; 6 card dùng calc(33.333% - 11px)), mỗi thẻ một cặp màu, không icon emoji; không phải bảng 2 cột; không lẻ card (3+1)
+P7	FAQ từng câu kẻ dưới #eee, câu hỏi bold #1a3c6e, đáp án #555; câu cuối bỏ kẻ
+P8	Khối chốt xanh bo 10–16px, 2 nút canh giữa, 3 đường phân cách trắng mờ, liên hệ 6 dòng vàng #ffd700, đủ 5 phần
+P9	Mọi nút min-height:44px, bo 6–8px, chữ trắng in đậm
+P10	Mọi section margin-bottom:40px; thân bài line-height:1.7; mọi H2 có gạch dọc trái 5px, 22px; H3 18px; màu theo H3
+P11	Không <span style="color:#000000">; không emoji ở H2/H3, CTA giữa bài và đầu dòng (chỉ khối chốt H6 được dùng)
 P12	Chỉ <div> cho khung block; không thẻ semantic bị cấm; không <style>, class, JS, hover; không Schema; CSS inline đầy đủ
-P13	Khối biên tập nằm trên cùng file [slug].html, đủ 9 trường, chữ ≥ 15px, tiêu đề có nhắc "chỉ lấy bài bằng nút Copy"; không có mặt trong chuỗi thân bài nút Copy lấy ra; tóm tắt đã in lại trong chat
+P13	Khối biên tập nằm trên cùng file [slug].html, đủ 10 trường, chữ ≥ 15px, tiêu đề có nhắc "chỉ lấy bài bằng nút Copy"; không có mặt trong chuỗi thân bài nút Copy lấy ra; tóm tắt đã in lại trong chat
 P14	Không có ghi chú/lưu ý/chỉ dẫn biên tập nào trong thân bài Haravan
 P15	Chuỗi thân bài không chứa nút copy, khung xem trước, nhãn tên file, <style>, JS; vỏ file có đủ 3 lớp H9.1 và nút Copy + xem trước cùng đọc từ textarea src
 P16	Đúng định mức số chữ mục H8; lệch quá 20% phải nêu lý do ở mục 16.3 (H8.8)
@@ -487,6 +501,8 @@ Mục H1–H10 áp dụng cho mọi Instruction con 6.x (6.1 Everdigm, 6.2 Soosa
 Tương thích tên mục cũ: bản con ghi "v6.0 mục 14 / 14B / 15 — Design System, màu, CTA, HTML" ⇒ đọc thành H1–H10 bản này. Bản con ghi "Quality Gate lỗi 11–14 (hình thức)" ⇒ đọc thành P1–P22.
 
 ▶️ H12. Nhật ký cập nhật
+27/12/2026 — v6.H.8. Người dùng duyệt mẫu trình bày mới (bài SQS200-6, lưu ở `mau-product.html`). H2 đổi từ tiền tố ▶️ sang gạch dọc màu bên trái, 22px, không dải nền; H3 bỏ ✔️; bỏ emoji trong thân bài, chỉ giữ ở khối chốt. Thêm H4.18 khối trực quan. Khoảng cách section 40px. Định mức Product 1.500–3.000, Cluster 1.500–4.000 từ, blockquote thành tuỳ chọn. Khối biên tập thêm trường Tác giả (Cao Hà). Sửa bảng kiểm P3, P5, P6, P7, P8, P9, P10, P11, P13. Cách viết từng loại trang nằm ở `SKILL_Cach_Viet.md`. Bài cũ không phải sửa chỉ vì kiểu tiêu đề.
+
 27/12/2026 — v6.H.7. Sửa thông tin công ty ở khối chốt (H6): **thành lập 2019, đội ngũ trên 10 năm kinh nghiệm**. Cấm ghi "thành lập 2013" hoặc viết công ty có trên 10 năm; 10 năm là kinh nghiệm của đội ngũ.
 
 23/12/2026 — v6.H.6. Bổ sung luật **cấm dùng ảnh trùng lặp trong thân bài** tại H4.13, cổng quét H9.5 và tiêu chuẩn P18 (H10): trong cùng một bài viết tuyệt đối không dùng 1 ảnh quá 1 lần, kể cả khi tồn tại ở hai đường dẫn `/files/` và `/products/` hoặc dưới dạng ảnh lật ngang (mirror). Cập nhật phiên bản 6.H.5 → 6.H.6.

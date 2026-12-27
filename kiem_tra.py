@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Kiểm tra an toàn dữ liệu.
   python kiem_tra.py noi-dung cu.html moi.html   so bản cũ và bản mới của một bài
+  python kiem_tra.py van-phong moi.html          kiểm tiêu đề và câu văn mẫu của bài mới
   python kiem_tra.py repo                        kiểm các file trong repo này
 Mã thoát 1 = có lỗi CHẶN."""
 import csv, html, pathlib, re, subprocess, sys
@@ -34,8 +35,22 @@ def noi_dung(cu, moi):
         if len(re.findall(r, b, re.I)) > len(re.findall(r, a, re.I)): chan(f"bản mới thêm {ten}")
     if so(b) - so(a): bao(f"số mới, cần nguồn: {ds(so(b) - so(a))}")
 
+SAO = ["trong bối cảnh", "trong thời đại", "không thể phủ nhận", "đóng vai trò quan trọng", "giải pháp tối ưu", "giải pháp toàn diện", "nâng tầm", "đột phá",
+       "hãy cùng", "bạn đã bao giờ", "tóm lại", "hy vọng bài viết", "đừng ngần ngại", "uy tín số 1", "chất lượng hàng đầu", "giá tốt nhất", "đa dạng mẫu mã", "không chỉ"]
+def van_phong(f):
+    s = pathlib.Path(f).read_text(encoding="utf-8-sig"); t = chu(s).lower()
+    H = re.findall(r"<(h[23])\b([^>]*)>(.*?)</\1>", s, re.I | re.S)
+    if not H: chan("bài không có H2/H3")
+    for tag, at, x in H:
+        if tag.lower() == "h2" and "border-left" not in at + x and "width:10px" not in x: chan(f"H2 thiếu gạch dọc màu: {chu(x)}")
+        if re.search(r"[\u2600-\u27BF\u25B6\U0001F300-\U0001FAFF]", x): chan(f"emoji ở tiêu đề: {chu(x)}")
+    for m in re.findall(r"antigravity|chatgpt|gemini|\bclaude\b|\bmcp\b", t): chan(f"tên công cụ trong bài: {m}")
+    if re.search(r"thành lập (năm )?2013", t): chan("ghi sai năm thành lập, phải là 2019")
+    for x in SAO:
+        if x in t: bao(f"câu văn mẫu: '{x}'")
+
 DAU = {"Haravan.md": "INSTRUCTION v6.H", "mrtu-v6.0-core.md": "INSTRUCTION v6.0", "00-LOAD-mrtu.md": "00-LOAD-mrtu.md",
-       "LUAT_AN_TOAN_DU_LIEU.md": "LUẬT AN TOÀN DỮ LIỆU", "PHAN_VAI_TU_KHOA_VIETNHATCORP.md": "KỊCH BẢN PHÂN VAI",
+       "SKILL_Cach_Viet.md": "SKILL CÁCH VIẾT", "LUAT_AN_TOAN_DU_LIEU.md": "LUẬT AN TOÀN DỮ LIỆU", "PHAN_VAI_TU_KHOA_VIETNHATCORP.md": "KỊCH BẢN PHÂN VAI",
        **{f"mrtu-v6.{k}.md": f"v6.{k[0]}" for k in ("1-everdigm", "2-soosan", "3-mam-quay-toa", "4-kanglim", "6-cau-cu")}, "mrtu-v6.5-dongyang.md": "dongyang"}
 def repo():
     g = pathlib.Path(__file__).resolve().parent
@@ -69,6 +84,7 @@ def repo():
 if __name__ == "__main__":
     a = sys.argv[1:]
     if len(a) == 3 and a[0] == "noi-dung": noi_dung(a[1], a[2])
+    elif len(a) == 2 and a[0] == "van-phong": van_phong(a[1])
     elif a == ["repo"]: repo()
     else: sys.exit(__doc__)
     print("KẾT QUẢ:", "KHÔNG ĐẠT" if loi else "ĐẠT"); sys.exit(loi)
