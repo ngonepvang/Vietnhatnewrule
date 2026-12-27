@@ -1,0 +1,534 @@
+{
+ "url": "/products/cau-lop-85-tan-xcmg-qy85kh",
+ "type": "product",
+ "id": "1069329788",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu bánh lốp 85 tấn XCMG QY85KH"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Bấm cần ra, đếm hai phút là đủ 50,5 mét",
+   "so": [
+    [
+     "85",
+     "tấn",
+     "Hạng tải, tầm 3 m"
+    ],
+    [
+     "50,5",
+     "m",
+     "Cần chính ra hết"
+    ],
+    [
+     "125",
+     "giây",
+     "Từ cần ngắn nhất ra hết"
+    ],
+    [
+     "46",
+     "tấn",
+     "Cả xe khi chạy đường"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh lốp 85 tấn XCMG QY85KH</strong> là xe 4 trục, cần năm đốt 12,95 – 50,5 m, chạy đường tới 90 km/h. So với mấy mẫu XCMG lớn hơn, nó thua sức ở xa nhưng thắng rõ ở một chỗ ít ai để ý: thời gian chờ.",
+    "Ai làm nghề cho thuê theo ca sẽ hiểu. Một ngày cẩu năm sáu chỗ, chỗ nào cũng phải đổi chiều dài cần, thợ dưới đất đứng chờ là tiền trôi. Bên dưới có bảng tải, ba câu đố và phần so với bản XCT85."
+   ],
+   "ten_hop": "QY85KH ăn điểm khi",
+   "hop": [
+    "Một ngày nhiều lần nâng, nhiều vị trí",
+    "Hàng 8 – 25 tấn trong tầm 10 – 20 m",
+    "Hay chạy liên tỉnh, muốn tới sớm làm luôn"
+   ],
+   "ten_khong": "Hụt hơi khi",
+   "khong": [
+    "Hàng trên 5 tấn ở tầm quá 30 m",
+    "Bãi không mở nổi 7,9 m bề ngang",
+    "Cần móc cao hơn 72 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Ra hết cần trong 125 giây, máy lớn hơn mất 8 phút",
+   "doan": [
+    "QY85KH dùng hai xi lanh kèm cáp kéo để đẩy cần. Nhiều mẫu lớn hơn dùng một xi lanh, đẩy từng đốt rồi khóa chốt, xong đốt này mới tới đốt kia. Thời gian ra hết cần hãng công bố:"
+   ],
+   "thanh": [
+    {
+     "so": 125,
+     "nhan": "125 giây",
+     "chu": "QY85KH, ra tới 50,5 m"
+    },
+    {
+     "so": 150,
+     "nhan": "150 giây",
+     "chu": "QY95KH, ra tới 52 m",
+     "mau": "#9b7fd1"
+    },
+    {
+     "so": 460,
+     "nhan": "460 giây",
+     "chu": "XCT130, ra tới 61 m"
+    },
+    {
+     "so": 480,
+     "nhan": "480 giây",
+     "chu": "XCT110, ra tới 60 m",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Mỗi lần ra cần nhanh hơn XCT110 gần 6 phút. Ngày đổi cần năm lần là dư ra chừng nửa tiếng, mới tính lúc ra, chưa tính lúc thu.",
+    "Đổi lại, cần kiểu cáp thường nặng phần ngọn hơn nên ra xa mất sức nhanh. Ở tầm 30 m với cần 50,5 m, máy còn 4,4 tấn. Việc của anh chị gần hay xa, câu đó quyết định có nên chọn kiểu này không."
+   ],
+   "nguon": "Tài liệu kỹ thuật XCMG: QY85KH bản 5/2021, QY95KH bản 5/2021, XCT130 bản 7/2020, XCT110_M. Chiều dài cần mỗi máy khác nhau, xem ghi chú từng thanh."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tải QY85KH, bản dễ đọc",
+   "doan": "Tấn, đủ 20 tấn đối trọng, chân mở 6,545 × 7,9 m, quay vòng tròn.",
+   "ten": "Cần chính QY85KH, sức nâng theo tầm",
+   "cot": [
+    "Tầm với",
+    "12,95 m",
+    "24,7 m",
+    "31,7 m",
+    "41,1 m",
+    "50,5 m"
+   ],
+   "hang": [
+    [
+     "5 m",
+     "57",
+     "34",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "8 m",
+     "34",
+     "33",
+     "27",
+     "–",
+     "–"
+    ],
+    [
+     "10 m",
+     "25",
+     "27",
+     "25",
+     "16",
+     "–"
+    ],
+    [
+     "14 m",
+     "–",
+     "16,6",
+     "17,3",
+     "13,1",
+     "11,3"
+    ],
+    [
+     "20 m",
+     "–",
+     "8,5",
+     "9,3",
+     "9,6",
+     "8,9"
+    ],
+    [
+     "26 m",
+     "–",
+     "–",
+     "5,5",
+     "6,7",
+     "5,9"
+    ],
+    [
+     "32 m",
+     "–",
+     "–",
+     "–",
+     "4,5",
+     "3,7"
+    ],
+    [
+     "38 m",
+     "–",
+     "–",
+     "–",
+     "–",
+     "2,3"
+    ],
+    [
+     "42 m",
+     "–",
+     "–",
+     "–",
+     "–",
+     "1,6"
+    ]
+   ],
+   "nguon": "Trích tài liệu kỹ thuật XCMG QY85KH bản tháng 5/2021. Đã gồm móc và dây. Chỗ gạch ngang: hãng không cho số.",
+   "sau": [
+    "Tầm 3 m bảng ghi 85 tấn kèm dấu sao, là số để xếp hạng máy. Con số thật lớn nhất là 71,4 tấn, ở tầm 3,5 m."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Ba câu đố cho người mê bảng tải",
+   "doan": [
+    "<strong>Câu 1.</strong> Đứng cách 5 m, cần 12,95 m. Lắp 1,8 tấn hay 20 tấn đối trọng thì nâng được nhiều hơn? Đáp án: bằng nhau, đều 57 tấn. Sát xe thì cây cần chịu trước, thêm sắt sau lưng không ích gì.",
+    "<strong>Câu 2.</strong> Cũng hai mức đó, lùi ra 10 m thì sao? Khác hẳn: 14,8 tấn và 25 tấn. Ra hết 50,5 m, tầm 20 m thì 4,1 so với 8,9 tấn.",
+    "<strong>Câu 3.</strong> Khối 14 tấn, cách tâm xe 15 m, làm được không? Tra dòng 16 m vì bảng không có 15 m: cần 31,7 m cho 13,8 tấn, chưa trừ móc. Câu trả lời là không, phải kê xe gần lại còn 12 m, lúc đó có 21,5 tấn."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Có câu đố khó hơn từ công trường thật? Gửi qua, chúng tôi giải bằng bảng tải QY85KH.",
+   "zalo": "Gửi câu đố cẩu"
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhận mặt QY85KH ngoài bãi",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/a__3___fileminimizer__6997cc7f037a4660aa2ac5107139d867.png",
+     "alt": "Cabin xe cẩu XCMG QY85KH, cửa ghi tổng trọng lượng 46000 kg",
+     "h3": "Cửa cabin sơn 46000 kg",
+     "doan": "Hai trục trước mỗi trục 10 tấn, hai trục sau 13 tấn. Con số này đã gồm miếng đối trọng 1,8 tấn gắn sẵn, nhưng chưa có móc chính và các khối đối trọng còn lại.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/a__4___fileminimizer__2bd12836a79e45b5ac7125136319d4a0.png",
+     "alt": "Đuôi xe cẩu QY85KH với cần phụ dạng giàn gấp bên hông và két làm mát dầu",
+     "h3": "Cần phụ nằm bên hông, két dầu sau lưng",
+     "doan": "Cần phụ hai nấc 9,5 và 16 m gấp theo thân. Phía sau là két làm mát dầu thủy lực, thùng dầu 1.032 lít. Xem máy nhớ sờ quanh két và các đầu ống, chỗ này hay rỉ dầu.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Muốn cao thêm 9 mét, lắp gì cho đỡ hụt tải?",
+   "doan": "Cần chính 50,5 m dựng 80°, đủ 20 tấn đối trọng. Có hai cách kéo dài thêm cỡ 9 m:",
+   "thanh": [
+    {
+     "so": 7.5,
+     "nhan": "7,5 tấn",
+     "chu": "lắp đốt nối 9 m thẳng đầu cần"
+    },
+    {
+     "so": 5.5,
+     "nhan": "5,5 tấn",
+     "chu": "lắp cần phụ 9,5 m, góc 0°"
+    },
+    {
+     "so": 3.2,
+     "nhan": "3,2 tấn",
+     "chu": "cần phụ 9,5 m bẻ xuống 30°",
+     "mau": "#f9a825"
+    }
+   ],
+   "sau": [
+    "Chỉ cần cao thì lắp đốt nối. Cần với qua mép mái mới phải dùng cần phụ bẻ góc. Lắp cả đốt nối 9 m lẫn cần phụ 16 m thì móc cao 72,3 m, tải còn 2,5 tấn."
+   ],
+   "nguon": "Các bảng tải cần phụ và đốt nối trong tài liệu QY85KH bản 5/2021."
+  },
+  {
+   "loai": "bang",
+   "h2": "Toàn bộ số liệu QY85KH",
+   "ten": "Cẩu bánh lốp 85 tấn XCMG QY85KH",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Hạng tải",
+       "85 tấn, tầm 3 m"
+      ],
+      [
+       "Mô-men nâng",
+       "2.921 kN·m cần cơ sở, 1.744 kN·m cần 50,5 m"
+      ],
+      [
+       "Cần chính",
+       "5 đốt chữ U, 12,95 – 50,5 m"
+      ],
+      [
+       "Cần phụ",
+       "9,5 / 16 m, góc 0° / 15° / 30°"
+      ],
+      [
+       "Đốt nối",
+       "9 m, dạng giàn"
+      ],
+      [
+       "Chiều cao nâng",
+       "49,8 m cần chính, 72,3 m khi nối đủ"
+      ],
+      [
+       "Tổng chiều dài nối đủ",
+       "75,5 m"
+      ],
+      [
+       "Chân chống dọc × ngang",
+       "6,545 × 7,9 m, mở vừa 5,6 m"
+      ],
+      [
+       "Lực ép một chân",
+       "Tới 722 kN, bàn chân 450 × 450 mm"
+      ],
+      [
+       "Đối trọng",
+       "20 tấn, 7 mức 1,8 / 6,8 / 7 / 9,8 / 14,8 / 15 / 20 tấn"
+      ],
+      [
+       "Đuôi quay",
+       "4,465 m tính từ tâm"
+      ],
+      [
+       "Dựng cần / Ra hết cần",
+       "55 giây (−1° tới 80°) / 125 giây"
+      ],
+      [
+       "Quay toa",
+       "2,0 vòng/phút, quay liên tục"
+      ],
+      [
+       "Tời chính / tời phụ",
+       "135 / 90 m/phút, dây đơn không tải"
+      ],
+      [
+       "Móc",
+       "80, 35 và 5,5 tấn, nặng 700 / 370 / 150 kg"
+      ],
+      [
+       "Thủy lực",
+       "Bơm piston biến thiên, thùng dầu 1.032 lít"
+      ],
+      [
+       "Điều khiển",
+       "Hai tay điều khiển thủy lực"
+      ],
+      [
+       "An toàn",
+       "Giới hạn mô-men, giữ 3 vòng cáp, chống cuốn móc, van khóa hai chiều, đèn ba màu"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE",
+     [
+      [
+       "Động cơ",
+       "SINOTRUK D10.38-50, 276 kW, 1.560 Nm, khí thải V"
+      ],
+      [
+       "Hộp số",
+       "Số tay Fast Gear, 9 tiến 1 lùi"
+      ],
+      [
+       "Trục",
+       "4 trục. Trục 1, 2 lái; trục 3, 4 kéo"
+      ],
+      [
+       "Treo",
+       "Nhíp lá phía trước, lò xo cao su phía sau"
+      ],
+      [
+       "Phanh",
+       "Khí nén hai mạch, phanh đỗ lò xo, phanh khí xả và hãm động cơ"
+      ],
+      [
+       "Lốp",
+       "12.00R24, 12 lốp và 1 dự phòng"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "15.000 × 2.800 × 3.785 mm"
+      ],
+      [
+       "Trọng lượng toàn bộ",
+       "46.000 kg, gồm 1,8 tấn đối trọng"
+      ],
+      [
+       "Chia tải trục",
+       "10 – 10 – 13 – 13 tấn"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "90 km/h"
+      ],
+      [
+       "Leo dốc",
+       "45%"
+      ],
+      [
+       "Đường kính quay vòng",
+       "24 m, tính cả đầu cần 30,5 m"
+      ],
+      [
+       "Tiêu hao nhiên liệu",
+       "43 lít/100 km"
+      ],
+      [
+       "Thùng dầu / AdBlue",
+       "430 lít / 45 lít"
+      ],
+      [
+       "Cabin lái",
+       "Điều hòa hai chiều, gương và kính điện, ghế phụ mở ra thành giường"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu kỹ thuật XCMG QY85KH, bản tháng 5/2021."
+  },
+  {
+   "loai": "the",
+   "h2": "Nghề chạy sô của chiếc cẩu 85 tấn",
+   "the": [
+    [
+     "Lắp nhà xưởng nhiều gian",
+     "Mỗi gian đổi chỗ đứng một lần. Cột, kèo 8 – 10 tấn ở tầm 14 – 16 m dùng cần 31,7 m là vừa."
+    ],
+    [
+     "Trụ điện, tháp viễn thông",
+     "Đoạn tháp 4 – 5 tấn, lắp thẳng đốt nối 9 m. Gần đường dây có điện thì phải hỏi khoảng cách an toàn trước."
+    ],
+    [
+     "Dầm cầu nhỏ, cống hộp",
+     "Đứng trong tầm 8 m, cần ngắn cho 34 tấn. Dầm dài thì nên hai cẩu cùng nâng, có người chỉ huy riêng."
+    ],
+    [
+     "Cảng, bãi máy",
+     "Dỡ máy 20 tấn khỏi rơ moóc ở tầm 10 m. Xong một xe thu cần, chạy sang chỗ kế tiếp, không phải chờ lâu."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Nhanh tay quá cũng sinh chuyện",
+   "muc": [
+    "Ra cần khi hàng còn treo nặng, vì tiếc mấy phút thu lại.",
+    "Kê vội chân lên nền mới lấp. Một chân có lúc ép tới 722 kN, hơn 73 tấn lực.",
+    "Đối trọng còn 1,8 tấn mà tra bảng 20 tấn. Ở tầm 20 m là sai hơn gấp đôi.",
+    "Để cần cao trong gió từ cấp 5 trở lên rồi đi ăn trưa."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi chốt máy, tự hỏi",
+   "cau": [
+    "Một ngày đổi chiều dài cần mấy lần? Ít hơn hai lần thì tốc độ không phải lý do để chọn.",
+    "Tầm xa hay làm nhất có vượt 26 m không?",
+    "Ai chở hơn 18 tấn đối trọng rời theo xe?",
+    "Máy có đủ móc 35 tấn và camera lùi không? Hai món này hãng ghi là chọn thêm."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So tiếp với các cỡ bên cạnh",
+   "link": [
+    [
+     "/blogs/news/xcmg-xct85-va-qy85kh",
+     "Cùng 85 tấn, khác kiểu",
+     "So sánh XCMG XCT85 và QY85KH"
+    ],
+    [
+     "/products/cau-lop-95-tan-xcmg-qy95kh",
+     "Thêm sức, vẫn 4 trục",
+     "Cẩu bánh lốp 95 tấn XCMG QY95KH"
+    ],
+    [
+     "/products/cau-banh-lop-110-tan-xcmg",
+     "Khỏe ở tầm xa",
+     "Cẩu bánh lốp 110 tấn XCMG XCT110"
+    ],
+    [
+     "/products/cau-lop-70-tan-xcmg-qy70kh",
+     "Xuống một cỡ",
+     "Cẩu bánh lốp 70 tấn XCMG QY70KH"
+    ],
+    [
+     "/products/cau-lop-50-tan-xcmg",
+     "Việc vừa phải",
+     "Cẩu bánh lốp 50 tấn XCMG QY50KD"
+    ],
+    [
+     "/products/cau-lop-25-tan-xcmg-qy25kc",
+     "Việc nhẹ mỗi ngày",
+     "Cẩu bánh lốp 25 tấn XCMG QY25KC"
+    ],
+    [
+     "/products/cau-30-tan-xcmg-xcr30h",
+     "Đất dốc, đường xấu",
+     "Cẩu địa hình 30 tấn XCMG XCR30H"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Khoảng giá",
+     "Bảng giá các sản phẩm XCMG"
+    ],
+    [
+     "/collections/cau-lop",
+     "Cả danh mục",
+     "Cẩu bánh lốp các cỡ"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Thợ và chủ xe hay hỏi về QY85KH",
+   "cau": [
+    [
+     "Cẩu 85 tấn ở 10 mét nhấc được bao nhiêu?",
+     "27 tấn với cần 24,7 m, đủ 20 tấn đối trọng. Trừ móc 35 tấn nặng 370 kg thì còn quãng 26,6 tấn."
+    ],
+    [
+     "Xe tới nơi đã cẩu được ngay chưa, hay phải chờ đối trọng?",
+     "Đã có 1,8 tấn gắn sẵn nên cẩu gần được ngay. Tới khoảng 5,5 m sức nâng gần như bằng lúc đủ bộ, ra xa hơn thì phải chờ."
+    ],
+    [
+     "QY85KH và XCT85 chọn chiếc nào?",
+     "Hai mã riêng, bảng tải riêng, không tra chung được. Chúng tôi có bài so từng mục, link ở phần trên."
+    ],
+    [
+     "Quay đầu cần đường rộng mấy mét?",
+     "Vòng quay 24 m theo bánh xe, 30,5 m nếu tính đầu cần. Cả hai đều là đường kính, không phải bán kính."
+    ],
+    [
+     "75,5 m với 72,3 m, số nào đúng?",
+     "Cả hai. 75,5 m là tổng chiều dài cần khi nối đủ, 72,3 m là độ cao móc lên tới, vì cần luôn nằm nghiêng."
+    ],
+    [
+     "Hai trục sau có bẻ lái không?",
+     "Không. Trục 1 và 2 lái, trục 3 và 4 kéo. Bản tiếng Anh của tài liệu ghi lẫn chỗ này, bản tiếng Trung ghi rõ."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Một ngày của cẩu nhà anh chị có mấy điểm dừng?",
+   "phu": "Kể lịch chạy và hàng nặng nhất mỗi điểm. Chúng tôi tính xem QY85KH có theo kịp không.",
+   "ly_do": [
+    "Tính thử một ngày làm việc, cả lúc chờ ra cần",
+    "Giải bảng tải bằng ví dụ, ai cũng hiểu",
+    "Nói rõ khi việc quá xa so với sức máy",
+    "Đội ngũ có trên 10 năm trong nghề xe chuyên dùng"
+   ],
+   "tags": "cẩu bánh lốp 85 tấn XCMG | QY85KH | bảng tải QY85KH | cẩu 4 trục cần 50,5 m | thời gian ra cần",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

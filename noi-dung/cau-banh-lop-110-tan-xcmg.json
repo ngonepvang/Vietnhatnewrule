@@ -1,0 +1,560 @@
+{
+ "url": "/products/cau-banh-lop-110-tan-xcmg",
+ "type": "product",
+ "id": "1069414431",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu bánh lốp 110 tấn XCMG XCT110"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Xe có 4 trục mà thế đứng dài hơn cả cẩu 130 tấn 5 trục",
+   "so": [
+    [
+     "110",
+     "tấn",
+     "Hạng tải, tầm 2,5 m"
+    ],
+    [
+     "60",
+     "m",
+     "Cần chính ra hết"
+    ],
+    [
+     "84,5",
+     "m",
+     "Cao nhất khi nối đủ"
+    ],
+    [
+     "50",
+     "tấn",
+     "Cả xe, mang sẵn 2 tấn đối trọng"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh lốp 110 tấn XCMG XCT110</strong> trong bài này là bản XCT110_M: 4 trục, cần sáu đốt 12,7 – 60 m, nặng đúng 50 tấn khi chạy đường. Nhìn ngang nó chẳng khác mấy chiếc 85, 95 tấn. Hạ chân xuống mới thấy chuyện lạ.",
+    "Hai chân trước không thò ngang như thường lệ mà xoay chéo ra phía đầu xe. Nhờ thế máy đứng vững hơn hẳn ở tầm xa. Phần dưới đo cái lợi đó bằng tấn."
+   ],
+   "ten_hop": "XCT110 làm tốt",
+   "hop": [
+    "Hàng 6 – 12 tấn ở tầm 20 – 30 m",
+    "Lắp nhà thép, thiết bị cao tới gần 60 m",
+    "Đội xe không muốn kéo theo quá nhiều đối trọng"
+   ],
+   "ten_khong": "Đừng chọn khi",
+   "khong": [
+    "Đất hai bên đầu xe vướng tường, cột, hào",
+    "Hay cẩu hàng trên 6 tấn ngoài tầm 32 m",
+    "Đường đồi lầy: nên xem cẩu địa hình"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Hai chân trước xòe chéo, xe bỗng dài ra",
+   "doan": [
+    "Cẩu bốn chân chữ H thò cả bốn chân sang ngang, nên khoảng cách trước sau bị khóa cứng theo khung xe. XCT110 xoay hai chân trước về phía đầu xe rồi mới duỗi. Khoảng cách từ chân trước tới chân sau:"
+   ],
+   "thanh": [
+    {
+     "so": 7.84,
+     "nhan": "7,84 m",
+     "chu": "XCT110, 4 trục"
+    },
+    {
+     "so": 7.7,
+     "nhan": "7,7 m",
+     "chu": "XCT130, 5 trục"
+    },
+    {
+     "so": 6.55,
+     "nhan": "6,55 m",
+     "chu": "QY95KH, 4 trục, chân chữ H"
+    }
+   ],
+   "sau": [
+    "Bề ngang vẫn 7,9 m, nên bốn bàn chân gần thành hình vuông. Quay cần về hướng nào thế đứng cũng gần như nhau.",
+    "Mặt trái: chân trước quét một cung khi mở, nên hai bên cabin phải trống. Đường hẹp có rào sát xe thì mở không hết."
+   ],
+   "nguon": "Tài liệu kỹ thuật XCMG: XCT110_M, XCT130 bản 7/2020, QY95KH bản 5/2021. Phần giải thích là của chúng tôi."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Chân dài hơn 1,3 mét đổi được mấy tấn?",
+   "doan": "Lấy XCT110 so với QY95KH. Hai xe cùng 4 trục, cần gần bằng nhau (51,9 và 52 m), đối trọng cũng gần bằng nhau (24,6 và 25 tấn). Khác nhiều nhất là thế đứng và loại cần.",
+   "ten": "Cùng cỡ cần, cùng cỡ đối trọng (tấn)",
+   "cot": [
+    "Tầm với",
+    "XCT110",
+    "QY95KH",
+    "Hơn"
+   ],
+   "hang": [
+    [
+     "14 m",
+     "18,8",
+     "14,3",
+     "4,5"
+    ],
+    [
+     "20 m",
+     "12,6",
+     "10,1",
+     "2,5"
+    ],
+    [
+     "26 m",
+     "8",
+     "6,2",
+     "1,8"
+    ],
+    [
+     "30 m",
+     "6,1",
+     "4,5",
+     "1,6"
+    ],
+    [
+     "36 m",
+     "4,2",
+     "2,8",
+     "1,4"
+    ],
+    [
+     "40 m",
+     "3,2",
+     "2",
+     "1,2"
+    ]
+   ],
+   "nguon": "Bảng tải XCT110_M (đối trọng 24,6 tấn) và QY95KH bản 5/2021 (đối trọng 25 tấn), chân mở hết, quay 360°.",
+   "sau": [
+    "Ở 40 m, XCT110 hơn 60%. Cây cần kiểu chốt từng đốt cũng góp phần, nên không thể quy hết cho bộ chân. Dù sao, nếu hai báo giá chênh nhau ít thì con số này đáng để cân nhắc."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp chỗ định đặt xe và ghi bề ngang. Chúng tôi vẽ thử vị trí bốn chân XCT110 xem có mở hết được không.",
+   "zalo": "Gửi ảnh chỗ đặt xe"
+  },
+  {
+   "loai": "luoi",
+   "h2": "XCT110 đứng đâu, nâng được mấy tấn",
+   "doan": "Đơn vị tấn, đối trọng 24,6 tấn, chân mở 7,84 × 7,9 m.",
+   "ten": "Bảng tải rút gọn XCT110_M (tấn)",
+   "cot": [
+    "Tầm với",
+    "12,7 m",
+    "25,8 m",
+    "34,5 m",
+    "47,5 m",
+    "60 m"
+   ],
+   "hang": [
+    [
+     "3 m",
+     "80",
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "5 m",
+     "64,3",
+     "52,4",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "8 m",
+     "42",
+     "40",
+     "37",
+     "–",
+     "–"
+    ],
+    [
+     "10 m",
+     "–",
+     "33",
+     "32",
+     "24,7",
+     "–"
+    ],
+    [
+     "14 m",
+     "–",
+     "22,5",
+     "21,9",
+     "21,1",
+     "12,8"
+    ],
+    [
+     "20 m",
+     "–",
+     "13,3",
+     "13,5",
+     "12,9",
+     "11,6"
+    ],
+    [
+     "26 m",
+     "–",
+     "–",
+     "8,9",
+     "8,3",
+     "7,7"
+    ],
+    [
+     "32 m",
+     "–",
+     "–",
+     "–",
+     "5,6",
+     "5"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "–",
+     "3,4",
+     "2,8"
+    ],
+    [
+     "50 m",
+     "–",
+     "–",
+     "–",
+     "–",
+     "1,2"
+    ]
+   ],
+   "nguon": "Trích tài liệu kỹ thuật XCMG XCT110_M. Số gồm cả móc và dây. Ô gạch là vị trí không có trong bảng của hãng.",
+   "sau": [
+    "Đọc ngang hàng 20 m: từ cần 25,8 m tới 60 m chỉ tụt từ 13,3 xuống 11,6 tấn. Nghĩa là ở tầm này cứ ra cần dài cho thoáng, không mất bao nhiêu. Vào gần 10 m thì khác hẳn, lúc đó phải thu cần."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "XCT110 đấu với máy 130 tấn, ai thắng?",
+   "doan": "Cả hai ra hết cần: XCT110 dài 60 m mang 24,6 tấn đối trọng, XCT130 dài 61 m mang 45 tấn.",
+   "thanh": [
+    {
+     "so": 11.6,
+     "nhan": "11,6 tấn",
+     "chu": "XCT110, tầm 20 m"
+    },
+    {
+     "so": 11.5,
+     "nhan": "11,5 tấn",
+     "chu": "XCT130, tầm 20 m",
+     "mau": "#8fb4da"
+    },
+    {
+     "so": 3.8,
+     "nhan": "3,8 tấn",
+     "chu": "XCT110, tầm 36 m"
+    },
+    {
+     "so": 6.9,
+     "nhan": "6,9 tấn",
+     "chu": "XCT130, tầm 36 m",
+     "mau": "#8fb4da"
+    }
+   ],
+   "sau": [
+    "Ở 20 m hai máy ngang nhau, mà XCT110 bớt được hơn 20 tấn sắt phải chở. Ra 36 m thì XCT130 gần gấp đôi. Nếu cả năm việc chỉ quanh 20 m, thuê hay mua cỡ 130 tấn là trả tiền cho phần mình không dùng."
+   ],
+   "nguon": "Hai bảng tải cần chính trong tài liệu XCT110_M và XCT130 bản 7/2020."
+  },
+  {
+   "loai": "anh",
+   "h2": "Đếm trục trước khi trả tiền",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau_lop_cmg_110_tan_xct110__2__65ab7e5ff0764d0e824595474d649abe.jpg",
+     "alt": "Cẩu bánh lốp XCMG XCT110 bản 5 trục, cửa cabin ghi 54990 kg",
+     "h3": "Cùng chữ XCT110 trên cần, có hai loại xe",
+     "doan": [
+      "Chiếc trong ảnh có 5 trục, cửa cabin sơn 54990 kg. Bản XCT110_M mà bài này nói tới có 4 trục và nặng 50 tấn. Bảng tải, đối trọng, bộ chân của hai bản không dùng lẫn cho nhau được.",
+      "Đi xem máy nhớ ba việc: đếm trục, đọc số kg trên cửa cabin, tìm đuôi _M trên tem."
+     ],
+     "chu_thich": "Ảnh là bản 5 trục, dùng để phân biệt. Số liệu trong bài thuộc bản XCT110_M 4 trục."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "XCT110_M: bảng số để đối chiếu",
+   "ten": "Cẩu bánh lốp 110 tấn XCMG XCT110_M",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Hạng tải",
+       "110 tấn, tầm 2,5 m"
+      ],
+      [
+       "Mô-men nâng",
+       "3.381 kN·m cần cơ sở, 2.266 kN·m cần 60 m"
+      ],
+      [
+       "Cần chính",
+       "6 đốt chữ U, 12,7 – 60 m, xi lanh đơn có chốt"
+      ],
+      [
+       "Cần phụ",
+       "10,5 / 17,5 m, góc 0° / 15° / 30°"
+      ],
+      [
+       "Đốt nối",
+       "7 m, chọn thêm"
+      ],
+      [
+       "Chiều cao nâng",
+       "60 m cần chính, 84,5 m khi nối đủ"
+      ],
+      [
+       "Chân chống dọc × ngang",
+       "7,84 × 7,9 m, mở vừa 7,2 × 5,9 m"
+      ],
+      [
+       "Lực ép một chân",
+       "Tới 700 kN, bàn chân 360 × 450 mm"
+      ],
+      [
+       "Đối trọng",
+       "24,6 tấn, 6 mức 0 / 2 / 8 / 10 / 15 / 24,6 tấn"
+      ],
+      [
+       "Đuôi quay",
+       "4,56 m tính từ tâm"
+      ],
+      [
+       "Dựng cần / Ra hết cần",
+       "55 giây / 480 giây"
+      ],
+      [
+       "Quay toa",
+       "2,0 vòng/phút"
+      ],
+      [
+       "Tời chính / tời phụ",
+       "145 / 90 m/phút, dây đơn không tải"
+      ],
+      [
+       "Móc",
+       "80, 55 và 7 tấn, nặng 700 / 470 / 210 kg"
+      ],
+      [
+       "Cabin cẩu",
+       "Ngả 20°, ghế sưởi điện, điều hòa"
+      ],
+      [
+       "An toàn",
+       "Giới hạn mô-men, chống cuốn móc, đo gió, giám sát tời"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE",
+     [
+      [
+       "Động cơ",
+       "MC11.40-50 hoặc MC11.40-60, 297 kW, 1.900 Nm"
+      ],
+      [
+       "Khí thải",
+       "Mức V hoặc VI theo mã máy"
+      ],
+      [
+       "Hộp số",
+       "Số tay 10 tiến 2 lùi"
+      ],
+      [
+       "Trục",
+       "4 trục. Trục 1, 2 lái; trục 3, 4 kéo"
+      ],
+      [
+       "Lốp",
+       "385/95R25 trước, 12.00R24 sau, 12 lốp và 1 dự phòng"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "14.970 × 2.800 × 3.990 mm"
+      ],
+      [
+       "Trọng lượng toàn bộ",
+       "50.000 kg, gồm 2 tấn đối trọng"
+      ],
+      [
+       "Chia tải trục",
+       "12 – 12 – 13 – 13 tấn"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "80 km/h"
+      ],
+      [
+       "Leo dốc",
+       "45%"
+      ],
+      [
+       "Đường kính quay vòng",
+       "24 m, tính cả đầu cần 29,4 m"
+      ],
+      [
+       "Tiêu hao nhiên liệu",
+       "45 lít/100 km"
+      ],
+      [
+       "Thùng nhiên liệu",
+       "320 lít"
+      ],
+      [
+       "Cabin lái",
+       "Điều hòa, ghế phụ mở ra thành giường nghỉ"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu kỹ thuật XCMG XCT110_M. Đối chiếu tem máy khi nhận xe."
+  },
+  {
+   "loai": "the",
+   "h2": "Đem XCT110 đi làm việc gì",
+   "the": [
+    [
+     "Kèo thép nhịp rộng",
+     "Kèo 10 tấn, tầm 20 m. Cần 47,5 m cho 12,9 tấn, trừ móc 55 tấn nặng 470 kg vẫn còn trên 12 tấn."
+    ],
+    [
+     "Bồn, máy nén trong nhà máy",
+     "Khối 30 tấn thì vào sát 8 m, dùng cần 25,8 m. Lùi tới 10 m bảng còn 33 tấn, tính cả móc và dây là hết dư."
+    ],
+    [
+     "Hàng dự án ở cảng",
+     "Tháo hàng khỏi rơ moóc ở tầm 5 – 6 m, cần 12,7 m cho 57,5 – 64,3 tấn. Chừa chỗ cho chân trước xoay ra."
+    ],
+    [
+     "Vật tư lên cao trên 60 m",
+     "Lắp cần phụ 10,5 m trên cần 60 m, tầm 20 m được 6,4 tấn. Cần phụ 17,5 m thì còn 4 tấn."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu đo tại bãi, khỏi cãi nhau sau",
+   "cau": [
+    "Hai bên cabin có trống để chân trước quét ra không?",
+    "Có khoảng đất cứng 7,84 × 7,9 m, dưới không có cống không?",
+    "Trục sau 13 tấn có qua được cầu trên tuyến không?",
+    "Máy đang xem là bản 4 trục hay 5 trục?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Kiểu chân lạ, lỗi cũng lạ",
+   "muc": [
+    "Mở chân trước chưa hết cung rồi khai trên màn hình là đã mở hết.",
+    "Đứng cạnh cabin lúc chân đang xoay. Dầm thép quét ngang, không đi thẳng ra như chân chữ H.",
+    "Kê bàn chân 360 × 450 mm thẳng xuống nhựa đường. Bàn chân nhỏ mà chịu tới 700 kN, phải có tấm lót rộng.",
+    "Làm tiếp khi trời nổi gió. Hãng XCMG chỉ cho cẩu khi gió dưới cấp 5, khoảng 14 m/s."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Mấy câu quanh chiếc XCT110",
+   "cau": [
+    [
+     "Chữ _M sau XCT110 nghĩa là gì?",
+     "Là ký hiệu phiên bản của XCMG. Cứ thấy _M thì tra tài liệu ghi XCT110_M, đừng lấy bảng của bản không có đuôi."
+    ],
+    [
+     "Cẩu 110 tấn ở tầm 10 mét nâng bao nhiêu?",
+     "33 tấn với cần 25,8 m, 24,7 tấn với cần 47,5 m. Nhớ trừ móc 470 – 700 kg."
+    ],
+    [
+     "Có ô nào trong bảng ghi đúng 110 tấn không?",
+     "Có, ở tầm 2,5 m và kèm dấu sao, tức tải danh nghĩa. Lùi nửa mét còn 80 tấn, và móc lớn nhất của máy cũng là 80 tấn."
+    ],
+    [
+     "Chạy xa tốn dầu cỡ nào?",
+     "Hãng ghi 45 lít cho 100 km. Thùng 320 lít nên đi được khoảng 700 km trên lý thuyết."
+    ],
+    [
+     "Sao ra cần 60 m lại mất 8 phút?",
+     "Một xi lanh đẩy lần lượt từng đốt rồi khóa chốt. Chậm, đổi lại cần nhẹ hơn và nâng xa khỏe hơn."
+    ],
+    [
+     "Lắp 24,6 tấn đối trọng cần mấy xe chở?",
+     "Xe tự mang 2 tấn, còn 22,6 tấn chia làm ba khối 8, 9,6 và 5 tấn. Một rơ moóc thường là đủ, tùy tải cho phép của xe chở."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Còn phân vân thì đọc thêm",
+   "link": [
+    [
+     "/products/cau-lop-95-tan-xcmg-qy95kh",
+     "Đối thủ cùng nhà",
+     "Cẩu bánh lốp 95 tấn XCMG QY95KH"
+    ],
+    [
+     "/products/xe-cau-lop-xcmg-xct130",
+     "Khi cần với xa hơn 30 m",
+     "Cẩu bánh lốp 130 tấn XCMG XCT130"
+    ],
+    [
+     "/products/xe-cau-lop-xcmg-100-tan",
+     "Gần cỡ, đi địa hình",
+     "Cẩu bánh lốp 100 tấn XCMG XCA100"
+    ],
+    [
+     "/products/cau-lop-85-tan-xcmg-qy85kh",
+     "Ra cần nhanh, việc gần",
+     "Cẩu bánh lốp 85 tấn XCMG QY85KH"
+    ],
+    [
+     "/blogs/news/phan-biet-cac-loai-cau-xcmg",
+     "Giải mã tên máy",
+     "QY, XCT, XCA khác nhau thế nào"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Hỏi về giá",
+     "Bảng giá cẩu XCMG"
+    ],
+    [
+     "/collections/cau-lop",
+     "Xem hết các cỡ",
+     "Danh mục cẩu bánh lốp"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Chỗ của anh chị có đủ cho bộ chân xòe này không?",
+   "phu": "Gửi ảnh và kích thước bãi. Mở không hết thì chúng tôi nói luôn, và chỉ mẫu chân chữ H hợp hơn.",
+   "ly_do": [
+    "Ướm chỗ đặt bốn chân trước khi bàn chuyện máy",
+    "Giúp phân biệt bản 4 trục với bản 5 trục qua ảnh",
+    "Đặt XCT110 cạnh QY95KH và XCT130 cho cùng một ca",
+    "Trên 10 năm làm xe chuyên dùng"
+   ],
+   "tags": "cẩu bánh lốp 110 tấn XCMG | XCT110 | XCT110_M | bảng tải cẩu 110 tấn | cẩu 4 trục cần 60 m",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
