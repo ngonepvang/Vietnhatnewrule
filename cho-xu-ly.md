@@ -52,6 +52,7 @@
 - Thaco Ollin gắn UR-V344: hồ sơ tự mâu thuẫn (5.900 + 3.950 vượt tổng tải 9.250 kg; thùng 6.260 mm không vừa xe 8.300 mm). Cần giấy chứng nhận.
 - Isuzu FRR gắn URV375K: xác nhận đời FRR90NE5. Hyundai W11XL gắn UR-V375, Dongfeng D8 gắn URV555: cần tải, tự trọng trên giấy.
 - Thư viện ảnh nhóm Dongyang và Ollin còn ảnh có logo CDVN, Hải Âu, lộ biển số: nên thay khi cập nhật ảnh.
+- Xe chữa cháy: giấy chứng nhận Dongfeng 2,5 khối (động cơ, khối lượng), Dongfeng 5 khối (121 hay 125 kW), Isuzu FVR34 (tự trọng, số chỗ, lăng điều khiển từ xa hay tay). Isuzu FVR34 vừa chạy vừa phun được không: hỏi xưởng.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
@@ -60,6 +61,7 @@
 - `/pages/cau-lop-liugong`: ghi nhóm 35–55 tấn là 3 trục, tài liệu hãng ghi 4 trục.
 - `/products/chenglong-gan-kanglim-ks2056t-s`: ghi 6x2, các trang Chenglong LZ1250 khác ghi 6x4, đối chiếu giấy.
 - `/products/xe-phun-nuoc-rua-duong-howo-12-5-khoi`: áp suất bơm 8 MPa và 1.880 vòng/phút vô lý; ghi hai mã máy WP10.350E53 và D10.34-50; tự trọng + tải = 23.850 kg, tổng tải 24.000 kg.
+- Bài pháp lý và các trang xe chữa cháy khác: nhiều chỗ ghi kê khai lưu thông (Mẫu PC24) bắt buộc từ 15/9/2026. Khoản 2 Điều 41 Nghị định 347/2026 cho phần này hiệu lực theo mốc khác. Rà lại khi viết.
 - `/blogs/news/cau-gap-sieu-trong-40-220-tan`: "120 tấn ở 9,9 m" là độ cao đẩy cần, dễ hiểu nhầm thành tầm với.
 - `/collections/cau-gap-sieu-trong`: kiểm link kiểu /products/sunhunk-h3480, mục H8280 trỏ nhầm H7280.
 - `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: LTC550L5 đúng là 80 km/h, 40.800 kg, ra cần 95 giây; breadcrumb trỏ nhầm sang Cẩu Soosan.
