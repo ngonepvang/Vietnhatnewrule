@@ -1,0 +1,430 @@
+{
+ "url": "/products/xe-cau-banh-lop-1600-tan",
+ "type": "product",
+ "id": "1070401934",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu bánh lốp 1600 tấn XCMG XCA1600"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Xe nặng 96 tấn, từng đưa cụm cánh quạt gần 90 tấn lên cao 140 mét",
+   "so": [
+    [
+     "1.600",
+     "tấn",
+     "Hạng máy"
+    ],
+    [
+     "92,4",
+     "m",
+     "Cần chính 7 đốt"
+    ],
+    [
+     "155",
+     "m",
+     "Chiều cao nâng khi nối cần phụ"
+    ],
+    [
+     "9",
+     "trục",
+     "Tám trục có lực kéo"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh lốp 1600 tấn XCMG XCA1600 địa hình</strong> nhấc được món hàng nặng gần bằng chính chiếc xe, lên ngang tòa nhà khoảng 40 tầng. Bí quyết không nằm trên xe mà nằm trên những chiếc xe tải chạy theo nó.",
+    "Người tìm máy cỡ này thường là đơn vị điện gió hoặc lọc hóa dầu. Còn nếu anh chị chỉ tò mò xem cẩu lốp cỡ lớn làm việc ra sao, bài này cũng dành cho mình."
+   ],
+   "ten_hop": "Khi nào mới cần tới",
+   "hop": [
+    "Tua bin gió trụ 100 – 140 m",
+    "Tháp, lò phản ứng ở nhà máy lọc dầu, điện",
+    "Nhiều vị trí cách xa nhau, máy phải tự chạy"
+   ],
+   "ten_khong": "Khi nào là quá tay",
+   "khong": [
+    "Trụ dưới 90 m, cụm máy dưới 50 tấn: xem XCA700",
+    "Chỉ một vị trí, làm nhiều tháng: hỏi cẩu bánh xích",
+    "Bãi không có nổi ô vuông 13 × 13 m trên nền cứng"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đồ mang theo nặng hơn cả xe lẫn hàng cộng lại",
+   "doan": [
+    "Đứng nhìn thì tưởng chiếc xe giữ được món hàng. Đặt ba cục nặng cạnh nhau sẽ thấy ai mới là người giữ:"
+   ],
+   "thanh": [
+    {
+     "so": 235,
+     "nhan": "235 tấn",
+     "chu": "đối trọng treo sau bàn quay",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 96,
+     "nhan": "96 tấn",
+     "chu": "cả chiếc xe khi chạy đường",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 90,
+     "nhan": "gần 90 tấn",
+     "chu": "cụm cánh quạt đường kính 141 m trong ca lắp ở độ cao 140 m",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Xe và hàng cộng lại chưa tới 190 tấn, đối trọng một mình đã 235 tấn. Vậy nên hỏi mua hay thuê XCA1600 mà chỉ hỏi giá xe là mới hỏi một nửa. Nửa kia là đoàn xe chở, cẩu phụ dỡ và bãi xếp.",
+    "Trong ca đó, theo XCMG, nâng và ghép mất 40 phút, rồi thợ mất thêm 90 phút siết 80 bu lông. Hãng nói đây là cẩu bánh lốp đầu tiên lắp cánh quạt ở mức 140 m."
+   ],
+   "nguon": "Trọng lượng xe: trang bán hàng XCMG E-commerce. Ca lắp cánh quạt: thông cáo của XCMG, NS Energy đăng ngày 10/5/2019. Đối trọng: hồ sơ máy XCA1600."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Trụ cao thêm 40 mét, mất bao nhiêu tấn?",
+   "doan": "XCMG công bố cụm tua bin nặng nhất mà XCA1600 lắp được ở ba độ cao:",
+   "thanh": [
+    {
+     "so": 137,
+     "nhan": "137 tấn",
+     "chu": "ở độ cao 100 m"
+    },
+    {
+     "so": 93,
+     "nhan": "93 tấn",
+     "chu": "ở độ cao 120 m"
+    },
+    {
+     "so": 81,
+     "nhan": "81 tấn",
+     "chu": "ở độ cao 140 m"
+    }
+   ],
+   "sau": [
+    "Từ 100 lên 120 m mất 44 tấn, từ 120 lên 140 m chỉ mất thêm 12 tấn. Đoạn đầu mới là đoạn đắt. Trụ của dự án nằm quanh 110 m thì đừng nội suy bằng mắt, xin đúng bảng tải.",
+    "Thông cáo năm 2019 của hãng lại ghi tới 95 tấn ở 140 m. Cả hai chỗ đều không kèm tầm với và tổ hợp cần, nên dùng để hình dung thôi. Chọn máy phải có bảng ghi đủ ba thứ: tầm với, đối trọng, cách ghép cần."
+   ],
+   "nguon": "Trang XCA1600 của XCMG E-commerce trên Machmall."
+  },
+  {
+   "loai": "goi",
+   "cau": "Có chiều cao trụ, cân nặng cụm máy và mặt bằng rồi? Gửi qua để cùng xem đây là việc của 700, 1200 hay 1600 tấn.",
+   "zalo": "Gửi bài toán cẩu"
+  },
+  {
+   "loai": "chu",
+   "h2": "1.600 tấn ở đâu ra? Một phép chia",
+   "doan": [
+    "Mô-men nâng lớn nhất của máy là 31.360 kN·m, tức khoảng 3.200 tấn·mét. Chia cho 1.600 tấn được 2 m. Khoảng cách đó tính từ tâm bàn quay, còn chưa ra khỏi vùng chân máy.",
+    "Nói cách khác, 1.600 là tên hạng máy. Muốn ước lượng việc thật thì chia cho tầm với của mình: tầm 20 m được mức trần khoảng 160 tấn, tầm 30 m khoảng 107 tấn. Thực tế còn thấp hơn vì phải trừ sức nặng của cần, móc và dây.",
+    "Phép chia này chỉ để loại nhanh phương án không tưởng, không thay được bảng tải của hãng."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Hơn XCA700 ở chỗ nào, cần có dài hơn không?",
+   "doan": "Nhiều người đoán máy gấp đôi tải thì cần cũng dài gấp rưỡi. Không phải.",
+   "ten": "XCA700 và XCA1600",
+   "cot": [
+    "Mục so",
+    "XCA700",
+    "XCA1600"
+   ],
+   "hang": [
+    [
+     "Cần chính",
+     "90,5 m",
+     "92,4 m"
+    ],
+    [
+     "Mô-men lớn nhất",
+     "21.000 kN·m",
+     "31.360 kN·m"
+    ],
+    [
+     "Đối trọng",
+     "160 tấn",
+     "235 tấn"
+    ],
+    [
+     "Chân chống",
+     "10,6 × 9,6 m",
+     "13 × 13 m"
+    ],
+    [
+     "Số trục",
+     "7",
+     "9"
+    ],
+    [
+     "Dài khi chạy",
+     "19,85 m",
+     "21,57 m"
+    ],
+    [
+     "Leo dốc",
+     "44%",
+     "60%"
+    ],
+    [
+     "Quay toa",
+     "1 vòng/phút",
+     "0,5 vòng/phút"
+    ]
+   ],
+   "nguon": "XCA700: tài liệu kỹ thuật XCMG bản 1/2023. XCA1600: hồ sơ máy và trang XCMG E-commerce.",
+   "sau": [
+    "Cần chính chỉ dài hơn 1,9 m. Tiền chênh nằm ở thân cần to hơn, chân rộng hơn và đối trọng nặng hơn, tức là cùng độ cao đó nhưng nhấc được cục nặng hơn."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Chín trục mà vẫn rộng 3 mét",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-1800-tan-vietnhatcorp__1__0aa4223274104be0bcf704c40e362541.jpg",
+     "alt": "Cẩu bánh lốp chín trục cỡ lớn mang cần giàn trên lưng, trưng bày trong nhà",
+     "h3": "Dài thêm trục, không rộng thêm thân",
+     "doan": [
+      "Bề ngang 3 m, cao 4 m, gần bằng các xe cẩu nhỏ hơn nhiều. Sức nặng được rải ra chín trục thay vì làm xe phình ra.",
+      "Ký hiệu 18×16×18 đọc là 18 bánh, 16 bánh kéo, 18 bánh lái. Đổi lại, xe dài hơn 21,5 m. Khúc cua trong trại gió phải đo bằng xe này chứ không bằng xe ben."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Ba loại cần nối, chọn nhầm là phải ráp lại",
+   "the": [
+    [
+     "Cần điện gió 27,5 / 39,5 / 51,5 m",
+     "Ba nấc để theo chiều cao trụ. Càng dài càng cao nhưng càng nhẹ tải, nên lấy nấc ngắn nhất còn với tới."
+    ],
+    [
+     "Cần phụ nâng hạ 18 – 84 m",
+     "Đổi được góc khi đang làm. Hợp nhà máy lọc dầu, nơi phải thò qua dàn ống rồi hạ xuống."
+    ],
+    [
+     "Cần chính trần 18,4 – 92,4 m",
+     "Bảy đốt thủy lực, không ráp thêm gì. Hàng nặng và thấp thì dùng luôn, đỡ mất cả ngày."
+    ],
+    [
+     "Móc 240 tấn",
+     "Loại móc đôi theo cấu hình tiêu chuẩn. Cụm nặng hơn phải hỏi móc khác, và nhớ trừ cân nặng của móc."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Hồ sơ kỹ thuật XCA1600",
+   "ten": "Cẩu bánh lốp 1600 tấn XCMG XCA1600",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Hạng sức nâng",
+       "1.600 tấn"
+      ],
+      [
+       "Mô-men nâng lớn nhất",
+       "31.360 kN·m"
+      ],
+      [
+       "Cần chính",
+       "7 đốt, 18,4 – 92,4 m"
+      ],
+      [
+       "Cần phụ nâng hạ",
+       "18 – 84 m"
+      ],
+      [
+       "Cần điện gió",
+       "27,5 / 39,5 / 51,5 m"
+      ],
+      [
+       "Chiều cao nâng",
+       "92 m cần chính, 155 m khi nối cần phụ"
+      ],
+      [
+       "Đối trọng",
+       "235 tấn"
+      ],
+      [
+       "Móc tiêu chuẩn",
+       "240 tấn, móc đôi"
+      ],
+      [
+       "Chân chống",
+       "13 × 13 m, ra hoặc thu trong 240 giây"
+      ],
+      [
+       "Quay toa",
+       "0,5 vòng/phút"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE",
+     [
+      [
+       "Hai động cơ Mercedes-Benz",
+       "OM502LA.E3B 482,2 kW và OM460LA.E3A/5 295 kW, cùng ở 1.800 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn máy lớn",
+       "3.000 Nm tại 1.300 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "ZF 12 tiến, 2 lùi"
+      ],
+      [
+       "Dẫn động, lái",
+       "18×16×18: chín trục, tám trục kéo"
+      ],
+      [
+       "Treo",
+       "Dầu khí, cầu KESSLER"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "21.568 × 3.000 × 4.000 mm"
+      ],
+      [
+       "Trọng lượng",
+       "92 tấn, 96 tấn khi vận chuyển"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "80 km/h"
+      ],
+      [
+       "Leo dốc",
+       "60%"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ máy XCA1600 và trang XCMG E-commerce. Trọng lượng khi chạy không gồm đối trọng và cần phụ, hỏi lại bảng tải trục cho từng cấu hình."
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn việc phải xong trước ngày máy tới",
+   "cau": [
+    "Đã đầm và thử tải ô nền 13 × 13 m cộng phần tấm kê chưa?",
+    "Đo khúc cua hẹp nhất cho xe dài 21,57 m chưa?",
+    "Có đơn vị kiểm định và hồ sơ máy đúng số khung chưa?",
+    "Có kế hoạch cho những ngày gió lớn máy phải nằm chờ không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Càng to càng không được vội",
+   "muc": [
+    "Quay toa ẩu. Tốc độ lớn nhất nửa vòng một phút là đã nhanh với cụm hàng dài hơn trăm mét.",
+    "Đứng máy trên nền chưa có người tính tải. Xe, đối trọng, hàng cộng lại có thể hơn 400 tấn.",
+    "Nâng cánh quạt khi gió sát ngưỡng. Cánh sinh ra để hứng gió.",
+    "Tin con số trong bài báo, bài quảng cáo thay cho bảng tải theo máy, kể cả bài này."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi về chiếc cẩu 1.600 tấn",
+   "cau": [
+    [
+     "XCA1600 có phải xe cẩu lớn nhất không?",
+     "Không. Riêng XCMG đã có XCA2600 lớn hơn. Còn máy nào đang lớn nhất ở Việt Nam thì chúng tôi chưa thấy số liệu thống kê đủ tin để khẳng định."
+    ],
+    [
+     "Gọi XCA1600 là cẩu tự hành có đúng không?",
+     "Hiểu theo nghĩa tự chạy bằng động cơ của mình thì đúng. Trong nghề, tên cẩu tự hành hay dùng cho cẩu gắn sau cabin xe tải, còn chiếc này là cẩu bánh lốp địa hình."
+    ],
+    [
+     "Quay đủ một vòng mất bao lâu?",
+     "Ít nhất hai phút, vì tốc độ lớn nhất là 0,5 vòng/phút. Có hàng thì chậm hơn nữa."
+    ],
+    [
+     "Xe tự chạy 80 km/h, vậy đi đường như xe thường?",
+     "Không. Xe 96 tấn phải xin giấy phép lưu hành cho từng tuyến và khảo sát cầu trước. 80 km/h là khả năng của máy, không phải tốc độ đi cùng đoàn hộ tống."
+    ],
+    [
+     "Mua hay thuê?",
+     "Vài trụ gió thì thuê gọn hơn, vì còn khoản nuôi đoàn xe chở đối trọng và đội ráp. Có chuỗi dự án nối nhau mới nên bàn tới mua."
+    ],
+    [
+     "Cần điện gió dài nhất lắp cho trụ cao bao nhiêu?",
+     "Tổ hợp 51,5 m là nấc dài nhất. Hãng nêu mốc 140 m với cụm 81 tấn. Trụ cao hơn hoặc cụm nặng hơn thì phải xem máy trên cỡ này."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem tiếp theo chiều cao trụ",
+   "link": [
+    [
+     "/products/xe-cau-banh-lop-700-tan-xca700",
+     "Trụ thấp hơn, có bảng tải",
+     "Xe cẩu bánh lốp 700 tấn XCMG XCA700"
+    ],
+    [
+     "/products/cau-banh-lop-1200-tan-xcmg",
+     "Kém một bậc",
+     "Cẩu bánh lốp 1200 tấn XCMG XCA1200"
+    ],
+    [
+     "/products/xe-cau-banh-lop-2600-tan-xcmg-xca2600",
+     "Trên một bậc",
+     "Siêu cẩu bánh lốp 2600 tấn XCMG XCA2600"
+    ],
+    [
+     "/products/xe-cau-banh-lop-500-tan-xca500-xcmg",
+     "Việc bảo trì nhẹ hơn",
+     "Xe cẩu bánh lốp 500 tấn XCMG XCA500"
+    ],
+    [
+     "/blogs/news/ban-cho-thue-cau-lop-1600-tan-xcmg-xca1600",
+     "Chỉ cần theo dự án",
+     "Cho thuê cẩu lốp 1600 tấn XCA1600"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+     "Giấy tờ, kiểm định",
+     "Hồ sơ kiểm định xe cẩu chuyên dụng"
+    ],
+    [
+     "/pages/cau-banh-lop-cau-banh-xich",
+     "Còn phân vân loại máy",
+     "Cẩu bánh lốp và cẩu bánh xích"
+    ],
+    [
+     "/blogs/news/danh-sach-xe-cau-banh-lop-banh-xich-vietnhatcorp",
+     "Đủ cỡ",
+     "Danh sách xe cẩu bánh lốp, bánh xích"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Trụ cao bao nhiêu, cụm nặng nhất bao nhiêu?",
+   "phu": "Hai con số đó đủ để bắt đầu. Chúng tôi giúp xem cỡ máy, bãi đứng và đường vào trước, chuyện mua hay thuê tính sau.",
+   "ly_do": [
+    "So các cỡ 700, 1200, 1600 tấn trên cùng một ca lắp",
+    "Rà mặt bằng, khúc cua, dốc theo kích thước máy",
+    "Hỗ trợ hồ sơ CO/CQ, hải quan và kiểm định",
+    "Hướng dẫn vận hành khi nhận máy"
+   ],
+   "tags": "cẩu bánh lốp 1600 tấn XCMG | XCA1600 | cẩu điện gió | xe cẩu 9 trục | cẩu địa hình siêu trọng",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

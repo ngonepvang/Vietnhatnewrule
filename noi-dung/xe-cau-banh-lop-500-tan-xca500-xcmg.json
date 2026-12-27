@@ -1,0 +1,398 @@
+{
+ "url": "/products/xe-cau-banh-lop-500-tan-xca500-xcmg",
+ "type": "product",
+ "id": "1070383529",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Xe cẩu bánh lốp 500 tấn XCMG XCA500"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Nối cần thêm 16 mét, sức nâng tụt từ 67 còn 37 tấn",
+   "so": [
+    [
+     "500",
+     "tấn",
+     "Hạng máy"
+    ],
+    [
+     "85",
+     "m",
+     "Cần chính 7 đốt"
+    ],
+    [
+     "134",
+     "m",
+     "Chiều cao nâng với cần phụ dài"
+    ],
+    [
+     "160",
+     "tấn",
+     "Đối trọng tối đa"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe cẩu bánh lốp 500 tấn XCMG XCA500 địa hình</strong> hay bị hỏi một câu: 500 tấn mà sao lên cao chỉ còn vài chục? Vì với cỡ máy này, chiều dài cần mới là thứ quyết định, không phải con số sơn trên thân.",
+    "Máy có ba cách ghép cần. Chọn cách nào là chọn luôn mình được cao hay được nặng. Phần dưới đặt ba cách cạnh nhau, kèm phép tính để tự ước lượng trước khi gọi ai."
+   ],
+   "ten_hop": "Việc cần tới XCA500",
+   "hop": [
+    "Dựng, bảo trì tua bin gió cỡ vừa",
+    "Thay cụm thiết bị trên cao ở nhà máy thép, lọc dầu",
+    "Lắp dầm cầu, tổng đoạn tàu mà cẩu xích không kịp dời"
+   ],
+   "ten_khong": "Dừng lại đã, khi",
+   "khong": [
+    "Hàng dưới 30 tấn, tầm dưới 20 m: hỏi máy 250 – 300 tấn",
+    "Làm một chỗ vài tháng: cẩu bánh xích thường lợi hơn",
+    "Đường vào dốc quá 42% hoặc chưa đổ nền chân máy"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Ba cách ghép cần, ba câu trả lời khác hẳn",
+   "doan": [
+    "Cùng một chiếc XCA500, XCMG công bố mức nâng lớn nhất cho từng tổ hợp cần như sau:"
+   ],
+   "thanh": [
+    {
+     "so": 67,
+     "nhan": "67 tấn",
+     "chu": "cần điện gió, tổng chiều dài 83 m",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 37,
+     "nhan": "37 tấn",
+     "chu": "cần điện gió, tổng chiều dài 99 m",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 11.1,
+     "nhan": "11,1 tấn",
+     "chu": "cần tháp dài nhất, tổng chiều dài 139 m",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Từ 83 lên 99 m là thêm 16 m, đổi lại mất 30 tấn. Tính ra mỗi mét cần thêm tốn gần 2 tấn sức nâng. Lên 139 m thì chỉ còn một phần sáu so với mức đầu.",
+    "Vì vậy trước khi hỏi giá, hãy hỏi thiết kế: điểm đặt có hạ được 5 m không, hay hàng có chia đôi được không. Mỗi mét bớt đi đều đổi ra tấn."
+   ],
+   "nguon": "Mức nâng lớn nhất của từng tổ hợp do XCMG E-commerce công bố cho XCA500. Tầm với cụ thể phải xem bảng tải."
+  },
+  {
+   "loai": "chu",
+   "h2": "Tự ước lượng: 500 tấn ở tầm 20 mét còn mấy?",
+   "doan": [
+    "<strong>Bước 1.</strong> Mô-men nâng lớn nhất là 15.000 kN·m, đổi ra khoảng 1.530 tấn·mét.",
+    "<strong>Bước 2.</strong> Chia cho tầm với. Tầm 10 m được chừng 153 tấn, tầm 20 m chừng 76 tấn, tầm 30 m chừng 51 tấn. Đó là mức trần trên giấy.",
+    "<strong>Bước 3.</strong> Trừ bớt. Cần càng dài thì tự nó càng nặng, nên số thật thấp hơn mức trần, có khi thấp hơn nhiều. Chính hãng cũng ghi khi cần dài mô-men chỉ còn 4.450 kN·m, chưa tới một phần ba.",
+    "Phép tính này chỉ để loại nhanh những ca chắc chắn không được: hàng 90 tấn ở tầm 20 m thì khỏi mơ. Lên phương án thật phải có bảng tải đúng đối trọng, đúng độ mở chân, đúng tổ hợp cần."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Biết cân nặng cụm thiết bị và độ cao bệ đỡ rồi? Nhắn hai số đó, chúng tôi cùng xem nên ghép cần kiểu nào.",
+   "zalo": "Nhờ tra bảng tải"
+  },
+  {
+   "loai": "the",
+   "h2": "Cần điện gió, cần cố định, cần tháp là gì?",
+   "doan": "Ba chữ này hay nằm lẫn trong báo giá, mà mỗi loại làm một việc.",
+   "the": [
+    [
+     "Cần chính, 16,1 – 85 m",
+     "Bảy đốt lồng nhau, ra vào bằng thủy lực. Việc nặng và gần đều dùng nó, khỏi lắp thêm gì."
+    ],
+    [
+     "Cần điện gió",
+     "Đoạn cần ngắn và cứng gắn ở đầu. Để móc cách xa thân trụ, cụm máy khỏi đụng cần khi lên tới đỉnh."
+    ],
+    [
+     "Cần phụ cố định, 6 – 42 m",
+     "Giàn thép nhẹ nối dài cần chính, đặt sẵn một góc rồi giữ nguyên. Hợp hàng nhẹ phải với qua mái."
+    ],
+    [
+     "Cần tháp, 18 – 84 m",
+     "Cần phụ tự nâng hạ được góc, thân cần chính đứng gần như thẳng. Dùng khi phải vươn qua vật cản cao, đổi lại sức nâng ít nhất."
+    ]
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "XCA500 hay lên hẳn XCA700?",
+   "doan": "Hai máy cùng bảy trục, cùng tới 160 tấn đối trọng, nên hay bị đặt lên bàn chung.",
+   "ten": "XCA500 cạnh XCA700",
+   "cot": [
+    "Mục so",
+    "XCA500",
+    "XCA700"
+   ],
+   "hang": [
+    [
+     "Cần chính",
+     "16,1 – 85 m",
+     "17,3 – 90,5 m"
+    ],
+    [
+     "Mô-men, cần ngắn nhất",
+     "15.000 kN·m",
+     "21.000 kN·m"
+    ],
+    [
+     "Đối trọng tối đa",
+     "160 tấn",
+     "160 tấn"
+    ],
+    [
+     "Chiều cao có cần phụ",
+     "134 m",
+     "154 m"
+    ],
+    [
+     "Quay toa",
+     "1,2 vòng/phút",
+     "1 vòng/phút"
+    ],
+    [
+     "Leo dốc",
+     "42%",
+     "44%"
+    ]
+   ],
+   "nguon": "XCA500 theo hồ sơ máy và công bố của XCMG; XCA700 theo tài liệu kỹ thuật XCMG bản tháng 1/2023.",
+   "sau": [
+    "Cùng số đối trọng mà mô-men hơn 40%. Khác nhau nằm ở thân cần và khung, không phải ở mấy cục gang phía sau. Nhưng nếu việc nằm gọn dưới 85 m và 60 tấn, tiền chênh nên để dành cho nền và xe chở phụ kiện."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Bảy trục, nhìn sao cho khỏi nhầm",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-cau-banh-xich-500-tan-vietnhatcorp__3__07dba7bae2114bc9a2e7f02cb166e9f0.jpg",
+     "alt": "Cẩu bánh lốp XCMG XCA500 đỗ trong xưởng, nhìn từ bên hông thấy các cụm trục",
+     "h3": "Đếm bánh rồi hỏi bánh nào kéo",
+     "doan": [
+      "Ký hiệu 14×8×14 nghĩa là 14 bánh, 8 bánh kéo và cả 14 bánh đều lái. Bốn trục đẩy xe đi, bảy trục cùng bẻ để qua khúc cua.",
+      "Treo dầu khí giúp san tải giữa các trục khi đường gồ ghề. Lúc xem máy, cho xe đứng yên qua đêm rồi đo lại độ cao từng góc, góc nào xẹp là xi lanh treo rò."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu XCA500 để đem đi so",
+   "ten": "Xe cẩu bánh lốp 500 tấn XCMG XCA500",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Hạng sức nâng",
+       "500 tấn"
+      ],
+      [
+       "Mô-men nâng lớn nhất",
+       "15.000 kN·m cần chính, 4.450 kN·m cần dài"
+      ],
+      [
+       "Cần chính",
+       "7 đốt, 16,1 – 85 m"
+      ],
+      [
+       "Cần phụ cố định",
+       "6 – 42 m"
+      ],
+      [
+       "Cần tháp",
+       "18 – 84 m"
+      ],
+      [
+       "Chiều cao nâng",
+       "84 m cần chính, 134 m với cần phụ nâng hạ"
+      ],
+      [
+       "Thiết bị siêu nâng",
+       "Kiểu chữ Y, dùng khi cần dài"
+      ],
+      [
+       "Góc cần",
+       "−0,5° tới 82°"
+      ],
+      [
+       "Quay toa",
+       "Từ 1,2 vòng/phút"
+      ],
+      [
+       "Tốc độ cáp nâng",
+       "Từ 135 m/phút"
+      ],
+      [
+       "Đối trọng tối đa",
+       "160 tấn"
+      ],
+      [
+       "An toàn",
+       "Giới hạn mô-men tự dừng, hộp đen, giữ lại 3 vòng cáp, chống chạm móc, đo gió"
+      ],
+      [
+       "Cảnh báo chân chống",
+       "Theo dõi lực từng chân, báo khi ra ngoài mức cho phép"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE",
+     [
+      [
+       "Động cơ",
+       "Daimler OM502LA.E3B/1, 480 kW tại 1.800 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "Allison tự động 7 cấp"
+      ],
+      [
+       "Dẫn động, lái",
+       "14×8×14, bảy trục đều lái"
+      ],
+      [
+       "Treo",
+       "Dầu khí"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "80 km/h"
+      ],
+      [
+       "Leo dốc",
+       "42%"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ máy XCA500 và trang bán hàng của XCMG E-commerce. Bản đời sau có thể đổi động cơ, hỏi lại theo số khung.",
+   "sau": [
+    "Khi nhận báo giá, xin kèm hai tờ: cân nặng từng cấu hình khi chạy đường và bảng tải theo đúng tổ hợp cần định dùng. Thiếu hai tờ này thì chưa nên bàn tới tiền."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu chốt được cấu hình",
+   "cau": [
+    "Điểm đặt hàng cao bao nhiêu, đo từ mặt đất chỗ máy đứng?",
+    "Cụm nặng nhất bao nhiêu tấn khi tính cả móc, đòn gánh, cáp?",
+    "Có vật cản nào chắn giữa máy và điểm đặt không, cao mấy mét?",
+    "Ai chở và ai dỡ 160 tấn đối trọng, có máy phụ ở bãi chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Chỗ nguy hiểm khi ghép cần dài",
+   "muc": [
+    "Lấy mức 67 tấn của tổ hợp 83 m áp cho cần 99 m.",
+    "Nâng cụm máy to bản khi gió gần giới hạn. Hàng càng rộng càng hứng gió, cảm biến ở đầu cần không biết điều đó.",
+    "Tắt cảnh báo lực chân chống để làm nốt mã cuối.",
+    "Hạ cần dài xuống nằm ngang mà chưa đọc trình tự của hãng."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người xem XCA500 hay hỏi",
+   "cau": [
+    [
+     "Xe cẩu 500 tấn có nâng nổi 500 tấn không?",
+     "Đó là hạng máy, tính ở cần ngắn nhất và hàng sát thân xe. Việc thật gần như luôn đứng xa hơn, nên con số dùng được thấp hơn nhiều."
+    ],
+    [
+     "Cẩu cao nhất bao nhiêu mét?",
+     "84 m bằng cần chính, 134 m khi gắn cần phụ nâng hạ được góc."
+    ],
+    [
+     "Thiết bị siêu nâng chữ Y để làm gì?",
+     "Như dây chằng cột ăng-ten: hai càng thép dang ra hai bên, căng cáp từ đầu cần về, để cần dài bớt oằn. Cần bớt oằn thì ở tầm cao nâng được nhiều hơn. Trong báo giá phải hỏi rõ có kèm bộ này hay không."
+    ],
+    [
+     "Dốc 42% là dốc cỡ nào?",
+     "Đi 100 m theo phương ngang lên cao 42 m, khoảng 23 độ. Đường đồi vào trại gió có đoạn dốc hơn thì phải hạ dốc hoặc kéo."
+    ],
+    [
+     "Dưới 500 tấn có máy nào đỡ tốn hơn?",
+     "XCA300H và XCA250H. Lấy tầm với và độ cao của mình dò bảng tải hai máy đó trước, vừa thì khỏi lên cỡ này."
+    ],
+    [
+     "Đối trọng 160 tấn có phải lúc nào cũng treo đủ?",
+     "Không. Treo bao nhiêu là theo phương án cẩu. Treo ít thì đỡ xe chở, đỡ giờ ráp, nhưng phải tra đúng cột đối trọng đó và sức nâng sẽ thấp hơn."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đọc tiếp trước khi quyết",
+   "link": [
+    [
+     "/products/xe-cau-banh-lop-700-tan-xca700",
+     "Có bảng tải từng ô",
+     "Xe cẩu bánh lốp 700 tấn XCMG XCA700"
+    ],
+    [
+     "/products/xe-cau-banh-lop-300-tan",
+     "Nhỏ hơn một bậc",
+     "Xe cẩu bánh lốp 300 tấn XCMG XCA300H"
+    ],
+    [
+     "/products/cau-250-tan",
+     "Hiểu mã đốt cần",
+     "Cẩu bánh lốp 250 tấn XCMG XCA250H"
+    ],
+    [
+     "/products/xe-cau-banh-lop-1600-tan",
+     "Lớn hơn hẳn",
+     "Cẩu bánh lốp 1600 tấn XCMG XCA1600"
+    ],
+    [
+     "/pages/cau-banh-lop-cau-banh-xich",
+     "Bánh lốp hay bánh xích",
+     "Hai loại cẩu khác nhau ở đâu"
+    ],
+    [
+     "/blogs/news/danh-sach-xe-cau-banh-lop-banh-xich-vietnhatcorp",
+     "Nhìn cả dải tải trọng",
+     "Danh sách xe cẩu bánh lốp, bánh xích"
+    ],
+    [
+     "/collections/cau-lop",
+     "Xem cả nhóm",
+     "Danh mục cẩu bánh lốp"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Tham khảo giá",
+     "Bảng giá cẩu XCMG"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cao thêm vài mét hay nặng thêm vài tấn?",
+   "phu": "Gửi mặt cắt công trình và cân nặng cụm lớn nhất. Chúng tôi giúp chọn tổ hợp cần trước, bàn máy sau.",
+   "ly_do": [
+    "Tính thử nhiều tổ hợp cần cho cùng một mã hàng",
+    "Nói rõ số nào là hạng máy, số nào là sức nâng thật",
+    "Nhắc trước chuyện xin phép đường, nền chân máy",
+    "Đội ngũ trên 10 năm trong nghề xe chuyên dùng"
+   ],
+   "tags": "xe cẩu bánh lốp 500 tấn XCMG | XCA500 | cẩu 500 tấn | cần điện gió | cẩu 7 trục 14x8x14",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

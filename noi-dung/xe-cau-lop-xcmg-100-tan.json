@@ -1,0 +1,515 @@
+{
+ "url": "/products/xe-cau-lop-xcmg-100-tan",
+ "type": "product",
+ "id": "1069380689",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Xe cẩu bánh lốp 100 tấn XCMG XCA100"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Chạy đường cần máy 319 kW. Đứng cẩu cả ngày, máy 145 kW là đủ",
+   "so": [
+    [
+     "100",
+     "tấn",
+     "Hạng máy, tầm 3 m"
+    ],
+    [
+     "60",
+     "m",
+     "Cần chính 7 đốt"
+    ],
+    [
+     "88",
+     "m",
+     "Cao nhất khi nối đủ cần phụ"
+    ],
+    [
+     "48",
+     "tấn",
+     "Cả xe, 4 trục đều 12 tấn"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe cẩu bánh lốp 100 tấn XCMG XCA100 địa hình</strong> có hai động cơ và hai thùng dầu riêng: một bộ để chạy, một bộ để cẩu. Xe chỉ bốn trục, dài 13,18 m, ngắn hơn cả nhiều xe chở hàng.",
+    "Bài này trả lời ba chuyện hay bị hỏi: hai máy để làm gì, mỗi tầm nâng được mấy tấn, và lúc nào nên bỏ thêm tiền lên 130 tấn."
+   ],
+   "ten_hop": "Nên để mắt tới khi",
+   "hop": [
+    "Lắp nhà xưởng, bồn, dầm thép ở nhiều điểm trong tuần",
+    "Đường vào có dốc, ổ gà, sân hẹp",
+    "Hàng 10 – 25 tấn, cách tâm máy 10 – 16 m"
+   ],
+   "ten_khong": "Bỏ qua được nếu",
+   "khong": [
+    "Hàng dưới 5 tấn, tầm gần: máy 25 – 50 tấn rẻ hơn",
+    "Hay phải ra hết 60 m mà hàng trên 8 tấn ở tầm 20 m",
+    "Chỉ quanh quẩn trong một nhà máy: xem loại hai trục RT100"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Hai động cơ, đứng cẩu chỉ nổ chiếc nhỏ",
+   "doan": [
+    "Nhiều xe cẩu lốp dùng chung một động cơ: muốn quay toa, kéo cáp cũng phải nổ cỗ máy to dưới gầm. XCA100 tách hẳn. Bơm thủy lực cho nâng, quay, ra cần nằm trên bàn quay và có động cơ riêng:"
+   ],
+   "thanh": [
+    {
+     "so": 319,
+     "nhan": "319 kW",
+     "chu": "máy dưới gầm MC11.43-30, lo việc chạy, đánh lái, ra chân chống",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 145,
+     "nhan": "145 kW",
+     "chu": "máy trên bàn quay OM924LA, lo toàn bộ việc cẩu",
+     "mau": "#b9a3dd"
+    }
+   ],
+   "sau": [
+    "Một ca cẩu thường chờ nhiều hơn nâng: chờ buộc hàng, chờ thợ bắt bu lông. Suốt lúc đó thứ đang nổ là cỗ máy bốn xi lanh, công suất chưa bằng nửa máy chạy đường.",
+    "Cái giá phải trả là hai bộ lọc, hai lịch thay dầu, hai thùng nhiên liệu 350 và 300 lít. Mua hay nhận xe thì đề máy cả trên lẫn dưới và xem giờ chạy của từng máy."
+   ],
+   "nguon": "Tài liệu kỹ thuật XCMG XCA100, trang thông số xe và bàn quay."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Tầm mấy mét, nâng mấy tấn?",
+   "doan": "Đơn vị là tấn. Chân mở 8,76 × 7 m, đối trọng 28,7 tấn, quay đủ vòng.",
+   "ten": "Sức nâng cần chính XCA100",
+   "cot": [
+    "Tầm với",
+    "Cần 11,7 m",
+    "22,8 m",
+    "33,9 m",
+    "45 m",
+    "60 m"
+   ],
+   "hang": [
+    [
+     "Mã đốt",
+     "000000",
+     "011100",
+     "111111",
+     "111222",
+     "333333"
+    ],
+    [
+     "3 m",
+     "65",
+     "55,5",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "5 m",
+     "45,2",
+     "47",
+     "39,9",
+     "–",
+     "–"
+    ],
+    [
+     "8 m",
+     "34,3",
+     "34,3",
+     "32",
+     "22,8",
+     "–"
+    ],
+    [
+     "10 m",
+     "–",
+     "27",
+     "28,2",
+     "20,9",
+     "–"
+    ],
+    [
+     "14 m",
+     "–",
+     "19",
+     "18,4",
+     "16,9",
+     "10,7"
+    ],
+    [
+     "18 m",
+     "–",
+     "12,2",
+     "12,9",
+     "13,1",
+     "9,4"
+    ],
+    [
+     "24 m",
+     "–",
+     "–",
+     "7,7",
+     "8,5",
+     "6,9"
+    ],
+    [
+     "28 m",
+     "–",
+     "–",
+     "5,6",
+     "6,4",
+     "5,1"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "–",
+     "2,8",
+     "2,2"
+    ],
+    [
+     "48 m",
+     "–",
+     "–",
+     "–",
+     "–",
+     "0,9"
+    ]
+   ],
+   "nguon": "Trích bảng tải cần chính, tài liệu kỹ thuật XCMG XCA100. Số đã gồm móc và dây buộc. Khi cẩu theo bảng trên máy.",
+   "sau": [
+    "Ô ghi 100 tấn đứng riêng, có đánh dấu, ở tầm 3 m. Ô làm việc lớn nhất là 65 tấn. Và để ý mức 28,7 tấn đối trọng: bộ theo máy là 21,5 tấn, hai quả 3,6 tấn treo hai bên là đồ chọn thêm. Thiếu hai quả đó thì không được dùng bảng này."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Đang có một ca khó xếp? Ghi cân nặng, độ cao, khoảng cách rồi gửi qua, chúng tôi dò ô tương ứng của XCA100.",
+   "zalo": "Gửi bài toán cẩu"
+  },
+  {
+   "loai": "chu",
+   "h2": "Thử giải: tấm mái 6 tấn, cách xe 24 mét",
+   "doan": [
+    "<strong>Đề.</strong> Tổ hợp mái nặng 6 tấn, đặt lên mái nhà cao, phải ra hết cần 60 m. Tâm máy cách điểm đặt 24 m. XCA100 làm được không?",
+    "<strong>Giải.</strong> Dòng 24 m, cột 60 m ghi 6,9 tấn. Trừ móc 40 tấn nặng 391 kg, còn khoảng 6,5 tấn cho hàng và dây. Dây buộc dưới nửa tấn thì vừa.",
+    "<strong>Bẫy.</strong> Lùi xe thêm 2 m vì vướng rãnh nước, bảng tụt còn 5,9 tấn, chưa trừ móc đã hụt. Hai mét đất trống trước nhà xưởng có khi quyết định cả ngày làm. Đo từ tâm bàn quay, đừng đo từ đầu xe."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Thêm 30 tấn hạng máy thì được gì?",
+   "doan": "Câu này hay gặp vì XCMG có XCA130 cùng dòng địa hình. So ở chiều dài cần 60 m, mỗi máy tính đủ đối trọng của mình:",
+   "ten": "Cần 60 m: XCA100 và XCA130 (tấn)",
+   "cot": [
+    "Tầm với",
+    "XCA100",
+    "XCA130"
+   ],
+   "hang": [
+    [
+     "14 m",
+     "10,7",
+     "13,8"
+    ],
+    [
+     "20 m",
+     "8,4",
+     "12,7"
+    ],
+    [
+     "26 m",
+     "5,9",
+     "9,7"
+    ],
+    [
+     "32 m",
+     "4,3",
+     "7,6"
+    ],
+    [
+     "40 m",
+     "2,2",
+     "5,5"
+    ]
+   ],
+   "nguon": "Tài liệu kỹ thuật XCMG: XCA100 với 28,7 tấn đối trọng, XCA130 với 44,5 tấn.",
+   "sau": [
+    "Ở tầm 14 m hơn nhau khoảng 3 tấn, chưa tới một phần ba. Ra 40 m thì máy 130 tấn nâng gấp 2,5 lần. Việc của anh chị toàn trong tầm 16 m thì XCA100 đủ, lại bớt được một trục và gần 16 tấn đối trọng phải chở."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn việc hợp sức XCA100",
+   "the": [
+    [
+     "Dựng khung thép nhà xưởng",
+     "Vì kèo thường 5 – 8 tấn, đứng giữa hai nhịp cần 45 m là với tới. Xong nhịp này thu chân chạy sang nhịp kia."
+    ],
+    [
+     "Đặt bồn, lò hơi, máy dập",
+     "Hàng 25 tấn trong tầm 10 m, cần 33,9 m còn dư khoảng 3 tấn trước khi trừ móc."
+    ],
+    [
+     "Dầm cầu, cống hộp",
+     "Đứng được cả trên đường công vụ nhờ treo dầu khí, xi lanh treo chạy từ −100 tới +140 mm."
+    ],
+    [
+     "Phụ việc ở trạm điện gió, điện mặt trời",
+     "Dỡ hàng, lắp trạm biến áp, ráp cẩu lớn. Còn thân trụ và tua bin thì để máy lớn hơn nhiều lo."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng thông số XCA100",
+   "ten": "Xe cẩu địa hình 100 tấn XCMG XCA100",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Hạng sức nâng",
+       "100 tấn, tầm 3 m"
+      ],
+      [
+       "Mô-men nâng",
+       "2.689 kN·m cần cơ sở, 3.009 kN·m cần trung bình, 1.923 kN·m cần 60 m"
+      ],
+      [
+       "Cần chính",
+       "7 đốt, tiết diện chữ U, 11,7 – 60 m"
+      ],
+      [
+       "Cần phụ (chọn thêm)",
+       "10,6 / 18,1 m, góc 0° / 15° / 30°"
+      ],
+      [
+       "Đốt nối, đầu cần rời (chọn thêm)",
+       "Hai đốt 7 m, đầu cần 2,9 m"
+      ],
+      [
+       "Chiều cao nâng",
+       "60,6 m cần chính, 88 m khi nối đủ"
+      ],
+      [
+       "Chân chống dọc × ngang",
+       "8,76 × 7 m"
+      ],
+      [
+       "Đối trọng",
+       "21,5 tấn theo máy, 28,7 tấn khi thêm hai quả bên"
+      ],
+      [
+       "Đuôi quay",
+       "4,23 m phía đối trọng, 4,51 m phía tời phụ"
+      ],
+      [
+       "Dựng cần / Ra hết cần",
+       "50 giây / 550 giây"
+      ],
+      [
+       "Quay toa",
+       "1,7 vòng/phút"
+      ],
+      [
+       "Tời chính / tời phụ",
+       "130 / 97 m/phút, dây đơn không tải"
+      ],
+      [
+       "Móc theo máy",
+       "75, 40 và 7 tấn; móc 20 tấn chọn thêm"
+      ],
+      [
+       "Động cơ cẩu",
+       "Daimler OM924LA.E3A/1, 145 kW tại 2.200 vòng/phút"
+      ],
+      [
+       "Cabin cẩu",
+       "Ngả sau 20°, điều hòa hai chiều"
+      ],
+      [
+       "An toàn",
+       "Giới hạn mô-men, chống cuốn móc, chống nhả hết cáp, đo gió"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE",
+     [
+      [
+       "Động cơ chạy",
+       "MC11.43-30, 319 kW tại 1.900 vòng/phút, 2.010 Nm, khí thải III"
+      ],
+      [
+       "Hộp số",
+       "Tự động 12 cấp Sinotruk"
+      ],
+      [
+       "Dẫn động, lái",
+       "8×6×8: ba trục kéo, cả bốn trục lái"
+      ],
+      [
+       "Treo",
+       "Dầu khí ở mọi bánh"
+      ],
+      [
+       "Lốp",
+       "14.00R25, hoặc 16.00R25 chọn thêm"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "13.180 × 2.750 × 4.000 mm"
+      ],
+      [
+       "Trọng lượng khi chạy",
+       "48.000 kg, 12 tấn mỗi trục"
+      ],
+      [
+       "Tốc độ / leo dốc",
+       "80 km/h / 60% với lốp 14.00R25; 85 km/h / 53% với lốp 16.00R25"
+      ],
+      [
+       "Đường kính quay vòng",
+       "15 m theo bánh, 22,7 m theo đầu cần"
+      ],
+      [
+       "Khoảng sáng gầm",
+       "280 mm"
+      ],
+      [
+       "Tiêu hao khi chạy",
+       "60 lít/100 km"
+      ],
+      [
+       "Thùng nhiên liệu",
+       "350 lít máy dưới, 300 lít máy trên"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu kỹ thuật XCMG XCA100. Xe từng lô có thể khác động cơ, xem tem khi nhận."
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn thứ cần xem ngay trên xe",
+   "cau": [
+    "Hai đồng hồ giờ máy, trên và dưới, chênh nhau bao nhiêu?",
+    "Có đủ hai quả đối trọng bên 3,6 tấn không, hay chỉ bộ 21,5 tấn?",
+    "Cần phụ, hai đốt nối 7 m, tời phụ nằm trong giá hay tính riêng?",
+    "Lốp đang lắp là 14.00R25 hay 16.00R25? Hai cỡ khác nhau cả tốc độ lẫn độ dốc leo được."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn lỗi dễ mắc với chiếc này",
+   "muc": [
+    "Lấy bảng 28,7 tấn đối trọng để cẩu trong khi trên xe mới có 21,5 tấn.",
+    "Quên máy trên có thùng dầu riêng, đang treo hàng thì hết dầu.",
+    "Cẩu khi gió giật tới 14,1 m/s. Hãng chỉ cho làm dưới cấp 5.",
+    "Vào gần đường dây điện mà không hỏi điện lực khoảng cách và phương án cắt điện."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi nhanh về cẩu 100 tấn địa hình",
+   "cau": [
+    [
+     "Lên tới 88 mét thì còn nâng được bao nhiêu?",
+     "Rất ít. Cần 56,1 m nối thêm 14 m và cần phụ 18,1 m, dựng thẳng ở tầm 16 m thì bảng cho 1,9 tấn, chưa trừ móc. Độ cao đó hợp với cục nóng, bảng điện, thanh thép lẻ."
+    ],
+    [
+     "Cẩu 100 tấn nặng bao nhiêu?",
+     "48 tấn khi chạy đường, chia đều 12 tấn cho bốn trục. Đối trọng đi xe khác."
+    ],
+    [
+     "Khung kiểu 8×6×8 đọc ra sao?",
+     "8 bánh, 6 bánh kéo, 8 bánh lái. Tức là ba trục có lực kéo và cả bốn trục đều đánh lái được."
+    ],
+    [
+     "Ra hết cần 60 m mất bao lâu?",
+     "Khoảng 550 giây, hơn 9 phút. Dựng cần từ nằm ngang lên 83° mất chừng 50 giây."
+    ],
+    [
+     "XCA100 khác XCT110 chỗ nào?",
+     "Cùng bốn trục nhưng khác khung. XCA là khung địa hình, treo dầu khí, trục sau cũng lái. XCT là khung kiểu xe tải, hai chân trước xòe chéo. Đường xấu, sân hẹp thì nghiêng về XCA."
+    ],
+    [
+     "Mua máy Nhật cũ cùng cỡ có hơn không?",
+     "Tùy việc. Máy địa hình hai trục như Tadano GR-1000EX gọn trong bãi nhưng muốn đi xa phải chở. XCA100 tự chạy 80 km/h. Có link cả hai ở dưới để so."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So thêm vài chiếc quanh cỡ 100 tấn",
+   "link": [
+    [
+     "/products/cau-banh-lop-xcmg-xca130",
+     "Cùng dòng, thêm một trục",
+     "Cẩu địa hình 130 tấn XCMG XCA130"
+    ],
+    [
+     "/products/cau-banh-lop-110-tan-xcmg",
+     "Khung xe tải, chân xòe chéo",
+     "Cẩu bánh lốp 110 tấn XCMG XCT110"
+    ],
+    [
+     "/products/xe-cau-lop-xcmg-xct130",
+     "130 tấn, chạy đường nhựa",
+     "Cẩu bánh lốp XCMG XCT130"
+    ],
+    [
+     "/products/xe-cau-dia-hinh-xcmg-rt100",
+     "Hai trục, ở hẳn trong bãi",
+     "Xe cẩu địa hình XCMG RT100"
+    ],
+    [
+     "/products/xe-cau-banh-lop-100-tan-tadano-gr-1000ex-4-cu-2022",
+     "Máy Nhật đã qua sử dụng",
+     "Tadano GR-1000EX-4 đời 2022"
+    ],
+    [
+     "/pages/cau-banh-lop-cau-banh-xich",
+     "Chưa chắc bánh lốp hay bánh xích",
+     "Phân biệt cẩu bánh lốp và cẩu bánh xích"
+    ],
+    [
+     "/blogs/news/danh-sach-xe-cau-banh-lop-banh-xich-vietnhatcorp",
+     "Xem nhiều máy một lượt",
+     "Danh sách xe cẩu bánh lốp, bánh xích"
+    ],
+    [
+     "/collections/cau-lop",
+     "Cả nhóm",
+     "Danh mục cẩu bánh lốp"
+    ],
+    [
+     "https://drive.google.com/file/d/1TTBKvmhO6IDPs0_rBUEclDH9D8Smu5g-/view?usp=sharing",
+     "PDF 28 trang, có bảng cần phụ",
+     "Tài liệu kỹ thuật XCMG XCA100"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Một ca cẩu của anh chị chờ nhiều hay nâng nhiều?",
+   "phu": "Kể công việc trong ngày, chúng tôi cùng tính xem XCA100 có hợp, hay máy nhỏ hơn đã đủ.",
+   "ly_do": [
+    "Dò bảng tải theo đúng mức đối trọng có trên xe",
+    "Chỉ ra ca nào nên thuê máy lớn thay vì mua",
+    "Hướng dẫn xem hai đồng hồ giờ máy khi nhận xe",
+    "Hỗ trợ hồ sơ CO/CQ và kiểm định an toàn"
+   ],
+   "tags": "xe cẩu bánh lốp 100 tấn XCMG | XCA100 | cẩu địa hình 100 tấn | bảng tải XCA100 | cẩu hai động cơ",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
