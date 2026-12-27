@@ -1,0 +1,350 @@
+{
+ "url": "/products/xe-phun-nuoc-rua-duong-chenglong-14-khoi",
+ "type": "product",
+ "id": "1078634338",
+ "breadcrumb": [
+  [
+   "/collections/xe-mt",
+   "Xe môi trường"
+  ],
+  [
+   "/collections/xe-phun-nuoc-rua-duong",
+   "Xe phun nước rửa đường"
+  ],
+  "Chenglong 14 khối H5 3 chân"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-nuoc-rua-duong-chenglong-14-khoi_0d95146e76f0428895c3782129ad45e1.jpg",
+    "alt": "Xe phun nước rửa đường Chenglong 14 khối H5 3 chân, bồn trắng sọc xanh"
+   },
+   "cau": "Quen gọi 14 khối, nước được chở là 13.500 lít",
+   "so": [
+    [
+     "13.500",
+     "lít",
+     "Nước được chở"
+    ],
+    [
+     "24",
+     "tấn",
+     "Khối lượng toàn bộ"
+    ],
+    [
+     "270",
+     "HP",
+     "Máy Yuchai YC6A270-50"
+    ],
+    [
+     "3",
+     "chân",
+     "Công thức 6×4"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe phun nước rửa đường Chenglong 14 khối H5 3 chân</strong> mang mã WLW5250GSSLZ1, hai cầu sau chủ động, máy Yuchai 270 HP. Bồn chở 13,5 khối nước, dân buôn làm tròn thành 14.",
+    "Nửa khối làm tròn ấy nghe nhỏ, nhưng đi thầu ghi sai là bị trả hồ sơ. Bài này nói rõ chỗ đó trước, rồi mới tới chuyện nên mua xe 3 chân hay lên 4 chân."
+   ],
+   "ten_hop": "Vừa với",
+   "ten_khong": "Chưa vừa với",
+   "hop": [
+    "Đội vệ sinh đang chạy xe 9 khối mà phải quay về lấy nước quá nhiều",
+    "Tuyến có cầu hoặc đường chỉ cho xe tới 24 tấn",
+    "Đường nội khu nhà máy, khu đô thị đủ rộng cho xe 3 chân"
+   ],
+   "khong": [
+    "Gói thầu ghi cứng từ 14.000 lít trở lên",
+    "Tuyến rất dài, cần 17 khối trở lên mỗi lượt",
+    "Ngõ phố, công viên lối hẹp"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đổ đủ 14 khối là quá tải nửa tấn",
+   "doan": [
+    "Mỗi khối nước nặng 1.000 kg. Cộng xe 10.370 kg và hai người 130 kg, mức cho phép là 24.000 kg:"
+   ],
+   "thanh": [
+    {
+     "so": 24500,
+     "nhan": "24.500 kg",
+     "chu": "nếu đổ 14.000 lít, vượt 500 kg"
+    },
+    {
+     "so": 24000,
+     "nhan": "24.000 kg",
+     "chu": "khi chở 13.500 lít, vừa khít"
+    }
+   ],
+   "sau": [
+    "Hai thanh gần bằng nhau nên mắt thường không nhận ra, cân thì có. Ai chào chiếc này với bồn đủ 14.000 lít, hãy xin xem giấy chứng nhận. Còn nếu hồ sơ mời thầu bắt buộc 14 khối thì đi xe 4 chân cho chắc."
+   ],
+   "nguon": "Phép cộng từ hồ sơ xe: 10.370 + 130 + 13.500 = 24.000 kg. Thay 13.500 bằng 14.000 thành 24.500 kg."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Hơn nửa cân nặng là nước",
+   "doan": "Khi đầy bồn, 24 tấn chia ra như sau:",
+   "thanh": [
+    {
+     "so": 13500,
+     "nhan": "13.500 kg",
+     "chu": "nước"
+    },
+    {
+     "so": 10370,
+     "nhan": "10.370 kg",
+     "chu": "xe, bồn, bơm"
+    },
+    {
+     "so": 130,
+     "nhan": "130 kg",
+     "chu": "người lái và người phụ"
+    }
+   ],
+   "sau": [
+    "Xe rỗng nặng hơn 10 tấn, tức cứ chở 1 kg xe thì được 1,3 kg nước. Lúc về không, máy 270 HP kéo rất nhẹ. Đầy bồn thì mỗi tấn có hơn 11 HP, đủ cho đường bằng và dốc vừa, dốc dài phải về số thấp."
+   ],
+   "nguon": "Chia từ số liệu hồ sơ: 13.500 ÷ 10.370 = 1,30; 270 ÷ 24 = 11,25 HP mỗi tấn."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Xe 3 chân hay 4 chân: đếm số lượt lấy nước",
+   "doan": "Lượng nước mỗi ngày quyết định, không phải bồn to hay nhỏ. Thử bốn mức:",
+   "ten": "Số lượt đầy bồn mỗi ngày",
+   "cot": [
+    "Nước cần mỗi ngày",
+    "Xe 13,5 khối",
+    "Xe 17,1 khối"
+   ],
+   "hang": [
+    [
+     "27 khối",
+     "2 lượt",
+     "2 lượt"
+    ],
+    [
+     "40 khối",
+     "3 lượt",
+     "3 lượt"
+    ],
+    [
+     "50 khối",
+     "4 lượt",
+     "3 lượt"
+    ],
+    [
+     "68 khối",
+     "6 lượt",
+     "4 lượt"
+    ]
+   ],
+   "nguon": "Phép chia làm tròn lên, chưa tính nước còn đọng trong bồn. Cỡ 17,1 khối là Chenglong H5 4 chân.",
+   "sau": [
+    "Dùng tới 40 khối mỗi ngày thì ở bảng này hai xe đi số lượt như nhau, mua 4 chân chỉ thêm tiền lốp. Từ khoảng 50 khối, xe lớn bắt đầu bớt được lượt. Trạm nước càng xa thì mỗi lượt bớt được càng đáng."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Mỗi ngày tưới bao nhiêu khối, trạm nước cách tuyến mấy cây? Chúng tôi đếm lượt cho cả hai cỡ xe.",
+   "zalo": "So 3 chân và 4 chân"
+  },
+  {
+   "loai": "bang",
+   "h2": "Những số đã có trong hồ sơ",
+   "ten": "Chenglong H5 6×4 WLW5250GSSLZ1",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Mã xe",
+       "WLW5250GSSLZ1"
+      ],
+      [
+       "Cabin",
+       "Chenglong H5"
+      ],
+      [
+       "Công thức bánh xe",
+       "6×4, 3 trục"
+      ],
+      [
+       "Động cơ",
+       "Yuchai YC6A270-50, 270 HP"
+      ],
+      [
+       "Hộp số",
+       "9JS119TA"
+      ],
+      [
+       "Lốp",
+       "11.00R20"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG VÀ BỒN",
+     [
+      [
+       "Khối lượng bản thân",
+       "10.370 kg"
+      ],
+      [
+       "Nước được chở",
+       "13.500 kg (13,5 m³)"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "24.000 kg"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp. Kích thước, mã bơm, tầm súng và chiều dày bồn lấy theo giấy tờ của đúng xe giao, chúng tôi gửi trước khi ký hợp đồng.",
+   "sau": [
+    "Chúng tôi không ghi đại một con số cho những mục còn thiếu. Khi hỏi giá, anh chị yêu cầu gửi kèm bản chụp giấy chứng nhận và nhãn bơm, đó là hai thứ đáng tin nhất."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Nhìn quanh xe thấy được gì",
+   "doan": [
+    "Trong ảnh đầu trang, thanh ống phun nằm thấp dưới cản trước, hai đầu quay sang hai bên. Đỗ sát vỉa hè cao hoặc xuống phà thì dễ quẹt chỗ này nhất, nên nhắc lái mới để ý.",
+    "Nóc bồn có lan can cho người trèo lên kiểm tra cửa nạp. Bên hông có khung cản sơn đỏ trắng, sau lưng là hai cầu bánh đôi. Gương cầu lồi vươn ra trước đầu xe để lái thấy người đứng sát mũi xe."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn chỗ xe 3 chân làm gọn",
+   "the": [
+    [
+     "Khu công nghiệp",
+     "Đường nội khu rộng, xe container nhả bụi cả ngày. Tưới hai lượt sáng, chiều là vừa hai bồn."
+    ],
+    [
+     "Khu đô thị đang xây",
+     "Xe ben rơi đất ra đường nhựa. Rửa ngay cuối buổi, đất khô qua đêm sẽ khó xịt hơn nhiều."
+    ],
+    [
+     "Đường tỉnh, quốc lộ",
+     "Cầu nhỏ hay hạn chế tải. Xe 24 tấn đi được nhiều tuyến hơn xe 30 tấn, vẫn phải xem biển trước cầu."
+    ],
+    [
+     "Nền đường đắp",
+     "Hai cầu chủ động giúp bớt quay trơn trên đất ẩm. Đất vừa tưới xong thì đừng quay đầu xe tại chỗ."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu nên hỏi trước khi đặt cọc",
+   "cau": [
+    "Giấy chứng nhận ghi bao nhiêu lít? Con số đó có khớp yêu cầu gói thầu không?",
+    "Bơm mã gì, lưu lượng bao nhiêu? Từ đó mới tính được mấy phút thì đầy bồn.",
+    "Xe dài bao nhiêu, cổng và chỗ quay đầu tại bãi có đủ không?",
+    "Van phun đóng mở trong cabin hay phải có người đứng sau?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Những thói quen làm xe bồn mau hỏng",
+   "muc": [
+    "Đổ quá vạch 13.500 lít vì tiếc chuyến. Nhíp, lốp và phanh chịu thay.",
+    "Để nước trong bồn qua nhiều tuần, đáy bồn gỉ trước tiên.",
+    "Vừa chạy nhanh vừa đóng PTO, dễ vỡ răng bánh răng.",
+    "Cho người vào bồn dọn cặn một mình. Phải mở nắp thông khí và có người canh ngoài."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So với các xe bồn khác",
+   "link": [
+    [
+     "/products/xe-phun-nuoc-rua-duong-17-khoi-chenglong",
+     "Cùng cabin H5, thêm một chân",
+     "Xe phun nước Chenglong 17 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-chenglong-9-khoi",
+     "Xe 2 chân, dễ xoay trở",
+     "Xe phun nước Chenglong 9 khối M3"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-chenglong-21-khoi",
+     "Xe 5 chân, tổng tải 34 tấn",
+     "Xe phun nước Chenglong 21 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-isuzu-13-4-khoi",
+     "Cũng 3 chân, nền xe Nhật",
+     "Xe phun nước Isuzu 13,4 khối"
+    ],
+    [
+     "/blogs/news/quy-dinh-dang-kiem-va-mua-xe-phun-nuoc-rua-duong-tra-gop",
+     "Giấy tờ khi nhận xe",
+     "Đăng kiểm xe tưới nước, mua trả góp"
+    ],
+    [
+     "/pages/xe-tuoi-nuoc-rua-duong",
+     "Tìm hiểu từ đầu",
+     "Cấu tạo và phân loại xe tưới nước"
+    ],
+    [
+     "/collections/xe-phun-nuoc-rua-duong",
+     "Các cỡ 2–21 khối",
+     "Danh mục xe phun nước rửa đường"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách hay hỏi về xe H5 3 chân",
+   "cau": [
+    [
+     "Sao tên xe ghi 14 khối mà giấy tờ lại 13,5?",
+     "Do cách gọi làm tròn. Số dùng để đăng kiểm, dự thầu và xếp tải là 13.500 lít."
+    ],
+    [
+     "Một mình lái có tưới được không?",
+     "Rửa đường thì được nếu van điều khiển nằm trong cabin. Cầm súng tưới cây vẫn cần thêm một người. Hỏi rõ kiểu van khi xem xe."
+    ],
+    [
+     "Đi đường 24 tấn có cần giấy phép riêng không?",
+     "Xe chở đúng 13.500 lít thì tổng là 24.000 kg, không quá tải thiết kế. Cầu yếu, phố cấm tải hoặc cấm giờ thì theo biển báo và quy định từng nơi."
+    ],
+    [
+     "Người lái cần bằng hạng nào?",
+     "Hạng C. Xe trên 7,5 tấn không lái được bằng C1."
+    ],
+    [
+     "Bồn này chở nước sinh hoạt được không?",
+     "Không nên. Bồn làm để tưới rửa, lớp trong không dành cho nước ăn uống. Cần chở nước sạch thì đặt bồn inox và làm hồ sơ khác."
+    ],
+    [
+     "Xe có sẵn không, giá thế nào?",
+     "Cả hai thay đổi theo đợt hàng, gọi 0918 666 480 để biết tại thời điểm hỏi. Nhớ xin giá đã gồm VAT và phần chi phí ra biển ghi riêng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "13,5 khối có đủ cho tuyến của anh chị?",
+   "phu": "Gửi yêu cầu gói thầu hoặc bản đồ tuyến. Chúng tôi đối chiếu với giấy chứng nhận rồi mới báo giá.",
+   "ly_do": [
+    "Gửi giấy chứng nhận của xe trước khi ký",
+    "Chứng từ, hồ sơ đăng kiểm đầy đủ",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Hướng dẫn chạy bơm và van phun khi bàn giao"
+   ],
+   "tags": "xe phun nước rửa đường Chenglong 14 khối H5 3 chân | WLW5250GSSLZ1 | xe phun nước 13,5 khối | xe tưới cây 3 chân | Chenglong H5 270HP",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

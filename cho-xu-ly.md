@@ -18,10 +18,18 @@
 - XGC45: chưa tìm được catalogue và bảng tải của hãng. XCR30H: chưa có bảng tải đúng bản H. Có file thì gửi, không gấp.
 - XGC65: thư viện ảnh sản phẩm vẫn còn ảnh có chữ HTCM, nên gỡ trong Haravan.
 - Ảnh thật cho XGC150-I, XCA250H, XGC65 (đang dùng ảnh minh họa).
+- Xe phun nước Chenglong 14 khối (WLW5250GSSLZ1): giấy chứng nhận, kích thước, mã bơm, tầm súng, độ dày bồn.
+- Xe hút Hyundai 5 khối: xe nền là W110S hay W11S, công suất 125 hay 110 kW; ảnh thật xe nền Hyundai (web đang có ảnh nền Hino).
+- Xe hút Hyundai W11S 6 khối: chiều dài ống hút, chân không tối đa của bơm.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
 - `/products/xe-nang-dau-cho-may-chenglong-4-chan` (trang mạnh, chỉ sửa nhẹ): ghi N900 3 chân 9.000 kg (đúng 2 chân, 8.000 kg), Isuzu 6.000 kg (đúng 5.500 kg); "từ năm 2012, hơn 500 xe" không có căn cứ.
+- `/products/xe-phun-nuoc-rua-duong-chenglong-21-khoi`: 13.000 + 21.000 = 34.000 kg, chưa có chỗ cho 2 người (130 kg).
+- `/collections/xe-mt`: ghi xe phun nước 2–17 khối, đang bán tới 21 khối.
+- `/pages/xe-tuoi-nuoc-rua-duong`: ảnh Isuzu 13,4 khối lặp tiền tố https://cdn…, xem có vỡ không.
+- `/blogs/news/quy-dinh-dang-kiem-va-mua-xe-phun-nuoc-rua-duong-tra-gop`: đoạn bằng lái C1/C chưa rõ, đối chiếu luật hiện hành.
+- `/collections/xe-hyundai`: chưa có nội dung.
 - `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: số STC550T lệch trang sản phẩm.
 - `/blogs/news/cau-hyundai-everdigm-hlc-12015-12-tan`: ảnh AI chưa ghi "Ảnh minh họa".
 
