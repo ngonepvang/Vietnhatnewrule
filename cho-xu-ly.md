@@ -15,6 +15,9 @@
 - Isuzu FRR650 nâng đầu: xe đang bán dùng máy 4HK1E4CC 140 kW hay 4HK1E5S 150 kW?
 - Isuzu FRR650 cứu hộ: chiều cao, khoảng cách trục theo giấy, sức kéo tời, bảo hành.
 - Chenglong 3 chân nóc thấp: mã động cơ, lốp, hộp số, khối lượng toàn bộ. Thư viện ảnh còn ảnh lộ biển số, nên gỡ.
+- XGC45: chưa tìm được catalogue và bảng tải của hãng. XCR30H: chưa có bảng tải đúng bản H. Có file thì gửi, không gấp.
+- XGC65: thư viện ảnh sản phẩm vẫn còn ảnh có chữ HTCM, nên gỡ trong Haravan.
+- Ảnh thật cho XGC150-I, XCA250H, XGC65 (đang dùng ảnh minh họa).
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
