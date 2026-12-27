@@ -1,0 +1,434 @@
+{
+ "url": "/products/xe-nang-dau-cho-may-9-tan-jac-n900-plus",
+ "type": "product",
+ "id": "1070450598",
+ "breadcrumb": [
+  [
+   "/collections/nangdau",
+   "Xe nâng đầu chở máy"
+  ],
+  "JAC N900 Plus 9 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Gọi là xe 9 tấn, giấy cho chở 8.000 kg, sàn dài 6,8 mét",
+   "so": [
+    [
+     "8.000",
+     "kg",
+     "Tải cho phép chở"
+    ],
+    [
+     "6,8",
+     "m",
+     "Chiều dài sàn"
+    ],
+    [
+     "154",
+     "kW",
+     "Động cơ Cummins 4.5L"
+    ],
+    [
+     "15,1",
+     "tấn",
+     "Khối lượng toàn bộ"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe nâng đầu chở máy 9 tấn JAC N900 Plus</strong> là tên quen gọi. Con số dùng khi ra đường là 8.000 kg, ghi ở dòng tải trọng cho phép. Có máy nặng 8,5 hay 9 tấn thì đừng mua xe này.",
+    "Vậy ai nên mua? Người có máy đào cỡ 70–75. Loại máy đó nặng khoảng 7–8 tấn, xe nâng đầu 7 tấn không gánh nổi, còn lên xe 3 chân thì dài và tốn hơn. N900 Plus nằm đúng khoảng giữa."
+   ],
+   "ten_hop": "Mua khi",
+   "hop": [
+    "Máy nặng nhất của mình từ 6,5 tới dưới 8 tấn",
+    "Có lúc chở hai máy nhỏ một chuyến",
+    "Hay chạy xa, cần cabin có giường nằm"
+   ],
+   "ten_khong": "Dừng lại khi",
+   "khong": [
+    "Máy trên 8.000 kg, kể cả búa và gầu rời",
+    "Đường vào chỉ hợp xe ngắn dưới 9 m",
+    "Chỉ có máy gặt, máy mini: xe 7 tấn là đủ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Số 9 tấn mất đi đâu?",
+   "doan": [
+    "Cả xe lẫn hàng được phép nặng tối đa 15.100 kg. Trừ chiếc xe và ba người ngồi cabin, phần để lại cho máy là 8.000 kg:"
+   ],
+   "thanh": [
+    {
+     "so": 8000,
+     "nhan": "8.000 kg",
+     "chu": "máy đặt trên sàn",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 6905,
+     "nhan": "6.905 kg",
+     "chu": "bản thân xe, gồm sàn, chân nâng, cầu dẫn",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 195,
+     "nhan": "195 kg",
+     "chu": "ba người trong cabin",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Sàn thép và bộ nâng đầu nặng hơn thùng hàng thường. Vì vậy cùng một xe nền, bản nâng đầu chở ít hơn bản thùng. Lắp thêm tời, hộp đồ hay tấm lót sau khi đăng kiểm là ăn tiếp vào phần 8.000 kg."
+   ],
+   "nguon": "6.905 + 195 + 8.000 = 15.100 kg, theo bảng thông số JAC N900.PLUS E5 nâng đầu tại VietNhatCorp."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Máy đào cỡ 75 lên được, nhưng phải cân",
+   "doan": "So mức 8 tấn với cân nặng thường gặp của từng cỡ máy:",
+   "thanh": [
+    {
+     "so": 8,
+     "nhan": "8 tấn",
+     "chu": "mức cho phép của N900 Plus"
+    },
+    {
+     "so": 5.4,
+     "nhan": "khoảng 5–5,7 tấn",
+     "chu": "máy đào cỡ 55, thoải mái",
+     "mau": "#5f94c9"
+    },
+    {
+     "so": 6,
+     "nhan": "khoảng 5–6 tấn",
+     "chu": "lu rung nhỏ, thoải mái",
+     "mau": "#5f94c9"
+    },
+    {
+     "so": 7.5,
+     "nhan": "khoảng 7–8 tấn",
+     "chu": "máy đào cỡ 70–75, sát mức",
+     "mau": "#f9a825"
+    },
+    {
+     "so": 12,
+     "nhan": "khoảng 12 tấn trở lên",
+     "chu": "máy đào cỡ 120, vượt xa",
+     "mau": "#c0392b"
+    }
+   ],
+   "sau": [
+    "Cỡ 75 là chỗ phải cẩn thận. Cùng một mẫu, bản xích cao su, bản lưỡi ủi và bản cabin kín có thể chênh nhau vài trăm ký. Gắn búa phá nữa thì có máy chạm 8 tấn."
+   ],
+   "nguon": "Cân nặng máy là ước chừng theo cỡ máy, không phải của một mẫu cụ thể. Xem tem hoặc đưa lên cân."
+  },
+  {
+   "loai": "goi",
+   "cau": "Có máy cỡ 70–75? Gửi ảnh tem và phụ kiện đang gắn, chúng tôi cộng thử với mức 8.000 kg.",
+   "zalo": "Gửi ảnh máy cỡ 75"
+  },
+  {
+   "loai": "anh",
+   "h2": "Máy Cummins, sàn dốc, cabin có giường",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/dong-co-jac-n900-plus_1024x1024.jpg",
+     "alt": "Động cơ Cummins 4 xi lanh trên xe JAC N900 Plus nhìn từ trên xuống",
+     "h3": "Động cơ Cummins B4.5EV210",
+     "doan": "Bốn xi lanh, dung tích gần 4,5 lít, chữ số 210 trong tên máy chỉ mức khoảng 210 mã lực, tương đương 154 kW. Đi đôi với hộp số FAST 6 số tiến, 1 số lùi. Lúc xem xe, lật cabin lên và nhìn quanh chân bơm cao áp có rịn dầu không."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/xe-n_ng-d_u-ch_-m_y-c_ng-tr_nh-jac-n900-plus__19__1024x1024.jpg",
+     "alt": "Minh họa xe nâng đầu JAC N900 Plus đang nhấc đầu, hạ cầu dẫn cho máy lên",
+     "h3": "Nhấc đầu lên thì sàn dốc thế này",
+     "doan": "Chân chống đẩy bánh trước rời đất, đuôi sàn hạ xuống gần cầu dẫn. Mấu nối giữa sàn và cầu dẫn là chỗ xích dễ vấp, nên cho máy bò thật chậm ở đoạn đó.",
+     "chu_thich": "Ảnh minh họa, không phải ảnh chụp nguyên trạng xe thật."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/xe-n_ng-d_u-ch_-m_y-c_ng-tr_nh-jac-n900-plus__16__1024x1024.jpg",
+     "alt": "Minh họa xe nâng đầu JAC N900 Plus cabin trắng, sàn cam",
+     "h3": "Cabin có giường nằm",
+     "doan": "Cabin 3 chỗ, phía sau có giường để nghỉ khi chờ công trường mở cổng. Khung vỏ sơn điện ly chống gỉ. Tấm chắn gió trên nóc làm xe cao 3,36 m, qua cổng thấp phải để ý.",
+     "chu_thich": "Ảnh minh họa, không phải ảnh chụp nguyên trạng xe thật."
+    }
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Lên một cỡ được gì, mất gì?",
+   "doan": "Đặt N900 Plus giữa mẫu nhỏ hơn cùng hãng và một xe 3 chân:",
+   "ten": "N900 Plus so với cỡ dưới và cỡ trên",
+   "cot": [
+    "",
+    "JAC N750 Plus",
+    "JAC N900 Plus",
+    "Chenglong 3 chân"
+   ],
+   "hang": [
+    [
+     "Tải chở",
+     "6.550 kg",
+     "8.000 kg",
+     "12.100 kg"
+    ],
+    [
+     "Sàn dài",
+     "5,98 m",
+     "6,8 m",
+     "8,88 m"
+    ],
+    [
+     "Xe dài",
+     "8,56 m",
+     "9,52 m",
+     "11,74 m"
+    ],
+    [
+     "Xe nặng",
+     "5.855 kg",
+     "6.905 kg",
+     "11.770 kg"
+    ],
+    [
+     "Công suất",
+     "125 kW",
+     "154 kW",
+     "199 kW"
+    ]
+   ],
+   "nguon": "Theo bảng thông số từng xe tại VietNhatCorp.",
+   "sau": [
+    "Từ N750 lên N900 được thêm 1.450 kg tải và 82 cm sàn, xe dài thêm 96 cm. Nếu máy nặng nhất chỉ 5–6 tấn thì phần thêm đó nằm không."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số JAC N900 Plus E5 nâng đầu",
+   "ten": "JAC N900.PLUS E5, ô tô chở xe máy chuyên dùng",
+   "nhom": [
+    [
+     "KHỐI LƯỢNG",
+     [
+      [
+       "Tải cho phép chở",
+       "8.000 kg"
+      ],
+      [
+       "Khối lượng bản thân",
+       "6.905 kg"
+      ],
+      [
+       "Phân bố cầu trước / sau",
+       "3.245 / 3.660 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "15.100 kg"
+      ],
+      [
+       "Số người",
+       "3"
+      ]
+     ]
+    ],
+    [
+     "KÍCH THƯỚC",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "9.520 × 2.420 × 3.360 mm"
+      ],
+      [
+       "Sàn dài × rộng",
+       "6.800 × 2.420 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "5.700 mm"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ VÀ GẦM",
+     [
+      [
+       "Động cơ",
+       "Cummins B4.5EV210, diesel"
+      ],
+      [
+       "Dung tích",
+       "4.460 cm³"
+      ],
+      [
+       "Công suất",
+       "154 kW tại 2.300 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "FAST, 6 số tiến, 1 số lùi"
+      ],
+      [
+       "Công thức bánh",
+       "4×2"
+      ],
+      [
+       "Lốp trước / sau",
+       "8.25R20"
+      ],
+      [
+       "Phanh",
+       "Tang trống, khí nén"
+      ],
+      [
+       "Lái",
+       "Trục vít – ê cu bi, trợ lực thủy lực"
+      ],
+      [
+       "Xuất xứ",
+       "Trung Quốc"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: bảng thông số tại VietNhatCorp. Công suất 154 kW khớp với mã động cơ 210 mã lực. Đối chiếu giấy chứng nhận của chiếc xe sắp nhận."
+  },
+  {
+   "loai": "the",
+   "h2": "Sàn 6,8 mét dùng được vào việc gì",
+   "the": [
+    [
+     "Một máy đào cỡ 75",
+     "Lùi máy lên để phần đối trọng gần cabin xe tải hơn. Gập cần, hạ gầu xuống sàn rồi mới khóa."
+    ],
+    [
+     "Hai máy đào mini",
+     "Hai máy cỡ 30 cộng lại khoảng 6–7 tấn. Đo tổng chiều dài sau khi gập cần, sàn đủ thì mới nhận."
+    ],
+    [
+     "Lu và đầm cho đội làm đường",
+     "Lu lên trước, đầm cóc và đồ nhỏ chằng riêng. Đừng nhét đồ nhỏ vào giữa hai trống lu."
+    ],
+    [
+     "Xúc lật nhỏ",
+     "Bánh lốp nhún khi xe xóc, dây sẽ chùng. Chạy vài cây số nên dừng lại siết một lần."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Hỏi thẳng khi được chào “xe 9 tấn”",
+   "cau": [
+    "Dòng tải trọng cho phép trên giấy ghi 8.000 kg hay số khác?",
+    "Bảo hành chính hãng mấy năm, tính theo km hay theo tháng?",
+    "Cầu dẫn chịu được máy bao nhiêu tấn khi dồn hết lên hai thanh?",
+    "Tời, thùng đồ có nằm trong khối lượng đăng kiểm chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Ba việc dễ gây tai nạn với máy 7–8 tấn",
+   "muc": [
+    "Xoay toa máy đào khi xích còn ở trên cầu dẫn.",
+    "Hạ chân nâng đầu xuống nhanh lúc máy vừa lên, đầu xe rơi mạnh.",
+    "Chằng vào tay gầu thay vì vào khung gầm máy.",
+    "Tính luôn bình dầu đầy, gầu dự phòng vào tải, đừng bỏ sót."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giá và bảo hành",
+   "doan": [
+    "Trang này chưa ghi giá. Báo giá tùy xe nền, độ dày sàn, kiểu cầu dẫn và tời. Xe nền JAC bảo hành chính hãng toàn quốc, thời hạn cụ thể ghi trong sổ bảo hành.",
+    "Mức tiêu hao dầu thay đổi nhiều theo tải và đường, nên chúng tôi không hứa một con số. Muốn biết thật thì đổ đầy bình, chạy thử một tuyến quen rồi đổ lại."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đi tiếp từ đây",
+   "link": [
+    [
+     "/products/xe-nang-dau-jac-n750-plus-e5-7-tan",
+     "Máy dưới 6,5 tấn",
+     "JAC N750 Plus E5 nâng đầu"
+    ],
+    [
+     "/products/xe-nang-dau-3-chan-chenglong-noc-thap",
+     "Máy trên 8 tấn",
+     "Xe nâng đầu Chenglong 3 chân"
+    ],
+    [
+     "/products/xe-nang-dau-chenglong-l3",
+     "Sàn 6,3 m, máy YuChai",
+     "Chenglong L3 nâng đầu"
+    ],
+    [
+     "/products/xe-cuu-ho-chenglong-m3",
+     "Chở ô tô hỏng, không chở máy",
+     "Chenglong M3 sàn trượt"
+    ],
+    [
+     "/products/xe-cuu-ho-giao-thong-isuzu",
+     "Xe cứu hộ cỡ nhỏ",
+     "Isuzu NQR cứu hộ sàn trượt"
+    ],
+    [
+     "/collections/nangdau",
+     "Cả nhóm",
+     "Các cỡ xe nâng đầu chở máy"
+    ],
+    [
+     "/blogs/news/xe-nang-dau",
+     "Đọc trước khi mua",
+     "Kinh nghiệm mua xe nâng đầu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi về N900 Plus nâng đầu",
+   "cau": [
+    [
+     "Xe có chở được máy đúng 9 tấn không?",
+     "Không. Mức cho phép là 8.000 kg. Máy 9 tấn cần xe 3 chân."
+    ],
+    [
+     "PC70, PC75 có chở được không?",
+     "Thường được, vì máy cỡ này nặng khoảng 7–8 tấn. Phải xem tem từng máy và cộng phụ kiện, quá 8.000 kg thì thôi."
+    ],
+    [
+     "Động cơ 170 hay 210 mã lực?",
+     "Máy B4.5EV210 là bản khoảng 210 mã lực, tức 154 kW. Ai chào 170 mã lực thì yêu cầu xem tem trên máy."
+    ],
+    [
+     "N900 Plus là xe mấy chân?",
+     "2 chân, công thức bánh 4×2. Không phải xe 3 chân."
+    ],
+    [
+     "Chạy đường thôn được không?",
+     "Rộng 2,42 m nên thân xe lọt, nhưng dài 9,52 m và đầy tải nặng 15,1 tấn. Cầu nhỏ và cua gấp phải đi xem trước."
+    ],
+    [
+     "Máy hỏng không tự chạy lên được thì sao?",
+     "Cần tời kéo. Bảng thông số không ghi tời, muốn có thì đặt lúc đóng sàn để tính vào khối lượng đăng kiểm."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Máy nặng nhất của anh chị có dưới 8.000 kg không?",
+   "phu": "Chưa chắc thì gửi tên máy, năm sản xuất. Vượt mức, chúng tôi báo luôn để khỏi mất công xem xe.",
+   "ly_do": [
+    "Nói rõ tải trên giấy trước khi báo giá",
+    "Xe nền JAC bảo hành chính hãng toàn quốc",
+    "Hỗ trợ kỹ thuật và phụ tùng",
+    "Hỗ trợ trả góp"
+   ],
+   "tags": "xe nâng đầu chở máy 9 tấn JAC N900 Plus | JAC N900 nâng đầu | xe chở máy đào PC75 | xe chở máy 8 tấn",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
