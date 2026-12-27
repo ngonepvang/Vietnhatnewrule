@@ -59,6 +59,7 @@ def repo():
         if not p.exists(): chan(f"thiếu file {f}"); continue
         if d.lower() not in p.read_text(encoding="utf-8-sig")[:3000].lower(): chan(f"{f} sai vai: phần đầu không có '{d}'")
     for p in list(g.glob("*.md")) + list(g.glob("*.csv")):
+        if p.name == "cho-dang.csv": continue  # hàng chờ, đăng xong thì trống là đúng
         r = subprocess.run(["git", "show", f"origin/main:{p.name}"], cwd=g, capture_output=True)
         if r.returncode == 0 and p.stat().st_size < len(r.stdout) * .8: chan(f"{p.name} ngắn hơn bản main trên 20%")
         if re.search(r"-----BEGIN [A-Z ]*PRIVATE KEY|\"private_key\"\s*:\s*\"-", p.read_text(encoding="utf-8-sig")): chan(f"{p.name} chứa khoá bí mật")
