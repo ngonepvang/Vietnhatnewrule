@@ -1,0 +1,493 @@
+{
+ "url": "/products/xe-nang-dau-howo-4-chan",
+ "type": "product",
+ "id": "1070257865",
+ "breadcrumb": [
+  [
+   "/collections/nangdau",
+   "Xe nâng đầu chở máy"
+  ],
+  "HOWO Max 4 chân 400HP"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Máy 400 mã lực cho chiếc xe 30 tấn, sàn dài 9,1 mét",
+   "so": [
+    [
+     "400",
+     "HP",
+     "Động cơ MC11.40-50"
+    ],
+    [
+     "15.300",
+     "kg",
+     "Tải cho phép chở"
+    ],
+    [
+     "9,1",
+     "m",
+     "Chiều dài sàn"
+    ],
+    [
+     "8×4",
+     "",
+     "4 chân, hai cầu sau đẩy"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe nâng đầu chở máy HOWO 4 chân động cơ 400HP</strong> dành cho người thường xuyên chở máy qua đèo. Trong nhóm xe nâng đầu 4 và 5 chân ở đây, nó có máy khỏe nhất, còn tải thì nhỉnh thua hai mẫu 4 chân kia vài trăm ký.",
+    "Vậy nếu cả năm chạy đồng bằng, anh chị đang trả tiền cho phần sức kéo ít dùng tới. Chạy Lào Cai, Sơn La, Tây Nguyên thì ngược lại, chính phần đó làm chuyến đi nhanh hơn và tài xế đỡ căng."
+   ],
+   "ten_hop": "Nên lấy",
+   "hop": [
+    "Tuyến miền núi, nhiều dốc dài",
+    "Máy đào, lu, xúc lật nặng 10–15 tấn",
+    "Cần sàn dài để đặt thêm gầu, búa sau máy"
+   ],
+   "ten_khong": "Nên bỏ qua",
+   "khong": [
+    "Máy cỡ 200 nặng 20–22 tấn",
+    "Chạy đường bằng, ít tải: máy lớn chỉ tốn dầu",
+    "Đường vào không đủ chỗ cho xe dài 12,2 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Mỗi tấn được gần 10 kW để leo dốc",
+   "doan": [
+    "Nhìn mã lực không thì chưa đủ, phải chia cho cân nặng lúc đầy tải. Lấy công suất chia khối lượng toàn bộ, bốn xe cỡ lớn xếp như sau:"
+   ],
+   "thanh": [
+    {
+     "so": 9.9,
+     "nhan": "9,9 kW mỗi tấn",
+     "chu": "HOWO Max 4 chân, 297 kW / 30 tấn",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 8.7,
+     "nhan": "8,7 kW mỗi tấn",
+     "chu": "Chenglong 4 chân, 257 kW / 29,5 tấn",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 7.7,
+     "nhan": "7,7 kW mỗi tấn",
+     "chu": "Dongfeng L315, khoảng 232 kW / 30 tấn",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 7.6,
+     "nhan": "7,6 kW mỗi tấn",
+     "chu": "Chenglong H7 5 chân, 257 kW / 34 tấn",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Ra đường, chênh lệch này hiện ra ở đoạn dốc dài: xe giữ được số cao lâu hơn, ít phải bò số một. Trên đường bằng, cả bốn xe đều chạy đủ tốc độ quy định và gần như không thấy khác.",
+    "Dốc xuống thì mã lực không cứu được phanh. Xe khỏe tới mấy cũng phải về số thấp trước khi đổ đèo."
+   ],
+   "nguon": "Phép chia của chúng tôi từ công suất và khối lượng toàn bộ ghi trong bảng thông số từng xe. L315 đổi từ 315 PS."
+  },
+  {
+   "loai": "thanh",
+   "h2": "PC200 không lên được xe này",
+   "doan": "Có người nghe “xe 4 chân” là nghĩ tới máy đào hai mươi tấn. Đặt cân nặng cạnh mức 15,3 tấn sẽ rõ:",
+   "thanh": [
+    {
+     "so": 15.3,
+     "nhan": "15,3 tấn",
+     "chu": "giấy cho phép",
+     "mau": "#1a3c6e"
+    },
+    {
+     "so": 13,
+     "nhan": "khoảng 12–14 tấn",
+     "chu": "máy đào cỡ 120–135, vừa đẹp",
+     "mau": "#5f94c9"
+    },
+    {
+     "so": 13,
+     "nhan": "khoảng 12–14 tấn",
+     "chu": "lu rung và xúc lật cỡ trung, tùy máy",
+     "mau": "#5f94c9"
+    },
+    {
+     "so": 16,
+     "nhan": "khoảng 14–17,5 tấn",
+     "chu": "máy đào cỡ 140–160, có chiếc được có chiếc không",
+     "mau": "#f9a825"
+    },
+    {
+     "so": 21,
+     "nhan": "khoảng 20–22 tấn",
+     "chu": "máy đào cỡ 200, CAT 320, quá tải",
+     "mau": "#c0392b"
+    },
+    {
+     "so": 35,
+     "nhan": "khoảng 33–38 tấn",
+     "chu": "CAT 330, PC360, cần mooc sàn thấp",
+     "mau": "#c0392b"
+    }
+   ],
+   "sau": "Khoảng khó nhất là 14–16 tấn. Cùng một cỡ máy, bản xích rộng, có lưỡi ủi hoặc gắn búa đã nặng thêm cả tấn. Trên 15,3 tấn thì sang <a href=\"/products/h7-nang-dau\" style=\"color:#1a3c6e;\">xe 5 chân Chenglong H7</a>, trên 18,5 tấn thì phải dùng đầu kéo và mooc.",
+   "nguon": "Cân nặng máy là mức thường gặp, thay đổi theo đời và bộ công tác."
+  },
+  {
+   "loai": "goi",
+   "cau": "Tuyến của anh chị có đèo nào? Nhắn tên đèo và cân nặng máy, chúng tôi nói có đáng lấy bản 400HP không.",
+   "zalo": "Nhắn tuyến đường"
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu theo giấy chứng nhận",
+   "ten": "CNHTC ZZ1317V516KE1/VTA-CMCD, ô tô chở xe",
+   "nhom": [
+    [
+     "KHỐI LƯỢNG",
+     [
+      [
+       "Tải cho phép chở",
+       "15.300 kg"
+      ],
+      [
+       "Khối lượng bản thân",
+       "14.570 kg"
+      ],
+      [
+       "Xe không tải, từng trục",
+       "3.960 / 3.960 / 3.325 / 3.325 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "30.000 kg"
+      ],
+      [
+       "Đầy tải cho phép, từng trục",
+       "6.125 / 6.125 / 8.875 / 8.875 kg"
+      ],
+      [
+       "Số người, kể cả tài xế",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "KÍCH THƯỚC",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "12.200 × 2.500 × 3.696 mm"
+      ],
+      [
+       "Sàn dài × rộng",
+       "9.100 × 2.500 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "1.950 + 5.100 + 1.400 mm"
+      ],
+      [
+       "Vết bánh các trục",
+       "2.041 / 2.041 / 1.860 / 1.860 mm"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ",
+     [
+      [
+       "Mã động cơ",
+       "MC11.40-50, diesel, 6 xi lanh thẳng hàng, tăng áp"
+      ],
+      [
+       "Dung tích",
+       "10.518 cm³"
+      ],
+      [
+       "Công suất",
+       "297 kW (khoảng 400 HP) tại 1.900 vòng/phút"
+      ]
+     ]
+    ],
+    [
+     "GẦM",
+     [
+      [
+       "Công thức bánh",
+       "8×4, trục 3 và 4 chủ động"
+      ],
+      [
+       "Lốp",
+       "12R22.5, trục 1–2 mỗi trục 2 lốp, trục 3–4 mỗi trục 4 lốp"
+      ],
+      [
+       "Phanh chính",
+       "Tang trống, khí nén"
+      ],
+      [
+       "Phanh đỗ",
+       "Lò xo tích năng tại trục 3 và 4"
+      ],
+      [
+       "Lái",
+       "Trục vít – ê cu bi, trợ lực thủy lực"
+      ]
+     ]
+    ],
+    [
+     "GIẤY TỜ",
+     [
+      [
+       "Số chứng nhận",
+       "10080/NVICC09-01/26-00"
+      ],
+      [
+       "Cấp ngày / hiệu lực",
+       "13/01/2026, tới 13/01/2029"
+      ],
+      [
+       "Tiêu chuẩn",
+       "QCVN 09:2024/BGTVT"
+      ],
+      [
+       "Cơ sở sản xuất",
+       "Công ty CP XNK Phụ tùng Ô tô tải và Xe chuyên dùng Việt Trung"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: giấy chứng nhận chất lượng của Trung tâm Đăng kiểm phương tiện giao thông đường bộ và đường sắt. 14.570 + 130 + 15.300 = 30.000 kg.",
+   "sau": "<a href=\"https://cdn.hstatic.net/files/200000335365/file/o_th_ng_d__ng_b__v__d__ng_s_t_c_p_ng_y_01032026__hi_u_l_c_d_n_31122025_master.png\" style=\"color:#1a3c6e;\">Mở ảnh giấy chứng nhận</a> để so từng dòng với giấy đi theo xe."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Sàn đóng bằng thép gì?",
+   "doan": "Giấy chứng nhận không ghi độ dày thép sàn, nên phải ghi vào hợp đồng. Quy cách chúng tôi đang đặt đóng:",
+   "ten": "Quy cách sàn nâng đầu HOWO 4 chân",
+   "cot": [
+    "Bộ phận",
+    "Vật liệu",
+    "Để làm gì"
+   ],
+   "hang": [
+    [
+     "Dầm dọc",
+     "U đúc 180, dày 5 mm",
+     "Gánh toàn bộ máy theo chiều dài"
+    ],
+    [
+     "Dầm ngang chính",
+     "U100 đúc ốp đôi, dày 5 mm",
+     "Chia lực sang hai bên"
+    ],
+    [
+     "Dầm ngang phụ",
+     "U100 đúc",
+     "Đỡ tôn sàn khỏi lún"
+    ],
+    [
+     "Trên lốp cầu sau",
+     "U100 chập đôi, chập ba",
+     "Chỗ dồn lực nhiều nhất"
+    ],
+    [
+     "Bo sườn",
+     "Tôn tấm 20 mm",
+     "Chịu va khi xích chạm mép"
+    ],
+    [
+     "Mặt sàn",
+     "Tôn nhám 5 mm",
+     "Chống trượt"
+    ],
+    [
+     "Thang đuôi",
+     "Tôn tấm 20 mm",
+     "Máy bò lên, đổi được theo yêu cầu"
+    ],
+    [
+     "Thủy lực",
+     "Xi lanh, bơm, van cân bằng 2 chiều, tay chia",
+     "Đồ mới 100%"
+    ]
+   ],
+   "nguon": "Theo quy cách đóng sàn tại VietNhatCorp.",
+   "sau": "Khi so báo giá, hỏi riêng cỡ dầm dọc và độ dày. Dầm U150 hay U160 nhẹ và rẻ hơn, nhưng cùng độ dày thì yếu hơn U180. Hai báo giá chênh nhau thì xem dòng này trước."
+  },
+  {
+   "loai": "anh",
+   "h2": "Hình dung chiếc xe khi có máy trên sàn",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/xe-nang-dau-cho-may-howo-4-chan-dong-co-400hp-tai-15-3t-2026-1k__1__master.jpg",
+     "alt": "Minh họa xe nâng đầu HOWO Max 4 chân màu xanh chở một xe lu rung",
+     "h3": "Lu nằm lệch về phía cabin một chút",
+     "doan": "Hai trục trước chịu được 12.250 kg, hai trục sau 17.750 kg khi đầy tải. Đặt máy sao cho phần nặng nhất rơi vào khoảng trước cụm cầu sau, đừng dồn hết ra đuôi, vì đầu xe nhẹ thì lái bị bồng.",
+     "chu_thich": "Ảnh minh họa, không phải ảnh chụp xe giao cho khách."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-nang-dau-cho-may-howo-max__12__21dfd90998ee4e7d996b1365767283eb.jpg",
+     "alt": "Minh họa đuôi xe HOWO Max 4 chân với hai cầu dẫn dựng đứng",
+     "h3": "Cầu dẫn gập đứng sau đuôi",
+     "doan": "Hai thanh cầu dẫn dựng lên khi chạy, hạ xuống khi máy bò lên. Trước mỗi chuyến, xem chốt giữ và ống dầu ở chân cầu dẫn, vì chỗ này rung nhiều nhất.",
+     "chu_thich": "Ảnh minh họa. Kiểu cầu dẫn thật theo bản vẽ sàn khi đặt xe."
+    }
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Ai đang cần chiếc này",
+   "the": [
+    [
+     "Mỏ đá, mỏ quặng",
+     "Đường mỏ dốc và xóc. Sau mỗi tuần siết lại bu lông giữ sàn vào khung xe."
+    ],
+    [
+     "Cho thuê máy",
+     "Một ngày trả máy này, nhận máy khác. Sàn 9,1 m đủ dài để không phải tháo gầu mỗi lượt."
+    ],
+    [
+     "Đội làm đường",
+     "Lu, máy rải cỡ vừa, máy san nhỏ. Lau dầu nhớt trên sàn trước khi cho lu trống thép lên."
+    ],
+    [
+     "Vận chuyển thiết bị",
+     "Máy phát, máy nén khí không tự chạy được. Loại này cần cẩu hoặc xe nâng đặt lên, tính trước ở cả hai đầu."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Chở máy rộng, máy nặng thì vướng luật gì?",
+   "doan": [
+    "Từ 01/01/2025, tải trọng và khổ giới hạn tính theo Thông tư 39/2024/TT-BGTVT, thay cho Thông tư 46/2015. Xe 4 trục được nặng tối đa 30 tấn, đúng bằng khối lượng toàn bộ của chiếc HOWO này, nên không có khoản nào để xin thêm.",
+    "Hàng rộng quá 2,5 m được xếp vào hàng siêu trường. Máy ủi còn lưỡi, máy đào xích bản rộng hay rơi vào diện này. Có giấy phép rồi vẫn phải đi đúng tuyến, đúng giờ ghi trong giấy. Khi hỏi giá thuê chở, hỏi luôn ai đứng ra xin phép."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi ký, làm rõ bốn chỗ",
+   "cau": [
+    "Xe báo giá là máy MC11 400HP hay bản máy nhỏ hơn?",
+    "Có tời kéo chưa, nếu chưa thì lắp thêm hết bao nhiêu và tải còn lại mấy ký?",
+    "Dầm dọc trong hợp đồng có ghi U180, dày 5 mm không?",
+    "Số chứng nhận trên hồ sơ xe có trùng số trong bảng ở trên không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Chở máy qua đèo, nhớ mấy điều",
+   "muc": [
+    "Dừng ở chân đèo siết lại xích chằng. Vào cua gắt mới siết thì đã muộn.",
+    "Không cắt côn, không về mo khi đổ dốc.",
+    "Phanh có mùi khét thì tấp vào, chờ nguội, không dội nước.",
+    "Đo chiều cao cả máy lẫn sàn trước khi chui hầm. Riêng cabin đã cao 3,7 m."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giá, tiền dầu và thời gian nhận xe",
+   "doan": [
+    "Xe HOWO 4 chân nâng đầu trên thị trường ở khoảng 1,3–1,6 tỷ đồng tùy cấu hình, dùng để tham khảo. Giá thật đi theo tỷ giá và đợt nhập, gọi để lấy báo giá ngày.",
+    "Đầy tải, xe uống khoảng 30–35 lít dầu mỗi 100 km, chạy đèo thì hơn. Nhận chở thuê nên tính cả chiều về rỗng vào giá chuyến.",
+    "Xe sàn tiêu chuẩn thường giao trong 7–15 ngày làm việc. Đặt sàn theo kích thước riêng, trong khoảng 8,5–9,5 m, thì 30–45 ngày. Ngân hàng có thể cho vay 70–80% giá trị xe, thời hạn 5–7 năm, tùy hồ sơ."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So thêm với các cỡ khác",
+   "link": [
+    [
+     "/products/xe-nang-dau-cho-may-chenglong-4-chan",
+     "Tải nhỉnh hơn 200 kg",
+     "Chenglong 4 chân nâng đầu"
+    ],
+    [
+     "/products/xe-nang-dau-cho-may-dongfeng-4-chan-l315",
+     "Tải lớn nhất nhóm 4 chân",
+     "Dongfeng L315 nâng đầu"
+    ],
+    [
+     "/products/h7-nang-dau",
+     "Máy 15,5–18,5 tấn",
+     "Chenglong H7 5 chân"
+    ],
+    [
+     "/products/xe-nang-dau-3-chan-chenglong-noc-thap",
+     "Máy tới 12 tấn",
+     "Chenglong 3 chân nóc thấp"
+    ],
+    [
+     "/products/xe-nang-dau-cho-may-9-tan-jac-n900-plus",
+     "Máy dưới 8 tấn",
+     "JAC N900 Plus nâng đầu"
+    ],
+    [
+     "/products/xe-nang-dau-isuzu-frr650-6-tan",
+     "Máy dưới 5,5 tấn",
+     "Isuzu FRR650 nâng đầu"
+    ],
+    [
+     "/products/howo-6x4-gan-cau-xcmg-sqs200-6-nang-dau",
+     "Muốn có cẩu trên xe",
+     "HOWO 6x4 gắn cẩu XCMG, nâng đầu"
+    ],
+    [
+     "/collections/nangdau",
+     "Toàn bộ nhóm",
+     "Xe nâng đầu chở máy"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Thắc mắc trước khi mua HOWO 4 chân",
+   "cau": [
+    [
+     "CAT 320 hay PC200 có chở được không?",
+     "Không. Hai máy này nặng khoảng 20–22 tấn, còn xe chỉ được chở 15.300 kg. Muốn chở loại này phải dùng đầu kéo và mooc sàn thấp."
+    ],
+    [
+     "PC130 thì sao?",
+     "Được. Máy cỡ 130 thường 12–14 tấn. Gắn búa phá thì cân lại."
+    ],
+    [
+     "Lái xe này cần bằng FC à?",
+     "Không. Xe 4 chân thân liền trên 7.500 kg cần hạng C. Hạng CE, trước gọi là FC, dành cho đầu kéo và xe kéo rơ moóc nặng."
+    ],
+    [
+     "Khác Chenglong 4 chân ở đâu?",
+     "HOWO mạnh hơn 40 kW, máy 10,5 lít so với 8,4 lít. Chenglong chở thêm 200 kg và nhẹ hơn 700 kg. Đèo dốc thì nghiêng về HOWO, đường bằng thì Chenglong hợp lý hơn."
+    ],
+    [
+     "Đặt sàn rộng hơn 2,5 m được không?",
+     "Làm vè mở rộng được. Chở máy rộng quá 2,5 m vẫn phải xin giấy phép lưu hành hàng siêu trường."
+    ],
+    [
+     "Muốn lắp thêm cẩu sau cabin?",
+     "Được, nhưng cẩu ăn vào tải và chiếm chỗ trên sàn. Cần cẩu thì xem luôn mẫu HOWO 6x4 nâng đầu đã gắn cẩu XCMG."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Chở máy qua đèo mỗi tuần mấy chuyến?",
+   "phu": "Đi đều hằng tuần thì bản 400HP đáng cân nhắc. Thỉnh thoảng mới đi, để chúng tôi tính thử với xe 4 chân máy nhỏ hơn.",
+   "ly_do": [
+    "Có giấy chứng nhận QCVN 09:2024, hiệu lực tới 13/01/2029",
+    "CO/CQ, hóa đơn VAT",
+    "Đóng sàn theo máy của khách, dài 8,5–9,5 m",
+    "Hỗ trợ vay 70–80%",
+    "Giao xe toàn quốc"
+   ],
+   "tags": "xe nâng đầu chở máy HOWO 4 chân 400HP | HOWO Max nâng đầu | xe chở máy 15 tấn | ZZ1317V516KE1",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

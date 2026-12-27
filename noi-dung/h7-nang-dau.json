@@ -1,0 +1,426 @@
+{
+ "url": "/products/h7-nang-dau",
+ "type": "product",
+ "id": "1055846313",
+ "breadcrumb": [
+  [
+   "/collections/nangdau",
+   "Xe nâng đầu chở máy"
+  ],
+  "Chenglong Hải Âu H7 5 chân"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Năm chân, chở 18,5 tấn, thân xe vẫn chỉ dài 12,2 mét",
+   "so": [
+    [
+     "18.500",
+     "kg",
+     "Tải cho phép chở"
+    ],
+    [
+     "8,94",
+     "m",
+     "Chiều dài sàn"
+    ],
+    [
+     "34",
+     "tấn",
+     "Khối lượng toàn bộ"
+    ],
+    [
+     "257",
+     "kW",
+     "Máy Yuchai YC6L350-50"
+    ]
+   ],
+   "anh": {
+    "src": "https://file.hstatic.net/200000335365/file/xe_chenglong_5_chan_gan_nang_dau_cho_may__13__grande.jpg",
+    "alt": "Xe nâng đầu 5 chân Chenglong Hải Âu H7 nhìn từ bên hông, sàn đỏ, hai cầu dẫn dựng ở đuôi"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe nâng đầu 5 chân Chenglong Hải Âu H7</strong> là cỡ lớn nhất trong nhóm xe nâng đầu chúng tôi bán. Giấy chứng nhận cho chở 18.500 kg máy, đủ cho máy đào cỡ 140–160 và các loại lu lớn mà xe 4 chân phải từ chối.",
+    "Nhiều người tìm xe 5 chân vì muốn chở PC200. Tính lại đã: máy cỡ đó nặng khoảng 20–22 tấn, vẫn quá mức của H7. Muốn chở nguyên chiếc PC200 thì phải tính tới đầu kéo và mooc sàn thấp, đừng mua H7 rồi chạy quá tải."
+   ],
+   "ten_hop": "Đáng tiền khi",
+   "hop": [
+    "Máy hay chở nặng từ 15,5 tới 18,5 tấn",
+    "Đơn vị cho thuê lu lớn, máy đào cỡ 140–160",
+    "Đường tỉnh, quốc lộ, bãi đủ rộng để xe 12 m xoay"
+   ],
+   "ten_khong": "Đừng mua nếu",
+   "khong": [
+    "Cần chở PC200, CAT 320 trở lên",
+    "Máy nặng nhất dưới 15 tấn: xe 4 chân nhẹ và rẻ dầu hơn",
+    "Tuyến có cầu cắm biển dưới 34 tấn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Dài bằng xe 4 chân, chở thêm gần 3 tấn",
+   "doan": [
+    "Dongfeng L315, HOWO Max 4 chân và H7 đều dài 12,2 m. Chỗ đậu, đường cua gần như nhau. Cái khác nằm ở trục thứ năm: thêm một trục đỡ thì giấy cho chở nhiều hơn."
+   ],
+   "thanh": [
+    {
+     "so": 18.5,
+     "nhan": "18.500 kg",
+     "chu": "H7, 5 chân",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 15.7,
+     "nhan": "15.700 kg",
+     "chu": "Dongfeng L315, 4 chân",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 15.5,
+     "nhan": "15.500 kg",
+     "chu": "Chenglong, 4 chân",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 15.3,
+     "nhan": "15.300 kg",
+     "chu": "HOWO Max, 4 chân",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 12.1,
+     "nhan": "12.100 kg",
+     "chu": "Chenglong, 3 chân",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Cái giá phải trả là xe nặng hơn. H7 không tải đã 15.370 kg, hơn L315 1.200 kg, lại thêm một trục lốp phải nuôi. Mỗi tháng chỉ một hai chuyến trên 15,5 tấn thì thuê ngoài chuyến đó có khi rẻ hơn."
+   ],
+   "nguon": "Tải và chiều dài theo bảng thông số từng xe tại VietNhatCorp."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Máy của anh chị nằm ở dòng nào?",
+   "doan": "Cộng luôn búa phá, gầu dự phòng và dầu trong bình vào cân nặng rồi mới dò:",
+   "ten": "Mức 18.500 kg so với máy thường gặp",
+   "cot": [
+    "Loại máy",
+    "Nặng khoảng",
+    "H7 chở được không"
+   ],
+   "hang": [
+    [
+     "Máy đào cỡ 120–135",
+     "12–14 tấn",
+     "Được, nhưng xe 4 chân là đủ"
+    ],
+    [
+     "Máy đào cỡ 140–160",
+     "14–17,5 tấn",
+     "Được, hợp nhất với xe này"
+    ],
+    [
+     "Lu rung lớn",
+     "14–18 tấn",
+     "Được, xem tem từng máy"
+    ],
+    [
+     "Máy đào cỡ 200",
+     "20–22 tấn",
+     "Không, vượt tải"
+    ],
+    [
+     "Máy đào cỡ 300",
+     "khoảng 30 tấn",
+     "Không, vượt xa"
+    ]
+   ],
+   "nguon": "Cân nặng máy là mức phổ biến để hình dung. Lấy tem máy hoặc phiếu cân làm chuẩn.",
+   "sau": "Có nơi truyền miệng rằng xe 5 chân “cõng” được 40–50 tấn. Khung có thể chưa gãy ngay, nhưng phanh và lốp không được tính cho mức đó, còn giấy tờ thì chắc chắn sai. Chúng tôi không tư vấn theo kiểu ấy."
+  },
+  {
+   "loai": "goi",
+   "cau": "Máy 16, 17 hay 18 tấn? Gửi ảnh tem, chúng tôi cộng phụ kiện rồi trả lời H7 có gánh nổi không.",
+   "zalo": "Gửi ảnh tem máy"
+  },
+  {
+   "loai": "thanh",
+   "h2": "34 tấn chia ra thế nào?",
+   "doan": "Theo Thông tư 39/2024/TT-BGTVT, xe thân liền từ 5 trục trở lên có khoảng cách trục đầu tới trục cuối trên 7 m được nặng tối đa 34 tấn. H7 đã dùng hết khung này:",
+   "thanh": [
+    {
+     "so": 18500,
+     "nhan": "18.500 kg",
+     "chu": "máy trên sàn",
+     "mau": "#1a3c6e"
+    },
+    {
+     "so": 15370,
+     "nhan": "15.370 kg",
+     "chu": "xe, gồm cả sàn, chân nâng và cầu dẫn",
+     "mau": "#5f94c9"
+    },
+    {
+     "so": 130,
+     "nhan": "130 kg",
+     "chu": "hai người trong cabin",
+     "mau": "#f9a825"
+    }
+   ],
+   "sau": "Cộng lại đúng 34.000 kg, không còn chỗ dư. Ai hứa “đăng kiểm thêm vài tấn nữa” thì nên hỏi lại căn cứ. Lắp thêm tời hay vè sau khi có giấy cũng trừ thẳng vào phần chở máy.",
+   "nguon": "15.370 + 130 + 18.500 = 34.000 kg, theo số chứng nhận 0633/VAQ09-01/21-00."
+  },
+  {
+   "loai": "anh",
+   "h2": "Ngồi trong cabin H7",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/noi-that-xe-dau-keo-chenglong-h7_grande.jpg",
+     "alt": "Khoang lái cabin Chenglong H7 với cần số sàn, bảng táp lô viền vân gỗ",
+     "h3": "Táp lô vòng về phía tài xế",
+     "doan": "Vô lăng trợ lực, ghế hơi, kính chỉnh điện, điều hòa, radio FM và cổng USB. Hốc chân ga rộng nên chạy đường dài đỡ mỏi. Khi xem xe, ngồi thử và nhìn qua kính sau: thấy được mép sàn và tời thì lùi, chỉnh máy dễ hơn nhiều.",
+     "chu_thich": "Ảnh cabin H7 bản đầu kéo, dùng để xem cách bố trí khoang lái."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng số liệu H7 5 chân nâng đầu",
+   "ten": "CHENGLONG LZ1340H7GBT, ô tô chở xe máy chuyên dùng",
+   "nhom": [
+    [
+     "KHỐI LƯỢNG",
+     [
+      [
+       "Tải cho phép chở",
+       "18.500 kg"
+      ],
+      [
+       "Khối lượng bản thân",
+       "15.370 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "34.000 kg"
+      ]
+     ]
+    ],
+    [
+     "KÍCH THƯỚC",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "12.200 × 2.500 × 3.630 mm"
+      ],
+      [
+       "Sàn dài × rộng",
+       "8.940 × 2.500 mm"
+      ],
+      [
+       "Vết bánh trước / sau",
+       "2.080 / 1.860 mm"
+      ]
+     ]
+    ],
+    [
+     "MÁY VÀ GẦM",
+     [
+      [
+       "Động cơ",
+       "YC6L350-50, 6 xi lanh thẳng hàng, tăng áp, diesel"
+      ],
+      [
+       "Dung tích",
+       "8.424 cm³"
+      ],
+      [
+       "Công suất",
+       "257 kW tại 2.200 vòng/phút"
+      ],
+      [
+       "Công thức bánh",
+       "10×4, 5 trục"
+      ],
+      [
+       "Lốp trước / sau",
+       "12R22.5"
+      ],
+      [
+       "Phanh",
+       "Tang trống, khí nén 2 dòng, ABS"
+      ],
+      [
+       "Lái",
+       "Trục vít – ê cu bi, trợ lực thủy lực"
+      ],
+      [
+       "Treo",
+       "Nhíp lá, có thanh cân bằng"
+      ]
+     ]
+    ],
+    [
+     "PHẦN CHỞ MÁY",
+     [
+      [
+       "Chân nâng đầu",
+       "Thủy lực"
+      ],
+      [
+       "Cầu dẫn",
+       "Kiểu gập, nâng hạ thủy lực"
+      ],
+      [
+       "Khung",
+       "Sát-xi lồng 2 lớp"
+      ],
+      [
+       "Tời kéo",
+       "Đặt thêm, có loại 40 tấn"
+      ]
+     ]
+    ],
+    [
+     "GIẤY TỜ, BẢO HÀNH",
+     [
+      [
+       "Số chứng nhận",
+       "0633/VAQ09-01/21-00, cấp 26/05/2021"
+      ],
+      [
+       "Bảo hành",
+       "Toàn quốc, theo chính sách Ô tô Hải Âu"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp. Giấy trên cấp từ 2021, khi đặt xe hãy xin bản chứng nhận đang còn hiệu lực của đúng chiếc sắp nhận."
+  },
+  {
+   "loai": "the",
+   "h2": "Hai món nên bàn trước khi đóng sàn",
+   "doan": "Hai món này thường bị để tới lúc xe xong mới nhớ ra.",
+   "the": [
+    [
+     "Tời cho máy chết",
+     "Có thể đặt tời thủy lực 40 tấn. Sức kéo đó dùng để lôi máy lên dốc, không làm tải của xe tăng thêm ký nào."
+    ],
+    [
+     "Vè mở rộng hai bên",
+     "Máy có bản xích rộng hơn 2,5 m thì đặt vè. Chở hàng rộng quá 2,5 m là hàng siêu trường, phải xin giấy phép lưu hành cho tuyến."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu nên hỏi về trục và lốp",
+   "cau": [
+    "Trục thứ ba có nhấc lên được khi chạy rỗng để đỡ mòn lốp không?",
+    "Giấy chứng nhận bản mới nhất ghi tải 18.500 kg hay đã đổi?",
+    "Lắp tời 40 tấn thì khối lượng xe tăng bao nhiêu, tải còn lại mấy ký?",
+    "Một bộ lốp 12R22.5 cho cả xe hết bao nhiêu tiền?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Với máy trên 15 tấn, bốn lỗi này rất đắt",
+   "muc": [
+    "Kê chân nâng đầu bằng gạch vỡ. Phải dùng tấm thép hoặc gỗ dày, bản rộng.",
+    "Cho máy lệch hẳn một bên sàn: lốp bên đó quá tải dù tổng cân vẫn đúng.",
+    "Đỗ xe trên dốc rồi mở cầu dẫn.",
+    "Đổ đèo bằng phanh chân liên tục. Về số thấp trước khi vào dốc."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Mua H7 thì ai bảo hành, giá ra sao",
+   "doan": [
+    "Xe nền do Công ty TNHH Ô tô Hải Âu nhập khẩu nguyên chiếc từ Trung Quốc và phân phối, bảo hành toàn quốc. Phần sàn, chân nâng và tời do xưởng đóng bảo hành riêng, hỏi rõ thời hạn từng phần rồi ghi vào hợp đồng.",
+    "Trang này chưa có giá. Bản có tời, có vè và bản sàn trơn chênh nhau, nên khi so hai báo giá phải nhìn danh mục đi kèm. Muốn xem thêm xe tải và xe gắn cẩu cùng hãng thì vào nhóm <a href=\"/collections/xe-chenglong-hai-au\" style=\"color:#1a3c6e;\">xe Chenglong Hải Âu</a>."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Hạ một cỡ thì có những xe này",
+   "link": [
+    [
+     "/products/xe-nang-dau-cho-may-chenglong-4-chan",
+     "Cùng động cơ, chở 15,5 tấn",
+     "Chenglong 4 chân nâng đầu"
+    ],
+    [
+     "/products/xe-nang-dau-howo-4-chan",
+     "Hay chạy đèo dốc",
+     "HOWO Max 4 chân 400HP"
+    ],
+    [
+     "/products/xe-nang-dau-cho-may-dongfeng-4-chan-l315",
+     "Máy Cummins, chở 15,7 tấn",
+     "Dongfeng L315 nâng đầu"
+    ],
+    [
+     "/products/xe-nang-dau-3-chan-chenglong-noc-thap",
+     "Máy tới 12 tấn",
+     "Chenglong 3 chân nóc thấp"
+    ],
+    [
+     "/collections/nangdau",
+     "Xem hết nhóm",
+     "Xe nâng đầu chở máy công trình"
+    ],
+    [
+     "/blogs/news/xe-nang-dau",
+     "Chưa chắc chọn cỡ nào",
+     "Kinh nghiệm mua xe nâng đầu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách hỏi gì về H7 5 chân?",
+   "cau": [
+    [
+     "Sao có chỗ ghi 20 tấn, chỗ ghi 18,5 tấn?",
+     "Số trên giấy chứng nhận là 18.500 kg. Con số 20 tấn là cách cộng thêm phần trăm cho phép, không nên dùng để chọn xe."
+    ],
+    [
+     "Chở PC200 tháo gầu, tháo cần có được không?",
+     "Phải cân sau khi tháo. Máy cỡ 200 thường 20–22 tấn, bỏ gầu vẫn hay trên 18,5 tấn. Phần tháo ra lại cần một xe khác chở."
+    ],
+    [
+     "Động cơ 340 hay 350 mã lực?",
+     "Mã trên giấy là YC6L350-50, 257 kW, tương đương khoảng 350 mã lực."
+    ],
+    [
+     "10×4 nghĩa là mấy cầu chủ động?",
+     "Hai cầu chủ động. Xe có 10 vị trí bánh, 4 vị trí được máy kéo."
+    ],
+    [
+     "Lái H7 cần bằng gì?",
+     "Hạng C, vì xe trên 7.500 kg. Không kéo sơ mi rơ moóc nên không cần hạng CE."
+    ],
+    [
+     "Xe 5 chân có khó quay đầu hơn 4 chân không?",
+     "Chiều dài tương đương nhau. Nhưng chở nặng hơn thì lốp trục sau bị rê mạnh khi đánh lái tại chỗ, nên lấy đà rộng thay vì bẻ gấp."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Máy trên 15,5 tấn thì mới cần tới H7",
+   "phu": "Nói tên máy nặng nhất và tuyến hay chạy. Nếu xe 4 chân đủ việc, chúng tôi sẽ nói luôn.",
+   "ly_do": [
+    "Xe nền Chenglong do Hải Âu nhập khẩu, bảo hành toàn quốc",
+    "Đặt sàn, tời, vè theo máy của khách",
+    "Tính sẵn tải còn lại sau khi lắp thêm đồ",
+    "Tư vấn đăng ký, đăng kiểm"
+   ],
+   "tags": "xe nâng đầu 5 chân Chenglong Hải Âu H7 | Chenglong H7 5 chân | xe chở máy 18 tấn | LZ1340H7GBT",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
