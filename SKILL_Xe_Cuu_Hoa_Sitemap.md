@@ -1,8 +1,8 @@
 ---
 name: mrtu-xe-cuu-hoa-sitemap
 description: Skill chuẩn SEO, Sitemap, Thông số kỹ thuật và Khung pháp lý bán hàng PCCC (QCVN 10:2025/BCA & Nghị định 347/2026/NĐ-CP) cho cụm sản phẩm & bài viết Xe chữa cháy cứu hỏa trên website VietNhatCorp (vietnhatcorp.net).
-version: 7.2.0
-updated: 2026-12-15
+version: 7.3.0
+updated: 2026-12-27
 domain: https://vietnhatcorp.net
 canonical_collection: /collections/xe-chua-chay-cuu-hoa
 ---
@@ -60,14 +60,14 @@ graph TD
 Khi viết mới hoặc cập nhật nội dung bán hàng, tuyệt đối không dùng các văn bản đã hết hiệu lực (như NĐ 136/2020, NĐ 50/2024) hoặc cam kết chung chung kiểu cũ ("tem kiểm định Cục C07"). Bắt buộc phối hợp 2 văn bản hiện hành theo đúng vai trò chốt sale:
 
 1. **QCVN 10:2025/BCA** (*Quy chuẩn kỹ thuật quốc gia về trang bị, bố trí phương tiện PCCC cho nhà và công trình*):
-   - **Vai trò:** Tạo nhu cầu bắt buộc. Dùng để tư vấn chủ đầu tư chọn đúng dung tích xe (1.5 – 8 khối) theo diện tích nhà xưởng, kho bãi, KCN để tránh thiếu định mức khi nghiệm thu.
+   - **Vai trò:** Tạo nhu cầu bắt buộc. Phụ lục D quy định **số lượng xe** theo quy mô (KCN 75–300 ha: 1 xe; trên 300 ha: 2 xe), **không thấy quy định dung tích bồn tối thiểu**. CẤM viết "mức tối thiểu 2,5 khối của QCVN 10" hoặc "đúng dung tích để đủ định mức". Dung tích chọn theo nguy cơ cháy, nguồn nước và đường tiếp cận.
 2. **Nghị định 347/2026/NĐ-CP** (*Ban hành 08/9/2026, hiệu lực từ 15/9/2026 — sửa đổi, bổ sung NĐ 105/2025/NĐ-CP & NĐ 106/2025/NĐ-CP*):
    - **Vai trò:** Đòn bẩy uy tín & xử lý từ chối. Chứng minh hồ sơ của VietNhatCorp hợp chuẩn tuyệt đối theo quy định mới nhất:
      - **Điều 13 (sửa Điều 7 NĐ 105):** Cơ quan đăng kiểm thực hiện **thẩm định thiết kế về PCCC** đối với phương tiện giao thông chuyên dùng.
-     - **Điều 21 (sửa Điều 23 NĐ 105):** Bãi bỏ thủ tục cấp Giấy phép lưu thông cũ (Mẫu PC15–PC21); thay bằng **kết quả đánh giá sự phù hợp (hợp quy)** và **kê khai thông tin lưu thông Mẫu PC24** trên hệ thống CSDL PCCC. Phương tiện nhập khẩu đủ điều kiện kê khai được miễn kiểm tra chất lượng hàng hóa khi nhập khẩu.
+     - **Điều 21 (sửa Điều 23 NĐ 105):** Bãi bỏ thủ tục cấp Giấy phép lưu thông cũ (Mẫu PC15–PC21); thay bằng **kết quả đánh giá sự phù hợp (hợp quy)** và **kê khai thông tin lưu thông Mẫu PC24** trên hệ thống CSDL PCCC. ⚠️ **CHƯA CHỐT MỐC ÁP DỤNG:** có nguồn dẫn khoản 2 Điều 41 nói phần này áp dụng từ 01/3/2027, có nguồn ghi 15/9/2026. Trước khi người dùng đối chiếu văn bản gốc: không viết PC24 như thủ tục đang áp dụng, không viết thêm nội dung PC24 mới. Phương tiện nhập khẩu đủ điều kiện kê khai được miễn kiểm tra chất lượng hàng hóa khi nhập khẩu.
      - **Điều 16 (sửa Điều 12 NĐ 105):** Chủ phương tiện tổ chức nghiệm thu PCCC phương tiện và thông báo bằng văn bản cho cơ quan chuyên ngành trước khi đưa vào hoạt động.
      - **Điều 20 (sửa Điều 20 NĐ 105):** KCN, cụm công nghiệp có tổng diện tích **từ 75 ha trở lên** bắt buộc bố trí người điều khiển xe chữa cháy trực tại địa điểm bố trí xe.
-     - **Điều 32 (sửa Điều 18 NĐ 106):** Cảnh báo rủi ro xử phạt từ **30.000.000 – 50.000.000 đồng** nếu đưa phương tiện vào sử dụng khi chưa hoàn thành tổ chức nghiệm thu PCCC, hoặc phạt **40.000.000 – 50.000.000 đồng** nếu chưa có văn bản thẩm định thiết kế PCCC.
+     - **Điều 32 (sửa Điều 18 NĐ 106):** Cảnh báo rủi ro xử phạt từ **30.000.000 – 50.000.000 đồng** nếu đưa phương tiện vào sử dụng khi chưa hoàn thành tổ chức nghiệm thu PCCC, hoặc phạt **40.000.000 – 50.000.000 đồng** nếu chưa có văn bản thẩm định thiết kế PCCC. Hai mức phạt này gắn với **nghiệm thu và thẩm định**, CẤM gắn với việc kê khai PC24.
 
 ---
 
@@ -76,7 +76,7 @@ Khi viết mới hoặc cập nhật nội dung bán hàng, tuyệt đối khôn
 | Tầng / Nhóm | URL Canonical | Phân vai & Intent | Từ khóa sở hữu | CẤM nhắm |
 | :--- | :--- | :--- | :--- | :--- |
 | **Pillar** | `/pages/xe-cuu-hoa-chua-chay` | Cẩm nang cấu tạo, phân loại 1.5–8 khối, QCVN 10 & NĐ 347 | "xe cứu hỏa", "xe chữa cháy", "quy chuẩn xe chữa cháy" | Giá bán lẻ chi tiết từng model |
-| **Collection Duy Nhất** | `/collections/xe-chua-chay-cuu-hoa` | Danh mục thương mại tổng hợp toàn bộ 9 model | "xe chữa cháy cứu hỏa", "xe cứu hỏa", "bán xe chữa cháy" | Phân tách lắp ráp / nhập khẩu |
+| **Collection Duy Nhất** | `/collections/xe-chua-chay-cuu-hoa` | Danh mục thương mại tổng hợp toàn bộ 9 model | "xe chữa cháy cứu hỏa", "bán xe chữa cháy", "báo giá xe chữa cháy" | Phân tách lắp ráp / nhập khẩu · "xe chữa cháy", "xe cứu hỏa" trần (thuộc Pillar) |
 | **Blog Giá** | `/blogs/news/bang-gia-xe-chua-chay-dongfeng-2-8-khoi` | Bảng giá dự toán trọn gói theo từng phân khúc | "bảng giá xe chữa cháy", "giá xe cứu hỏa dongfeng" | Hướng dẫn vận hành |
 | **Blog Quy chuẩn** | `/blogs/news/quy-dinh-trang-bi-xe-chua-chay-qcvn-10-2025` | Pháp lý trang bị, Mẫu PC24, NĐ 347/2026 | "quy định xe chữa cháy KCN", "QCVN 10", "NĐ 347" | Quảng cáo bán hàng lộ liễu |
 

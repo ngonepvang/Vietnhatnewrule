@@ -219,6 +219,8 @@ chung mọi hãng. v6.1 chỉ link tới, không tạo bài pháp lý riêng cho
 
 ## 6. Đề xuất viết thêm — chưa tạo, chờ duyệt
 
+> **27/12/2026:** `cau-hyundai-everdigm-hlc-8016-8-tan`, `cau-hyundai-everdigm-hlc-12015-12-tan`, `so-sanh-cau-soosan-va-hyundai-everdigm` **đã live, CẤM viết lại**. Không tạo `cau-hyundai-everdigm-cua-nuoc-nao-co-tot-khong`: "nguồn gốc" thuộc `/pages/cau-hyundai-everdigm`.
+
 | Ưu tiên | Slug đề xuất | Vai | Giải vấn đề gì |
 | --- | --- | --- | --- |
 | 🔴 1 | `/blogs/news/cau-hyundai-everdigm-hlc-8016-8-tan` | Hub kỹ thuật | Nhiều Product dùng HLC-8016, chưa có trục kỹ thuật |

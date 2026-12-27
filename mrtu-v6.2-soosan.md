@@ -238,7 +238,7 @@ Nguồn hợp lệ theo thứ tự ưu tiên: hồ sơ đăng kiểm → catalog
 | cẩu Soosan SCS1516S | Thông tin kỹ thuật | Blog hub | `/blogs/news/cau-soosan-scs1516s-15-tan` (B3) |
 | so sánh SCS1015LS và SCS1215LS | So sánh | Blog | `/blogs/news/so-sanh-cau-soosan-scs1015ls-va-scs1215ls` (B2) |
 | giá xe cẩu Soosan · bảng giá xe tải gắn cẩu Soosan | Giá | Blog | `/blogs/news/bang-gia-xe-tai-gan-cau-soosan` (B4) |
-| cẩu Soosan của nước nào · cẩu Soosan có tốt không | EEAT hãng | Blog | `/blogs/news/cau-soosan-cua-nuoc-nao-co-tot-khong` (B5) |
+| cẩu Soosan có tốt không ("của nước nào" thuộc `/pages/cau-soosan`) | EEAT hãng | Blog | `/blogs/news/cau-soosan-cua-nuoc-nao-co-tot-khong` (B5) |
 | chọn xe tải gắn cẩu theo số chân 6×2 6×4 8×4 | Tư vấn cấu hình | Blog | `/blogs/news/chon-xe-tai-gan-cau-theo-so-chan-6x2-6x4-8x4` (B6) |
 | đăng kiểm xe cẩu · pháp lý xe gắn cẩu | Pháp lý | Cluster | `/blogs/news/phap-ly-dang-kiem-xe-cau-2026` (dùng chung, Soosan không sở hữu) |
 | {hãng} {mã xe} gắn cẩu {model} | Giao dịch | Product | Theo bảng mục 4 |

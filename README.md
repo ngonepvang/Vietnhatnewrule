@@ -1,5 +1,8 @@
 # Vietnhatnewrule — Kim Chỉ Nam Biên Tập & Chống Ăn Thịt Từ Khóa (`vietnhatcorp.net`)
 
+> **LUẬT SỐ 1 — KHÔNG LÀM MẤT DỮ LIỆU:** đọc `LUAT_AN_TOAN_DU_LIEU.md` trước mọi lệnh ghi. Chưa sao lưu thì không ghi.
+> **SỔ PHÂN VAI:** vai và từ khoá của từng URL tra ở `phan-vai-url.csv`, luật ở `PHAN_VAI_TU_KHOA_VIETNHATCORP.md`.
+>
 > **BẮT BUỘC ĐỌC TRƯỚC KHI VIẾT HOẶC SỬA BẤT KỲ BÀI VIẾT NÀO VỀ XE TẢI GẮN CẨU.**
 > Mọi tác vụ viết mới, nâng cấp bài cũ, sửa Title/Meta hoặc đặt liên kết nội bộ trên `vietnhatcorp.net` đều phải đi qua quy trình dưới đây để tránh tuyệt đối việc các URL cũ – mới ăn thịt từ khóa lẫn nhau.
 
@@ -8,7 +11,7 @@
 ## 1. Quy trình 5 bước bắt buộc trước khi viết / sửa
 
 1. **Đọc `00-LOAD-mrtu.md`** → nạp đúng bộ 4 file theo thứ tự: `mrtu-v6.0-core.md` → `Haravan.md` → `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` → bản con `6.x` của hãng.
-2. **Tra Sổ đăng ký từ khóa (`SKILL_Xe_Tai_Gan_Cau_Sitemap.md` mục 2 & 7):**
+2. **Tra `phan-vai-url.csv`** (sổ chính, toàn web), rồi mới xem chi tiết cụm ở `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` mục 2 & 7:
    - Mỗi cụm từ khóa = **đúng 1 URL sở hữu duy nhất**.
    - Nếu cụm từ khóa đã có URL đang sống → **CẤM viết bài mới**, chỉ nâng cấp đúng URL đó.
 3. **Kiểm tra Luật gom 4 từ đồng nghĩa:**
@@ -31,9 +34,13 @@
 
 | File | Vai trò |
 | :--- | :--- |
+| `LUAT_AN_TOAN_DU_LIEU.md` | Luật sao lưu, so bản cũ/mới, 301, khôi phục |
+| `PHAN_VAI_TU_KHOA_VIETNHATCORP.md` | Kịch bản phân vai và chống ăn thịt toàn web |
+| `phan-vai-url.csv` | Sổ phân vai: mỗi URL 1 dòng |
+| `kiem_tra.py` | Kiểm bài trước khi ghi web, kiểm repo trước khi gộp |
 | `00-LOAD-mrtu.md` | Bộ nạp & luật ưu tiên khi xung đột giữa các file |
-| `mrtu-v6.0-core.md` | Quy chuẩn nội dung Mr Tú v6.0.12 (intent, chống ăn thịt, luật khuyết dữ liệu 10.1, Quality Gate C1–C22) |
-| `Haravan.md` | Quy chuẩn HTML inline CSS Haravan v6.H.5 (bảng màu, khối HTML, định mức chữ, bảng kiểm P1–P22) |
+| `mrtu-v6.0-core.md` | Quy chuẩn nội dung Mr Tú v6.0.14 (intent, chống ăn thịt, luật khuyết dữ liệu 10.1, Quality Gate C1–C25) |
+| `Haravan.md` | Quy chuẩn HTML inline CSS Haravan v6.H.6 (bảng màu, khối HTML, định mức chữ, bảng kiểm P1–P22) |
 | `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` | Sitemap 10 tầng, Ma trận phân vai, Sổ đăng ký từ khóa & Danh sách xung đột cụm Xe tải gắn cẩu |
 | `nghien-cuu-tu-khoa-xe-tai-gan-cau.md` | Báo cáo nghiên cứu từ khóa tổng thể (GSC + Google Suggest VN + phân vai đồng nghĩa) |
 | `bo_tu_khoa_xe_tai_gan_cau.csv` | Bảng hạt giống từ khóa kèm số GSC thực tế để nạp Keyword Planner / Spineditor / Ahrefs |

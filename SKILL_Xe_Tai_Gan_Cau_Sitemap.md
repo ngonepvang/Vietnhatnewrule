@@ -1,14 +1,16 @@
 ---
 name: mrtu-xe-tai-gan-cau-sitemap
 description: Skill tổng (Pillar tổng) cụm xe tải gắn cẩu trên vietnhatcorp.net — kiến trúc 10 tầng, phân vai lại từ khoá giữa Pillar tổng, Pillar con thương hiệu, Collection, Cluster, Blog và Product; audit 199 URL; danh sách cần tạo, gộp, 301 và quyết định cần chốt. Kế thừa mrtu-v6.0-core.md và Haravan.md; điều phối các bản con 6.1, 6.2, 6.4, 6.5.
-version: 1.1.0
-updated: 2026-12-14
+version: 1.2.0
+updated: 2026-12-27
 domain: https://vietnhatcorp.net
 canonical_pillar: /pages/xe-tai-gan-cau
 data_source: AUDI_XETAIGANCAU.zip (199 URL) + GSC 3 tháng tới 14/12/2026 + nghien-cuu-tu-khoa-xe-tai-gan-cau.md
 ---
 
 # SKILL TỔNG — CỤM XE TẢI GẮN CẨU (VIETNHATCORP)
+
+> **27/12/2026:** vai và từ khoá của từng URL lấy theo `phan-vai-url.csv`. Số GSC và cột "Việc cần làm" ở mục 3–6 là ảnh chụp tháng 12/2026, nhiều việc đã làm xong: **đọc bản live trước khi sửa, không làm lại theo bảng.**
 
 > Bản này **không thay** bản con. Nó chỉ làm 3 việc: (1) khoá kiến trúc và luật phân vai giữa các tầng; (2) ghi lại kết quả audit 199 URL; (3) liệt kê chỗ bản con đang mâu thuẫn nhau để sửa. Slug, mã model, trạng thái Product vẫn do bản con 6.x quyết định (LOAD L6 điểm 3).
 > Số liệu GSC là export rút gọn 3 tháng (1.000 trang / 1.000 truy vấn), định dạng `click/impr/vị trí`. Zip chỉ có HTML trang đầu của mỗi Collection nên **không** kết luận danh sách Product đầy đủ trong Collection.
@@ -209,7 +211,7 @@ Bản đầy đủ có GSC và cột "CẤM nhắm" ở sheet `2_Registry_TuKhoa
 | cấu tạo xe tải gắn cẩu | T1 Pillar tổng | `/pages/xe-tai-gan-cau` | Giữ |
 | xe tải gắn cẩu (trần) | T3 Collection tổng | `/collections/xe-tai-gan-cau` | Viết lại |
 | mua xe tải gắn cẩu | T3 Collection tổng | `/collections/xe-tai-gan-cau` | Viết lại |
-| bảng giá xe tải gắn cẩu | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/bang-gia-xe-tai-gan-cau` | Chuyển vai (CẦN TẠO ← 301 từ /pages/bang-gia-xe-tai-gan-cau-cap-nhat) |
+| bảng giá xe tải gắn cẩu | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/pages/bang-gia-xe-tai-gan-cau-cap-nhat` | Giữ URL (ngoại lệ vai) |
 | kinh nghiệm chọn xe tải gắn cẩu | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/kinh-nghiem-chon-xe-tai-gan-cau` | Giữ |
 | chọn xe tải gắn cẩu theo số chân | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/chon-xe-tai-gan-cau-theo-so-chan-6x2-6x4-8x4` | Giữ |
 | đăng kiểm xe tải gắn cẩu | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/phap-ly-dang-kiem-xe-cau-2026` | Giữ (retitle phân ranh) |
@@ -224,27 +226,27 @@ Bản đầy đủ có GSC và cột "CẤM nhắm" ở sheet `2_Registry_TuKhoa
 | pháp lý / đăng kiểm rổ nâng người (QCVN) | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/phap-ly-dang-kiem-ro-nang-nguoi-qcvn` | KIỂM TRA live (link 5 nơi trỏ tới, chưa thấy trong zip) |
 | xe tải gắn cẩu có khoan | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/xe-tai-gan-cau-co-khoan-hyundai-everdigm` | Giữ |
 | xe bán tải gắn cẩu robot | T8 Product | `/products/xe-ban-tai-gan-cau-robot` | Giữ |
-| catalogue xe cẩu / xe chuyên dụng | T5b Collection chuyên đề | `/collections/catalogue-xe-chuyen-dung-xe-cau` | Giữ |
-| phụ kiện xe tải gắn cẩu | T5b Collection chuyên đề | `/collections/phu-kien-xe-tai-gan-cau` | CẦN TẠO / KIỂM TRA (D5) |
+| catalogue xe cẩu / xe chuyên dụng | Công cụ | `/pages/catalog-san-pham` | Giữ |
+| phụ tùng, phụ kiện xe cẩu | T5b Collection chuyên đề | `/collections/phu-tung-phu-kien` | Giữ |
 | xe tải gắn cẩu 3 tấn | T4 Collection tải trọng | `/collections/xe-tai-gan-cau-3-tan` | Giữ + rút gọn |
 | xe tải gắn cẩu 5–6 tấn | T4 Collection tải trọng | `/collections/xe-tai-gan-cau-5-tan` | Giữ + sửa |
 | xe tải gắn cẩu 7–8 tấn | T4 Collection tải trọng | `/collections/xe-tai-gan-cau-7-8-tan` | Giữ + sửa |
 | xe tải gắn cẩu 10–13 tấn (12 tấn) | T4 Collection tải trọng | `/collections/xe-tai-gan-cau-10-13-tan` | Giữ + sửa |
 | xe tải gắn cẩu 15–20 tấn | T4 Collection tải trọng | `/collections/xe-tai-gan-cau-15-tan` | Giữ + sửa |
-| bảng giá xe cẩu 3 tấn | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/bang-gia-xe-cau-3-tan` | CẦN TẠO |
+| bảng giá xe cẩu 3 tấn | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/bang-gia-xe-cau-3-tan` | ✅ Đã live. CẤM viết bài mới |
 | bảng giá xe cẩu 5–6 tấn | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/bang-gia-xe-cau-5-tan` | Giữ + sửa |
 | bảng giá xe cẩu 8 tấn | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/bang-gia-xe-cau-8-tan` | Giữ |
 | bảng giá xe cẩu 12 tấn | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/gia-cau-12-tan` | KIỂM TRA (live, ngoài zip: 56 click / 2.567 impr) |
 | bảng giá xe cẩu 15 tấn | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/gia-xe-tai-gan-cau-15-tan` | Giữ + sửa |
-| so sánh cẩu Soosan và Kanglim | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/so-sanh-cau-soosan-va-kanglim` | CẦN TẠO (6.4 K8) |
-| so sánh cẩu Soosan và Hyundai Everdigm | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/so-sanh-cau-soosan-va-hyundai-everdigm` | CẦN TẠO (6.1 E4) |
+| so sánh cẩu Soosan và Kanglim | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/so-sanh-cau-soosan-va-kanglim` | ✅ Đã live. CẤM viết bài mới |
+| so sánh cẩu Soosan và Hyundai Everdigm | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | `/blogs/news/so-sanh-cau-soosan-va-hyundai-everdigm` | ✅ Đã live. CẤM viết bài mới |
 | cẩu Soosan SCS524 / SCS525 5 tấn | T7 Blog hub model | `/blogs/news/cau-soosan-scs524-scs525-5-tan` | CẦN TẠO (đề xuất mới) |
-| cẩu Everdigm HLC-8016 8 tấn | T7 Blog hub model | `/blogs/news/cau-hyundai-everdigm-hlc-8016-8-tan` | CẦN TẠO (6.1 E2) |
-| cẩu Everdigm HLC-12015 12 tấn | T7 Blog hub model | `/blogs/news/cau-hyundai-everdigm-hlc-12015-12-tan` | CẦN TẠO (6.1 E3) |
+| cẩu Everdigm HLC-8016 8 tấn | T7 Blog hub model | `/blogs/news/cau-hyundai-everdigm-hlc-8016-8-tan` | ✅ Đã live. CẤM viết bài mới |
+| cẩu Everdigm HLC-12015 12 tấn | T7 Blog hub model | `/blogs/news/cau-hyundai-everdigm-hlc-12015-12-tan` | ✅ Đã live. CẤM viết bài mới |
 | cẩu Everdigm HLC-12015 ACE vs HLC-15026 | T7 Blog hub model | `/blogs/news/cau-everdigm-15-tan-hlc-12015-ace-va-hlc-15026` | CẦN TẠO (6.1 E1 — chờ tầm với/chiều cao nâng HLC-15026) |
-| cẩu Dongyang SS2036 & SS2037 8 tấn | T7 Blog hub model | `/blogs/news/cau-dongyang-ss2036-va-ss2037-8-tan` | CẦN TẠO (6.5 D-B6) — đã có 6 link nội bộ trỏ tới |
-| cẩu Dongyang SS2725LB 12 tấn | T7 Blog hub model | `/blogs/news/cau-dongyang-ss2725lb-12-tan` | CẦN TẠO (6.5 D-B7) — đã có 4 link trỏ tới |
-| cẩu Dongyang SS1416 & SS1926 | T7 Blog hub model | `/blogs/news/cau-dongyang-tam-trung-ss1416-ss1926` | CẦN TẠO (6.5 D-B8) — đã có 3 link trỏ tới |
+| cẩu Dongyang SS2036 & SS2037 8 tấn | T7 Blog hub model | `/blogs/news/cau-dongyang-ss2036-va-ss2037-8-tan` | ✅ Đã live. CẤM viết bài mới |
+| cẩu Dongyang SS2725LB 12 tấn | T7 Blog hub model | `/blogs/news/cau-dongyang-ss2725lb-12-tan` | ✅ Đã live. CẤM viết bài mới |
+| cẩu Dongyang SS1416 & SS1926 | T7 Blog hub model | `/blogs/news/cau-dongyang-tam-trung-ss1416-ss1926` | ✅ Đã live. CẤM viết bài mới |
 | cẩu Palfinger PK32080 / PK32080C 12 tấn | T7 Blog hub model | `/blogs/news/cau-palfinger-pk32080-12-tan` | CẦN TẠO (đề xuất mới) |
 | cẩu Palfinger PK18500 / SPK18500 8 tấn | T7 Blog hub model | `/blogs/news/cau-palfinger-pk18500-8-tan` | CẦN TẠO (đề xuất mới) |
 | cẩu Unic UR-V343/344/345/375 3 tấn | T7 Blog hub model | `/blogs/news/cau-unic-ur-v344-v345-v375-3-tan` | CẦN TẠO (đề xuất mới) |
@@ -284,26 +286,15 @@ Chỉ tạo khi bản con tương ứng có đủ 3 số cốt lõi của model 
 
 | Ưu tiên | URL | Tầng | Từ khoá | Nguồn / điều kiện |
 | --- | --- | --- | --- | --- |
-| P1 | `/blogs/news/bang-gia-xe-cau-3-tan` | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | bảng giá xe cẩu 3 tấn | CẦN TẠO |
-| P1 | `/blogs/news/cau-dongyang-ss2036-va-ss2037-8-tan` | T7 Blog hub model | cẩu Dongyang SS2036 & SS2037 8 tấn | CẦN TẠO (6.5 D-B6) — đã có 6 link nội bộ trỏ tới |
 | P1 | `/blogs/news/cau-everdigm-15-tan-hlc-12015-ace-va-hlc-15026` | T7 Blog hub model | cẩu Everdigm HLC-12015 ACE vs HLC-15026 | CẦN TẠO (6.1 E1 — chờ tầm với/chiều cao nâng HLC-15026) |
-| P1 | `/blogs/news/cau-hyundai-everdigm-hlc-12015-12-tan` | T7 Blog hub model | cẩu Everdigm HLC-12015 12 tấn | CẦN TẠO (6.1 E3) |
-| P1 | `/blogs/news/cau-hyundai-everdigm-hlc-8016-8-tan` | T7 Blog hub model | cẩu Everdigm HLC-8016 8 tấn | CẦN TẠO (6.1 E2) |
 | P1 | `/blogs/news/cau-palfinger-pk32080-12-tan` | T7 Blog hub model | cẩu Palfinger PK32080 / PK32080C 12 tấn | CẦN TẠO (đề xuất mới) |
-| P2 | `/blogs/news/bang-gia-xe-tai-gan-cau` | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | bảng giá xe tải gắn cẩu | Chuyển vai (CẦN TẠO ← 301 từ /pages/bang-gia-xe-tai-gan-cau-cap-nhat) |
-| P2 | `/blogs/news/cau-dongyang-ss2725lb-12-tan` | T7 Blog hub model | cẩu Dongyang SS2725LB 12 tấn | CẦN TẠO (6.5 D-B7) — đã có 4 link trỏ tới |
 | P2 | `/blogs/news/cau-palfinger-pk18500-8-tan` | T7 Blog hub model | cẩu Palfinger PK18500 / SPK18500 8 tấn | CẦN TẠO (đề xuất mới) |
 | P2 | `/blogs/news/cau-tadano-tm-ze304-3-tan` | T7 Blog hub model | cẩu Tadano TM-ZE304 / TM-ZE306 3 tấn | CẦN TẠO (đề xuất mới) |
 | P2 | `/blogs/news/cau-unic-ur-v344-v345-v375-3-tan` | T7 Blog hub model | cẩu Unic UR-V343/344/345/375 3 tấn | CẦN TẠO (đề xuất mới) |
-| P2 | `/blogs/news/so-sanh-cau-soosan-va-hyundai-everdigm` | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | so sánh cẩu Soosan và Hyundai Everdigm | CẦN TẠO (6.1 E4) |
-| P2 | `/blogs/news/so-sanh-cau-soosan-va-kanglim` | T6 Cluster (giá/so sánh/tư vấn/pháp lý) | so sánh cẩu Soosan và Kanglim | CẦN TẠO (6.4 K8) |
-| P2 | `/collections/phu-kien-xe-tai-gan-cau` | T5b Collection chuyên đề | phụ kiện xe tải gắn cẩu | CẦN TẠO / KIỂM TRA (D5) |
-| P2 | `/collections/xe-tai-gan-cau-tadano` | T5 Collection hãng | xe tải gắn cẩu Tadano 3 tấn | Tách khỏi /collections/tadano (D2) |
-| P3 | `/blogs/news/cau-dongyang-tam-trung-ss1416-ss1926` | T7 Blog hub model | cẩu Dongyang SS1416 & SS1926 | CẦN TẠO (6.5 D-B8) — đã có 3 link trỏ tới |
 | P3 | `/blogs/news/cau-soosan-scs524-scs525-5-tan` | T7 Blog hub model | cẩu Soosan SCS524 / SCS525 5 tấn | CẦN TẠO (đề xuất mới) |
 | P3 | `/blogs/news/cau-xcmg-gsqs-sqs-gan-xe-tai` | T7 Blog hub model | cẩu XCMG GSQS/SQS gắn xe tải | CẦN TẠO (đối chiếu Sitemap XCMG) |
 
-**Link đã trỏ tới URL chưa có trong zip** (sheet `8_Link_la`, 160 URL): `cau-dongyang-ss2036-va-ss2037-8-tan` (6 trang trỏ), `cau-dongyang-ss2725lb-12-tan` (4), `cau-dongyang-tam-trung-ss1416-ss1926` (3). Theo luật "bám sát Map" link được giữ, nhưng ba bài này nên tạo sớm để link không chết.
+**Đã live 27/12/2026:** `bang-gia-xe-cau-3-tan`, `cau-dongyang-ss2036-va-ss2037-8-tan`, `cau-dongyang-ss2725lb-12-tan`, `cau-dongyang-tam-trung-ss1416-ss1926`, `cau-hyundai-everdigm-hlc-8016-8-tan`, `cau-hyundai-everdigm-hlc-12015-12-tan`, `so-sanh-cau-soosan-va-kanglim`, `so-sanh-cau-soosan-va-hyundai-everdigm`. Không viết lại.
 
 ---
 
@@ -311,12 +302,12 @@ Chỉ tạo khi bản con tương ứng có đủ 3 số cốt lõi của model 
 
 | URL cũ | URL đích | Hành động | Mã |
 | --- | --- | --- | --- |
-| `/pages/bang-gia-xe-tai-gan-cau-cap-nhat` | `/blogs/news/bang-gia-xe-tai-gan-cau` | 301 sau khi chuyển nội dung | D7 |
+| `/pages/bang-gia-xe-tai-gan-cau-cap-nhat` | — | **Không 301**, giữ nguyên | D7 |
 | `/blogs/news/trai-nghiem-dongyang-15-tan` | `/blogs/news/cau-dongyang-ss3506-15-tan` | 301 (đã chốt 6.5) | 6.5 |
-| `/collections/sany-palfinger` | `/collections/palfinger` | 301 (khuyến nghị) | D4 |
+| `/collections/sany-palfinger` | — | **Không 301**, giữ riêng | D4 |
 | `/pages/sieu-pham-xe-tai-gan-cau-xcmg` | `/pages/cau-tu-hanh-xcmg` | 301 nếu đã live | D3 |
 | `/pages/can-cau-xcmg-gan-xe-tai` | `/pages/cau-tu-hanh-xcmg` | không tạo / 301 nếu đã live | D3 |
-| `/pages/catalog-san-pham` | `/collections/catalogue-xe-chuyen-dung-xe-cau` | phân vai hoặc 301 | D6 |
+| `/collections/catalogue-xe-chuyen-dung-xe-cau` | `/pages/catalog-san-pham` | Đã 301 (chiều ngược với bản cũ) | D6 |
 | `/products/hyundai-ex8-3-tan-tadano` | `/products/3-tan-hyundai-tadano-tm-ze304` | kiểm tra rồi 301 | C17 |
 | `cau-kanglim-15-tan-ks5206` | — | **không 301**: sửa Map 6.4 theo URL live | 6.4 |
 
@@ -342,12 +333,12 @@ Chỉ tạo khi bản con tương ứng có đủ 3 số cốt lõi của model 
 | Mã | Câu hỏi | Bối cảnh | Khuyến nghị |
 | --- | --- | --- | --- |
 | D1 | Ranh giới "xe tải gắn cẩu cũ": thuộc 6.6 hay thuộc SKILL tổng? | LOAD-2.5 ghi 6.6 không gồm xe tải gắn cẩu; nhưng 6.4/6.6 vẫn xếp HD320 cũ + KS5206 vào 6.6. GSC có nhu cầu "giá xe cẩu tự hành … cũ". | Xe tải gắn cẩu cũ ở lại SKILL tổng (Cluster giá cũ + Product cũ ở cụm hãng); 6.6 chỉ giữ cẩu lốp/địa hình/xích cũ. Sửa dòng 6.4 và 6.6 tương ứng. |
-| D2 | /collections/tadano: giữ cho cẩu lốp cũ (6.6) hay cho cẩu tự hành 3 tấn? | Collection đang lẫn cả hai loại Product. | Tách đôi: /collections/tadano ← cẩu lốp cũ (6.6); tạo /collections/xe-tai-gan-cau-tadano ← 5 Product TM-ZE. Pillar con cau-tadano khoá phạm vi cẩu tự hành. |
+| D2 — **ĐÃ CHỐT 27/12: `/collections/tadano` = cẩu tự hành; cẩu lốp Tadano cũ = `/products/xe-cau-banh-lop-tadano-cu`; không tạo Collection mới** | /collections/tadano: giữ cho cẩu lốp cũ (6.6) hay cho cẩu tự hành 3 tấn? | Collection đang lẫn cả hai loại Product. | Tách đôi: /collections/tadano ← cẩu lốp cũ (6.6); tạo /collections/xe-tai-gan-cau-tadano ← 5 Product TM-ZE. Pillar con cau-tadano khoá phạm vi cẩu tự hành. |
 | D3 | Chốt 1 slug Pillar con XCMG | 3 slug cùng vai (xem C10). | Giữ /pages/cau-tu-hanh-xcmg (đang trong zip, đúng mẫu cau-<hãng>); 301 các slug còn lại nếu đã live. |
-| D4 | Gộp /collections/sany-palfinger vào /collections/palfinger? | Chỉ 2 Product, nội dung kiểu bài kiến thức, 0 link. | Gộp (301) → palfinger là Collection hãng duy nhất; Pillar con đã gộp "Palfinger & Sany Palfinger". |
-| D5 | Tạo /collections/phu-kien-xe-tai-gan-cau? | 6 Product phụ kiện/phụ tùng đang nằm rải rác; Collection hyva chỉ 1 Product. GSC thấy các Product phụ tùng khác (bom-thuy-luc, toi-phu…) ngoài zip. | Kiểm tra Collection phụ tùng đang có trên live; nếu chưa có thì tạo và đưa hyva vào đó. |
-| D6 | /pages/catalog-san-pham vs /collections/catalogue-xe-chuyen-dung-xe-cau | Hai URL cùng nhắm "catalogue". | Phân vai (Collection = catalogue xe cẩu; page = catalogue tổng toàn hãng) hoặc 301 về Collection. |
-| D7 | Chuyển /pages/bang-gia-xe-tai-gan-cau-cap-nhat sang /blogs/news/bang-gia-xe-tai-gan-cau (301)? | Sai vai (bảng giá = Cluster), traffic thấp (2 click) nên rủi ro 301 thấp. | Chuyển + 301 (khuyến nghị) — hoặc giữ URL nhưng ghi ngoại lệ vai. |
+| D4 — **ĐÃ CHỐT 27/12: giữ riêng, KHÔNG 301** | Gộp /collections/sany-palfinger vào /collections/palfinger? | Chỉ 2 Product, nội dung kiểu bài kiến thức, 0 link. | Gộp (301) → palfinger là Collection hãng duy nhất; Pillar con đã gộp "Palfinger & Sany Palfinger". |
+| D5 — **ĐÃ CHỐT 27/12: dùng `/collections/phu-tung-phu-kien` đang có, không tạo mới** | Tạo /collections/phu-kien-xe-tai-gan-cau? | 6 Product phụ kiện/phụ tùng đang nằm rải rác; Collection hyva chỉ 1 Product. GSC thấy các Product phụ tùng khác (bom-thuy-luc, toi-phu…) ngoài zip. | Kiểm tra Collection phụ tùng đang có trên live; nếu chưa có thì tạo và đưa hyva vào đó. |
+| D6 — **ĐÃ XONG: Collection catalogue đã 301 về `/pages/catalog-san-pham`** | /pages/catalog-san-pham vs /collections/catalogue-xe-chuyen-dung-xe-cau | Hai URL cùng nhắm "catalogue". | Phân vai (Collection = catalogue xe cẩu; page = catalogue tổng toàn hãng) hoặc 301 về Collection. |
+| D7 — **ĐÃ CHỐT 27/12: giữ nguyên tại /pages/, KHÔNG 301** | Chuyển /pages/bang-gia-xe-tai-gan-cau-cap-nhat sang /blogs/news/bang-gia-xe-tai-gan-cau (301)? | Sai vai (bảng giá = Cluster), traffic thấp (2 click) nên rủi ro 301 thấp. | Chuyển + 301 (khuyến nghị) — hoặc giữ URL nhưng ghi ngoại lệ vai. |
 | D8 | Đánh số bản con mới: 6.7 Tadano · 6.8 Unic · 6.9 Palfinger · 6.10 XCMG? | LOAD hiện chỉ có 6.1–6.4, 6.6 (6.5 Dongyang có file nhưng thiếu đuôi .md & chưa vào bảng L2). | Đồng ý đánh số; thêm 6.5 vào LOAD (đổi tên mrtu-v6.5-dongyang.md). |
 
 ---
@@ -367,5 +358,6 @@ Chỉ tạo khi bản con tương ứng có đủ 3 số cốt lõi của model 
 
 ## 14. Nhật ký
 
+- **27/12/2026 — v1.2.0.** Đối chiếu danh sách URL live: 8 bài "CẦN TẠO" đã live (mục 7, 9); chốt D2, D4, D5, D6, D7; sửa bảng 301. Sổ phân vai chuyển về `phan-vai-url.csv`.
 - **14/12/2026 — v1.1.0.** Bổ sung từ nghiên cứu từ khoá tổng thể (`nghien-cuu-tu-khoa-xe-tai-gan-cau.md`, GSC tới 14/12/2026): thêm tầng `T1b Pillar phân khúc nặng` (`/pages/xe-tai-gan-cau-15-22-tan`), 3 luật chống ăn thịt mới **A4–A6** (khoá ranh giới `15 tấn` thương mại thuộc Collection vs `15–22 tấn` kiến thức thuộc Pillar; luật gom 4 từ đồng nghĩa; cấm chữ `"Pillar..."` trong anchor text), và cập nhật nhóm 20–22 tấn (`howo-8x4-cau-xcmg-gsqs500-6-20-tan` 2026, `howo-tx350-8x4-gan-cau-sunhunk-s5506-22-tan`, `so-sanh-xe-cau-20-tan-xcmg-gsqs500-6-va-22-tan-sunhunk-s5506`, `nang-cap-cau-xcmg-20-tan-gsqs500-6-2026`). Đồng bộ lên GitHub `ngonepvang/Vietnhatnewrule`.
 - **04/12/2026 — v1.0.0.** Tạo mới từ audit 199 URL (zip AUDI_XETAIGANCAU) + GSC 3 tháng; đối chiếu repo Instruction (v6.0-core, 6.1–6.6). Chốt 10 tầng, 3 luật sửa A1–A3, 18 xung đột, 8 quyết định chờ chốt.

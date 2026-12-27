@@ -1,0 +1,84 @@
+# LUẬT AN TOÀN DỮ LIỆU: vietnhatcorp.net
+
+Phiên bản 1.0 · 27/12/2026 · Áp cho mọi AI và mọi người sửa web hoặc sửa repo này.
+Luật này **thắng mọi file khác** khi có xung đột về ghi, xoá, 301.
+
+## A. Sáu luật cứng
+
+1. **Đọc trước, ghi sau.** Phải đọc bản đang live của đúng URL ngay trước khi sửa. Không viết lại từ trí nhớ, từ bản tóm tắt hay từ tin nhắn cũ.
+2. **Có bản sao lưu mới được ghi.** Không tạo được sao lưu thì không ghi.
+3. **Sửa ít nhất có thể.** Sửa một đoạn thì thay đúng đoạn đó. Chỉ ghi đè cả bài khi vai trang đổi hoặc thiếu nhiều khối bắt buộc.
+4. **Không làm mất thứ đang có.** Ảnh, video, catalogue, thông số, giá, dự án, link và FAQ trong bài cũ phải còn trong bài mới, hoặc có lý do bỏ ghi ở nhật ký.
+5. **Không xoá, không ẩn, không 301, không đổi slug** nếu người dùng chưa duyệt đúng URL đó.
+6. **Đọc lại sau khi ghi.** Nội dung live khác bản đã gửi thì dừng và khôi phục.
+
+## B. Quy trình sửa một URL
+
+| Bước | Việc | Không đạt thì |
+| --- | --- | --- |
+| 1 | Tra `phan-vai-url.csv`: vai, từ khoá, `trang_manh` | Không có dòng: dừng |
+| 2 | Đọc bản live, ghi lại `updated_at` | Đọc lỗi: dừng |
+| 3 | Lưu bản cũ: `id`, `handle`, Title, HTML, tags, giá | Dừng |
+| 4 | Soạn bản mới | |
+| 5 | Chạy `python kiem_tra.py noi-dung cu.html moi.html` | Có dòng `CHẶN`: sửa lại, không ghi |
+| 6 | Kiểm `updated_at` lần nữa. Khác bước 2 nghĩa là có người vừa sửa | Quay về bước 2 |
+| 7 | Ghi lên web | Lỗi: đọc lại xem đã ghi chưa rồi mới thử lại |
+| 8 | Đọc lại: HTML, slug, trạng thái hiển thị, giá, SKU | Khác: khôi phục ngay |
+| 9 | Ghi nhật ký: ngày, URL, Title cũ → mới, đã bỏ gì, tên bản sao lưu | |
+
+Với tiện ích MCP Haravan: `haravan_update` và `haravan_replace_text` tự sao lưu và tự đọc lại. Dùng `backup_list` để xem, `backup_restore` để khôi phục. Luôn truyền `expected_updated_at`. **Không dùng `force=true`** nếu người dùng chưa đồng ý.
+Công cụ khác không tự sao lưu thì AI phải tự làm bước 3 và 8.
+
+## C. Phép so bản cũ và bản mới
+
+| Kiểm | CHẶN khi |
+| --- | --- |
+| Ảnh | Thiếu bất kỳ `src` nào của bản cũ |
+| Video, catalogue | Thiếu iframe hoặc link PDF/Drive của bản cũ |
+| Thông số | Mất con số có đơn vị (tấn, kg, mm, m, L, HP, kW, tỷ…) |
+| Link nội bộ | Mất link `/products/`, `/collections/`, `/pages/`, `/blogs/` |
+| Độ dài | Chữ hiển thị giảm trên 40% |
+| Thẻ cấm | Thêm `<h1>`, `<style>`, `<script>`, `class=` |
+| Chuỗi cấm | Có "CẦN BỔ SUNG", "Đang cập nhật", ghi chú biên tập |
+
+Số mới xuất hiện mà bản cũ không có được báo `CẢNH BÁO`: phải chỉ ra nguồn (catalogue, tem, báo giá). Không có nguồn thì xoá.
+
+**Được phép bỏ có chủ đích** (cắt phần sai vai, sửa số sai, gỡ link 404): liệt kê từng mục bị bỏ, lý do và nơi chuyển tới. Phần kiến thức cắt khỏi Collection hoặc Product phải được **chép sang trang đích trước**, rồi mới cắt ở trang nguồn.
+
+## D. Làm theo đợt
+
+- 10 URL đầu tiên: trình bảng thay đổi, chờ người dùng duyệt.
+- Sau đó tối đa 20 URL mỗi ngày, làm trọn một cụm rồi sang cụm khác.
+- Dừng cả đợt khi: 2 URL liên tiếp bị `CHẶN`, 1 lần phải khôi phục, hoặc giá, SKU, slug bị đổi ngoài ý muốn.
+- `trang_manh` = CÓ: mỗi lần một URL, chờ 14 ngày rồi mới sửa tiếp trang đó.
+
+## E. Gộp, xoá, 301
+
+1. Người dùng duyệt đúng cặp nguồn → đích.
+2. Lưu bản đầy đủ của cả hai trang.
+3. Chép phần riêng của trang nguồn sang trang đích, kiểm live.
+4. Đặt 301, kiểm đích đúng ý người tìm. Không 301 về trang chủ.
+5. Sửa link nội bộ đang trỏ về trang nguồn.
+6. Ẩn trang nguồn trước. Chỉ xoá hẳn sau 90 ngày và khi có yêu cầu mới.
+
+## F. An toàn cho chính repo này
+
+Đã có hai lần `Haravan.md` bị ghi đè sai nội dung (09/09 và 10/09/2026).
+
+1. Không sửa thẳng `main`. Tạo nhánh, mở Pull Request, xem phần thay đổi rồi mới gộp.
+2. Trước khi gộp: `python kiem_tra.py repo`. Có `CHẶN` thì không gộp.
+3. Mỗi lần gộp vào `main` ghi 1 dòng nhật ký. Không force-push, không xoá lịch sử.
+4. Sửa đúng đoạn cần sửa. File mới ngắn hơn bản cũ trên 20% thì phải giải thích.
+5. Khôi phục: mở file trên GitHub → **History** → chọn bản cũ → chép lại nội dung.
+6. **Không đưa lên repo:** token Haravan, file khoá JSON của Google, mật khẩu, dữ liệu khách hàng.
+
+## G. Khi lỡ mất dữ liệu
+
+1. Dừng mọi lệnh ghi.
+2. `backup_list` theo `id`, chọn bản ngay trước lỗi, `backup_restore`.
+3. Đọc lại trang live, so với bản sao lưu.
+4. Không có sao lưu: báo người dùng ngay, không tự viết bù.
+5. Ghi sự cố và cách tránh vào nhật ký dưới đây.
+
+## Nhật ký
+- 27/12/2026, v1.0. Tạo mới trước đợt sửa nội dung toàn web.
