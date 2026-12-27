@@ -47,6 +47,11 @@
 - XCMG XCA500, XCA1600: thiếu catalogue và bảng tải; XCA500 thiếu cân nặng từng cấu hình.
 - XCMG XCA700: số lấy từ tài liệu hãng bản 1/2023 dành cho Úc, máy bán ở VN có thể khác động cơ và đối trọng.
 - Ảnh thật cần: XCA100 (4 trục; 7 ảnh cũ là XCT100/XCT130), XCA500, XCA700, XCA1600 không dính logo đơn vị khác.
+- Dongyang SS2725LB: catalogue VIPEC (12 tấn ở 2 m) lệch catalogue hãng (10 tấn ở 3 m; 12,8 m: 1.850 và 1.700 kg). Bài đang theo VIPEC đã chốt, dặn khách theo số thấp.
+- Dongyang: LZ1310 cần giấy chứng nhận (thùng 8.360 mm, tải 11.300 kg là dự kiến); HD320 cần giá, đời xe; Hino FM8JW7A cần tự trọng, giấy. Giá L315 2,9 tỷ, LZ1310 2,96 tỷ, 315HP 3,25 tỷ được chia theo tấn ở trang L315: đổi giá thì sửa phép chia.
+- Thaco Ollin gắn UR-V344: hồ sơ tự mâu thuẫn (5.900 + 3.950 vượt tổng tải 9.250 kg; thùng 6.260 mm không vừa xe 8.300 mm). Cần giấy chứng nhận.
+- Isuzu FRR gắn URV375K: xác nhận đời FRR90NE5. Hyundai W11XL gắn UR-V375, Dongfeng D8 gắn URV555: cần tải, tự trọng trên giấy.
+- Thư viện ảnh nhóm Dongyang và Ollin còn ảnh có logo CDVN, Hải Âu, lộ biển số: nên thay khi cập nhật ảnh.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)

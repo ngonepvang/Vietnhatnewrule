@@ -1,0 +1,456 @@
+{
+ "url": "/products/xe-tai-gan-cau-3-tan-isuzu-unic-urv375",
+ "type": "product",
+ "id": "1074775118",
+ "breadcrumb": [
+  [
+   "/collections/unic",
+   "Xe tải gắn cẩu Unic"
+  ],
+  "Isuzu NQR gắn cẩu URV375 5 đốt"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Đứng cách 6 mét: ra 3 đốt nhấc 830 kg, ra đủ 5 đốt chỉ còn 480 kg",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-tai-gan-cau-3-tan-isuzu-urv-375__2__2245353a10cf4e1ca846c030b75c9c03.jpg",
+    "alt": "Xe Isuzu NQR 550 gắn cẩu Unic V370 thùng lửng trắng"
+   },
+   "so": [
+    [
+     "4.000",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "9,5",
+     "tấn",
+     "Khối lượng toàn bộ"
+    ],
+    [
+     "5,5",
+     "m",
+     "Chiều dài lòng thùng"
+    ],
+    [
+     "12,11",
+     "m",
+     "Tầm với xa nhất"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Isuzu NQR gắn cẩu Unic URV375 3 tấn 5 đốt</strong> chở đúng 4.000 kg, dài 8,1 m, xe Nhật cẩu Nhật. Đội cây xanh, điện chiếu sáng và xưởng cơ khí hay tìm cấu hình này vì vừa chạy phố được, vừa với qua vỉa hè được.",
+    "Cẩu mới UNIC URV375 Spec.K. Xe theo giấy chứng nhận không có chân chống sau và không có điều khiển từ xa. Ai cần hai món đó phải nói từ đầu, vì lắp thêm là nặng thêm, tải chở bớt đi."
+   ],
+   "ten_hop": "Nên chọn NQR",
+   "hop": [
+    "Hàng 3–4 tấn mỗi chuyến, chạy nội đô",
+    "Phải với qua dải phân cách, vỉa hè",
+    "Gara quen máy Isuzu 4HK1"
+   ],
+   "ten_khong": "Đừng chọn NQR",
+   "khong": [
+    "Kiện trên 1,2 tấn phải đặt xa 5 m",
+    "Thép cây 6 m, ống 6 m chở thường xuyên",
+    "Hàng mỗi chuyến trên 4 tấn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đừng kéo hết 5 đốt nếu 3 đốt đã tới",
+   "doan": [
+    "Cẩu nhiều đốt có một cái bẫy: cùng một khoảng cách, để cần dài hay ngắn thì sức nâng khác nhau. Lấy tầm 6 m của URV375:"
+   ],
+   "thanh": [
+    {
+     "so": 830,
+     "nhan": "830 kg",
+     "chu": "ra 3 đốt, cần dựng thấp"
+    },
+    {
+     "so": 730,
+     "nhan": "730 kg",
+     "chu": "ra 4 đốt"
+    },
+    {
+     "so": 480,
+     "nhan": "480 kg",
+     "chu": "ra đủ 5 đốt, cần dựng cao"
+    }
+   ],
+   "sau": [
+    "Cùng chỗ đứng, cùng kiện hàng, thu bớt hai đốt là nhấc thêm được 350 kg. Đốt thứ 5 chỉ nên thò ra khi phải với quá 10 m hoặc phải đưa móc lên cao.",
+    "Mua bản 5 đốt vẫn đúng, vì thu vào được. Chỉ cần người lái nhớ thứ tự: lại gần trước, ra đốt sau."
+   ],
+   "nguon": "Catalogue Furukawa Unic UR-V370, bảng tải UR-V375 tại 6,0 m."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Tra tải theo số đốt đang ra",
+   "doan": "Dò tầm với ở cột đầu rồi dóng sang số đốt. Ô gạch ngang là cần không làm việc ở điểm đó.",
+   "ten": "Unic URV375: tải theo số đốt (kg)",
+   "cot": [
+    "Tầm với",
+    "1–2 đốt",
+    "3 đốt",
+    "4 đốt",
+    "5 đốt"
+   ],
+   "hang": [
+    [
+     "2,4 m",
+     "3.030",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "3 m",
+     "2.280",
+     "2.030",
+     "–",
+     "–"
+    ],
+    [
+     "4 m",
+     "1.630*",
+     "1.380",
+     "1.030",
+     "–"
+    ],
+    [
+     "5 m",
+     "1.250*",
+     "1.050",
+     "830",
+     "630"
+    ],
+    [
+     "6 m",
+     "–",
+     "830",
+     "730",
+     "480"
+    ],
+    [
+     "7 m",
+     "–",
+     "680",
+     "630",
+     "400"
+    ],
+    [
+     "9 m",
+     "–",
+     "–",
+     "480",
+     "310"
+    ],
+    [
+     "10 m",
+     "–",
+     "–",
+     "–",
+     "280"
+    ],
+    [
+     "12,11 m",
+     "–",
+     "–",
+     "–",
+     "250"
+    ]
+   ],
+   "nguon": "Catalogue Furukawa Unic UR-V370. Dấu * chỉ áp dụng khi ra 2 đốt. Tải gồm cả móc 30 kg và dây buộc, tính lúc ra hết chân chống trên nền cứng.",
+   "sau": [
+    "Chiều dài cần tương ứng: 1 đốt 3,54 m, 2 đốt 5,78 m, 3 đốt 7,98 m, 4 đốt 10,14 m, 5 đốt 12,3 m. Trên xe, tải còn giảm theo cân nặng xe và hàng đang chở."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Chỗ đứng gạt cần và đuôi xe",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-tai-gan-cau-3-tan-isuzu-urv-375__1__0f4fe0957ca7423db4f98dbd8f9d4f64.jpg",
+     "alt": "Isuzu NQR 550 gắn cẩu Unic V370 nhìn từ góc trước bên trái",
+     "h3": "Cụm cần gạt nằm bên hông, sau cabin",
+     "doan": "Thợ đứng dưới đất điều khiển. Trước khi kéo cần, chọn bên nhìn thấy cả kiện hàng lẫn chỗ đặt, tránh đứng dưới đường quay."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-tai-gan-cau-3-tan-isuzu-urv-375__4__1adef03c81c14a99b7658822e2d20baf.jpg",
+     "alt": "Đuôi xe Isuzu NQR gắn cẩu, thùng lửng 5,5 mét không có chân chống sau",
+     "h3": "Đuôi xe trống, không có chân sau",
+     "doan": "Cẩu về phía đuôi thì nhíp sau xẹp xuống khá nhiều. Hạ kiện chậm lại ở đoạn cuối, chờ xe hết nhún rồi mới tháo móc."
+    }
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi ảnh chỗ đỗ xe và điểm đặt hàng, chúng tôi tra giúp nên ra mấy đốt.",
+   "zalo": "Nhờ tra số đốt cần"
+  },
+  {
+   "loai": "thanh",
+   "h2": "9,5 tấn trên giấy chia ra sao?",
+   "doan": "Khối lượng toàn bộ gồm ba phần. Cộng đủ ba phần mới ra số ở trạm cân:",
+   "thanh": [
+    {
+     "so": 5305,
+     "nhan": "5.305 kg",
+     "chu": "xe rỗng, đã có cẩu và thùng"
+    },
+    {
+     "so": 4000,
+     "nhan": "4.000 kg",
+     "chu": "hàng"
+    },
+    {
+     "so": 195,
+     "nhan": "195 kg",
+     "chu": "ba người ngồi cabin"
+    }
+   ],
+   "sau": [
+    "Lắp thêm chân chống sau, thùng inox dày hay hộp đồ đều trừ thẳng vào 4.000 kg hàng, và phải có trong hồ sơ thiết kế."
+   ],
+   "nguon": "Theo hồ sơ NQR75ME5/VTA-LC. Mỗi người tính 65 kg."
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số NQR75ME5 gắn URV375",
+   "ten": "Isuzu NQR75ME5/VTA-LC · UNIC URV375 Spec.K",
+   "nhom": [
+    [
+     "XE VÀ THÙNG",
+     [
+      [
+       "Loại xe",
+       "Ô tô tải gắn cẩu, 4×2"
+      ],
+      [
+       "Kích thước ngoài",
+       "8.100 × 2.250 × 3.060 mm"
+      ],
+      [
+       "Lòng thùng",
+       "5.500 × 2.100 × 500 mm"
+      ],
+      [
+       "Chiều dài cơ sở",
+       "4.475 mm"
+      ],
+      [
+       "Khối lượng bản thân",
+       "5.305 kg"
+      ],
+      [
+       "Hàng chuyên chở",
+       "4.000 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "9.500 kg"
+      ],
+      [
+       "Động cơ",
+       "4HK1E5N, diesel 4 xi-lanh tăng áp, 5.193 cm³"
+      ],
+      [
+       "Công suất",
+       "114 kW tại 2.600 vòng/phút"
+      ],
+      [
+       "Lốp",
+       "8.25R16"
+      ]
+     ]
+    ],
+    [
+     "CẨU UNIC URV375",
+     [
+      [
+       "Tình trạng",
+       "Cẩu mới, nhập khẩu"
+      ],
+      [
+       "Sức nâng lớn nhất",
+       "3.030 kg tại 2,4 m"
+      ],
+      [
+       "Tầm với",
+       "0,71 – 12,11 m"
+      ],
+      [
+       "Chiều cao móc",
+       "13,7 m"
+      ],
+      [
+       "Số đốt",
+       "5"
+      ],
+      [
+       "Góc quay",
+       "360° liên tục"
+      ],
+      [
+       "Chân chống trước",
+       "Ra hết 4,2 m"
+      ],
+      [
+       "Chân chống sau, điều khiển từ xa",
+       "Không có ở bản tiêu chuẩn"
+      ]
+     ]
+    ],
+    [
+     "GIẤY TỜ",
+     [
+      [
+       "Quy chuẩn",
+       "QCVN 09:2024/BGTVT"
+      ],
+      [
+       "Giấy chứng nhận kiểu loại",
+       "Hiệu lực đến 19/05/2029"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ ô tô tải gắn cẩu Isuzu NQR75ME5/VTA-LC tại VietNhatCorp; tầm với gần nhất, chiều cao móc và chân chống theo catalogue Furukawa Unic UR-V370."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn đội thợ và số đốt họ hay ra",
+   "the": [
+    [
+     "Cây xanh đô thị",
+     "Hạ bầu cây vào hố trên dải phân cách, thường 3–4 đốt. Bầu 700 kg đứng cách 6 m thì đừng ra quá 3 đốt."
+    ],
+    [
+     "Điện chiếu sáng",
+     "Trụ đèn nhẹ nhưng cần cao, ra đủ 5 đốt được. Tính cả trọng lượng cần đèn."
+    ],
+    [
+     "Xưởng cơ khí",
+     "Khuôn, máy công cụ nặng. Lùi sát cửa xưởng, ra 1–2 đốt rồi hạ xuống con lăn."
+    ],
+    [
+     "Vật tư nội thành",
+     "Gạch, đá ốp, thiết bị vệ sinh. Xe dài 8,1 m quay đầu được ở phố hai làn."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Thống nhất với bên bán bốn điểm",
+   "cau": [
+    "Có cần chân chống sau không, chấp nhận bớt hàng bao nhiêu?",
+    "Thùng thép hay inox, ai chịu phần tải bị mất?",
+    "Xe đăng ký ở tỉnh nào, bên bán làm giấy hay mình tự làm?",
+    "Lái cẩu đã được chỉ cách đọc bảng tải theo số đốt chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lỗi hay gặp với cẩu 5 đốt",
+   "muc": [
+    "Ra hết đốt cho nhanh, rồi mới hạ cần xuống. Càng hạ, tầm với càng xa, tải rớt giữa chừng.",
+    "Đọc nhầm hàng trong bảng: đang ra 5 đốt mà lấy số của 3 đốt.",
+    "Kê chân ở mép vỉa hè lát gạch, dưới là cống rỗng.",
+    "Vươn cần dưới dây điện mà chưa đo khoảng hở."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nếu NQR chưa đúng ý",
+   "link": [
+    [
+     "/products/xe-tai-isuzu-frr-5-tan-cau-urv375k-2025",
+     "Cùng cẩu, thùng trên 6 m",
+     "Isuzu FRR gắn Unic URV375K"
+    ],
+    [
+     "/products/xe-tai-isuzu-frr90ne5-gan-cau-unic-urv343",
+     "Xe Isuzu lớn hơn, cẩu 3 đốt",
+     "Isuzu FRR90NE5 gắn URV343"
+    ],
+    [
+     "/products/xe-tai-hyundai-w11sl-cau-unic-ur-v344",
+     "Xe Hyundai, cẩu 4 đốt",
+     "Hyundai W11SL gắn UR-V344"
+    ],
+    [
+     "/products/hino-fc9-e5-cau-tadano-3-tan-tm-ze306mh",
+     "Cẩu 6 đốt",
+     "Hino FC9 gắn Tadano TM-ZE306MH"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-3-tan",
+     "Cả nhóm 3 tấn",
+     "Xe tải gắn cẩu 3 tấn"
+    ],
+    [
+     "/collections/unic",
+     "Các xe lắp Unic",
+     "Xe tải gắn cẩu Unic"
+    ],
+    [
+     "/pages/cau-unic",
+     "Đọc mã UR-V",
+     "Cẩu Unic Nhật Bản"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "So các hãng cẩu",
+     "So sánh cẩu tự hành"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Quy định",
+     "Đăng kiểm xe gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Những câu khách hỏi về NQR gắn URV375",
+   "cau": [
+    [
+     "Tự trọng 5.305 kg cộng 4.000 kg hàng sao chưa đủ 9.500 kg?",
+     "Thiếu 195 kg là phần ba người ngồi cabin, mỗi người 65 kg. Cộng vào là tròn 9.500 kg."
+    ],
+    [
+     "Không có chân sau thì cẩu có an toàn không?",
+     "An toàn nếu theo bảng tải và ra hết chân trước. Việc nặng hay làm về phía đuôi thì nên đặt thêm chân sau ngay khi đóng xe."
+    ],
+    [
+     "Thùng 5,5 m chở thép cây 6 m được không?",
+     "Thép sẽ thò ra sau khoảng nửa mét. Chở hằng ngày thì xem bản FRR thùng 6,08 m."
+    ],
+    [
+     "Cẩu có quay hết một vòng không?",
+     "Có, quay 360° liên tục. Khi quay qua phía trước cabin phải nâng cần cao và không treo hàng nặng."
+    ],
+    [
+     "Giấy chứng nhận hết hạn năm 2029 thì sao?",
+     "Đó là hạn của giấy kiểu loại dùng để xuất xưởng xe mới. Xe đã đăng ký thì theo kỳ đăng kiểm của xe."
+    ],
+    [
+     "Ở miền Trung, miền Nam có giao tận nơi không?",
+     "Có giao toàn quốc, kèm hồ sơ đăng kiểm. Chi phí vận chuyển ghi riêng trong báo giá."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Kiện hàng cách xe mấy mét, nặng bao nhiêu ký?",
+   "phu": "Hai số đó đủ để biết URV375 cần ra mấy đốt và NQR có hợp không.",
+   "tags": "Isuzu NQR gắn cẩu Unic URV375 3 tấn 5 đốt | NQR75ME5 gắn cẩu | xe cẩu Isuzu thùng 5m5 | Unic URV375",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

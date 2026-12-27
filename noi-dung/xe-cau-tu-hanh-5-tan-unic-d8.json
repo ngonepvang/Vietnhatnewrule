@@ -1,0 +1,419 @@
+{
+ "url": "/products/xe-cau-tu-hanh-5-tan-unic-d8",
+ "type": "product",
+ "id": "1070268353",
+ "breadcrumb": [
+  [
+   "/collections/unic",
+   "Xe tải gắn cẩu Unic"
+  ],
+  "Dongfeng D8 gắn cẩu Unic URV555"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Hàng sát cabin nhấc được 5 tấn, hàng ở đuôi thùng chỉ còn chừng 1,6 tấn",
+   "so": [
+    [
+     "6.950",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "6,1",
+     "m",
+     "Chiều dài lòng thùng"
+    ],
+    [
+     "5.050",
+     "kg",
+     "Cẩu nâng tối đa, tới 2,5 m"
+    ],
+    [
+     "13,14",
+     "m",
+     "Tầm với xa nhất"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Dongfeng D8 gắn cẩu Unic 5 tấn URV555</strong> là xe tải 2 chân, máy Yuchai 170 HP, thùng lửng 6,1 m, chở 6.950 kg. Cẩu Nhật 5 đốt đặt giữa cabin và thùng, với xa 13,14 m.",
+    "Xe này dành cho người cần cẩu Nhật nhưng không muốn dồn hết vốn vào xe nền Nhật. Đổi lại, khi mua phải tính trước cách xếp hàng, vì chỗ đặt kiện trên thùng quyết định cẩu có bốc nổi hay không."
+   ],
+   "ten_hop": "Mua đúng việc",
+   "hop": [
+    "Chở 5–7 tấn vật tư, mỗi kiện dưới 2 tấn",
+    "Thép hình, ống 6 m, trụ điện ngắn",
+    "Đường nhựa, đường cấp phối cứng"
+   ],
+   "ten_khong": "Mua sẽ tiếc",
+   "khong": [
+    "Kiện 4–5 tấn phải đặt cách xe trên 3 m",
+    "Chủ đầu tư chỉ nhận xe nền Hino, Isuzu",
+    "Công trường bùn lầy, cần xe hai cầu"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng một thùng xe, đầu thùng và đuôi thùng chênh nhau ba lần",
+   "doan": [
+    "Cẩu nằm sau cabin nên càng xếp hàng về đuôi, móc càng phải với xa. Thùng dài 6,1 m, lấy điểm đầu thùng cách tâm trụ cẩu khoảng 0,5 m rồi tra bảng tải của hãng:"
+   ],
+   "thanh": [
+    {
+     "so": 5050,
+     "nhan": "5.050 kg",
+     "chu": "kiện sát vách trước, cách trụ dưới 2,5 m"
+    },
+    {
+     "so": 3250,
+     "nhan": "3.250 kg",
+     "chu": "kiện giữa thùng, cách trụ khoảng 3,5 m"
+    },
+    {
+     "so": 1650,
+     "nhan": "1.650 kg",
+     "chu": "kiện gần đuôi thùng, cách trụ khoảng 6 m"
+    }
+   ],
+   "sau": [
+    "Trừ thêm móc 50 kg và dây buộc, kiện ở đuôi chỉ nên nặng quanh 1,5 tấn. Vì vậy máy phát, máy nén nặng 3–4 tấn phải nằm sát vách trước. Hàng nhẹ, hàng dài mới xếp dần ra sau.",
+    "Xếp ngược lại thì tới nơi cẩu không bốc xuống được, phải thuê thêm xe nâng."
+   ],
+   "nguon": "Sức nâng theo catalogue Furukawa Unic UR-V550K, cột UR-V555K. Vị trí kiện là ước lượng để chọn chỗ xếp, khi cẩu phải đo tầm với thật."
+  },
+  {
+   "loai": "anh",
+   "h2": "Vị trí cẩu trên xe",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-gan-cau-5-tan-unic-d8-vietnhatcorp__1__cf72ac9ba08e4c43805aa19dc303ca5a.jpg",
+     "alt": "Minh họa xe Dongfeng D8 thùng lửng gắn cẩu Unic V550 đặt sau cabin",
+     "h3": "Trụ cẩu sát cabin, cần gác dọc thùng",
+     "doan": "Nhìn ngang sẽ thấy ngay khoảng cách từ trụ cẩu ra bửng sau. Lúc chạy đường, cần nằm phía trên thùng nên hàng cao phải chừa chỗ cho móc và đầu cần.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tải URV555 theo từng mét",
+   "doan": "Cột thứ ba đã trừ cụm móc 50 kg của hãng. Dây cáp, ma ní, xà nâng thì anh chị trừ tiếp.",
+   "ten": "Unic UR-V555 5 đốt: nâng được bao nhiêu",
+   "cot": [
+    "Cách tâm trụ",
+    "Tải theo hãng",
+    "Còn sau khi trừ móc"
+   ],
+   "hang": [
+    [
+     "2,5 m",
+     "5.050 kg",
+     "5.000 kg"
+    ],
+    [
+     "3 m",
+     "4.050 kg",
+     "4.000 kg"
+    ],
+    [
+     "4 m",
+     "2.750 kg",
+     "2.700 kg"
+    ],
+    [
+     "5 m",
+     "2.150 kg",
+     "2.100 kg"
+    ],
+    [
+     "6 m",
+     "1.650 kg",
+     "1.600 kg"
+    ],
+    [
+     "7 m",
+     "1.350 kg",
+     "1.300 kg"
+    ],
+    [
+     "9 m",
+     "900 kg",
+     "850 kg"
+    ],
+    [
+     "10 m",
+     "800 kg",
+     "750 kg"
+    ],
+    [
+     "12 m",
+     "550 kg",
+     "500 kg"
+    ],
+    [
+     "13,14 m",
+     "500 kg",
+     "450 kg"
+    ]
+   ],
+   "nguon": "Catalogue Furukawa Unic UR-V550K. Mỗi tầm lấy mức cao nhất trong các chiều dài cần. Tải tính khi ra hết chân chống trên nền cứng, phẳng.",
+   "sau": [
+    "Đây là sức của cẩu. Gắn lên xe D8, tải thật còn giảm theo cân nặng xe, hàng đang có trên thùng và hướng quay cần. Bảng dán trên máy là bảng cuối cùng phải theo."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Kiện nặng nhất bao nhiêu ký, dài mấy mét? Chúng tôi chỉ chỗ xếp trên thùng 6,1 m để cẩu bốc xuống được.",
+   "zalo": "Gửi danh sách hàng"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Dongfeng D8 và cẩu UR-V555",
+   "ten": "Dongfeng D8 4×2 · Unic UR-V555",
+   "nhom": [
+    [
+     "XE DONGFENG D8",
+     [
+      [
+       "Loại xe",
+       "Ô tô tải có cần cẩu, 4×2"
+      ],
+      [
+       "Động cơ",
+       "Yuchai YC4S170-50, diesel"
+      ],
+      [
+       "Công suất",
+       "125 kW (170 HP) tại 2.600 vòng/phút"
+      ],
+      [
+       "Hàng được chở",
+       "6.950 kg"
+      ],
+      [
+       "Lòng thùng",
+       "6.100 × 2.250 × 550 mm"
+      ],
+      [
+       "Kích thước ngoài",
+       "9.260 × 2.380 × 3.450 mm"
+      ]
+     ]
+    ],
+    [
+     "CẨU UNIC UR-V555",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "5.050 kg tại 2,5 m"
+      ],
+      [
+       "Tầm với",
+       "0,74 – 13,14 m"
+      ],
+      [
+       "Tải ở tầm xa nhất",
+       "500 kg"
+      ],
+      [
+       "Chiều cao móc",
+       "15,1 m"
+      ],
+      [
+       "Cần",
+       "5 đốt, dài 3,78 – 13,38 m"
+      ],
+      [
+       "Góc nâng cần",
+       "1° – 78°"
+      ],
+      [
+       "Góc quay",
+       "360° liên tục"
+      ],
+      [
+       "Chân chống",
+       "Rộng 2,19 / 3,0 / 3,8 m"
+      ],
+      [
+       "Cụm móc",
+       "50 kg"
+      ]
+     ]
+    ],
+    [
+     "ĐI KÈM",
+     [
+      [
+       "Dẫn động cẩu",
+       "Bộ trích công suất và bơm thủy lực lắp theo hộp số xe"
+      ],
+      [
+       "An toàn",
+       "Van cân bằng, còi báo cuốn cáp, thước báo góc và tải"
+      ],
+      [
+       "Sát-xi, thùng",
+       "Gia cường đoạn đặt cẩu, thùng lửng"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Dongfeng D8 gắn URV555 tại VietNhatCorp; phần cẩu theo catalogue Furukawa Unic UR-V550K."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Trả thêm tiền cho đốt thứ năm được gì?",
+   "doan": "Unic có bản 4 đốt UR-V554 cùng sức nâng 5.050 kg. Đốt thứ năm cho thêm hai mét rưỡi tầm với:",
+   "thanh": [
+    {
+     "so": 13.14,
+     "nhan": "13,14 m",
+     "chu": "UR-V555, 5 đốt, móc cao 15,1 m"
+    },
+    {
+     "so": 10.63,
+     "nhan": "10,63 m",
+     "chu": "UR-V554, 4 đốt, móc cao 12,7 m"
+    }
+   ],
+   "sau": [
+    "Bù lại, trong khoảng 4–8 m bản 4 đốt nhấc nhỉnh hơn 50–200 kg. Việc chính là bốc xếp quanh xe thì hỏi thêm giá bản 4 đốt. Phải với qua mương, vỉa hè, lan can thì giữ bản 5 đốt."
+   ],
+   "nguon": "Theo catalogue Furukawa Unic UR-V550K."
+  },
+  {
+   "loai": "the",
+   "h2": "Xếp chuyến thế nào cho từng nghề",
+   "the": [
+    [
+     "Điện và chiếu sáng",
+     "Máy biến áp nặng để sát cabin. Trụ đèn, xà, cuộn cáp để phía sau. Dựng trụ ở tầm 9 m thì trụ phải nhẹ hơn 850 kg."
+    ],
+    [
+     "Cây xanh",
+     "Bầu đất ướt nặng hơn mắt nhìn. Bầu một khối thường khoảng 1,5–1,8 tấn, đừng để ở cuối thùng."
+    ],
+    [
+     "Vật liệu xây dựng",
+     "Pallet gạch nặng quanh 1–1,5 tấn, bốc được cả thùng. Thép cây 6 m nằm lọt lòng thùng 6,1 m."
+    ],
+    [
+     "Máy công trình nhỏ",
+     "Lu tay, đầm cóc, máy nén khí. Ghi cân nặng từng máy lên bảng kê trước khi xếp."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu nên có đáp án trước khi hỏi giá",
+   "cau": [
+    "Kiện nặng nhất có thể xếp sát vách trước không?",
+    "Hàng mỗi chuyến có vượt 6.950 kg không?",
+    "Chỗ đứng cẩu có đủ 3,8 m để ra hết chân không?",
+    "Hồ sơ thầu có chỉ định hãng xe nền không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn cách làm hỏng một chiếc xe cẩu 5 tấn",
+   "muc": [
+    "Lấy số 5.050 kg áp cho mọi kiện trên thùng, kể cả kiện ở đuôi.",
+    "Kéo lê kiện hàng từ đuôi thùng về gần rồi mới nhấc. Cần chịu lực ngang, mâm quay nhanh rơ.",
+    "Ra chân một nửa cho gọn đường rồi quay cần sang bên đó.",
+    "Chạy xe khi hàng còn treo trên móc."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đặt cạnh các xe khác",
+   "link": [
+    [
+     "/products/dongfeng-b180-gan-cau-hlc-5014-5-tan",
+     "Cùng cỡ 5 tấn, cẩu Hàn",
+     "Dongfeng B180 gắn Everdigm HLC-5014"
+    ],
+    [
+     "/products/xe-tai-isuzu-frr90ne5-gan-cau-unic-urv343",
+     "Xe nền Isuzu, cẩu 3 đốt",
+     "Isuzu FRR90NE5 gắn Unic URV343"
+    ],
+    [
+     "/products/xe-tai-gan-cau-3-tan-isuzu-unic-urv375",
+     "Nhỏ hơn, vẫn 5 đốt",
+     "Isuzu NQR gắn Unic URV375"
+    ],
+    [
+     "/products/xe-tai-hyundai-w11sl-cau-unic-ur-v344",
+     "Xe nền Hyundai, cẩu 4 đốt",
+     "Hyundai W11SL gắn Unic UR-V344"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-5-tan",
+     "Xem cả nhóm",
+     "Xe tải gắn cẩu 5 tấn"
+    ],
+    [
+     "/collections/unic",
+     "Theo hãng cẩu",
+     "Xe tải gắn cẩu Unic"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-cau-5-tan",
+     "Mặt bằng giá",
+     "Bảng giá xe cẩu 5 tấn"
+    ],
+    [
+     "/pages/cau-unic",
+     "Cách đọc mã UR-V",
+     "Tổng quan cẩu Unic"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "So nhiều hãng cẩu",
+     "So sánh cẩu tự hành"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách xem Dongfeng D8 gắn Unic hỏi gì",
+   "cau": [
+    [
+     "Xe chở 6,95 tấn thì cẩu có bốc hết được không?",
+     "Được, miễn là chia thành nhiều kiện và kiện nặng nằm gần cabin. Ở tầm 6 m, tức gần đuôi thùng, cẩu còn 1.650 kg tính cả móc."
+    ],
+    [
+     "Cẩu 5 tấn có nâng được 5 tấn ở tầm 5 mét không?",
+     "Không. Tại 5 m bảng tải của Unic ghi 2.150 kg. Mức 5.050 kg chỉ có trong phạm vi 2,5 m."
+    ],
+    [
+     "Vào đường nhỏ, chân chống chiếm bao nhiêu?",
+     "Ra hết là 3,8 m, nấc giữa 3,0 m, thu vào 2,19 m. Bảng tải của hãng tính cho trường hợp ra hết."
+    ],
+    [
+     "Máy Yuchai 170 HP có yếu khi chở đủ tải không?",
+     "Đường bằng và đèo thoải thì ổn. Tuyến đèo dốc dài, chở đầy mỗi ngày thì nên chạy thử có tải trước khi quyết."
+    ],
+    [
+     "Cẩu lắp trên xe là mới hay cũ?",
+     "Có cả hai lựa chọn và giá chênh nhau rõ. Báo giá phải ghi mã cẩu, năm sản xuất, mới hay đã qua sử dụng."
+    ],
+    [
+     "Vay mua xe và làm giấy mất bao lâu?",
+     "Ngân hàng thường cho vay 70–80%, trả trong tối đa 60 tháng. Đăng ký, đăng kiểm trọn gói khoảng 7–15 ngày."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Kiện nặng nhất của anh chị sẽ nằm ở đâu trên thùng?",
+   "phu": "Gửi bảng kê hàng, chúng tôi vẽ thử cách xếp và chỉ ra kiện nào cẩu không với tới.",
+   "tags": "Dongfeng D8 gắn cẩu Unic 5 tấn URV555 | xe cẩu Dongfeng thùng 6m1 | cẩu Unic 5 đốt | Unic UR-V555",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
