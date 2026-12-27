@@ -1,0 +1,449 @@
+{
+ "url": "/products/xe-cuu-hoa-6-khoi-dongfeng",
+ "type": "product",
+ "id": "1073374907",
+ "breadcrumb": [
+  [
+   "/collections/xe-chua-chay-cuu-hoa",
+   "Xe chữa cháy cứu hỏa"
+  ],
+  "Dongfeng 6,5 khối YZR5170GXFPM70/E6"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Lăng nóc phun hết cỡ, bơm vẫn dư 8 lít mỗi giây cho người cầm vòi",
+   "so": [
+    [
+     "6.000",
+     "lít",
+     "Nước, thêm 500 lít foam"
+    ],
+    [
+     "40",
+     "lít/giây",
+     "Bơm CB10/40"
+    ],
+    [
+     "7",
+     "chỗ",
+     "Cả lái xe"
+    ],
+    [
+     "2,50",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/files/200000335365/file/xe-chua-chay-dongfeng-6-khoi__4__master.jpg",
+    "alt": "Xe chữa cháy Dongfeng 6,5 khối phun thử lăng giá nóc trong sân nhà máy"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe chữa cháy Dongfeng 6,5 khối</strong>, nhiều người quen gọi là xe cứu hỏa 6 khối vì bồn nước 6.000 lít, mã YZR5170GXFPM70/E6. Xe nhập nguyên chiếc, 2 trục, đăng kiểm 7 người.",
+    "Giá tham khảo 2,50 tỷ đồng, cao hơn bản 5 khối gần 1 tỷ. Khoản chênh ấy mua thêm 2.000 lít nước, bơm lớn hơn, lăng xa hơn và một chỗ ngồi. Khu đã dày trụ nước thì chưa chắc cần, đọc bảng so bên dưới rồi hãy quyết."
+   ],
+   "ten_hop": "Đáng tiền khi",
+   "ten_khong": "Chưa cần khi",
+   "hop": [
+    "Khu công nghiệp, kho lớn, trụ nước cách xa nhau",
+    "Mái cao, bãi container, cần lăng phun từ 60 m",
+    "Muốn cả tổ 7 người đi chung một xe"
+   ],
+   "khong": [
+    "Đường nội khu chật, cua gấp, xe dài 8,32 m khó xoay",
+    "Trụ nước dày, xem <a href=\"/products/xe-chua-chay-dongfeng-5-khoi\" style=\"color:#1a3c6e;font-weight:bold;\">Dongfeng 5 khối</a> giá 1,535 tỷ",
+    "Cháy dung môi là chính, bản 5 khối nhiều foam gấp đôi"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Bơm 40, lăng 32: phần dư để làm gì?",
+   "doan": [
+    "Nhiều xe mở lăng nóc là hết sức bơm, người cầm vòi phía dưới chỉ còn dòng nước yếu. Xe này thì bơm lớn hơn lăng:"
+   ],
+   "thanh": [
+    {
+     "so": 40,
+     "nhan": "40 lít/giây",
+     "chu": "bơm CB10/40 ở 1,0 MPa"
+    },
+    {
+     "so": 32,
+     "nhan": "32 lít/giây",
+     "chu": "lăng giá PL8/32 lấy đi"
+    },
+    {
+     "so": 8,
+     "nhan": "8 lít/giây",
+     "chu": "còn lại cho vòi cầm tay"
+    }
+   ],
+   "sau": [
+    "8 lít/giây là 480 lít/phút, vừa cho một lăng tay cỡ thông dụng. Lăng nóc giữ lửa ở mái, một tổ kéo vòi vào làm mát cột thép hoặc chặn cửa thoát người. Hai việc cùng lúc, một xe.",
+    "Đổi lại, mở cả hai thì 6.000 lít hết sau 2,5 phút. Chỉ mở lăng nóc thì được hơn 3 phút. Có người nối trụ nước ngay từ đầu thì thế này mới giữ được lâu."
+   ],
+   "nguon": "Phép trừ, phép chia từ lưu lượng danh định của bơm và lăng. Vòi dài, lăng đặt cao thì lưu lượng thật thấp hơn."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Lên 6,5 khối hay lên hẳn 8.000 lít?",
+   "ten": "Ba bản Dongfeng cỡ vừa và lớn",
+   "cot": [
+    "Mục",
+    "5 khối",
+    "6,5 khối",
+    "8.000 lít"
+   ],
+   "hang": [
+    [
+     "Nước",
+     "4.000 lít",
+     "6.000 lít",
+     "7.000 lít"
+    ],
+    [
+     "Foam",
+     "1.000 lít",
+     "500 lít",
+     "1.000 lít"
+    ],
+    [
+     "Bơm",
+     "30 lít/giây",
+     "40 lít/giây",
+     "40 lít/giây"
+    ],
+    [
+     "Phun hết bồn nước",
+     "2,2 phút",
+     "2,5 phút",
+     "2,9 phút"
+    ],
+    [
+     "Bánh xe",
+     "4×2",
+     "4×2",
+     "6×4"
+    ],
+    [
+     "Giá tham khảo",
+     "1,535 tỷ",
+     "2,50 tỷ",
+     "2,10–2,60 tỷ"
+    ]
+   ],
+   "nguon": "Thời gian = lượng nước chia lưu lượng bơm mở hết. Giá tham khảo, đổi theo đợt xe và phụ kiện.",
+   "sau": [
+    "Nhìn bảng thì bản 8.000 lít nhiều nước hơn mà giá có lúc thấp hơn. Vướng là xe 3 chân, dài và nặng. Cầu, cống nội khu và chỗ quay đầu chịu được thì <a href=\"/products/xe-chua-chay-dongfeng-8000-lit\" style=\"color:#1a3c6e;font-weight:bold;\">Dongfeng 8000 lít</a> rất đáng xem. Không chịu được thì 6,5 khối là cỡ lớn nhất còn giữ hai trục."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Đo giúp chỗ cua hẹp nhất và tải trọng cầu trong khu, chúng tôi trả lời nên lấy 6,5 khối hay 8.000 lít.",
+   "zalo": "Gửi mặt bằng khu"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Đổ bồn bao nhiêu thì đúng giấy?",
+   "doan": "Giấy chứng nhận cho chở 6.400 kg. Cộng ba phần vừa khít 15.755 kg:",
+   "thanh": [
+    {
+     "so": 8900,
+     "nhan": "8.900 kg",
+     "chu": "khối lượng bản thân"
+    },
+    {
+     "so": 6400,
+     "nhan": "6.400 kg",
+     "chu": "nước và foam được phép chở"
+    },
+    {
+     "so": 455,
+     "nhan": "455 kg",
+     "chu": "7 người, 65 kg mỗi người"
+    }
+   ],
+   "sau": [
+    "Bồn nước khoảng 6.000 lít, bồn foam khoảng 500 lít. Đổ đầy cả hai thì khoảng 6.500 kg, hơn mức cho phép chừng 100 kg. Khi chạy ngoài đường công cộng, bớt nước đi khoảng 100 lít hoặc hơn. Đồ nghề mang thêm cũng phải trừ vào nước."
+   ],
+   "nguon": "Theo giấy chứng nhận ATKT và BVMT, kiểm tra ngày 07/02/2026. Tính 1 lít nước hoặc foam nặng khoảng 1 kg."
+  },
+  {
+   "loai": "chu",
+   "h2": "Hàng ghế sau có ba giá treo bình thở",
+   "doan": [
+    "Khói mới là thứ làm người ta ngã trước lửa. Hàng ghế sau gắn sẵn 3 giá treo bình khí thở, người ngồi đó đeo quai ngay trên đường đi. Xe dừng là vào được, không mất thời gian lục khoang đồ.",
+    "Giá treo khác với bình. Khi chốt đơn, hỏi rõ xe giao kèm mấy bình thở, mấy mặt nạ, hay chỉ có giá. Bình thở phải nạp và kiểm định riêng, nên biết trước ở tỉnh mình chỗ nào làm được."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu Dongfeng YZR5170GXFPM70/E6",
+   "ten": "Xe chữa cháy Dongfeng 6.000 lít nước, 500 lít foam",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Mã xe, xuất xứ",
+       "YZR5170GXFPM70/E6, Trung Quốc, sản xuất 2025"
+      ],
+      [
+       "Tình trạng",
+       "Nhập khẩu nguyên chiếc, chưa qua sử dụng"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "8.320 × 2.500 × 3.541 mm"
+      ],
+      [
+       "Chiều dài cơ sở",
+       "4.700 mm, 4×2"
+      ],
+      [
+       "Khối lượng bản thân / toàn bộ",
+       "8.900 / 15.755 kg"
+      ],
+      [
+       "Khối lượng cho phép chở",
+       "6.400 kg"
+      ],
+      [
+       "Lốp",
+       "295/80R22.5"
+      ],
+      [
+       "Số chỗ",
+       "7 (1 lái, 6 người), có điều hòa"
+      ]
+     ]
+    ],
+    [
+     "MÁY",
+     [
+      [
+       "Động cơ",
+       "B6.2NS6B230, 6 xi lanh thẳng hàng, tăng áp, Euro 6"
+      ],
+      [
+       "Dung tích, công suất",
+       "6.200 cm³, 169 kW tại 2.300 vòng/phút"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "90 km/h"
+      ]
+     ]
+    ],
+    [
+     "BỒN, BƠM, LĂNG",
+     [
+      [
+       "Bồn nước / bồn foam",
+       "Khoảng 6.000 / 500 lít, inox 304"
+      ],
+      [
+       "Van xả bồn",
+       "Nước DN65, foam DN40"
+      ],
+      [
+       "Bơm chữa cháy",
+       "CB10/40, 40 lít/giây (2.400 lít/phút) ở 1,0 MPa"
+      ],
+      [
+       "Hút sâu, mồi nước",
+       "7 m, không quá 50 giây"
+      ],
+      [
+       "Lăng giá nóc",
+       "PL8/32, nước từ 60 m, foam từ 48 m"
+      ],
+      [
+       "Góc quay lăng",
+       "Ngang 360°, dọc −45° tới 70°"
+      ],
+      [
+       "Bộ trộn foam",
+       "PH64, tỉ lệ 6%, lưu lượng 64 lít/giây"
+      ]
+     ]
+    ],
+    [
+     "THEO XE",
+     [
+      [
+       "Cứu hộ",
+       "Thang nhôm, 3 giá treo bình thở"
+      ],
+      [
+       "Tín hiệu",
+       "Đèn ưu tiên, còi hụ 100W, nút PTO trong cabin"
+      ],
+      [
+       "Vòi, lăng",
+       "Vòi, lăng phun, ống hút theo phụ lục kỹ thuật"
+      ],
+      [
+       "Bảo hành",
+       "12 tháng"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: giấy chứng nhận ATKT và BVMT của Cục Đăng kiểm Việt Nam, kiểm tra 07/02/2026 tại Hà Nội, theo Thông tư 54/2024/TT-BGTVT; hồ sơ kỹ thuật xe."
+  },
+  {
+   "loai": "chu",
+   "h2": "Bảy người trên xe, ai làm việc gì?",
+   "doan": [
+    "Một cách chia thường gặp: lái xe kiêm chạy bơm, một người chỉ huy, một người đứng lăng nóc, hai người cầm vòi, hai người nối trụ nước rồi chuyển sang cứu người. Thiếu ai thì gộp việc, riêng người chạy bơm không được rời đồng hồ áp.",
+    "Ca trực chỉ có bốn người thì xe vẫn chạy được, nhưng không nên mở lăng nóc và vòi tay cùng lúc. Nên hỏi thẳng nhà mình: ba giờ sáng có mấy người chạy ra xe trong một phút? Con số đó quyết định cần bơm lớn tới đâu.",
+    "Khi bàn giao, cho cả tổ tập đủ vai, đổi vai ít nhất một lượt. Người lái nghỉ phép là chuyện thường, phải có người thứ hai biết gài PTO và đọc đồng hồ."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Đỗ xe ở đâu thì lăng 60 m mới có ích?",
+   "the": [
+    [
+     "Dãy nhà xưởng mái cao",
+     "Đỗ đầu gió, chếch góc nhà. Đứng giữa tường dài thì tường sập là trúng xe."
+    ],
+    [
+     "Bãi container",
+     "Phun cầu vồng qua hàng ngoài. Tầm 60 m là đo ở góc nghiêng tốt, phun ngang sẽ ngắn hơn."
+    ],
+    [
+     "Cầu cảng, bờ kênh",
+     "Hút sâu tới 7 m. Nhớ mực nước lúc triều kiệt, lúc cao thì hút dễ."
+    ],
+    [
+     "Xưởng gỗ, giấy, nhựa",
+     "Dập ngọn bằng lăng nóc, sau đó phải bới đống cháy và tưới lại, cháy âm ỉ dễ bùng lần hai."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn thứ cần thấy tận mắt",
+   "cau": [
+    "Mở lăng nóc và một vòi tay cùng lúc: tia nước của vòi tay có yếu hẳn đi không?",
+    "Giấy chứng nhận ghi 7 người và 6.400 kg, có đúng số khung chiếc xe sắp nhận không?",
+    "Phụ lục hợp đồng ghi mấy cuộn vòi, mấy lăng, có bình thở hay chỉ có giá?",
+    "Giá 2,50 tỷ đã gồm VAT, trước bạ, biển số và phí đưa xe về tỉnh chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Xe 15,7 tấn chở nước: đừng làm vậy",
+   "muc": [
+    "Đổ đầy cả hai bồn rồi chất thêm đồ, xe quá tải trước khi ra khỏi cổng.",
+    "Chạy lên nắp hố ga, nắp mương trong khu mà chưa hỏi chịu được mấy tấn.",
+    "Đỗ trên nền cỏ mềm rồi mở bơm. Phun vài phút đất nhão, bánh sau lún.",
+    "Đứng trên nóc điều khiển lăng khi xe còn lăn bánh."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Hồ sơ, giao xe, và một chỗ dễ nhầm",
+   "doan": [
+    "Nghị định 347/2026/NĐ-CP có hiệu lực từ 15/9/2026. Riêng phần kê khai thông tin lưu thông phương tiện chữa cháy tính hiệu lực theo mốc khác, ghi ở khoản 2 Điều 41. Ai bảo phải kê khai xong từ 15/9 thì nên hỏi lại cơ quan công an trước khi nộp. Số xe từng khu phải có thì xem <a href=\"/blogs/news/quy-dinh-trang-bi-xe-chua-chay-qcvn-10-2025\" style=\"color:#1a3c6e;font-weight:bold;\">bài về QCVN 10:2025/BCA</a>.",
+    "Xe có sẵn ở kho Hà Nội thường xong hồ sơ trong 7–15 ngày làm việc. Năm 2026 chúng tôi đã giao một chiếc cho doanh nghiệp ở Thái Bình để trực nhà xưởng."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Các bản khác và bài về giá",
+   "link": [
+    [
+     "/products/xe-chua-chay-dongfeng-5-khoi",
+     "Gọn hơn, 1,535 tỷ, 1.000 lít foam",
+     "Xe chữa cháy Dongfeng 5 khối"
+    ],
+    [
+     "/products/xe-chua-chay-dongfeng-8000-lit",
+     "Thêm 1.000 lít nước, xe 3 chân",
+     "Xe chữa cháy Dongfeng 8000 lít 6×4"
+    ],
+    [
+     "/products/xe-chua-chay-isuzu-fvr34-6-khoi",
+     "Cùng 6.000 lít, xe Isuzu, bơm Mỹ",
+     "Xe chữa cháy Isuzu FVR34 6 khối"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-chua-chay-dongfeng-2-8-khoi",
+     "Đặt giá các bản cạnh nhau",
+     "Bảng giá xe chữa cháy Dongfeng"
+    ],
+    [
+     "/blogs/news/xe-chua-chay-dongfeng",
+     "Phân vân giữa bốn cỡ bồn",
+     "Chọn xe chữa cháy Dongfeng"
+    ],
+    [
+     "/blogs/news/xe-chua-chay-danh-cho-khu-cong-nghiep",
+     "Tính theo quy mô khu",
+     "Xe chữa cháy cho khu công nghiệp"
+    ],
+    [
+     "/pages/xe-cuu-hoa-chua-chay",
+     "Cấu tạo, phân loại",
+     "Cẩm nang xe cứu hỏa chữa cháy"
+    ],
+    [
+     "/collections/xe-chua-chay-cuu-hoa",
+     "Về danh mục",
+     "Tất cả xe chữa cháy cứu hỏa"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi thêm về bản 6,5 khối",
+   "cau": [
+    [
+     "Sao chỗ gọi 6 khối, chỗ gọi 6,5 khối?",
+     "6 khối là bồn nước. Cộng bồn foam 500 lít thành 6,5 khối. Khi so báo giá, hỏi tách riêng nước bao nhiêu, foam bao nhiêu."
+    ],
+    [
+     "Giá 2,50 tỷ có cố định không?",
+     "Đó là giá tham khảo, đổi theo phụ kiện, đợt xe và nơi giao. Gọi 0918 666 480 để lấy báo giá đúng ngày."
+    ],
+    [
+     "Khác bản 5 khối ở những điểm nào?",
+     "Thêm 2.000 lít nước, bơm 40 thay vì 30 lít/giây, lăng từ 60 m thay vì khoảng 45 m, 7 chỗ thay vì 6. Bản 5 khối ngắn hơn 1,24 m và nhiều foam hơn."
+    ],
+    [
+     "Phải có bằng gì mới lái được?",
+     "Bằng C, vì tổng khối lượng 15.755 kg. Người lái nên tập chạy lúc đầy nước, xe đầu nặng và phanh dài hơn hẳn."
+    ],
+    [
+     "Bộ trộn chỉ có 6%, dùng foam 3% được không?",
+     "Pha 6% với foam loại 3% là phí gấp đôi. Mua foam loại 6% cho khớp bộ PH64 trên xe này."
+    ],
+    [
+     "Mua trả góp được bao nhiêu?",
+     "Ngân hàng thường cho vay 70–80% giá xe, dài nhất 60 tháng, tùy hồ sơ doanh nghiệp."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Khu của anh chị quay đầu được xe 8,32 m chứ?",
+   "phu": "Gửi mặt bằng, vị trí trụ nước. Nếu bản 5 khối đã đủ, chúng tôi sẽ khuyên lấy bản đó.",
+   "ly_do": [
+    "Gửi bản sao giấy chứng nhận ngày 07/02/2026",
+    "Xe nhập nguyên chiếc, CO/CQ đầy đủ",
+    "Bảo hành 12 tháng",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Giao toàn quốc, hướng dẫn chạy bơm CB10/40 tận nơi"
+   ],
+   "tags": "xe chữa cháy Dongfeng 6,5 khối | xe cứu hỏa 6 khối Dongfeng | YZR5170GXFPM70/E6 | lăng giá PL8/32",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

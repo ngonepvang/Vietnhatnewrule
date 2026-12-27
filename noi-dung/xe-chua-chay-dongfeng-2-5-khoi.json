@@ -1,0 +1,443 @@
+{
+ "url": "/products/xe-chua-chay-dongfeng-2-5-khoi",
+ "type": "product",
+ "id": "1068302991",
+ "breadcrumb": [
+  [
+   "/collections/xe-chua-chay-cuu-hoa",
+   "Xe chữa cháy cứu hỏa"
+  ],
+  "Dongfeng 2,5 khối cabin đôi"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "67 giây là hết nước nếu mở hết bơm. Có trụ nước gần, xe nhỏ này mới đáng mua",
+   "so": [
+    [
+     "2.000",
+     "lít",
+     "Nước, thêm 500 lít foam"
+    ],
+    [
+     "30",
+     "lít/giây",
+     "Bơm CB10/30-XZ"
+    ],
+    [
+     "2,03",
+     "m",
+     "Bề ngang xe"
+    ],
+    [
+     "1,30",
+     "tỷ",
+     "Giá tham khảo từ"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-chua-chay-dongfeng-2-5-khoi__4__b8435ecd133b468ca3f0b4cd9772347c.jpg",
+    "alt": "Xe chữa cháy Dongfeng 2,5 khối cabin đôi, lăng giá trên nóc, khoang đồ ba cửa cuốn"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe chữa cháy Dongfeng 2,5 khối cabin đôi</strong>, mã XFX5070GXFSG25/E6, chở 2.000 lít nước, 500 lít foam và 6 người. Dài 6,23 m, rộng 2,03 m, là bản nhỏ nhất trong nhóm Dongfeng chúng tôi bán.",
+    "Giá tham khảo từ 1,30 tỷ, trọn gói thường 1,30–1,45 tỷ đồng. Bơm bằng đúng bơm của xe 5 khối, còn bồn chỉ bằng nửa. Vì vậy xe này giỏi việc tới sớm, không giỏi việc đứng một mình lâu."
+   ],
+   "ten_hop": "Đúng chỗ của nó",
+   "ten_khong": "Đừng lấy khi",
+   "hop": [
+    "Nhà máy, kho đã có trụ nước hoặc bể ngầm",
+    "Đường nội khu hẹp, cổng thấp, nhiều cua",
+    "Có sơn, dầu, bao bì, cần sẵn foam"
+   ],
+   "khong": [
+    "Khu rộng, trụ nước thưa hoặc áp yếu",
+    "Muốn một xe phun độc lập nhiều phút",
+    "Dự toán thêm được 235 triệu cho bản 5 khối"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Trụ nước gần giúp xe nhỏ phun được bao lâu?",
+   "doan": [
+    "Bơm hút 30 lít mỗi giây, bồn chỉ có 2.000 lít. Nước từ trụ chảy vào bồn càng khỏe thì xe càng trụ được lâu:"
+   ],
+   "thanh": [
+    {
+     "so": 200,
+     "nhan": "200 giây",
+     "chu": "trụ cấp 20 lít/giây"
+    },
+    {
+     "so": 100,
+     "nhan": "100 giây",
+     "chu": "trụ cấp 10 lít/giây"
+    },
+    {
+     "so": 67,
+     "nhan": "67 giây",
+     "chu": "không có nguồn nước ngoài"
+    }
+   ],
+   "sau": [
+    "Trụ cấp đủ 30 lít/giây thì phun mãi không cạn. Nên trước khi hỏi giá xe, hãy đo trụ nước của mình. Trụ yếu thì mở nhỏ lăng: phun 10 lít/giây, riêng bồn trên xe đã được 200 giây.",
+    "Cách làm hợp với đội cơ sở: xe vừa dừng, hai người ra vòi, một người chạy nối trụ. Chậm quá một phút là bơm hụt nước."
+   ],
+   "nguon": "Phép chia: 2.000 lít ÷ (30 − lượng nước trụ cấp). Tính bơm mở hết, trụ nối ngay từ đầu."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Thêm 235 triệu lên bản 5 khối thì được gì?",
+   "ten": "Dongfeng 2,5 khối và 5 khối",
+   "cot": [
+    "Mục",
+    "2,5 khối",
+    "5 khối"
+   ],
+   "hang": [
+    [
+     "Giá tham khảo",
+     "từ 1,30 tỷ",
+     "1,535 tỷ"
+    ],
+    [
+     "Nước",
+     "2.000 lít",
+     "4.000 lít"
+    ],
+    [
+     "Foam",
+     "500 lít",
+     "1.000 lít"
+    ],
+    [
+     "Bơm",
+     "30 lít/giây",
+     "30 lít/giây"
+    ],
+    [
+     "Phun hết nước",
+     "67 giây",
+     "133 giây"
+    ],
+    [
+     "Dài × rộng",
+     "6,23 × 2,03 m",
+     "7,08 × 2,35 m"
+    ],
+    [
+     "Cao",
+     "2,90 m",
+     "2,97 m"
+    ],
+    [
+     "Số người",
+     "6",
+     "6"
+    ]
+   ],
+   "nguon": "Số liệu theo hồ sơ từng xe. Thời gian tính khi bơm mở hết, không tiếp nước.",
+   "sau": [
+    "Tính theo tiền thì <a href=\"/products/xe-chua-chay-dongfeng-5-khoi\" style=\"color:#1a3c6e;font-weight:bold;\">bản 5 khối</a> lợi hơn thật: gấp đôi nước và foam. Lý do để chọn 2,5 khối là đường. Xe hẹp hơn 32 cm, ngắn hơn 85 cm, lách được chỗ bản lớn phải lùi ra. Đường rộng rãi thì đừng tiết kiệm 235 triệu này."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Đo giúp cổng thấp nhất, khúc cua hẹp nhất, chúng tôi báo nên lấy 2,5 hay 5 khối.",
+   "zalo": "Hỏi 2,5 hay 5 khối"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Ba xe nhỏ cabin đôi, chọn theo bơm hay theo hãng?",
+   "ten": "Nhóm dưới 3 khối",
+   "cot": [
+    "Mục",
+    "Dongfeng 2,5",
+    "Isuzu 2,8",
+    "Isuzu 1,5"
+   ],
+   "hang": [
+    [
+     "Nước",
+     "2.000 lít",
+     "2.500 lít",
+     "1.500 lít"
+    ],
+    [
+     "Foam",
+     "500 lít",
+     "300 lít",
+     "150 lít"
+    ],
+    [
+     "Bơm",
+     "30 lít/giây",
+     "30 lít/giây",
+     "20 lít/giây"
+    ],
+    [
+     "Phun hết nước",
+     "67 giây",
+     "83 giây",
+     "75 giây"
+    ],
+    [
+     "Giá",
+     "từ 1,30 tỷ",
+     "báo theo cấu hình",
+     "báo theo cấu hình"
+    ]
+   ],
+   "nguon": "Số liệu theo hồ sơ từng xe, bơm mở hết, không tiếp nước.",
+   "sau": [
+    "Ba xe phun hết nước trong khoảng chênh nhau chưa tới 20 giây, nên đừng chọn theo dung tích bồn. Có dầu, sơn thì Dongfeng lợi vì nhiều foam. Cần xe nền Isuzu thì xem hai bản kia, <a href=\"/products/xe-chua-chay-isuzu-1-5-khoi\" style=\"color:#1a3c6e;font-weight:bold;\">Isuzu 1,5 khối</a> dành cho chỗ thật chật."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Mở cửa cuốn ra có những gì?",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-chua-chay-dongfeng-2-5-khoi__7__9b7df3bf9ada461e9211a593f448cf20.jpg",
+     "alt": "Hai xe chữa cháy Dongfeng 2,5 khối mở cửa cuốn, thấy cuộn vòi, bình bột và cụm bơm phía sau",
+     "h3": "Mỗi thứ một ngăn, đứng dưới đất với tới",
+     "doan": [
+      "Ngăn sau để vòi cuộn sẵn và cụm van bơm. Ngăn giữa để bình bột, vòi dự phòng. Thang gác trên nóc.",
+      "Nhận xe về nên dán nhãn từng ngăn và chụp ảnh lại. Sau mỗi lần tập, xếp đúng như ảnh. Lúc cháy thật không ai có thời gian tìm khớp nối."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số XFX5070GXFSG25/E6",
+   "ten": "Xe chữa cháy Dongfeng 2,5 khối, 4×2",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Mã xe",
+       "DONGFENG XFX5070GXFSG25/E6"
+      ],
+      [
+       "Công thức bánh xe",
+       "4×2"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "6.230 × 2.030 × 2.900 mm"
+      ],
+      [
+       "Cabin",
+       "Cabin đôi 6 chỗ, có điều hòa"
+      ]
+     ]
+    ],
+    [
+     "BỒN, BƠM",
+     [
+      [
+       "Bồn nước / bồn foam",
+       "2.000 / 500 lít"
+      ],
+      [
+       "Vật liệu bồn",
+       "Inox SUS304 dày 4 mm"
+      ],
+      [
+       "Bơm chữa cháy",
+       "CB10/30-XZ, 30 lít/giây (1.800 lít/phút) ở 1,0 MPa"
+      ],
+      [
+       "Tầm phun tham khảo",
+       "Nước từ 50 m, foam từ 40 m"
+      ]
+     ]
+    ],
+    [
+     "THEO XE",
+     [
+      [
+       "Vòi, ống hút",
+       "Vòi D65, D50, ống hút, giỏ lọc"
+      ],
+      [
+       "Lăng phun",
+       "Lăng tia thẳng, phun sương, lăng foam"
+      ],
+      [
+       "Phá dỡ",
+       "Kìm cộng lực, rìu, búa tạ, xà beng"
+      ],
+      [
+       "Khác",
+       "Bình bột ABC, đồ bảo hộ, đèn còi ưu tiên"
+      ],
+      [
+       "Giấy tờ",
+       "CO/CQ, phiếu xuất xưởng, chứng nhận chất lượng"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ kỹ thuật xe Dongfeng XFX5070GXFSG25/E6. Động cơ, khối lượng bản thân, khối lượng toàn bộ xem trên giấy chứng nhận của đúng chiếc xe giao.",
+   "sau": [
+    "Xin bản chụp giấy chứng nhận trước khi đặt cọc. Lấy khối lượng bản thân, cộng 2.500 kg nước và foam, cộng 390 kg cho 6 người. Tổng phải nằm trong khối lượng toàn bộ ghi cùng tờ giấy."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "500 lít foam dùng cho đám cháy nào?",
+   "doan": "Foam chiếm một phần năm bồn. Không phải cháy gì cũng phun bọt.",
+   "the": [
+    [
+     "Sơn, dung môi đổ ra sàn",
+     "Phun bọt. Nước tạt mạnh làm dung môi loang theo và cháy rộng thêm."
+    ],
+    [
+     "Bao bì, giấy, vải",
+     "Nước là chính. Pha chút foam giúp nước ngấm sâu vào kiện hàng."
+    ],
+    [
+     "Tủ điện, trạm biến áp",
+     "Cắt điện trước đã. Chưa chắc hết điện thì dùng bình bột hoặc CO2, đừng phun nước hay bọt."
+    ],
+    [
+     "Bếp ăn, chảo dầu",
+     "Đậy nắp, chăn chống cháy, bình bột. Xe chỉ cần khi lửa đã bén lên trần."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Mỗi tuần mười phút để xe luôn chạy được",
+   "doan": [
+    "Xe chữa cháy ở nhà máy hỏng vì nằm im nhiều hơn vì chạy. Mỗi tuần nên nổ máy, gài bơm, phun thử một lăng rồi nạp đầy lại. Nhìn đồng hồ áp, nghe tiếng bơm, sờ các khớp xem có rỉ nước.",
+    "Ghi mức nước, mức foam, điện ắc quy, áp lốp vào sổ để trong cabin. Đổi ca thì người nhận ký. Khi có đoàn kiểm tra, cuốn sổ ấy cũng là thứ được hỏi tới.",
+    "Bồn inox SUS304 dày 4 mm đỡ lo gỉ, nhưng van và phớt cao su vẫn lão hóa. Mỗi lần dùng foam phải xả nước sạch qua bộ trộn, để khô lại là tắc."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Tự trả lời trước khi hỏi giá",
+   "cau": [
+    "Trụ nước gần nhất cách kho bao nhiêu mét, xả thử được mấy lít mỗi giây?",
+    "Ca đêm có đủ người vừa ra vòi vừa nối trụ không?",
+    "Cổng, giàn ống, mái che trên đường xe chạy cao hơn 2,90 m bao nhiêu?",
+    "Hai năm tới có xây thêm xưởng không? Nếu có, bồn 2.000 lít sớm thành thiếu."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Dùng sai thì xe nhỏ thành vô ích",
+   "muc": [
+    "Mở hết bơm khi chưa ai nối trụ nước. Hơn một phút sau bơm chạy khô.",
+    "Đỗ xe sát đám cháy cho gần. Tầm phun 50 m là để đứng xa, đầu gió.",
+    "Cất xe với bồn cạn cho nhẹ. Lúc báo cháy không kịp nạp.",
+    "Để foam hết hạn trong bồn. Mỗi kỳ bảo dưỡng lấy mẫu xem có vón, tách lớp không."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Xe đã giao và video chạy thử",
+   "doan": [
+    "Năm 2025 chúng tôi giao 2 xe bản này cho khu công nghiệp Trần Đề, Sóc Trăng, để trực trên đường nội bộ hẹp. Xem xe chạy bơm ở <a href=\"https://www.youtube.com/watch?v=O7di7-eaGaA\" style=\"color:#1a3c6e;font-weight:bold;\">video xe chữa cháy Dongfeng 2,5 khối</a>.",
+    "Xe có sẵn tại bãi Long Biên thường mất 7–15 ngày để kiểm tra, đăng kiểm và bàn giao. Xe đặt nhập thì theo lịch tàu. Số xe phải trang bị cho từng loại cơ sở nằm trong QCVN 10:2025/BCA, tóm tắt ở <a href=\"/blogs/news/quy-dinh-trang-bi-xe-chua-chay-qcvn-10-2025\" style=\"color:#1a3c6e;font-weight:bold;\">bài quy định trang bị xe chữa cháy</a>."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cùng cỡ, lớn hơn và bài về giá",
+   "link": [
+    [
+     "/products/xe-chua-chay-isuzu-2800l",
+     "Cũng nhỏ, xe nền Isuzu",
+     "Xe chữa cháy Isuzu KV100 2,8 khối"
+    ],
+    [
+     "/products/xe-chua-chay-dongfeng-5-khoi",
+     "Gấp đôi nước, thêm 235 triệu",
+     "Xe chữa cháy Dongfeng 5 khối"
+    ],
+    [
+     "/products/xe-cuu-hoa-6-khoi-dongfeng",
+     "Bơm 40 lít/giây, 2,50 tỷ",
+     "Xe chữa cháy Dongfeng 6,5 khối"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-chua-chay-dongfeng-2-8-khoi",
+     "So giá từng cỡ",
+     "Bảng giá xe chữa cháy Dongfeng"
+    ],
+    [
+     "/blogs/news/xe-cuu-hoa-chua-chay-do-thi",
+     "Đo ngõ, đo cổng",
+     "Kích thước xe cứu hỏa cho ngõ nhỏ"
+    ],
+    [
+     "/blogs/news/xe-chua-chay-dongfeng-2-5-6-khoi-giao-toan-quoc-tron-goi",
+     "Giấy tờ khi nhận xe",
+     "Đăng kiểm và nghiệm thu xe chữa cháy"
+    ],
+    [
+     "/pages/xe-cuu-hoa-chua-chay",
+     "Đọc từ đầu",
+     "Cẩm nang xe cứu hỏa chữa cháy"
+    ],
+    [
+     "/collections/xe-chua-chay-cuu-hoa",
+     "Các mẫu đang bán",
+     "Danh mục xe chữa cháy cứu hỏa"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người mua xe 2,5 khối hay hỏi",
+   "cau": [
+    [
+     "Trọn gói hết bao nhiêu tiền?",
+     "Thường 1,30–1,45 tỷ đồng, tùy đợt nhập, phụ kiện và thủ tục ở địa phương. Gọi 0918 666 480 để lấy giá theo ngày."
+    ],
+    [
+     "2.500 lít là toàn nước hay có foam?",
+     "Nước 2.000 lít, foam 500 lít, hai bồn riêng bằng inox SUS304 dày 4 mm."
+    ],
+    [
+     "Bơm có yếu hơn xe lớn không?",
+     "Không yếu hơn bản 5 khối, cùng 30 lít/giây ở 1,0 MPa. Bản 6,5 khối mới lên 40 lít/giây."
+    ],
+    [
+     "Lái xe này cần bằng C1 hay C?",
+     "Xem khối lượng toàn bộ trên giấy chứng nhận. Tới 7.500 kg thì C1 đủ, hơn thì phải bằng C. Hỏi trước khi phân người trực."
+    ],
+    [
+     "Hỏng hóc sửa ở đâu?",
+     "Khung gầm Dongfeng phổ biến, phụ tùng dễ kiếm. Van, phớt bơm chữa cháy thì hỏi chúng tôi theo mã CB10/30-XZ. Xe bảo hành theo hãng."
+    ],
+    [
+     "Công ty nhỏ có vay mua được không?",
+     "Có, thường 70–80% giá trị hợp đồng. Ngân hàng xét theo báo cáo tài chính và dòng tiền của doanh nghiệp."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Trụ nước nhà máy anh chị xả được mấy lít mỗi giây?",
+   "phu": "Chưa đo thì gửi cỡ ống và ảnh trụ. Chúng tôi tính giúp bồn 2.000 lít có đủ không.",
+   "ly_do": [
+    "Đã giao 2 xe cho KCN Trần Đề, Sóc Trăng năm 2025",
+    "CO/CQ, chứng nhận chất lượng đầy đủ",
+    "Hỗ trợ vay 70–80%, tùy hồ sơ",
+    "Đăng ký, đăng kiểm 7–15 ngày với xe có sẵn",
+    "Hướng dẫn hút nước, phun, xả rửa bồn tận nơi"
+   ],
+   "tags": "xe chữa cháy Dongfeng 2,5 khối cabin đôi | XFX5070GXFSG25/E6 | xe chữa cháy 2500 lít | bơm CB10/30-XZ",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
