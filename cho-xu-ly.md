@@ -24,7 +24,6 @@
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
-- `/products/xe-nang-dau-cho-may-chenglong-4-chan` (trang mạnh, chỉ sửa nhẹ): ghi N900 3 chân 9.000 kg (đúng 2 chân, 8.000 kg), Isuzu 6.000 kg (đúng 5.500 kg); "từ năm 2012, hơn 500 xe" không có căn cứ.
 - `/products/xe-phun-nuoc-rua-duong-chenglong-21-khoi`: 13.000 + 21.000 = 34.000 kg, chưa có chỗ cho 2 người (130 kg).
 - `/collections/xe-mt`: ghi xe phun nước 2–17 khối, đang bán tới 21 khối.
 - `/pages/xe-tuoi-nuoc-rua-duong`: ảnh Isuzu 13,4 khối lặp tiền tố https://cdn…, xem có vỡ không.
