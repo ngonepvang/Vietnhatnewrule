@@ -47,10 +47,10 @@ Số mới xuất hiện mà bản cũ không có được báo `CẢNH BÁO`: p
 
 ## D. Làm theo đợt
 
-- 10 URL đầu tiên: trình bảng thay đổi, chờ người dùng duyệt.
-- Sau đó tối đa 20 URL mỗi ngày, làm trọn một cụm rồi sang cụm khác.
+- Không cần duyệt từng bài (chủ web chốt 27/12/2026).
+- Sau đó làm liên tục, không giới hạn số URL mỗi ngày (chủ web chốt 27/12/2026). Đăng theo lô 5 URL, kiểm xong lô này mới sang lô sau.
 - Dừng cả đợt khi: 2 URL liên tiếp bị `CHẶN`, 1 lần phải khôi phục, hoặc giá, SKU, slug bị đổi ngoài ý muốn.
-- `trang_manh` = CÓ: mỗi lần một URL, chờ 14 ngày rồi mới sửa tiếp trang đó.
+- `trang_manh` = CÓ: làm sau cùng, sửa xong chờ 14 ngày rồi mới sửa tiếp trang đó.
 
 ## E. Gộp, xoá, 301
 
