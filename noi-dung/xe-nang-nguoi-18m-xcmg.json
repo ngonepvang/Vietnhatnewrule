@@ -1,0 +1,363 @@
+{
+ "url": "/products/xe-nang-nguoi-18m-xcmg",
+ "type": "product",
+ "id": "1070370186",
+ "breadcrumb": [
+  [
+   "/collections/xe-nang-nguoi",
+   "Xe nâng người"
+  ],
+  "Xe nâng người 18m XCMG GKS18"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Ghi 18,1 mét, mà chân thợ chỉ đứng ở 16,1 mét",
+   "so": [
+    [
+     "18,1",
+     "m",
+     "Chiều cao làm việc"
+    ],
+    [
+     "16,1",
+     "m",
+     "Chiều cao sàn giỏ"
+    ],
+    [
+     "12",
+     "m",
+     "Bán kính làm việc tối đa"
+    ],
+    [
+     "5,995",
+     "m",
+     "Chiều dài cả xe"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe nâng người 18m XCMG GKS18</strong> dài chưa tới 6 m, chở được hai thợ và đồ nghề lên cao cỡ tầng 4, tầng 5. Mã đầy đủ trên giấy tờ là XGS5041JGKJ6, xe nhập khẩu nguyên chiếc, mới 100%.",
+    "Trước khi bàn mua, xin nói một chuyện hay gây cãi nhau lúc nhận xe: 18 m là đo tới đâu?"
+   ],
+   "ten_hop": "Xe này sinh ra cho",
+   "hop": [
+    "Đèn đường, camera, dây cáp trong phố",
+    "Biển hiệu, pano, bảng LED mặt tiền",
+    "Tỉa cây đô thị, sửa mái và máng xưởng"
+   ],
+   "ten_khong": "Không cố được nếu",
+   "khong": [
+    "Phải bước từ giỏ sang mái cao hơn 16 m",
+    "Cần đưa ba người, hoặc vật nặng, lên cùng lúc",
+    "Cột đèn, trạm phát sóng cao trên 18 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Hai mét cuối cùng là cánh tay của thợ",
+   "doan": [
+    "Hãng cho hai chiều cao và cả hai đều đúng. Một số đo tới sàn giỏ, một số cộng thêm tầm với tay của người đứng trong giỏ:"
+   ],
+   "thanh": [
+    {
+     "so": 16.1,
+     "nhan": "Sàn giỏ",
+     "chu": "16,1 m, chỗ đặt chân",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 18.1,
+     "nhan": "Chiều cao làm việc",
+     "chu": "18,1 m, chỗ tay với tới",
+     "mau": "#b9a3dd"
+    }
+   ],
+   "sau": [
+    "Vặn bóng đèn ở 18 m: được, giơ tay là tới. Đứng thoải mái khoan tường ở 18 m: mỏi, vì mũi khoan ngang đỉnh đầu trở lên. Trèo sang mái 18 m: không, sàn giỏ còn thấp hơn 2 m.",
+    "So hai báo giá thì phải bắt bên bán ghi rõ là số nào. Có nơi đem chiều cao làm việc của mình ra đọ với chiều cao sàn giỏ của xe khác."
+   ],
+   "nguon": "Theo bảng thông số GKS18 (XGS5041JGKJ6)."
+  },
+  {
+   "loai": "the",
+   "h2": "200 kg trong giỏ chia thế nào?",
+   "doan": "Hãng cho tối đa 2 người và tổng 200 kg. Lấy mỗi thợ khoảng 70 kg mà tính:",
+   "the": [
+    [
+     "Hai thợ đi tay không",
+     "140 kg, dư 60 kg."
+    ],
+    [
+     "Hai thợ, máy khoan, hộp đồ",
+     "Đồ nghề chừng 20 kg thì tổng 160 kg, còn thoải mái."
+    ],
+    [
+     "Hai thợ, một cụm đèn 65 kg",
+     "205 kg, lố. Cho một người lên thì còn 135 kg, làm được."
+    ],
+    [
+     "Thợ nặng 90 kg",
+     "Hai người như vậy đã 180 kg. Cân thật, đừng tính theo đầu người."
+    ]
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Xe 6 mét, giỏ ra xa 12 mét",
+   "doan": "Trong phố, chỗ đỗ hiếm khi nằm ngay dưới chỗ làm. Bán kính 12 m gấp đôi chiều dài xe:",
+   "thanh": [
+    {
+     "so": 5.995,
+     "nhan": "Chiều dài xe",
+     "chu": "5,995 m"
+    },
+    {
+     "so": 12,
+     "nhan": "Bán kính làm việc",
+     "chu": "12 m, tính từ tâm mâm quay"
+    },
+    {
+     "so": 2.07,
+     "nhan": "Bề ngang xe",
+     "chu": "2,07 m"
+    }
+   ],
+   "sau": [
+    "Đỗ dọc theo vỉa hè, tâm quay cách hông xe khoảng 1 m, nên tính từ hông ra còn chừng 11 m. Đây là số ước lượng ở tư thế với xa nhất.",
+    "Lúc với 12 m thì giỏ không thể ở độ cao 18,1 m. Mỗi độ cao có tầm với riêng, nằm trên biểu đồ tầm với của hãng. Chúng tôi chưa có bản biểu đồ đúng mã này để đăng, nên anh chị hãy yêu cầu nó cùng báo giá."
+   ],
+   "nguon": "Kích thước và bán kính theo bảng thông số GKS18."
+  },
+  {
+   "loai": "goi",
+   "cau": "Đỗ ở đây có với tới chỗ kia không? Chụp cho chúng tôi một tấm, ghi khoảng cách và chiều cao, chúng tôi tính giúp.",
+   "zalo": "Nhờ tính tầm với"
+  },
+  {
+   "loai": "anh",
+   "h2": "Xe GKS18 có gì trên lưng?",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/ket-qua-0006-vietnhatcorp_e1c691029f7d4c89a891c9cd3d84d654_grande.jpg",
+     "alt": "Xe nâng người 18m XCMG GKS18 màu trắng nhìn từ hông, cần gập, giỏ ở đuôi xe",
+     "h3": "Cần ba khúc thụt vào nhau, giỏ xoay được",
+     "doan": [
+      "Mâm quay đặt sau cabin, quay 360° liên tục. Giỏ ở đuôi xoay thêm 122° về mỗi bên, nhờ vậy thợ quay mặt đúng vào tường mà không phải dời xe.",
+      "Có điều khiển không dây. Người đứng dưới vẫn cho giỏ hạ xuống được khi người trên giỏ cần giúp."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số GKS18 đầy đủ",
+   "ten": "Xe nâng người 18m XCMG GKS18",
+   "nhom": [
+    [
+     "LÀM VIỆC TRÊN CAO",
+     [
+      [
+       "Chiều cao làm việc tối đa",
+       "18,1 m"
+      ],
+      [
+       "Chiều cao sàn giỏ tối đa",
+       "16,1 m"
+      ],
+      [
+       "Bán kính làm việc tối đa",
+       "12 m"
+      ],
+      [
+       "Tải trọng giỏ",
+       "200 kg"
+      ],
+      [
+       "Số người tối đa",
+       "2 người"
+      ],
+      [
+       "Quay toa",
+       "±360° liên tục"
+      ],
+      [
+       "Xoay giỏ",
+       "±122°"
+      ],
+      [
+       "Kiểu cần",
+       "Ống lồng 3 khúc"
+      ],
+      [
+       "Điều khiển",
+       "Có điều khiển từ xa không dây"
+      ]
+     ]
+    ],
+    [
+     "XE NỀN",
+     [
+      [
+       "Mã xe",
+       "XGS5041JGKJ6"
+      ],
+      [
+       "Khung gầm",
+       "JX1041TCD26, 6 bánh"
+      ],
+      [
+       "Động cơ",
+       "JX4D30B6H, 85 kW"
+      ],
+      [
+       "Khí thải",
+       "Euro 5"
+      ],
+      [
+       "Dài × rộng × cao",
+       "5.995 × 2.070 × 2.950 mm"
+      ],
+      [
+       "Chiều dài cơ sở",
+       "2.800 mm"
+      ],
+      [
+       "Tình trạng",
+       "Nhập khẩu nguyên chiếc, mới 100%"
+      ],
+      [
+       "Bảo hành",
+       "Chính hãng, thời hạn theo hợp đồng"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ mẫu xe GKS18 tại VietNhatCorp. Độ xòe chân chống và tự trọng chưa có trong hồ sơ, hỏi thêm khi chốt.",
+   "sau": [
+    "Xe cao 2,95 m khi thu gọn. Hầm gửi xe, cổng ngõ thấp hơn 3 m thì gần như không vào được, đo trước cho chắc."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Lấy 15 m, 18 m hay 28 m?",
+   "doan": [
+    "<strong>Bản 15 m</strong> đủ khi việc chỉ quanh biển hiệu tầng 2, tầng 3 và đèn trong ngõ.",
+    "<strong>GKS18</strong> là cỡ dễ dùng nhất trong phố: tới được phần lớn cột đèn đường, xe vẫn dưới 6 m.",
+    "<strong>GKS28</strong> chỉ nên tính khi thường xuyên làm trên 18 m. Nó cao hơn 9,9 m nhưng với ngang chỉ hơn 2,6 m, tải giỏ vẫn 200 kg. Mua xe 28 m để mong chở được nhiều đồ hơn là mua nhầm."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lỗi hay gặp với xe nâng người trong phố",
+   "muc": [
+    "Chân chống đặt lên nắp cống hoặc gạch vỉa hè không kê lót. Dưới chân sụt một chút, trên giỏ nghiêng nhiều hơn hẳn.",
+    "Đứng lên thành giỏ hoặc bắc ghế trong giỏ để với thêm. Hết tầm thì hạ xuống, dời xe.",
+    "Làm gần dây điện mà nghĩ giỏ vỏ nhựa là an toàn. Phải có giấy thử cách điện mới được tính là cách điện.",
+    "Dùng giỏ kéo dây, kéo cành cây. Lực kéo ngang không nằm trong mức 200 kg."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn thứ cần đo trước khi gọi hỏi mua",
+   "cau": [
+    "Điểm cao nhất: tay với tới là đủ, hay phải đứng ngang tầm?",
+    "Khoảng cách từ chỗ đỗ được xe tới chân điểm làm.",
+    "Cân nặng thật của hai thợ và bộ đồ nghề nặng nhất.",
+    "Bề ngang đường còn lại sau khi xe đỗ và bung chân chống."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Thắc mắc quanh chiếc GKS18",
+   "cau": [
+    [
+     "Xe 18 m làm được tới tầng mấy?",
+     "Với nhà mỗi tầng cao khoảng 3,3 m, sàn giỏ 16,1 m nằm trên sàn tầng 5, chưa tới sàn tầng 6. Trừ hao khoảng lùi thì nên tính cho tầng 4, tầng 5."
+    ],
+    [
+     "GKS18 và XGS5041JGKJ6 có phải một xe không?",
+     "Phải. GKS18 là tên gọi bán hàng, XGS5041JGKJ6 là mã xe trên giấy tờ. Khi ký hợp đồng nên ghi cả hai."
+    ],
+    [
+     "Quay 360° liên tục nghĩa là sao?",
+     "Mâm quay đi mãi một chiều được, không phải quay ngược lại khi hết vòng. Tuy vậy vẫn phải nhìn vật cản và chân chống trước khi quay."
+    ],
+    [
+     "Một người có tự làm được không?",
+     "Không nên. Luôn cần người dưới đất trông chân chống, chắn đường và cầm điều khiển khi có sự cố."
+    ],
+    [
+     "Lắp giỏ lên xe cẩu có rẻ hơn không?",
+     "Đã có sẵn xe cẩu và thỉnh thoảng mới lên cao thì có. Làm trên cao hằng ngày thì xe chuyên dùng nhanh và gọn hơn. Bài về giỏ nâng người ở dưới nói rõ điều kiện lắp."
+    ],
+    [
+     "Mua kèm cần giấy gì?",
+     "CO, CQ của xe, hồ sơ đăng ký, đăng kiểm và giấy kiểm định an toàn thiết bị nâng người. Thiếu tờ nào thì hỏi trước khi trả tiền."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So thêm vài xe cho chắc",
+   "link": [
+    [
+     "/products/xe-o-to-nang-nguoi-28m-xcmg-gks28",
+     "Khi 18 m chưa đủ cao",
+     "Xe ô tô nâng người 28m XCMG GKS28"
+    ],
+    [
+     "/products/xe-nang-nguoi-xcmg-15m",
+     "Việc thấp, trong ngõ",
+     "Xe nâng người XCMG 15m"
+    ],
+    [
+     "/products/xe-nang-nguoi-14m-socage",
+     "Nền xe Isuzu",
+     "Xe nâng người 14m SOCAGE gắn Isuzu"
+    ],
+    [
+     "/products/xe-nang-nguoi-12m-hyundai-everdigm",
+     "Hàng Hàn Quốc",
+     "Xe nâng người 12m Hyundai Everdigm HA1200M"
+    ],
+    [
+     "/collections/xe-nang-nguoi",
+     "Xem hết các cỡ",
+     "Danh mục xe nâng người"
+    ],
+    [
+     "/blogs/news/huong-dan-mua-gio-nang-nguoi-lap-xe-tai-cau",
+     "Tận dụng xe cẩu đang có",
+     "Giỏ nâng người lắp xe tải cẩu: giá và cách chọn"
+    ],
+    [
+     "/collections/phu-tung-phu-kien",
+     "Dây an toàn, phụ kiện",
+     "Phụ tùng xe cẩu"
+    ],
+    [
+     "/collections/xe-dongfeng",
+     "Cần cẩu hàng nhiều hơn",
+     "Xe cẩu tự hành Dongfeng"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Kể cho chúng tôi nghe chỗ khó với nhất của anh chị",
+   "phu": "Một tấm ảnh, chiều cao và khoảng cách đỗ xe là đủ để biết GKS18 có làm được không.",
+   "ly_do": [
+    "Tính theo chiều cao sàn giỏ chứ đừng nhìn mỗi số to trên quảng cáo",
+    "Báo trước chỗ xe không với tới",
+    "Tư vấn miễn phí, so cả phương án lắp giỏ lên xe cẩu",
+    "Trả lời bằng thông số trên hồ sơ xe"
+   ],
+   "tags": "xe nâng người 18m XCMG | GKS18 | XGS5041JGKJ6 | chiều cao làm việc và sàn giỏ | xe nâng người sửa đèn đường",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
