@@ -76,3 +76,7 @@ Tiêu đề, câu hỏi, câu dẫn không chép giữa các trang. Đổi thứ
 2. Trùng `updated_at_luc_soan` thì đăng bằng `publish_from_repo`, sha256 tính từ file HTML trên nhánh main. Khác thì so bài trên web với bài lúc soạn, trang đã bị người khác sửa thì để lại và ghi vào `cho-xu-ly.md`.
 3. Đổi tên trang theo cột `ten_moi`. Dòng không có slug là trang đã đăng, chỉ còn đổi tên.
 4. Đăng xong thì xoá dòng đó khỏi `cho-dang.csv` và ghi `da-lam.csv`. Trang còn nằm trong `cho-dang.csv` thì không soạn lại.
+
+## Số liệu lệch nhau thì theo catalogue
+
+Chủ web đã chốt ngày 28/12/2026: số trong bài cũ khác catalogue hãng của đúng mã máy thì dùng số catalogue, không hỏi lại. Không có catalogue đúng mã thì giữ số hồ sơ cũ và ghi vào `cho-xu-ly.md`. Ảnh không khớp bản trong catalogue (khác số trục, khác mã) thì không dùng.

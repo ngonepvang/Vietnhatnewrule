@@ -1,0 +1,377 @@
+{
+ "url": "/products/xe-tai-dongfeng-b180-dai-10m",
+ "type": "product",
+ "id": "1046906140",
+ "breadcrumb": [
+  [
+   "/collections/xe-chuyen-dung",
+   "Xe chuyên dùng"
+  ],
+  "Dongfeng B180 thùng dài"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Gọi là thùng 10 mét, thùng đóng thật dài 9,5 hoặc 9,7 m",
+   "so": [
+    [
+     "8",
+     "tấn",
+     "Hạng tải tên gọi"
+    ],
+    [
+     "9,7",
+     "m",
+     "Thùng dài nhất hay đóng"
+    ],
+    [
+     "180",
+     "PS",
+     "Máy Cummins ISB180-50"
+    ],
+    [
+     "8",
+     "số",
+     "Hộp số 8JS85TE-C"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Dongfeng B180 8 tấn thùng 10m</strong> là xe tải 2 chân thùng dài, máy Cummins 180 mã lực, nhập khẩu nguyên chiếc qua Hoàng Huy. Chúng tôi đóng thùng kín, mui bạt, lửng và cánh dơi trên nền này, dài 9,5 m hoặc 9,7 m.",
+    "Xe sinh ra cho hàng nhẹ mà choán chỗ: mút, bao bì, đồ nhựa, linh kiện, hàng pallet. Ai chở sắt, gạch, nước uống thì thùng dài chỉ tốn tiền, vì đủ cân từ lúc mới xếp được nửa sàn."
+   ],
+   "ten_hop": "Đúng xe",
+   "hop": [
+    "Hàng cồng kềnh, tổng mỗi chuyến dưới 8 tấn",
+    "Chạy kho tới kho, đường rộng, có bến nhận",
+    "Muốn xe 2 chân cho nhẹ tiền lốp và phí"
+   ],
+   "ten_khong": "Sai xe",
+   "khong": [
+    "Hàng nặng như thép cuộn, xi măng, gạch",
+    "Giao trong phố, ngõ, chợ",
+    "Đường đèo hẹp, cua tay áo nhiều"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng thùng 9,5 m, xếp kiểu này 14 pallet, kiểu kia 16",
+   "doan": [
+    "Pallet thông dụng cỡ 1,2 × 1,0 m. Xếp hai dãy thẳng giống nhau thì cạnh 1,2 m chiếm hết chiều dài thùng. Xoay ngang một dãy, bề rộng vẫn vừa mà số pallet tăng lên:"
+   ],
+   "thanh": [
+    {
+     "so": 14,
+     "nhan": "14 pallet",
+     "chu": "thùng 9,5 m, hai dãy xếp giống nhau",
+     "mau": "#d6c8ee"
+    },
+    {
+     "so": 16,
+     "nhan": "16 pallet",
+     "chu": "thùng 9,5 m, xoay ngang một dãy",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 16,
+     "nhan": "16 pallet",
+     "chu": "thùng 9,7 m, hai dãy xếp giống nhau",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 17,
+     "nhan": "17 pallet",
+     "chu": "thùng 9,7 m, xoay ngang một dãy",
+     "mau": "#7c3aed"
+    }
+   ],
+   "sau": [
+    "Thùng dài hơn 20 cm được thêm một tới hai pallet, tùy cách xếp. Kho nào chỉ xúc pallet được một chiều thì không xoay dãy được, khi đó 9,7 m đáng tiền hơn hẳn. Đi 25 chuyến một tháng, hơn hai pallet mỗi chuyến là thêm 50 pallet.",
+    "Pallet 1,1 × 1,1 m thì hai cỡ thùng đều xếp 16 cái. Nhớ ghi vào hợp đồng chiều dài lọt lòng, đo từ vách trước tới mặt trong cửa sau, vì 10 cm hụt đi là mất nguyên một hàng."
+   ],
+   "nguon": "Phép xếp tính trên bề rộng lòng thùng 2,35 m của xe B180 đã đóng. Chưa trừ nẹp, đệm và khe hở lúc xe nâng thao tác."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Muốn chở đủ 8 tấn thì xe được nặng bao nhiêu",
+   "doan": "Xe tải 2 trục chạy đường bộ nặng tối đa 16 tấn. Lấy số đó trừ hàng, trừ ba người, ra phần dành cho xe và thùng:",
+   "ten": "Tính ngược từ mức 16.000 kg",
+   "cot": [
+    "Hàng muốn chở",
+    "Ba người",
+    "Xe và thùng nặng tối đa"
+   ],
+   "hang": [
+    [
+     "7.000 kg",
+     "195 kg",
+     "8.805 kg"
+    ],
+    [
+     "7.500 kg",
+     "195 kg",
+     "8.305 kg"
+    ],
+    [
+     "8.000 kg",
+     "195 kg",
+     "7.805 kg"
+    ],
+    [
+     "8.500 kg",
+     "195 kg",
+     "7.305 kg"
+    ]
+   ],
+   "nguon": "Giới hạn 16 tấn cho xe 2 trục: Thông tư 39/2024/TT-BGTVT. Các phép trừ do chúng tôi tính, không phải thông số của một xe cụ thể.",
+   "sau": [
+    "Thùng kín tôn dày, thêm vách ngăn, thêm bửng nâng thì xe nặng lên từng trăm ký, hàng tụt xuống từng đó. Hồ sơ chúng tôi đang có cho trang này chưa ghi khối lượng bản thân của bản thùng dài. Vì vậy hãy xem giấy chứng nhận của chính chiếc xe, đừng tin chữ “8 tấn” trên bảng giá."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Hàng cỡ nào, một kiện nặng bao nhiêu? Chúng tôi vẽ thử cách xếp trong thùng 9,5 m và 9,7 m.",
+   "zalo": "Gửi cỡ kiện hàng"
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn kiểu thùng, bốn kiểu dùng",
+   "the": [
+    [
+     "Thùng kín",
+     "Hàng sợ mưa, sợ mất: điện tử, quần áo, chuyển phát. Nặng nhất trong bốn loại nếu làm dày."
+    ],
+    [
+     "Thùng mui bạt",
+     "Rẻ và nhẹ hơn, bốc được từ hông. Chạy đường dài phải kiểm dây bạt mỗi lần dừng."
+    ],
+    [
+     "Thùng lửng",
+     "Chở ống nhựa, khung thép nhẹ, hàng bốc bằng cẩu. Hàng phải chằng và che riêng."
+    ],
+    [
+     "Thùng cánh dơi",
+     "Hai bên mở lên, xe nâng xếp pallet từ hông trong vài phút. Hợp kho có sân rộng, trần cao. Đổi lại đắt và cơ cấu mở cần bảo dưỡng."
+    ]
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Mỗi pallet được nặng tới đâu",
+   "doan": "Chia 8 tấn cho số pallet xếp được:",
+   "thanh": [
+    {
+     "so": 571,
+     "nhan": "571 kg",
+     "chu": "khi xếp 14 pallet",
+     "mau": "#f9a825"
+    },
+    {
+     "so": 500,
+     "nhan": "500 kg",
+     "chu": "khi xếp 16 pallet",
+     "mau": "#1a3c6e"
+    },
+    {
+     "so": 470,
+     "nhan": "470 kg",
+     "chu": "khi xếp 17 pallet",
+     "mau": "#5f94c9"
+    }
+   ],
+   "sau": "Pallet nào cũng dưới 470 kg thì lấy thùng 9,7 m và xếp cho kín. Pallet nặng 700 kg trở lên thì mới xếp 11 cái đã đủ tải, cả hai cỡ thùng đều thừa sàn. Lúc đó nên hỏi xe 3 chân.",
+   "nguon": "8.000 ÷ 14 ≈ 571 kg; 8.000 ÷ 16 = 500 kg; 8.000 ÷ 17 ≈ 470 kg; 8.000 ÷ 700 ≈ 11,4 pallet."
+  },
+  {
+   "loai": "bang",
+   "h2": "Máy, số và gầm B180",
+   "ten": "Dongfeng B180 4×2",
+   "nhom": [
+    [
+     "ĐỘNG CƠ",
+     [
+      [
+       "Mã máy",
+       "Cummins ISB180-50, Euro 5"
+      ],
+      [
+       "Dung tích",
+       "5.900 cm³, 6 xi lanh, tăng áp"
+      ],
+      [
+       "Công suất",
+       "180 PS"
+      ],
+      [
+       "Mô-men xoắn",
+       "700 Nm tại 1.500 vòng/phút"
+      ]
+     ]
+    ],
+    [
+     "TRUYỀN ĐỘNG, GẦM",
+     [
+      [
+       "Hộp số",
+       "8JS85TE-C, 8 số tiến, 2 số lùi"
+      ],
+      [
+       "Cầu trước / cầu sau",
+       "7 tấn / 13 tấn, cầu láp"
+      ],
+      [
+       "Tỷ số truyền cầu sau",
+       "5.29"
+      ],
+      [
+       "Lốp",
+       "10.00R20"
+      ],
+      [
+       "Hệ thống lái",
+       "Trục vít, có trợ lực thủy lực"
+      ],
+      [
+       "Phanh",
+       "Tang trống dẫn động khí nén"
+      ],
+      [
+       "Thùng dầu",
+       "200 lít"
+      ]
+     ]
+    ],
+    [
+     "THÙNG VÀ CABIN",
+     [
+      [
+       "Chiều dài thùng nhận đóng",
+       "9,5 m hoặc 9,7 m"
+      ],
+      [
+       "Kiểu thùng",
+       "Kín, mui bạt, lửng, cánh dơi"
+      ],
+      [
+       "Cabin",
+       "D530, lật được, 3 chỗ, có giường nằm"
+      ],
+      [
+       "Ghế lái",
+       "Chỉnh 4 hướng"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ Dongfeng B180 tại VietNhatCorp. Bản thùng dài cần đối chiếu lại dung tích thùng dầu, tỷ số cầu và kích thước trên giấy của xe giao.",
+   "sau": [
+    "Các món như ABS, cảm biến lùi, cảnh báo áp suất lốp, màn hình giải trí thay đổi theo lô nhập. Lên cabin bật thử từng món, có gì ghi nấy vào biên bản giao xe."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Xe dài thì lái khác",
+   "doan": [
+    "Cộng cabin và thùng, chiếc này dài khoảng 12 m, ngang với xe 3 chân. Lúc rẽ phải, bánh sau cắt vào trong nhiều hơn anh chị nghĩ. Mở rộng vòng cua, nhìn gương phải, để ý xe máy chen vào khe.",
+    "Đuôi thùng nhô ra sau cầu sau khá nhiều, quay đầu là đuôi văng sang bên kia. Đứng sát tường rồi đánh hết lái là cách nhanh nhất để móp góc thùng.",
+    "Máy 180 mã lực kéo xe 16 tấn được khoảng 11 mã lực mỗi tấn. Đường bằng chạy êm. Lên dốc dài thì phải kiên nhẫn, về số sớm trước khi máy đuối."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi xưởng cắt thép, chốt bốn điều",
+   "cau": [
+    "Lọt lòng thùng dài, rộng, cao bao nhiêu? Dung sai cho phép mấy phân?",
+    "Xe sau đóng thùng nặng bao nhiêu, giấy ghi chở được bao nhiêu kg?",
+    "Dầm sàn cách nhau bao xa, xe nâng có chạy lên sàn được không?",
+    "Kho nhận hàng có bến cao bằng sàn xe không? Lệch 10 cm là khổ người bốc."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn lỗi khi xếp thùng dài",
+   "muc": [
+    "Dồn hàng nặng vào cuối thùng. Đầu xe bị bênh, lái mất cảm giác.",
+    "Xếp cao một bên cho dễ lấy, vào cua xe nghiêng hẳn.",
+    "Để khoảng trống giữa hai chồng hàng mà không chèn. Phanh gấp là đổ dây chuyền.",
+    "Tự nối dài thùng sau khi đăng ký. Ra đăng kiểm sẽ bị trả về."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Vẫn là B180, hoặc xe lớn hơn",
+   "link": [
+    [
+     "/products/dongfeng-b180-gan-cau-hlc-5014-5-tan",
+     "B180 thùng 6,6 m, tự bốc hàng",
+     "B180 gắn cẩu Hyundai Everdigm 5 tấn"
+    ],
+    [
+     "/products/dongfeng-b180-gan-kanglim-ks1056-5-tan",
+     "B180 cẩu 6 đốt, với 15,5 m",
+     "B180 gắn cẩu Kanglim KS1056"
+    ],
+    [
+     "/products/xe-tai-thung-lung-cho-lap-cau-chenglong-6x4",
+     "Hàng nặng tới 13,95 tấn, thùng 9,53 m",
+     "Chenglong 3 chân thùng lửng"
+    ],
+    [
+     "/products/dongfeng-b180-gan-cau-hlc-7016-6-tan",
+     "B180 lắp cẩu với 16,2 m",
+     "B180 gắn cẩu Hyundai Everdigm 6 tấn"
+    ],
+    [
+     "/collections/xe-chuyen-dung",
+     "Bồn, rác, cứu hộ",
+     "Xe chuyên dùng"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Còn thắc mắc về B180 thùng dài",
+   "cau": [
+    [
+     "Có thùng đúng 10 mét không?",
+     "Cách gọi 10 m là làm tròn. Cỡ chúng tôi nhận đóng là 9,5 m và 9,7 m. Báo giá nào ghi 10 m thì hỏi đó là lọt lòng hay phủ bì."
+    ],
+    [
+     "Xe này chở 10 tấn được không?",
+     "Xe 2 trục nặng tối đa 16 tấn. Chở 10 tấn thì xe và thùng chỉ được nặng khoảng 5,8 tấn, thùng dài không thể nhẹ tới vậy. Chở 10 tấn nên xem xe 3 chân."
+    ],
+    [
+     "Máy Cummins trên xe này sửa có dễ không?",
+     "ISB là dòng máy phổ biến, nhiều xưởng xe tải biết làm. Khi mua phụ tùng, đọc mã ISB180-50 thay vì chỉ nói máy B180."
+    ],
+    [
+     "Bằng C1 lái được xe này không?",
+     "Không. C1 chỉ tới 7.500 kg khối lượng toàn bộ. Xe cỡ này cần hạng C."
+    ],
+    [
+     "Đóng thùng mất bao lâu?",
+     "Tùy kiểu thùng và việc của xưởng lúc đó. Cánh dơi lâu hơn mui bạt. Ngày giao cả xe lẫn giấy tờ phải ghi vào hợp đồng."
+    ],
+    [
+     "Hỏi giá thì cần nói gì?",
+     "Kiểu thùng, chiều dài lọt lòng, loại hàng. Gọi 0918 666 480, chúng tôi báo riêng tiền xe nền và tiền thùng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đo pallet rồi hãy chọn thùng",
+   "phu": "Nhắn cỡ pallet, cân nặng mỗi kiện và kho nhận hàng. Chúng tôi đề xuất chiều dài thùng, kiểu mở cửa và báo giá.",
+   "ly_do": [
+    "Nhận đóng thùng kín, mui bạt, lửng, cánh dơi",
+    "Ghi rõ kích thước lọt lòng trong hợp đồng",
+    "Bảo hành, bảo dưỡng định kỳ",
+    "Tư vấn đăng ký, đăng kiểm và trả góp"
+   ],
+   "tags": "Dongfeng B180 8 tấn thùng 10m | xe tải Dongfeng thùng dài 9m7 | B180 thùng kín | xe tải thùng cánh dơi",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
