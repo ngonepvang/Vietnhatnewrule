@@ -51,7 +51,7 @@ Trước khi giao file:
 - Sau khi giao file: Ghi 1 dòng xác nhận đầu ra và in lại tóm tắt 10 trường khối biên tập + bảng mục 16.3 trong chat.
 
 ## 7. Chế độ Tự động xuất bản (có điều kiện an toàn)
-- **Điều kiện:** chỉ tự xuất bản khi đạt đủ mục 0 `kiem_tra.py noi-dung` và `kiem_tra.py van-phong` không có `CHẶN`. **10 URL đầu của mỗi đợt sửa hàng loạt phải trình duyệt trước.**
+- **Điều kiện:** chỉ tự xuất bản khi đạt đủ mục 0, `kiem_tra.py noi-dung` và `kiem_tra.py van-phong` không có `CHẶN`. **10 URL đầu của mỗi đợt sửa hàng loạt phải trình duyệt trước.**
 - Người dùng đã cấp toàn quyền biên tập, xử lý ảnh và xuất bản bài lên `vietnhatcorp.net` qua MCP (`haravan-vietnhat` + `fb-web-bridge`).
 - Khi nhận yêu cầu viết hoặc cập nhật **Product / Blog / Page / Collection**, tự động thực thi trọn chuỗi từ đầu đến cuối mà **không hỏi xin phép trung gian**:
   1. Tra `phan-vai-url.csv`, rồi `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` (hoặc cấu trúc cụm tương ứng) để chống ăn thịt từ khóa. Đọc bản live và sao lưu.
