@@ -1,5 +1,5 @@
 # INSTRUCTION v6.0 — BẢN TỔNG (content layer) · vietnhatcorp.net
-Phiên bản: v6.0.14 · 27/12/2026
+Phiên bản: v6.0.15 · 27/12/2026
 Tầng trình bày nằm ở `Haravan.md` (v6.H). Bộ nạp nằm ở `00-LOAD-mrtu.md`.
 
 ## ▶️ 0. Vai của file này
@@ -219,7 +219,7 @@ Lưu ý trụ Trust: minh bạch dữ liệu thể hiện bằng **ghi tên tài
 ## ▶️ 12. Thiết lập Haravan (chỉ Product)
 
 - **Variants:** đổi "Default Title" thành tên cấu hình thật. Tuyệt đối không để lộ "Default Title" — hỏng schema sản phẩm. Nhiều cấu hình → tách biến thể theo dung tích/hãng/đời.
-- **Price:** giá bán = số thật; nếu là khoảng giá thì điền mức sàn. Không để 0 hoặc trống. Giá so sánh để trống nếu không khuyến mãi; khi có thì phải **cao hơn** giá bán. Khoảng giá đầy đủ vẫn hiển thị trong HTML mô tả **khi đã có số thật**; chưa có số thì không viết dòng giá nào trong bài.
+- **Price:** có giá chốt → nhập số thật; khoảng giá → nhập mức sàn. Sản phẩm tư vấn chưa có giá công khai thì ô Price để `0`, web tự hiện **"Liên hệ"**. **Cấm** nhập giá giả (1đ, 1.000đ) và cấm viết "0đ" trong bài, bảng, Title hay Meta; trong bài ghi "Liên hệ". Giá so sánh để trống nếu không khuyến mãi; khi có thì phải **cao hơn** giá bán. Khoảng giá đầy đủ vẫn hiển thị trong HTML mô tả **khi đã có số thật**; chưa có số thì không viết dòng giá nào trong bài.
 - **SKU:** mã quản lý nội bộ.
 - **Tồn kho:** xe nhập theo đơn → để trống "Có quản lý tồn kho".
 - **Blog / Article (`/blogs/news/...`):** **Cấm gắn `Tags` hệ thống trên Haravan** (luôn để trống `tags: ""` trong Haravan Admin và khi gọi `haravan_create_article` / `haravan_update_article`) để không sinh các trang `/blogs/news/tagged/...` (gây thin content, chia loãng liên kết nội bộ và lỗi hiển thị).
@@ -277,7 +277,7 @@ Không đạt bất kỳ dòng nào → ghi `⚠️ Chưa đủ điều kiện x
 - **C15** EEAT đủ 4 trụ.
 - **C16** Không suy diễn thông số. Chỗ thiếu đã bỏ dòng/khối theo 10.1; không còn câu "minh bạch dữ liệu" kiểu "Đang cập nhật" trong bài; không còn ô bảng trống.
 - **C17** Đã dùng hết ảnh người dùng cấp; **không dùng trùng lặp 1 ảnh quá 1 lần trong thân bài** (không trùng URL, không trùng bản `/files/` ↔ `/products/`, không dùng ảnh lật mirror); ALT có từ khoá và khớp số liệu catalogue.
-- **C18** Product: đã nêu Variants (không lộ "Default Title") / Price (số thật) / SKU / Tồn kho.
+- **C18** Product: đã nêu Variants (không lộ "Default Title") / Price (số thật, hoặc `0` để web hiện "Liên hệ") / SKU / Tồn kho.
 - **C19** Có ngày cập nhật.
 - **C20** Lệnh HTML: đã nạp v6.H và **đã kiểm vai file** (L2.1), đã ghi dòng xác nhận nạp, đã chạy bảng kiểm **P1–P22** và không còn mã lỗi.
 - **C21** Thân bài không chứa bất kỳ chuỗi cấm nào ở 10.1 (Đang cập nhật · CẦN BỔ SUNG · CẦN TẠO · cần xác minh · chờ catalog · theo Map · TBD · N/A · `[ ]` · `…` thay số · ô bảng trống).
@@ -329,6 +329,7 @@ Không cần sửa `mrtu-v6.1-everdigm.md`, `mrtu-v6.2-soosan.md`, `mrtu-v6.3-ma
 
 ## ▶️ 21. Nhật ký
 
+- **27/12/2026 — v6.0.15.** Chốt quy tắc giá "Liên hệ" cho sản phẩm tư vấn (mục 12, C18); hết mâu thuẫn với AGENTS và sitemap xe cứu hoả.
 - **27/12/2026 — v6.0.14.** Thêm luật an toàn dữ liệu (mục 13, C23–C25) trỏ về `LUAT_AN_TOAN_DU_LIEU.md`; chốt `phan-vai-url.csv` là sổ từ khoá chính (mục 5.1); đồng bộ số bản `Haravan.md` 6.H.6 ở mục 14.
 - **23/12/2026 — v6.0.13.** Bổ sung luật **cấm dùng ảnh trùng lặp** tại mục 10 và `C17` Quality Gate: trong thân bài tuyệt đối không dùng 1 ảnh gốc quá 1 lần (kể cả khác URL `/files/` vs `/products/` hoặc ảnh lật mirror); đồng bộ ALT ảnh theo thông số chuẩn catalogue.
 - **14/12/2026 — v6.0.12.** Bổ sung 3 luật chống ăn thịt bắt buộc tại mục 5.1 (Luật từ đồng nghĩa `xe tải gắn cẩu = xe cẩu tự hành = xe cẩu thùng = xe tải cẩu`; Luật ranh giới thương mại `Collection tải trọng` vs kiến thức `Pillar phân khúc`; Luật anchor text tự nhiên cấm lọt chữ `"Pillar..."` lên web) và dẫn chiếu bắt buộc tới `SKILL_Xe_Tai_Gan_Cau_Sitemap.md`.

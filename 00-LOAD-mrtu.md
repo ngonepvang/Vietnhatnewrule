@@ -20,7 +20,7 @@ Ghép: BASE + tên file. Tên file phải khớp tuyệt đối, sai 1 ký tự 
 | `PHAN_VAI_TU_KHOA_VIETNHATCORP.md` | Luật phân vai, chuyển quyền từ khoá 3 nấc, luật link, thứ tự triển khai | `—` |
 | `kiem_tra.py` | Script kiểm bài trước khi ghi web và kiểm repo trước khi gộp | `—` |
 | `README.md` | Kim chỉ nam khởi đầu & Checklist 5 bước chống ăn thịt từ khoá | `—` |
-| `mrtu-v6.0-core.md` | Bản TỔNG v6.0.14: intent · kiến trúc URL · hệ lệnh · chống ăn thịt (luật đồng nghĩa & ranh giới 15T) · luật khuyết dữ liệu (10.1) · Quality Gate C1–C25 | `~~6.0` |
+| `mrtu-v6.0-core.md` | Bản TỔNG v6.0.15: intent · kiến trúc URL · hệ lệnh · chống ăn thịt (luật đồng nghĩa & ranh giới 15T) · luật khuyết dữ liệu (10.1) · Quality Gate C1–C25 | `~~6.0` |
 | `Haravan.md` | Tầng TRÌNH BÀY v6.H.6 (SKILL): thẻ/CSS inline · bảng màu · typography · thư viện HTML · CTA · khối chốt · định mức chữ · bảng kiểm **P1–P22** | `~~6.H` |
 | `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` | Sitemap tổng & Sổ đăng ký từ khoá 10 tầng cụm **Xe tải gắn cẩu** (bắt buộc tra trước khi viết/sửa bất kỳ URL xe tải gắn cẩu nào) | `—` |
 | `nghien-cuu-tu-khoa-xe-tai-gan-cau.md` | Nghiên cứu từ khoá tổng thể (GSC + Suggest VN + Ma trận đồng nghĩa `tự hành / cẩu thùng / tải cẩu`) & `bo_tu_khoa_xe_tai_gan_cau.csv` | `—` |
