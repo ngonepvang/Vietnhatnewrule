@@ -1,0 +1,456 @@
+{
+ "url": "/products/cau-xich-65-tan-xgc65",
+ "type": "product",
+ "id": "1069723237",
+ "breadcrumb": [
+  [
+   "/collections/cau-xich",
+   "Cẩu bánh xích"
+  ],
+  "Cẩu bánh xích 65 tấn XCMG XGC65"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Thân máy để nguyên hai dải xích vẫn dưới 30 tấn khi lên xe chở",
+   "so": [
+    [
+     "65",
+     "tấn",
+     "Nâng tối đa, ở tầm 3,5 m"
+    ],
+    [
+     "52",
+     "m",
+     "Cần chính nối hết"
+    ],
+    [
+     "29,5",
+     "tấn",
+     "Kiện nặng nhất khi chở"
+    ],
+    [
+     "0,06",
+     "MPa",
+     "Áp lực trung bình lên nền"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh xích 65 tấn XCMG XGC65</strong> có cần chính 13–52 m, cần phụ 7–16 m, toàn máy nặng 49,2 tấn. Đây là cỡ mà nhiều đội chọn khi muốn máy bánh xích nhưng vẫn phải đổi công trình vài lần mỗi năm.",
+    "Xin nói trước điểm yếu: ra tới tầm 12 m, máy còn 12,2 tấn. Ai hay đặt cấu kiện 15–20 tấn ở khoảng đó thì nên xem cỡ lớn hơn, đừng cố."
+   ],
+   "ten_hop": "Vừa tay với",
+   "hop": [
+    "Nhà xưởng, cầu nhỏ, trạm bơm, kênh mương",
+    "Nền đất, ruộng, bãi bồi khó vào bằng bánh lốp",
+    "Đội phải chuyển máy giữa các công trình"
+   ],
+   "ten_khong": "Hụt sức với",
+   "khong": [
+    "Cấu kiện trên 11 tấn ở tầm 12 m",
+    "Lắp dựng cao hơn tầm cần 52 m mà hàng vẫn nặng",
+    "Việc xong trong ngày: cẩu bánh lốp tiện hơn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Không phải tháo xích để chở",
+   "doan": [
+    "Mỗi lần đổi bãi, tháo rồi ghép hai dải xích là khâu mất công. Với XGC65, thân máy, hai dải xích và đoạn cần gốc đi chung một kiện. So kiện này với hai máy lớn hơn cùng dòng, cũng để nguyên xích:"
+   ],
+   "thanh": [
+    {
+     "so": 29.5,
+     "nhan": "29,5 tấn",
+     "chu": "XGC65"
+    },
+    {
+     "so": 41.2,
+     "nhan": "41,2 tấn",
+     "chu": "XGC85"
+    },
+    {
+     "so": 44.7,
+     "nhan": "44,7 tấn",
+     "chu": "XGC100A"
+    }
+   ],
+   "sau": [
+    "Dưới 30 tấn thì dễ tìm xe chở và đỡ lo cầu yếu hơn hẳn. Tới bãi, máy tự bò xuống, dựng khung chữ A bằng cần gốc rồi mới ghép tiếp. Kiện vẫn rộng 3,49 m, nên phải hỏi giấy phép chở hàng quá khổ trước ngày đi."
+   ],
+   "nguon": "Theo mục vận chuyển trong catalogue XGC65, XGC85 và XGC100A của XCMG."
+  },
+  {
+   "loai": "anh",
+   "h2": "Máy thật nhìn gần",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-cau-xich-65-tan-xcmg-xgc65_a392e90337544f4fb0ef993aca2e421e.jpg",
+     "alt": "Đuôi cẩu bánh xích 65 tấn XCMG XGC65 với các khối đối trọng ghi 2,0 tấn và 1,95 tấn",
+     "h3": "Đọc số ngay trên đuôi máy",
+     "doan": "Mâm dưới cùng ghi 4,3 tấn, bốn khối hai bên mỗi khối 2 tấn, ba khối giữa 1,95 tấn. Cộng lại khoảng 18,2 tấn, đúng như catalogue. Xem máy ở bãi, cứ đếm tám khối này trước."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/xe-cau-xich-65-tan-xcmg_grande.jpg",
+     "alt": "Cẩu bánh xích XCMG XGC65 đậu tại bãi, nhìn từ phía dải xích",
+     "h3": "Guốc xích rộng 760 mm",
+     "doan": "Mỗi dải có 63 guốc. Bản rộng cộng với gầm dài 5,85 m giúp máy ép lên nền 0,06 MPa, khoảng 6 tấn trên mỗi mét vuông. Nhìn guốc mòn, nứt mép hay thiếu bu lông là biết máy đã đi nhiều chưa."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/cau-banh-xich-65-tan__1__grande.png",
+     "alt": "Cẩu bánh xích 65 tấn XGC65 với móc chính và móc phụ đầu cần",
+     "h3": "Hai móc, một nút chuyển",
+     "doan": "Móc chính treo ở đầu cần, móc nhẹ treo trên puly đơn dài 1,1 m. Chuyển giữa hai móc bằng một nút trong cabin, đỡ mất công luồn lại cáp khi đổi từ hàng nặng sang hàng nhẹ.",
+     "chu_thich": "Ảnh minh họa sản phẩm."
+    }
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Lùi ra thì còn nâng được bao nhiêu?",
+   "doan": "Sức nâng của cần chính, tính bằng tấn. Chỗ gạch ngang là ngoài phạm vi cho phép.",
+   "ten": "Bảng tải cần chính XGC65 (tấn)",
+   "cot": [
+    "Tầm với",
+    "Cần 13 m",
+    "25 m",
+    "37 m",
+    "52 m"
+   ],
+   "hang": [
+    [
+     "3,5 m",
+     "65",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "6 m",
+     "31,9",
+     "29,3",
+     "–",
+     "–"
+    ],
+    [
+     "8 m",
+     "21",
+     "20,5",
+     "18,6",
+     "–"
+    ],
+    [
+     "10 m",
+     "15,5",
+     "15,3",
+     "14,4",
+     "–"
+    ],
+    [
+     "12 m",
+     "12,2",
+     "12",
+     "11,5",
+     "10,6"
+    ],
+    [
+     "16 m",
+     "–",
+     "8,2",
+     "7,9",
+     "7,3"
+    ],
+    [
+     "20 m",
+     "–",
+     "6,1",
+     "5,7",
+     "5,3"
+    ],
+    [
+     "26 m",
+     "–",
+     "–",
+     "3,9",
+     "3,4"
+    ],
+    [
+     "30 m",
+     "–",
+     "–",
+     "3",
+     "2,6"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "–",
+     "1,3"
+    ]
+   ],
+   "nguon": "Trích catalogue XCMG XGC65. Chỉ dùng để chọn máy, lúc cẩu phải theo bảng tải của máy.",
+   "sau": "Để ý cột 13 m và 25 m gần bằng nhau từ tầm 8 m trở ra. Vì vậy lắp sẵn cần 25 m cho cả đợt thường tiện hơn, khỏi hạ cần nối thêm giữa chừng."
+  },
+  {
+   "loai": "goi",
+   "cau": "Muốn biết XGC65 vào được công trình của mình không? Chụp đường vào và chỗ đặt máy gửi chúng tôi.",
+   "zalo": "Gửi ảnh mặt bằng"
+  },
+  {
+   "loai": "the",
+   "h2": "Mang XGC65 đi làm việc gì?",
+   "the": [
+    [
+     "Lao dầm cầu nhỏ",
+     "Dầm 14 tấn chỉ nên đặt trong tầm 10 m, cần 25 m trở xuống. Dầm nặng hơn thì phải hai máy hoặc cỡ lớn hơn."
+    ],
+    [
+     "Trạm bơm, thủy điện nhỏ",
+     "Đường vào thường là đất. Máy leo dốc 30%, nhưng đoạn trơn vẫn phải rải đá trước."
+    ],
+    [
+     "Dựng khung nhà máy",
+     "Kèo 7 tấn ở tầm 16 m vừa trong bảng khi lắp cần 37 m. Nhớ trừ móc và dây."
+    ],
+    [
+     "Cẩu cọc, cẩu lồng thép",
+     "Hãng có tùy chọn đầu gắn khung ép cọc và tời thả rơi tự do khi móc không tải. Cần thì đặt từ đầu."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số XCMG XGC65",
+   "ten": "Cẩu bánh xích 65 tấn XCMG XGC65",
+   "nhom": [
+    [
+     "SỨC NÂNG VÀ CẦN",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "65 tấn / 3,5 m"
+      ],
+      [
+       "Mô-men tải lớn nhất",
+       "227,5 tấn·m"
+      ],
+      [
+       "Cần chính",
+       "13 – 52 m"
+      ],
+      [
+       "Góc nâng cần",
+       "-3° đến 80°"
+      ],
+      [
+       "Cần phụ",
+       "7 – 16 m, góc 10° hoặc 30°"
+      ],
+      [
+       "Nâng lớn nhất, cần phụ",
+       "12 tấn"
+      ],
+      [
+       "Puly đơn đầu cần",
+       "1,1 m, nâng tối đa 12 tấn"
+      ],
+      [
+       "Móc",
+       "65 / 32 / 16 / 8 tấn, móc 65 tấn nặng 0,66 tấn"
+      ]
+     ]
+    ],
+    [
+     "TỐC ĐỘ VÀ TỜI",
+     [
+      [
+       "Tốc độ dây nâng hàng",
+       "Tối đa 125 m/phút"
+      ],
+      [
+       "Tốc độ dây nâng cần",
+       "Tối đa 87 m/phút"
+      ],
+      [
+       "Tốc độ quay",
+       "2,45 vòng/phút"
+      ],
+      [
+       "Tốc độ di chuyển",
+       "1,37 km/h"
+      ],
+      [
+       "Tời chính / tời phụ",
+       "Lực kéo 8 tấn, cáp 22 mm, dài 200 m / 130 m"
+      ],
+      [
+       "Tời nâng hạ cần",
+       "Lực kéo 6 tấn, cáp 20 mm × 103 m"
+      ]
+     ]
+    ],
+    [
+     "MÁY VÀ GẦM",
+     [
+      [
+       "Động cơ",
+       "Weichai WP7G270E301, 199 kW tại 2.000 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.200 N·m tại 1.200–1.500 vòng/phút"
+      ],
+      [
+       "Khí thải",
+       "China III / Euro IIIA"
+      ],
+      [
+       "Thùng nhiên liệu",
+       "400 lít"
+      ],
+      [
+       "Đối trọng",
+       "18,2 tấn"
+      ],
+      [
+       "Trọng lượng vận hành",
+       "49,2 tấn, cần 13 m và móc 65 tấn"
+      ],
+      [
+       "Áp lực trung bình lên nền",
+       "0,06 MPa"
+      ],
+      [
+       "Khả năng leo dốc",
+       "30%"
+      ],
+      [
+       "Bề ngang khi làm việc",
+       "4,56 m, kể cả hai dải xích"
+      ],
+      [
+       "Kiện lớn nhất khi chở",
+       "29,5 tấn, 12,04 × 3,49 × 3,36 m"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu kỹ thuật XGC65 của XCMG. Trang bị có thể khác theo đơn hàng."
+  },
+  {
+   "loai": "chu",
+   "h2": "Tính thử một lần chuyển bãi",
+   "doan": [
+    "Kiện thân máy 29,5 tấn đi một xe. Đối trọng, các đốt cần, móc và cần phụ cộng lại khoảng 24 tấn, theo bảng khối lượng từng món của hãng, chưa kể dây neo và chốt. Như vậy đủ cấu hình thường là hai chuyến xe tải nặng.",
+    "Nếu việc chỉ dùng tới cần 25 m thì để bớt đốt cần ở nhà. Đối trọng thì phải mang đủ, vì tài liệu XGC65 không có bảng tải cho trường hợp thiếu."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Xem lại bốn thứ rồi hẵng đặt",
+   "cau": [
+    "Hàng nặng nhất cộng 0,66 tấn móc có nằm trong bảng tải không?",
+    "Một năm chuyển bãi mấy lần, đường vào có chỗ nào hẹp hơn 3,5 m?",
+    "Có cần tời thả rơi tự do hay đầu gắn khung ép cọc không?",
+    "Thợ lái đã quen máy dùng PLC và bộ báo tải chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lỗi hay gặp trên máy bánh xích cỡ này",
+   "muc": [
+    "Làm khi hai dải xích chưa đẩy ra hết. Bảng tải lập cho khổ làm việc 4,56 m.",
+    "Quay nhanh khi đang treo hàng xa. Hàng văng ra là tầm với tự tăng.",
+    "Đứng sát mương nước vì thấy nền khô mặt.",
+    "Bỏ qua đèn đỏ. Khi đèn đỏ sáng, tải đã vượt 100% và máy tự ngắt chiều nguy hiểm."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem thêm trước khi quyết",
+   "link": [
+    [
+     "/products/can-cau-banh-xich-xgc50",
+     "Hàng nhẹ hơn nữa",
+     "Cẩu bánh xích 50 tấn XCMG XGC50"
+    ],
+    [
+     "/products/cau-banh-xich-75-tan",
+     "Nhỉnh hơn 10 tấn",
+     "Cẩu bánh xích 75 tấn XCMG XGC75"
+    ],
+    [
+     "/products/cau-xich-85-tan-xgc85",
+     "Hay đặt hàng ở tầm 12 m",
+     "Cẩu bánh xích 85 tấn XCMG XGC85"
+    ],
+    [
+     "/pages/cau-banh-lop-cau-banh-xich",
+     "Chưa chọn được loại gầm",
+     "Phân biệt cẩu bánh lốp và cẩu bánh xích"
+    ],
+    [
+     "/collections/cau-xich",
+     "Toàn bộ mẫu",
+     "Danh mục cẩu bánh xích"
+    ],
+    [
+     "/collections/cau-lop",
+     "Việc ngắn ngày",
+     "Danh mục cẩu bánh lốp"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Chở và bốc hàng nhẹ",
+     "Xe tải gắn cẩu"
+    ],
+    [
+     "https://drive.google.com/file/d/1Ng8fslNdIONe_uDjVi8oxDhddJ_jOi6k/view?usp=sharing",
+     "Tài liệu của hãng, 22 trang",
+     "Catalogue XGC65"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ máy hỏi gì về XGC65?",
+   "cau": [
+    [
+     "Cẩu 65 tấn này có vào ruộng được không?",
+     "Máy ép nền khoảng 6 tấn mỗi mét vuông, nhẹ hơn các cỡ trên. Ruộng còn nước vẫn phải trải tấm thép hoặc đắp đường tạm."
+    ],
+    [
+     "Cần phụ 16 m nâng được bao nhiêu?",
+     "Với cần chính 25 m, góc lệch 10°, tầm 14 m, cần phụ 16 m nâng 5,3 tấn. Mức 12 tấn chỉ có ở đoạn cần phụ ngắn 7 m."
+    ],
+    [
+     "Lắp máy có cần gọi cẩu phụ không?",
+     "Khung chữ A tự dựng được. Khối đối trọng nặng nhất là mâm 4,3 tấn, nên một cẩu nhỏ là đủ để phụ lắp."
+    ],
+    [
+     "Phụ tùng của XGC65 có dùng chung với máy khác?",
+     "Hãng cho dùng chung cần phụ, puly đơn, đối trọng và móc trong các máy XGC dưới 100 tấn. Nên so mã trước khi lắp."
+    ],
+    [
+     "Bảo dưỡng hằng ngày có khó không?",
+     "Hãng thiết kế để một thợ tới được các điểm bảo dưỡng hằng ngày trong 30 phút. Ở bãi bùn, nên thêm bước rửa gầm xích cuối ca."
+    ],
+    [
+     "Có nhận máy mới và giấy tờ đầy đủ không?",
+     "Chúng tôi cung cấp máy mới kèm giấy tờ xuất xưởng. Trước khi đặt cọc, hãy gọi 0918 666 480 để hỏi đời máy và thời gian giao."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Sắp chuyển bãi hay sắp mua máy đầu tiên?",
+   "phu": "Kể đường vào, loại nền và cấu kiện nặng nhất. Chúng tôi nói rõ XGC65 làm được tới đâu.",
+   "tags": "cẩu bánh xích 65 tấn XCMG | XGC65 | bảng tải XGC65 | cẩu xích 65 tấn | catalogue XGC65",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

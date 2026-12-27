@@ -1,0 +1,375 @@
+{
+ "url": "/products/xe-cho-rac-5-khoi-isuzu",
+ "type": "product",
+ "id": "1068929954",
+ "breadcrumb": [
+  [
+   "/collections/xe-mt",
+   "Xe môi trường"
+  ],
+  "Xe chở rác Isuzu 5 khối"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Dài 5,11 mét, tự gắp thùng 240–660 lít, vào được khu dân cư",
+   "anh": {
+    "src": "https://file.hstatic.net/200000335365/file/__t__ch__r_c_5_kh_i_isuzu_mh_grande.jpg",
+    "alt": "Xe chở rác Isuzu 5 khối nền QKR 230 nhìn từ đầu xe"
+   },
+   "so": [
+    [
+     "5",
+     "khối",
+     "Thùng chứa inox 430"
+    ],
+    [
+     "1.200",
+     "kg",
+     "Tải trọng cho phép"
+    ],
+    [
+     "5,11",
+     "m",
+     "Dài toàn xe"
+    ],
+    [
+     "1,88",
+     "m",
+     "Rộng toàn xe"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe chở rác Isuzu 5 khối</strong> đóng trên nền QLR77FE5, tên thương mại sơn trên cửa là QKR 230. Xe có càng gắp thùng ở đuôi, hợp với việc đi từng ngõ, gom về điểm tập kết.",
+    "Người mua hay chỉ nhìn chữ 5 khối. Với xe này, con số quyết định lại là 1.200 kg. Rác nhẹ thì đầy thùng mới hết tải, rác ướt thì hết tải khi thùng còn vơi."
+   ],
+   "hop": [
+    "Khu dân cư, chung cư, trường học, bệnh viện",
+    "Nhà máy có rác bao bì, rác văn phòng",
+    "Tổ thu gom nối giữa ngõ và điểm tập kết"
+   ],
+   "khong": [
+    "Chợ, nhà hàng nhiều rác ướt, rác thực phẩm",
+    "Tuyến dài, bãi rác xa, mỗi chuyến phải chở nhiều",
+    "Chở xà bần, đất đá, phế liệu nặng"
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Xem kỹ phần thùng và đuôi xe",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/xe_ch__r_c_5_kh_i_isuzu_grande.jpg",
+     "alt": "Càng gắp thùng rác thủy lực phía đuôi xe chở rác Isuzu 5 khối",
+     "h3": "Càng gắp ba xi lanh",
+     "doan": "Ba xi lanh lo ba việc: kẹp, nâng, lật. Càng nhận thùng nhựa 240 lít tới 660 lít. Khi xem xe nên mang đúng loại thùng của đơn vị ra thử, vì vành thùng mỗi nơi mỗi khác."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/__t__ch__r_c_5_kh_i_isuzu_grande.jpg",
+     "alt": "Xe chở rác Isuzu QKR 230 nhìn ngang, hộp nút bấm ở đuôi",
+     "h3": "Bấm nút trong cabin và ở đuôi",
+     "doan": "Xe có bộ điều khiển tự động trong cabin. Chiếc trong ảnh còn hộp nút bấm và cụm tay gạt ngay đuôi, người đứng gắp thùng tự thao tác được. Trên nóc là xi lanh đẩy cơ cấu ép.",
+     "chu_thich": "Xe trong ảnh đã dán tem của đơn vị sử dụng."
+    }
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đầy 5 khối thì mỗi khối chỉ được nặng 240 kg",
+   "doan": [
+    "Xe nặng tối đa 4.990 kg khi đã có người và rác. Trừ xác xe và ba người, phần dành cho rác còn chưa tới một phần tư:"
+   ],
+   "thanh": [
+    {
+     "so": 3595,
+     "nhan": "3.595 kg",
+     "chu": "xác xe, gồm thùng và càng gắp"
+    },
+    {
+     "so": 1200,
+     "nhan": "1.200 kg",
+     "chu": "rác được phép chở"
+    },
+    {
+     "so": 195,
+     "nhan": "195 kg",
+     "chu": "ba người trên cabin"
+    }
+   ],
+   "sau": [
+    "Lấy 1.200 chia cho 5 khối ra 240 kg mỗi khối. Đổi sang thùng nhựa: khoảng 20 thùng 240 lít là đầy xe, với điều kiện mỗi thùng nặng chừng 58 kg. Cân thử vài thùng trên tuyến trước khi đặt xe sẽ biết ngay có hợp không."
+   ],
+   "nguon": "3.595, 1.200 và 4.990 kg lấy từ tem tải trọng trên cửa xe trong ảnh. 195 kg là phần còn lại, tính cho 3 người."
+  },
+  {
+   "loai": "goi",
+   "cau": "Tuyến gom bao nhiêu thùng, loại 240 hay 660 lít? Chúng tôi tính số chuyến mỗi ca cho xe 5 khối.",
+   "zalo": "Tính số chuyến"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Lên xe 6 khối cuốn ép có đáng không?",
+   "doan": "Hơn nhau một khối trên giấy, nhưng hai xe khác hẳn nền xe và cách nén rác.",
+   "ten": "Hai xe rác Isuzu đang bán",
+   "cot": [
+    "Mục",
+    "Chở rác 5 khối",
+    "Cuốn ép 6 khối"
+   ],
+   "hang": [
+    [
+     "Nền xe",
+     "QLR77FE5",
+     "NQR75HE5A"
+    ],
+    [
+     "Tải trọng",
+     "1.200 kg",
+     "3.250 kg"
+    ],
+    [
+     "Tổng trọng lượng",
+     "4.990 kg",
+     "8.490 kg"
+    ],
+    [
+     "Dài toàn xe",
+     "5,11 m",
+     "7,25 m"
+    ],
+    [
+     "Rộng toàn xe",
+     "1,88 m",
+     "2,26 m"
+    ]
+   ],
+   "nguon": "Số liệu từ trang sản phẩm của từng xe tại VietNhatCorp.",
+   "sau": [
+    "Xe cuốn ép chở nặng gấp 2,7 lần nhưng dài thêm hơn hai mét. Đường rộng, bãi xa thì xe to đỡ tốn chuyến. Ngõ nhỏ, quay đầu chật thì xe 5 khối mới vào nổi."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng thông số xe rác 5 khối",
+   "ten": "Xe chở rác Isuzu QLR77FE5 5 khối",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Xe cơ sở",
+       "Isuzu QLR77FE5, Euro 5"
+      ],
+      [
+       "Động cơ",
+       "4JH1E5NC, tăng áp"
+      ],
+      [
+       "Công suất",
+       "120 PS"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "5.110 × 1.880 × 2.600 mm"
+      ],
+      [
+       "Trọng lượng bản thân",
+       "3.595 kg"
+      ],
+      [
+       "Tải trọng cho phép",
+       "1.200 kg"
+      ],
+      [
+       "Trọng lượng toàn bộ",
+       "4.990 kg"
+      ],
+      [
+       "Số chỗ ngồi",
+       "3 người"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "94 km/h"
+      ],
+      [
+       "Trang bị cabin",
+       "Điều hòa, radio"
+      ],
+      [
+       "Năm sản xuất",
+       "2025, xe mới 100%, lắp ráp tại Việt Nam"
+      ]
+     ]
+    ],
+    [
+     "THÙNG VÀ THỦY LỰC",
+     [
+      [
+       "Dung tích thùng",
+       "5 m³"
+      ],
+      [
+       "Vật liệu thùng",
+       "Inox 430; đáy, vách, xương dày 3 mm"
+      ],
+      [
+       "Mối hàn",
+       "Hàn MAG, khí CO₂ bảo vệ"
+      ],
+      [
+       "Cơ cấu ép",
+       "Thủy lực, điều khiển tự động"
+      ],
+      [
+       "Càng gắp",
+       "3 xi lanh: nâng, lật, kẹp"
+      ],
+      [
+       "Thùng nhựa phù hợp",
+       "240 – 660 lít"
+      ],
+      [
+       "Bơm thủy lực",
+       "Bơm bánh răng 1 cấp"
+      ],
+      [
+       "Áp suất tối đa",
+       "220 bar"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp, trọng lượng bản thân theo tem trên cửa xe. Khi nhận xe đối chiếu giấy đăng kiểm."
+  },
+  {
+   "loai": "chu",
+   "h2": "Thùng inox 430 bền tới đâu?",
+   "doan": [
+    "Inox 430 chịu nước rác tốt hơn thép sơn nhiều, nhưng không phải loại miễn gỉ. Nước rác đọng ở góc và chân mối hàn lâu ngày vẫn ố, rồi rỗ.",
+    "Mỗi cuối ca xịt nước sạch, mở chỗ thoát cho ráo hết. Làm đều việc này có tác dụng hơn hẳn vài tháng mới đánh rửa một lần. Khi nhận xe, soi mối hàn bên trong đáy thùng trước, đó là chỗ rò sớm nhất."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn tuyến hợp với xe 5 khối",
+   "the": [
+    [
+     "Ngõ và phố nhỏ",
+     "Xe rộng 1,88 m. Trừ gương và người đi kèm, ngõ nên thoáng khoảng 2,5 m trở lên mới gắp thùng thoải mái."
+    ],
+    [
+     "Chung cư, khu đô thị",
+     "Thùng 660 lít để sẵn dưới tầng rác. Xe cao 2,6 m, đo cửa hầm trước rồi hãy tính chuyện vào tận nơi."
+    ],
+    [
+     "Trường học, bệnh viện",
+     "Gom rác sinh hoạt thông thường. Rác y tế nguy hại phải đi bằng xe và đơn vị có phép riêng."
+    ],
+    [
+     "Khu công nghiệp",
+     "Rác bao bì nhẹ nên dễ đầy thùng trước khi hết tải. Đây là việc tận dụng được trọn 5 khối."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi chốt xe, đi một vòng tuyến gom",
+   "cau": [
+    "Một thùng rác đầy trên tuyến nặng bao nhiêu kg, có vượt 58 kg cho thùng 240 lít không?",
+    "Chỗ hẹp nhất và cổng thấp nhất là bao nhiêu mét?",
+    "Từ điểm cuối tuyến tới nơi đổ rác mấy km, một ca đi được mấy chuyến?",
+    "Vành thùng nhựa đang dùng có khớp với càng gắp không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Tai nạn hay xảy ra ở đuôi xe",
+   "muc": [
+    "Đứng sau hoặc dưới càng khi thùng đang được nâng. Thùng 660 lít tuột kẹp là rơi thẳng xuống.",
+    "Thò tay gỡ rác kẹt lúc cơ cấu ép còn chạy. Phải ngắt bơm, tắt máy trước.",
+    "Thấy thùng còn vơi thì chất thêm rác ướt cho đầy. Xe quá tải dù chưa chạm miệng thùng.",
+    "Chạy đường khi càng chưa thu hết, hoặc rác nhô khỏi thành thùng."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xe rác khác cỡ, khác việc",
+   "link": [
+    [
+     "/products/xe-cuon-ep-rac-6-khoi-isuzu",
+     "Cần chở 3 tấn mỗi chuyến",
+     "Xe cuốn ép rác Isuzu 6 khối"
+    ],
+    [
+     "/products/xe-cho-rac-thung-roi-9-khoi",
+     "Để thùng lại, chở luân phiên",
+     "Xe chở rác thùng rời 9 khối"
+    ],
+    [
+     "/products/xe-cuon-ep-rac-22-khoi-hino",
+     "Chở đường dài về bãi",
+     "Xe cuốn ép rác Hino 22 khối"
+    ],
+    [
+     "/collections/xe-thu-gom-rac-dien",
+     "Ngõ quá nhỏ cho xe tải",
+     "Xe thu gom rác điện"
+    ],
+    [
+     "/collections/xe-mt",
+     "Xem cả nhóm",
+     "Danh mục xe môi trường"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Đơn vị vệ sinh thường hỏi",
+   "cau": [
+    [
+     "Xe rác 5 khối chở được mấy tấn?",
+     "1,2 tấn, tức 1.200 kg. Tổng trọng lượng xe đầy tải, kể cả ba người, là 4.990 kg."
+    ],
+    [
+     "Một chuyến gom được bao nhiêu thùng 240 lít?",
+     "Tính theo thể tích là khoảng 20 thùng đầy. Rác nặng thì phải dừng sớm hơn để khỏi quá tải."
+    ],
+    [
+     "Đây có phải xe cuốn ép rác không?",
+     "Không cùng loại. Xe này có cơ cấu ép thủy lực trong thùng để nén bớt. Xe cuốn ép có lưỡi cuốn và tấm ép ở đuôi, nén mạnh hơn, xe cũng to và nặng hơn."
+    ],
+    [
+     "Bảo hành thế nào?",
+     "12 tháng hoặc 30.000 km, tùy điều kiện nào tới trước. Hỏi rõ phần xe nền và phần thùng, thủy lực bảo hành ở đâu."
+    ],
+    [
+     "QLR77FE5 và QKR 230 là hai xe khác nhau?",
+     "Không. QLR77FE5 là mã trên giấy tờ, QKR 230 là tên thương mại dán trên cửa xe."
+    ],
+    [
+     "Có giao xe về tỉnh không?",
+     "Có, giao toàn quốc và hỗ trợ đăng ký, đăng kiểm. Gọi 0918 666 480 để hỏi xe đang có và lịch giao."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "5 khối đủ dùng hay phải lên 6 khối cuốn ép?",
+   "phu": "Cho biết số thùng mỗi ngày, bề rộng ngõ và quãng đường tới nơi đổ. Tuyến hợp xe nhỏ thì không cần mua xe to.",
+   "ly_do": [
+    "Xe nền Isuzu mới 100%, đủ hồ sơ",
+    "Chứng từ, kiểm định đầy đủ khi giao xe",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Hướng dẫn vận hành càng gắp và cơ cấu ép",
+    "Bảo hành 12 tháng hoặc 30.000 km"
+   ],
+   "tags": "xe chở rác Isuzu 5 khối | xe rác Isuzu QKR 230 | xe chở rác 5m3 | xe rác QLR77FE5 | xe gom rác khu dân cư",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

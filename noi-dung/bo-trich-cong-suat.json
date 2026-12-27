@@ -1,0 +1,340 @@
+{
+ "url": "/products/bo-trich-cong-suat",
+ "type": "product",
+ "id": "1069766895",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-phu-kien",
+   "Phụ tùng - phụ kiện"
+  ],
+  "Bộ trích công suất PTO xe tải"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cóc trích lực: lấy sức động cơ để quay bơm cẩu, ben, bồn",
+   "so": [
+    [
+     "160–300",
+     "bar",
+     "Áp suất hệ thủy lực đi kèm, tùy loại"
+    ],
+    [
+     "500–1000",
+     "giờ",
+     "Một lần kiểm tra, siết bu lông"
+    ],
+    [
+     "3–5",
+     "năm",
+     "Tuổi thọ thường gặp"
+    ],
+    [
+     "2",
+     "bên",
+     "Trái hoặc phải hộp số, tùy hãng"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Bộ trích công suất PTO xe tải</strong>, thợ hay gọi là cóc trích lực hoặc con cóc, bắt vào hông hộp số. Nó lấy lực quay từ động cơ sang bơm thủy lực, nhờ vậy xe mới nâng được cẩu, ben hay bơm được bồn.",
+    "Khách gọi tới thường chỉ nói “xe Hino” hay “xe Dongfeng”. Chừng đó chưa đủ để báo giá. Cần thêm mã hộp số, vì cửa lắp và bánh răng làm riêng cho từng loại."
+   ],
+   "ten_hop": "Cần PTO khi",
+   "hop": [
+    "Đóng xe cẩu, xe ben, xe bồn, xe cứu hộ",
+    "Cóc cũ kêu, rỉ dầu, không đóng ngắt được",
+    "Đổi thiết bị sang loại dùng bơm thủy lực"
+   ],
+   "ten_khong": "Chưa cần thay khi",
+   "khong": [
+    "Chỉ rỉ dầu ở gioăng, bánh răng còn tốt",
+    "Cẩu yếu mà chưa đo áp bơm, chưa xem lọc dầu",
+    "Thiết bị có động cơ riêng để quay bơm"
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Bơm lắp thẳng hay qua trục các đăng?",
+   "doan": [
+    "Kiểu then hoa: bơm bánh răng cắm thẳng vào đầu ra của cóc. Gọn, ít khớp nối, nhưng cả cục bơm treo vào hộp số nên phải còn chỗ trống dưới gầm.",
+    "Kiểu trục các đăng: cóc ở một chỗ, bơm ở chỗ khác, nối bằng một trục. Hợp khi khung xe chật hoặc bơm to. Đổi lại có thêm khớp phải bơm mỡ và phải che trục cho an toàn.",
+    "Xe đang chạy kiểu nào thì lần thay nên giữ kiểu đó. Đổi kiểu thường kéo theo đổi bơm và làm lại giá đỡ."
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Một tên xe, ba hộp số, ba con cóc khác nhau",
+   "doan": [
+    "Chenglong H5 là ví dụ dễ thấy. Bản 240 dùng hộp số FAST 8JS85TC, bản 270 dùng 9JS119TA, bản 350 dùng 10JSD140T. Mỗi hộp số đi với một mã PTO riêng, không lắp lẫn.",
+    "Nói “cho tôi con cóc xe H5” thì xác suất nhầm rất cao. Chụp cái tem trên vỏ hộp số mất một phút, còn tháo ra lắp lại là mất cả buổi xe nằm."
+   ],
+   "nguon": "Theo bảng tra PTO theo hộp số của VietNhatCorp."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Tra thử ba bản Chenglong H5",
+   "ten": "PTO theo hộp số Chenglong H5",
+   "cot": [
+    "Bản xe",
+    "Hộp số",
+    "Mã PTO"
+   ],
+   "hang": [
+    [
+     "H5-240",
+     "FAST 8JS85TC",
+     "HWP-F34/31TQ"
+    ],
+    [
+     "H5-270",
+     "FAST 9JS119TA",
+     "HWP-F15/65TQ"
+    ],
+    [
+     "H5-350",
+     "FAST 10JSD140T",
+     "HWP-F15/70TQ-09D"
+    ]
+   ],
+   "nguon": "Bảng tham khảo. Nhà máy có thể đổi hộp số theo năm, phải xem tem trên xe.",
+   "sau": [
+    "Hyundai, JAC, Howo, Thaco và các bản Dongfeng khác xem ở bài <a href=\"/blogs/news/cach-chon-pto-theo-hop-so\" style=\"color:#1a3c6e;font-weight:bold;\">cách chọn PTO theo hộp số</a>."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chưa biết hộp số mã gì? Gửi ảnh tem hoặc số VIN, chúng tôi tra loại cóc trích lực cho xe.",
+   "zalo": "Nhờ tra mã PTO"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Áp suất cao thì cóc phải khỏe hơn bao nhiêu?",
+   "doan": "Hệ thủy lực trên xe chuyên dùng thường nằm trong khoảng 160–300 bar. Giữ nguyên cỡ bơm, lực vặn đặt lên cóc tăng theo áp suất:",
+   "thanh": [
+    {
+     "so": 300,
+     "nhan": "300 bar",
+     "chu": "nặng gần gấp đôi mức 160 bar"
+    },
+    {
+     "so": 160,
+     "nhan": "160 bar",
+     "chu": "mức thấp trong khoảng này"
+    }
+   ],
+   "sau": [
+    "Đem cóc của xe ben cũ sang lắp cho cẩu chạy áp cao là chuyện hay gặp, và hay gãy răng. Hỏi áp suất cài đặt của thiết bị mới trước, rồi mới quyết có dùng lại cóc cũ không."
+   ],
+   "nguon": "Ước lượng: mô-men quay bơm tỉ lệ thuận với áp suất khi giữ nguyên bơm, chưa tính hiệu suất."
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn con cóc, đoán hộp số",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/coc-trich-luc-pto__1__grande.png",
+     "alt": "Sáu kiểu cóc trích lực cho xe Hino và Isuzu với mặt bích khác nhau",
+     "h3": "Mặt bích mỗi loại một kiểu",
+     "doan": "Sáu con cóc trong hình là sáu hình mặt bích, sáu vị trí lỗ bu lông. Có con lắp sẵn bơm ở đuôi. Thấy lỗ bắt vừa cũng chưa đủ, răng bên trong còn phải khớp.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/coc-trich-luc-pto__4__grande.png",
+     "alt": "Minh họa cóc ben hai bánh răng, mặt bích đầu ra màu đồng",
+     "h3": "Bánh răng ăn vào hộp số",
+     "doan": "Phần răng nhô lên sẽ chui vào cửa hộp số. Đưa cóc cũ đi so thì đếm số răng, đo đường kính và xem răng thẳng hay răng nghiêng.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/coc-trich-luc-pto__3__grande.png",
+     "alt": "Minh họa bộ trích công suất có xi lanh đóng ngắt bên hông",
+     "h3": "Cụm đóng ngắt bên hông",
+     "doan": "Ống dài nằm cạnh thân là chỗ đẩy bánh răng vào khớp. Có loại chạy bằng hơi, bằng chân không hoặc bằng điện. Xe tải nhỏ không có bình hơi thì đừng đặt loại hơi.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông tin kỹ thuật chung",
+   "ten": "Bộ trích công suất PTO cho xe tải",
+   "nhom": [
+    [
+     "CẤU TẠO VÀ LẮP ĐẶT",
+     [
+      [
+       "Tên gọi khác",
+       "PTO, cóc trích lực, con cóc, cóc ben"
+      ],
+      [
+       "Chỗ lắp",
+       "Trên hộp số, bên phải hoặc bên trái tùy hãng"
+      ],
+      [
+       "Kiểu nối với bơm",
+       "Then hoa hoặc trục các đăng"
+      ],
+      [
+       "Bơm đi kèm",
+       "Chủ yếu là bơm bánh răng"
+      ],
+      [
+       "Vật liệu",
+       "Thép hợp kim"
+      ],
+      [
+       "Áp suất hệ thủy lực",
+       "160 – 300 bar, tùy loại"
+      ]
+     ]
+    ],
+    [
+     "SỬ DỤNG",
+     [
+      [
+       "Hãng xe thường lắp",
+       "Hino, Hyundai, Isuzu, Dongfeng, Mitsubishi Fuso"
+      ],
+      [
+       "Loại xe",
+       "Gắn cẩu, ben tự đổ, bồn xi téc, cứu hộ giao thông"
+      ],
+      [
+       "Kỳ kiểm tra",
+       "500–1000 giờ hoạt động"
+      ],
+      [
+       "Tuổi thọ thường gặp",
+       "3 – 5 năm, lâu hơn nếu giữ dầu tốt"
+      ],
+      [
+       "Giá tham khảo",
+       "Từ vài triệu đến vài chục triệu đồng, tùy xe và xuất xứ"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Thông tin chung cho nhóm sản phẩm. Mô-men, tỉ số truyền và chiều quay phải xem theo mã PTO cụ thể."
+  },
+  {
+   "loai": "the",
+   "h2": "Mỗi loại xe bắt cóc làm việc một kiểu",
+   "the": [
+    [
+     "Xe tải gắn cẩu",
+     "Chạy lâu, tải lên xuống liên tục. Cần cóc chịu được mô-men của bơm khi cẩu nâng nặng nhất."
+    ],
+    [
+     "Xe ben tự đổ",
+     "Chạy ngắn, mỗi chuyến vài phút. Chỗ hay hỏng là tài xế quên ngắt cóc rồi chạy đường."
+    ],
+    [
+     "Xe bồn xi téc",
+     "Quay đều suốt lúc hút xả. Chú ý nhiệt độ và mức dầu hộp số hơn là lực đỉnh."
+    ],
+    [
+     "Xe cứu hộ giao thông",
+     "Kéo tời giật cục, có lúc nặng đột ngột. Van an toàn của hệ thủy lực phải cài đúng."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Nghe tiếng này thì dừng máy",
+   "muc": [
+    "Tiếng rít hoặc gõ khi vừa đóng cóc: khe hở răng sai hoặc răng đã mẻ. Chạy cố là vụn thép rơi vào hộp số.",
+    "Đóng cóc khi chưa đạp hết côn. Răng va vào nhau, vài lần là sứt đầu răng.",
+    "Bu lông lỏng mà chỉ thấy rỉ dầu rồi châm thêm. Phải siết lại và xem gioăng.",
+    "Thò tay vào gần trục các đăng lúc cóc đang quay. Tắt máy rồi mới kiểm tra."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Gọi hỏi giá, chuẩn bị sẵn bốn thông tin",
+   "cau": [
+    "Hãng xe, đời xe và mã trên tem hộp số?",
+    "Cửa lắp cóc nằm bên trái hay bên phải?",
+    "Lắp cho cẩu, ben, bồn hay cứu hộ, áp suất bao nhiêu bar?",
+    "Có cần CO/CQ để làm hồ sơ không? Nói ngay từ đầu để báo đúng loại hàng."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đi thẳng tới loại cóc cho xe của mình",
+   "link": [
+    [
+     "/products/bo-trich-cong-suat-pto-hyva-isuzu",
+     "Xe Isuzu hộp số MYY",
+     "PTO Hyva 021204050 cho Isuzu"
+    ],
+    [
+     "/products/trich-cong-suat-hino",
+     "Xe Hino",
+     "Trích công suất Hino"
+    ],
+    [
+     "/blogs/news/cach-chon-pto-theo-hop-so",
+     "Dongfeng, Hyundai, JAC, Howo",
+     "Bảng tra PTO theo hộp số"
+    ],
+    [
+     "/products/bom-thuy-luc-cho-xe-tai-cau-gan-cau",
+     "Cần thay luôn bơm",
+     "Bơm thủy lực xe tải gắn cẩu"
+    ],
+    [
+     "/collections/phu-tung-phu-kien",
+     "Đồ khác cho xe cẩu",
+     "Danh mục phụ tùng - phụ kiện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi nhanh về cóc trích lực",
+   "cau": [
+    [
+     "PTO là gì?",
+     "Là viết tắt của Power Take-Off, tiếng Việt gọi là bộ trích công suất. Nó chuyển lực quay của động cơ qua hộp số sang bơm hoặc thiết bị gắn trên xe."
+    ],
+    [
+     "Giá một bộ PTO xe tải khoảng bao nhiêu?",
+     "Từ vài triệu đến vài chục triệu đồng. Chênh nhau nhiều vì hãng xe, loại hộp số, xuất xứ và có kèm bơm hay không."
+    ],
+    [
+     "Bao lâu phải bảo dưỡng?",
+     "Cứ 500–1000 giờ hoạt động thì xem dầu, siết bu lông, lau sạch quanh mặt bích. Xe chạy bồn hoặc cẩu cả ngày nên lấy mốc 500."
+    ],
+    [
+     "Mua cóc cũ tháo xe được không?",
+     "Được nếu đúng mã và răng chưa mòn lệch, nhưng khó biết đã chạy bao lâu. Xe làm việc hằng ngày thì nên lấy loại mới có giấy tờ."
+    ],
+    [
+     "Cẩu chậm có phải do cóc hỏng không?",
+     "Ít khi. Cóc hỏng thường kêu hoặc không quay hẳn. Cẩu chậm thì xem mức dầu thủy lực, lọc dầu và bơm trước."
+    ],
+    [
+     "VietNhatCorp có lắp giúp không?",
+     "Có. Chúng tôi lắp và hỗ trợ kỹ thuật tận nơi. Gọi 0918 666 480 hẹn trước để chuẩn bị đúng mã."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cóc hỏng, xe đang nằm chờ?",
+   "phu": "Gửi ảnh con cóc cũ và tem hộp số. Hỏng gioăng hay hỏng bánh răng, chúng tôi nói rõ trước khi báo giá.",
+   "ly_do": [
+    "Tra PTO theo mã hộp số, không báo theo tên xe",
+    "Có loại đủ CO/CQ cho khách cần hồ sơ",
+    "Lắp đặt, hỗ trợ kỹ thuật tận nơi",
+    "Tư vấn kèm bơm, van và trục các đăng",
+    "Có bảo hành"
+   ],
+   "tags": "bộ trích công suất PTO xe tải | cóc trích lực | con cóc xe ben | PTO là gì | cóc ben | PTO xe cẩu",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

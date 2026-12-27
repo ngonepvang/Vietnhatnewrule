@@ -1,0 +1,361 @@
+{
+ "url": "/products/bo-trich-cong-suat-pto-hyva-isuzu",
+ "type": "product",
+ "id": "1071594971",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-phu-kien",
+   "Phụ tùng - phụ kiện"
+  ],
+  [
+   "/collections/hyva",
+   "Hyva"
+  ],
+  "PTO Hyva cho xe Isuzu"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "PTO đóng ngắt bằng điện, lắp cho ba hộp số MYY của Isuzu",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/b__tr_ch_c_ng_su_t_pto_cho_xe_t_i_isuzu__6__9fa0df5b060346ecbe0532756a9c20cc.jpg",
+    "alt": "Bộ trích công suất PTO Hyva cho xe Isuzu, có cụm điện và giắc cắm"
+   },
+   "so": [
+    [
+     "200",
+     "Nm",
+     "Mô-men xoắn tối đa"
+    ],
+    [
+     "3",
+     "hộp số",
+     "MYY-6S, MYY-5T, MYY-6P"
+    ],
+    [
+     "730–821",
+     "vòng/phút",
+     "Khi động cơ quay 1.000 vòng/phút"
+    ],
+    [
+     "Trái",
+     "",
+     "Phía lắp, đầu ra quay về sau"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Bộ trích công suất PTO Hyva xe Isuzu</strong> mã 021204050 bắt vào hông trái hộp số, lấy lực từ hộp số để quay bơm thủy lực cho cẩu, ben, bơm bồn. Nó chỉ lắp được với hộp số MYY-6S, MYY-5T và MYY-6P.",
+    "Việc đầu tiên là chui xuống gầm chụp tem hộp số. Xe Isuzu nhưng hộp số không nằm trong ba mã trên thì đừng đặt bộ này, kể cả khi mặt bích nhìn hao hao."
+   ],
+   "ten_hop": "Đặt được khi",
+   "hop": [
+    "Tem hộp số ghi MYY-6S, MYY-5T hoặc MYY-6P",
+    "Bơm cần dưới 200 Nm ở áp suất làm việc",
+    "Bên trái hộp số còn chỗ, bơm quay về phía sau"
+   ],
+   "ten_khong": "Đừng đặt nếu",
+   "khong": [
+    "Hộp số mã khác, hoặc tem đã mất mà chưa tra lại",
+    "Thiết bị đòi mô-men lớn hơn 200 Nm",
+    "Khung xe hay ống xả chắn mất chỗ treo bơm"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng chân ga, hộp số MYY-5T quay bơm nhanh hơn 12%",
+   "doan": [
+    "Cùng một mã PTO nhưng tốc độ đầu ra đi theo hộp số. Để động cơ ở 1.000 vòng/phút, Hyva ghi hai mức:"
+   ],
+   "thanh": [
+    {
+     "so": 821,
+     "nhan": "821 vòng/phút",
+     "chu": "hộp số MYY-5T/5.315"
+    },
+    {
+     "so": 730,
+     "nhan": "730 vòng/phút",
+     "chu": "hộp số MYY-6S/5.979 và MYY-6P/5.979"
+    }
+   ],
+   "sau": [
+    "Bơm quay nhanh thêm 12% thì dầu ra cũng nhiều thêm chừng đó, cẩu hoặc ben chạy lẹ hơn. Vì vậy chép nguyên cỡ bơm từ xe MYY-6S sang xe MYY-5T là chưa chắc đúng, phải tính lại lưu lượng."
+   ],
+   "nguon": "Theo bảng thông số Hyva PTO 021204050."
+  },
+  {
+   "loai": "anh",
+   "h2": "Mở thùng ra kiểm những gì?",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/b__tr_ch_c_ng_su_t_pto_cho_xe_t_i_isuzu__4__7c531a6f881d4fb58a89d708cb392b6d.jpg",
+     "alt": "Tem Hyva có mã vạch và số sê-ri trên thân PTO",
+     "h3": "Tem xanh Hyva trên thân",
+     "doan": "Tem có mã hàng, số sê-ri và mã vạch, bắt đinh tán vào vỏ. So mã trên tem với 021204050 trong báo giá trước khi ký nhận, rồi chụp lại số sê-ri để dùng khi bảo hành."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/b__tr_ch_c_ng_su_t_pto_cho_xe_t_i_isuzu__3__cdbf4c1dc84643f68f4af8f94ec6180d.jpg",
+     "alt": "Bánh răng nghiêng và mặt bích của PTO Hyva lắp hộp số Isuzu",
+     "h3": "Bánh răng và mặt bích",
+     "doan": "Bánh răng này ăn thẳng vào bánh răng trong hộp số. Xem răng có mẻ, mặt bích có vết va đập không. Mặt bích xước sâu là dễ rỉ dầu hộp số về sau."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/b__tr_ch_c_ng_su_t_pto_cho_xe_t_i_isuzu__1__b7e3553013ed43ceada2a1da6b2956a8.jpg",
+     "alt": "Đầu ra lắp bơm của PTO Hyva, có lỗ bắt bu lông",
+     "h3": "Đầu ra bắt bơm",
+     "doan": "Trục ra nằm sâu trong vỏ, quanh miệng có lỗ bắt bơm. Đo số then và mặt bích của bơm đang có trước, đừng đợi xe lên cầu nâng mới biết lệch."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/b__tr_ch_c_ng_su_t_pto_cho_xe_t_i_isuzu__2__42bb332ffecc4dbd9644fe40a282e871.jpg",
+     "alt": "Sách hướng dẫn lắp đặt PTO của Hyva",
+     "h3": "Sách hướng dẫn đi kèm",
+     "doan": "Hyva dặn bỏ gioăng cũ, lau sạch mặt lắp và châm thêm dầu hộp số vì PTO cũng ăn dầu. Loại PTO không có phớt chặn dầu thì phải lắp bơm vào rồi mới chạy thử.",
+     "chu_thich": "Trang chụp là phần hướng dẫn chung của Hyva. Khi lắp theo đúng phần dành cho mã 021204050."
+    }
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "200 Nm thì kéo được bơm cỡ nào?",
+   "doan": "Lấy ví dụ bơm làm việc ở 200 bar. Bơm càng to thì PTO càng phải gồng:",
+   "thanh": [
+    {
+     "so": 200,
+     "nhan": "200 Nm",
+     "chu": "mức tối đa của PTO",
+     "mau": "#f9a825"
+    },
+    {
+     "so": 191,
+     "nhan": "khoảng 191 Nm",
+     "chu": "bơm 60 cc/vòng"
+    },
+    {
+     "so": 159,
+     "nhan": "khoảng 159 Nm",
+     "chu": "bơm 50 cc/vòng"
+    },
+    {
+     "so": 127,
+     "nhan": "khoảng 127 Nm",
+     "chu": "bơm 40 cc/vòng"
+    }
+   ],
+   "sau": [
+    "Bơm 60 cc ở 200 bar đã sát trần, chưa kể hao hụt. Hệ thống chạy áp cao hơn thì phải lùi cỡ bơm. Gửi tem bơm và áp suất cài đặt của cẩu, chúng tôi tính lại cho chắc."
+   ],
+   "nguon": "Ước lượng theo công thức: áp suất (bar) × dung tích bơm (cc) ÷ 62,8, chưa tính hiệu suất. Chỉ dùng để chọn sơ bộ."
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp tem hộp số Isuzu gửi qua Zalo. Khớp mã MYY thì chúng tôi báo giá luôn cả bộ lắp.",
+   "zalo": "Gửi ảnh tem hộp số"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Hyva 021204050",
+   "ten": "PTO Hyva 021204050 cho hộp số Isuzu",
+   "nhom": [
+    [
+     "BỘ TRÍCH CÔNG SUẤT",
+     [
+      [
+       "Mã PTO (chưa gồm bộ lắp)",
+       "021204050"
+      ],
+      [
+       "Mã bộ lắp đặt",
+       "021465005"
+      ],
+      [
+       "Kiểu đóng ngắt",
+       "Điện từ"
+      ],
+      [
+       "Mô-men xoắn tối đa",
+       "200 Nm"
+      ],
+      [
+       "Phía lắp trên hộp số",
+       "Bên trái"
+      ],
+      [
+       "Hướng đầu ra",
+       "Phía sau"
+      ],
+      [
+       "Chiều quay",
+       "Cw, theo chiều kim đồng hồ"
+      ]
+     ]
+    ],
+    [
+     "TỐC ĐỘ PTO KHI ĐỘNG CƠ 1.000 VÒNG/PHÚT",
+     [
+      [
+       "Hộp số MYY-6S/5.979",
+       "730 vòng/phút"
+      ],
+      [
+       "Hộp số MYY-5T/5.315",
+       "821 vòng/phút"
+      ],
+      [
+       "Hộp số MYY-6P/5.979",
+       "730 vòng/phút"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: bảng thông số Hyva PTO 021204050."
+  },
+  {
+   "loai": "chu",
+   "h2": "Hai mã hàng, đừng chỉ đặt một",
+   "doan": [
+    "021204050 là riêng cục PTO. Bộ lắp đặt mang mã khác, 021465005. Hai nơi báo giá chênh nhau thì xem dòng này trước, nhiều khi bên rẻ hơn chưa tính bộ lắp.",
+    "PTO đóng bằng điện nên trên cabin chỉ cần công tắc và dây, không phải kéo ống hơi. Xe đang có sẵn bộ khí nén thì hỏi thợ xem còn dùng lại được gì, đừng tháo bỏ vội."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bộ này hay lắp lên xe gì?",
+   "the": [
+    [
+     "Xe Isuzu gắn cẩu",
+     "Cẩu cần dầu đều khi ra cần và quay toa cùng lúc. Chọn bơm theo lưu lượng cẩu yêu cầu trước, rồi mới so với 200 Nm."
+    ],
+    [
+     "Xe ben",
+     "Bơm chỉ chạy lúc nâng thùng. Hạ xong phải ngắt PTO, chạy đường mà quên ngắt là cháy bơm."
+    ],
+    [
+     "Xe bồn, xe tưới cây",
+     "Bơm quay liên tục hàng chục phút. Nên hỏi kỹ mức tải khi chạy lâu, đừng lấy sát mức tối đa."
+    ],
+    [
+     "Xe ép rác, xe hút chất thải",
+     "Đóng ngắt nhiều lần trong ca. Giắc điện và dây phải đi chỗ khô, tránh nước rác nhỏ vào."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Kiểm bốn thứ trước khi chuyển tiền",
+   "cau": [
+    "Tem hộp số ghi đúng MYY-6S/5.979, MYY-5T/5.315 hay MYY-6P/5.979?",
+    "Bơm mấy cc, hệ thống chạy bao nhiêu bar, tính ra có dưới 200 Nm không?",
+    "Bơm đang có quay chiều nào, lắp vào đầu ra phía sau có vướng khung không?",
+    "Báo giá đã gồm bộ lắp 021465005, công tắc và dây điện chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Dễ hỏng hộp số nhất là lúc này",
+   "muc": [
+    "Bật PTO khi xe đang lăn bánh. Dừng hẳn, về số 0, rồi mới đóng.",
+    "Lắp xong không kiểm lại mức dầu hộp số. Thiếu dầu thì cả hộp số và PTO cùng mòn.",
+    "Dùng lại gioăng cũ, hoặc bôi keo thật dày thay gioăng.",
+    "Ép lắp cho hộp số khác mã. Khe hở răng sai là kêu, nóng rồi mẻ răng."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Lắp cùng hoặc thay cho bộ này",
+   "link": [
+    [
+     "/products/bo-trich-cong-suat",
+     "Hộp số không phải MYY, hoặc xe hãng khác",
+     "Bộ trích công suất PTO xe tải"
+    ],
+    [
+     "/blogs/news/cach-chon-pto-theo-hop-so",
+     "Muốn tự tra mã",
+     "Cách chọn PTO theo hộp số"
+    ],
+    [
+     "/products/ban-bom-ben-hyva-thuy-luc",
+     "Bơm cùng hãng",
+     "Bơm ben Hyva"
+    ],
+    [
+     "/collections/hyva",
+     "Đồ Hyva khác",
+     "Phụ tùng thủy lực Hyva"
+    ],
+    [
+     "/products/xe-tai-isuzu-frr90ne5-gan-cau-unic-urv343",
+     "Xe đã lắp sẵn cẩu",
+     "Isuzu FRR90NE5 gắn cẩu Unic URV343"
+    ],
+    [
+     "/products/xe-tai-gan-cau-3-tan-isuzu-unic-urv375",
+     "Xe đã lắp sẵn cẩu 3 tấn",
+     "Isuzu NQR gắn cẩu Unic URV375"
+    ],
+    [
+     "/products/xe-tai-isuzu-fvz-gan-cau-kanglim-ks2056-8-tan",
+     "Xe tải lớn, cẩu 8 tấn",
+     "Isuzu FVZ gắn cẩu Kanglim KS2056T-S"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Mua cả xe",
+     "Danh mục xe tải gắn cẩu"
+    ],
+    [
+     "/collections/mam-quay-toa-xe-tai-gan-cau",
+     "Phụ tùng phần cẩu",
+     "Mâm quay toa xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Thợ và chủ xe hay hỏi",
+   "cau": [
+    [
+     "Xe Isuzu nào cũng lắp được PTO Hyva 021204050 à?",
+     "Không. Phải là hộp số MYY-6S, MYY-5T hoặc MYY-6P. Cùng dòng xe mà khác đời có thể khác hộp số, nên xem tem chứ đừng xem tên xe."
+    ],
+    [
+     "PTO điện từ khác loại hơi chỗ nào?",
+     "Khác ở cách đóng ngắt. Loại này nhận lệnh bằng điện, loại hơi dùng khí nén đẩy. Phần bánh răng truyền lực thì cùng một nguyên lý."
+    ],
+    [
+     "Động cơ 1.500 vòng/phút thì PTO quay bao nhiêu?",
+     "Nhân theo tỉ lệ: khoảng 1.095 vòng/phút với MYY-6S, MYY-6P và khoảng 1.230 vòng/phút với MYY-5T."
+    ],
+    [
+     "Cw là quay chiều nào?",
+     "Là theo chiều kim đồng hồ. Khi đặt bơm, nói rõ chiều quay này của PTO để bên bán bơm chọn đúng loại."
+    ],
+    [
+     "Bộ lắp 021465005 có bắt buộc không?",
+     "Lắp mới thì nên lấy đủ bộ. Chỉ thay cục PTO hỏng mà bộ lắp cũ còn tốt thì chụp ảnh gửi trước, chúng tôi xem có dùng lại được không."
+    ],
+    [
+     "Hàng có hóa đơn và giấy tờ xuất xứ không?",
+     "Có hóa đơn VAT và giấy tờ xuất xứ. Cần loại chứng từ nào cho hồ sơ hoàn công thì báo ngay lúc hỏi giá."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Có ảnh tem hộp số là tra được ngay",
+   "phu": "Gửi kèm tên cẩu hoặc loại bơm đang dùng. Không khớp 021204050 thì chúng tôi nói để anh chị khỏi mua nhầm.",
+   "ly_do": [
+    "Đối chiếu mã hộp số trước khi báo giá",
+    "Hàng có xuất xứ, có hóa đơn VAT",
+    "Báo rõ PTO và bộ lắp thành hai dòng riêng",
+    "Tư vấn chọn bơm theo mô-men và chiều quay",
+    "Bảo hành, hỗ trợ kỹ thuật khi lắp"
+   ],
+   "tags": "bộ trích công suất PTO Hyva xe Isuzu | PTO Hyva 021204050 | PTO điện từ Isuzu | PTO hộp số MYY | bộ lắp 021465005",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

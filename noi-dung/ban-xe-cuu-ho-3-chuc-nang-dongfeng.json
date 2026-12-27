@@ -1,0 +1,413 @@
+{
+ "url": "/products/ban-xe-cuu-ho-3-chuc-nang-dongfeng",
+ "type": "product",
+ "id": "1074152266",
+ "breadcrumb": [
+  [
+   "/collections/xe-cuu-ho-giao-thong",
+   "Xe cứu hộ giao thông"
+  ],
+  "Dongfeng 3 chức năng"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Có đủ sàn, càng, cẩu mà xe chỉ dài hơn 8 mét",
+   "so": [
+    [
+     "8,15",
+     "m",
+     "Chiều dài cả xe"
+    ],
+    [
+     "2.250",
+     "kg",
+     "Tải trọng chở"
+    ],
+    [
+     "3.200",
+     "kg",
+     "Cẩu nâng tối đa, ở tầm 2,1 m"
+    ],
+    [
+     "9",
+     "độ",
+     "Góc sàn chạm đất"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe cứu hộ Dongfeng 3 chức năng</strong> mã CSC5090TQZPD5 là bản cỡ nhỏ: tổng tải 9.235 kg, sàn trượt chở xe, càng kéo phía sau và cẩu XCMG 3 đoạn đứng giữa cabin với sàn.",
+    "Nhiều khách nghe “3 chức năng” thì nghĩ xe nào cũng cẩu được. Chiếc này làm việc với xe con. Gặp xe tải, kể cả xe tải nhẹ, thì cẩu lẫn sàn đều đuối."
+   ],
+   "ten_hop": "Dùng tốt cho",
+   "hop": [
+    "Gara, đội cứu hộ xe con trong nội thành, thị xã",
+    "Đường phố không vừa xe 10–11 m",
+    "Ca xe sụp hố, gác lên dải phân cách thấp"
+   ],
+   "ten_khong": "Không nên dùng cho",
+   "khong": [
+    "Chở xe bán tải, xe 7 chỗ nặng gần 2,3 tấn",
+    "Xe rơi sâu, phải với cẩu ra xa",
+    "Kéo xe khách, xe tải trên quốc lộ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Với ra 5,5 mét, cẩu chỉ còn nâng 900 kg",
+   "doan": [
+    "Một chiếc xe con cỡ nhỏ đã nặng khoảng 1,1–1,3 tấn. Đặt con số đó cạnh bảng tải của cẩu XCMG trên xe này:"
+   ],
+   "thanh": [
+    {
+     "so": 3.2,
+     "nhan": "3.200 kg",
+     "chu": "cách tâm cẩu 2,1 m"
+    },
+    {
+     "so": 1.8,
+     "nhan": "1.800 kg",
+     "chu": "cách 3,36 m"
+    },
+    {
+     "so": 0.9,
+     "nhan": "900 kg",
+     "chu": "cách 5,465 m"
+    },
+    {
+     "so": 0.5,
+     "nhan": "500 kg",
+     "chu": "cách 7,565 m"
+    }
+   ],
+   "sau": [
+    "Vậy muốn nhấc cả chiếc xe con, phải đỗ sao cho xe nạn nằm trong khoảng 3–4 mét tính từ tâm cẩu. Không lại gần được thì dùng tời kéo xe ra chỗ thoáng trước, đừng cố với cần."
+   ],
+   "nguon": "Bảng tải cẩu XCMG SQS68 loại 3.200 kg, 3 đoạn, theo thông số xe tại VietNhatCorp. Phải trừ thêm trọng lượng móc và cáp buộc."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Sàn chở 2.250 kg thì nhận được xe nào?",
+   "doan": "Trừ trọng lượng xe 6.790 kg và ba người ngồi cabin khỏi tổng tải 9.235 kg là ra mức này. So với trọng lượng rỗng thường gặp:",
+   "thanh": [
+    {
+     "so": 2.25,
+     "nhan": "2.250 kg",
+     "chu": "mức cho phép của xe cứu hộ"
+    },
+    {
+     "so": 2.2,
+     "nhan": "khoảng 1,9–2,2 tấn",
+     "chu": "xe 7 chỗ gầm cao, bán tải",
+     "mau": "#c9a227"
+    },
+    {
+     "so": 1.6,
+     "nhan": "khoảng 1,4–1,6 tấn",
+     "chu": "xe gầm cao cỡ nhỏ và vừa"
+    },
+    {
+     "so": 1.3,
+     "nhan": "khoảng 1,1–1,3 tấn",
+     "chu": "xe con cỡ nhỏ"
+    }
+   ],
+   "sau": [
+    "Xe điện cần hỏi kỹ hơn: bộ pin làm nhiều mẫu nặng trên 2 tấn. Tra giấy đăng kiểm của xe nạn trước khi hạ sàn, mất một phút mà tránh được lỗi quá tải."
+   ],
+   "nguon": "Trọng lượng các loại xe là mức phổ biến, dùng để ước chừng."
+  },
+  {
+   "loai": "goi",
+   "cau": "Cho biết ba loại xe hay phải cứu. Chúng tôi trả lời ngay cẩu này có nhấc nổi không.",
+   "zalo": "Hỏi cẩu nhấc nổi không"
+  },
+  {
+   "loai": "anh",
+   "h2": "Cẩu đứng ở đâu, sàn nằm ở đâu?",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cuu-ho-3-chuc-nang-dongfeng__2__1024x1024.jpg",
+     "alt": "Minh họa xe cứu hộ Dongfeng 3 chức năng, cẩu vàng đặt sau cabin",
+     "h3": "Cẩu ép sát sau cabin",
+     "doan": "Cẩu chỉ có một cặp chân chống phía trước. Vì thế nó khỏe ở hai bên hông gần cabin, còn quay cần hẳn về đuôi thì phải làm chậm và để ý xe nghiêng.",
+     "chu_thich": "Ảnh minh họa, không phải ảnh chụp xe thật."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cuu-ho-3-chuc-nang-dongfeng__4__1024x1024.jpg",
+     "alt": "Minh họa mặt trước xe cứu hộ Dongfeng, đèn cảnh báo trên nóc cabin",
+     "h3": "Bề ngang 2,25 m",
+     "doan": "Hẹp hơn các xe cứu hộ 16 tấn khoảng một gang tay. Cao 3,13 m do có cẩu, nên hầm chung cư và cổng thấp vẫn phải tránh.",
+     "chu_thich": "Ảnh minh họa, không phải ảnh chụp xe thật."
+    }
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Dùng món nào cho ca nào",
+   "the": [
+    [
+     "Xe con chết máy trong ngõ lớn",
+     "Sàn trượt. Mặt sàn chạm đất ở góc 9 độ và lùi được 3 m, xe gầm thường leo lên không cạ."
+    ],
+    [
+     "Xe thụt một bánh xuống cống",
+     "Cẩu. Đỗ sát, nhấc góc xe lên vừa đủ thoát hố rồi hạ xuống đường, không cần treo cả xe."
+    ],
+    [
+     "Xe hỏng ở bãi, còn đủ bánh",
+     "Càng kéo. Tay càng nâng được 2.000 kg, đủ cho một đầu xe con hoặc xe gầm cao."
+    ],
+    [
+     "Gara cần nhấc máy, hộp số",
+     "Cẩu đứng yên một chỗ, làm như cẩu xưởng. Nhớ ra chân chống dù món đồ chỉ vài trăm kg."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu Dongfeng CSC5090TQZPD5",
+   "ten": "Xe cứu hộ Dongfeng 3 chức năng gắn cẩu XCMG",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Tự trọng",
+       "6.790 kg"
+      ],
+      [
+       "Tải trọng",
+       "2.250 kg"
+      ],
+      [
+       "Tổng tải trọng",
+       "9.235 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "8.150 × 2.250 × 3.130 mm"
+      ],
+      [
+       "Động cơ",
+       "CY4SK251, diesel, 3.856 cm³"
+      ],
+      [
+       "Công suất",
+       "115 kW"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "115 km/h"
+      ],
+      [
+       "Vệt bánh trước / sau",
+       "1.745 / 1.640 mm"
+      ],
+      [
+       "Công thức bánh xe",
+       "4 x 2"
+      ],
+      [
+       "Lốp",
+       "8.25R16"
+      ]
+     ]
+    ],
+    [
+     "SÀN VÀ CÀNG",
+     [
+      [
+       "Sàn trượt",
+       "5.250 × 2.100 mm"
+      ],
+      [
+       "Kích thước bao ngoài thùng",
+       "5.140 × 2.250 mm"
+      ],
+      [
+       "Góc tiếp đất của sàn",
+       "9°"
+      ],
+      [
+       "Sàn trượt lùi",
+       "3.000 mm"
+      ],
+      [
+       "Lực nâng của tay càng",
+       "2.000 kg"
+      ],
+      [
+       "Chiều dài tay càng",
+       "900 mm"
+      ]
+     ]
+    ],
+    [
+     "CẨU XCMG",
+     [
+      [
+       "Loại",
+       "SQS68, 3.200 kg, 3 đoạn"
+      ],
+      [
+       "Mô-men nâng lớn nhất",
+       "6,72 tấn.mét"
+      ],
+      [
+       "Tầm với lớn nhất",
+       "7,569 m"
+      ],
+      [
+       "Chiều cao làm việc lớn nhất",
+       "9,50 m"
+      ],
+      [
+       "Góc quay",
+       "360°"
+      ],
+      [
+       "Chân chống",
+       "1 cặp phía trước"
+      ],
+      [
+       "Lưu lượng dầu",
+       "25 lít/phút"
+      ],
+      [
+       "Áp suất thủy lực",
+       "20 MPa"
+      ],
+      [
+       "Thùng dầu",
+       "30 lít"
+      ],
+      [
+       "Trọng lượng cẩu",
+       "1.229 kg"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: bảng thông số xe tại VietNhatCorp. Hai số chiều dài sàn đo theo hai cách khác nhau, nên đo lại trên xe thật."
+  },
+  {
+   "loai": "so",
+   "h2": "Ra xem xe, nhớ hỏi bốn việc",
+   "cau": [
+    "Xe sản xuất năm nào? So số khung trên xe với số khung trong giấy.",
+    "Đo từ mép trước tới mép sau sàn được bao nhiêu mét?",
+    "Càng kéo được xe nặng tối đa bao nhiêu, giấy chứng nhận có ghi không?",
+    "Cẩu đã có giấy kiểm định thiết bị nâng chưa, hết hạn ngày nào?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lỗi hay gặp với cẩu cỡ nhỏ",
+   "muc": [
+    "Nhìn chữ 3.200 kg rồi nhận nhấc xe nằm cách 5 mét.",
+    "Quay cần sang bên không ra chân chống. Xe nặng chưa tới 7 tấn nên rất dễ nghiêng.",
+    "Dùng cẩu giật xe đang mắc kẹt. Lực giật lớn hơn trọng lượng xe nhiều lần.",
+    "Chất thêm đồ lên sàn vì thấy còn chỗ trống, quên mất mức 2.250 kg."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Khi chiếc này nhỏ quá",
+   "link": [
+    [
+     "/products/xe-cuu-ho-3-chuc-nang-chenglong-m3",
+     "Cẩu 5 tấn, với tới 13,3 m",
+     "Xe cứu hộ 3 chức năng Chenglong M3"
+    ],
+    [
+     "/products/ban-xe-cuu-ho-3-chuc-nang-howo",
+     "Cỡ giữa, tải 3.495 kg",
+     "Xe cứu hộ HOWO 3 chức năng"
+    ],
+    [
+     "/products/o-to-keo-cho-xe-dongfeng-san-truot-cang-keo",
+     "Bỏ cẩu, chở được 5.250 kg",
+     "Xe cứu hộ Dongfeng sàn trượt càng kéo"
+    ],
+    [
+     "/products/hyundai-ex8-gan-xcmg-gsqs68tl-4",
+     "Cẩu 3 tấn trên nền Hyundai",
+     "Hyundai EX8 GTL cứu hộ gắn cẩu XCMG"
+    ],
+    [
+     "/products/xe-cuu-ho-giao-thong-2-chuc-nang-isuzu-frr650",
+     "Isuzu cỡ 11 tấn, không cẩu",
+     "Xe cứu hộ Isuzu FRR650"
+    ],
+    [
+     "/products/xe-cuu-ho-giao-thong-isuzu",
+     "Cùng cỡ xe, không cẩu",
+     "Xe cứu hộ Isuzu NQR75ME5"
+    ],
+    [
+     "/products/xe-cuu-ho-chenglong-m3",
+     "Cần sàn dài 7,2 m",
+     "Xe cứu hộ Chenglong M3 6,5 tấn"
+    ],
+    [
+     "/products/xe-cuu-ho-hino-xzu720-san-truot-sat-dat",
+     "Xe thể thao, xe hạ gầm",
+     "Hino XZU720 sàn trượt sát đất"
+    ],
+    [
+     "/collections/xe-cuu-ho-giao-thong",
+     "Quay lại danh mục",
+     "Tất cả xe cứu hộ giao thông"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách hỏi gì về chiếc Dongfeng này?",
+   "cau": [
+    [
+     "Cẩu trên xe có nhấc bổng được xe con không?",
+     "Được, khi đứng gần. Ở 3,36 m cẩu nâng 1.800 kg, đủ cho xe con. Ra 5,465 m còn 900 kg thì không nhấc nổi cả xe."
+    ],
+    [
+     "Xe bán tải có cho lên sàn được không?",
+     "Phải xem trọng lượng. Nhiều xe bán tải rỗng đã khoảng 2 tấn, thêm đồ trong thùng là vượt 2.250 kg."
+    ],
+    [
+     "Xe gầm thấp leo góc 9 độ có cạ cản không?",
+     "Xe gầm thường thì ít khi. Xe hạ gầm, cản trước dài thì nên kê thêm ván ở mũi sàn hoặc chọn loại sàn sát đất."
+    ],
+    [
+     "Xe này có lên cao tốc cứu hộ được không?",
+     "Chạy được, nhưng xe nhỏ, tải thấp. Trên cao tốc hay gặp xe tải và xe khách, nên một xe 16 tấn hợp việc hơn."
+    ],
+    [
+     "Có mua xe cứu hộ Dongfeng 3 chức năng cũ được không?",
+     "Xe cũ thì xem kỹ xi lanh cần, vết hàn chân cẩu và giấy đăng kiểm có ghi đúng loại xe không. Gọi chúng tôi để hỏi xe đang có."
+    ],
+    [
+     "Giá bán tính theo những phần nào?",
+     "Theo đời xe nền, tình trạng bộ sàn càng và cẩu. Giá thay đổi theo từng xe, anh chị gọi 0918 666 480 để nhận báo giá."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Chủ yếu cứu xe con? Xem chiếc Dongfeng này trước.",
+   "phu": "Nhắn địa bàn chạy và chiếc xe nặng nhất từng nhận. Vượt 2,25 tấn thường xuyên thì chúng tôi chỉ sang mẫu lớn hơn.",
+   "ly_do": [
+    "Gửi bảng tải cẩu trước khi khách đặt cọc",
+    "Tư vấn chọn cỡ xe theo loại xe hay cứu",
+    "Hỗ trợ hồ sơ vay ngân hàng",
+    "Làm thủ tục đăng ký, đăng kiểm",
+    "Hỗ trợ kỹ thuật, bảo dưỡng sau bán"
+   ],
+   "tags": "xe cứu hộ Dongfeng 3 chức năng | CSC5090TQZPD5 | xe cứu hộ gắn cẩu XCMG 3 tấn | xe cứu hộ xe con",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
