@@ -1,0 +1,473 @@
+{
+ "url": "/products/cau-xich-85-tan-xgc85",
+ "type": "product",
+ "id": "1070213044",
+ "breadcrumb": [
+  [
+   "/collections/cau-xich",
+   "Cẩu bánh xích"
+  ],
+  "Cẩu bánh xích 85 tấn XCMG XGC85"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cần giàn 58 mét, 28,2 tấn đối trọng, đặt được hàng 18 tấn cách máy 12 mét",
+   "so": [
+    [
+     "85",
+     "tấn",
+     "Nâng tối đa, ở tầm 4 m"
+    ],
+    [
+     "58",
+     "m",
+     "Cần chính nối hết"
+    ],
+    [
+     "20,6",
+     "tấn",
+     "Còn nâng được ở tầm 12 m"
+    ],
+    [
+     "71,5",
+     "tấn",
+     "Khối lượng toàn máy"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh xích 85 tấn XCMG XGC85</strong> nằm giữa hai cỡ 65 và 100 tấn. Cần chính dài 13–58 m, cần phụ 7–19 m, động cơ Weichai 199 kW.",
+    "Khách hay phân vân có đáng bỏ thêm tiền so với bản 65 tấn không. Câu trả lời nằm ở tầm 10–14 m. Nếu hàng của anh chị nặng trên 11 tấn ở quãng đó thì đáng. Nếu hàng nhẹ hơn, bản 65 tấn chở đi lại đỡ tốn hơn nhiều."
+   ],
+   "ten_hop": "Chọn XGC85 khi",
+   "hop": [
+    "Cấu kiện 15–18 tấn, đặt cách tâm máy tới 12 m",
+    "Lắp nhà thép cao, cần dài trên 52 m",
+    "Nền đất, bãi thi công chưa đổ bê tông"
+   ],
+   "ten_khong": "Đừng chọn khi",
+   "khong": [
+    "Tuyến chở không kham nổi kiện 41 tấn",
+    "Phải bò xa trong bãi: máy chỉ đi 0,9 km/h",
+    "Việc quanh 5–10 tấn, tầm gần"
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Dò sức nâng theo chỗ đứng",
+   "doan": "Bốn chiều dài cần hay lắp nhất. Đơn vị tấn, dấu gạch là vị trí không được cẩu.",
+   "ten": "Bảng tải cần chính XGC85 (tấn)",
+   "cot": [
+    "Tầm với",
+    "Cần 13 m",
+    "25 m",
+    "40 m",
+    "58 m"
+   ],
+   "hang": [
+    [
+     "4 m",
+     "85",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "6 m",
+     "54,3",
+     "46,3",
+     "–",
+     "–"
+    ],
+    [
+     "8 m",
+     "35,9",
+     "34,7",
+     "–",
+     "–"
+    ],
+    [
+     "10 m",
+     "26,3",
+     "25,9",
+     "24,5",
+     "–"
+    ],
+    [
+     "12 m",
+     "20,6",
+     "20,2",
+     "19,2",
+     "14,5"
+    ],
+    [
+     "14 m",
+     "–",
+     "16,6",
+     "15,6",
+     "13,6"
+    ],
+    [
+     "20 m",
+     "–",
+     "10,3",
+     "9,7",
+     "8,7"
+    ],
+    [
+     "30 m",
+     "–",
+     "–",
+     "5,3",
+     "4,5"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "–",
+     "2,3"
+    ],
+    [
+     "50 m",
+     "–",
+     "–",
+     "–",
+     "1"
+    ]
+   ],
+   "nguon": "Trích catalogue XCMG XGC85. Áp dụng khi nền chắc, nghiêng dưới 1%, hàng treo tự do.",
+   "sau": "Hãng ghi rõ số trong bảng đã gồm móc, cáp và đồ buộc. Móc 85 tấn nặng 0,89 tấn, móc 55 tấn nặng 0,62 tấn."
+  },
+  {
+   "loai": "tim",
+   "h2": "Ra tầm 12 mét, XGC85 hơn bản 65 tấn gần 70%",
+   "doan": [
+    "Nhìn tên thì XGC85 hơn XGC65 có 20 tấn. Nhưng ra xa, phần nâng được phụ thuộc nhiều vào đối trọng và bề dài gầm xích. Cùng cần 13 m, cùng tầm 12 m:"
+   ],
+   "thanh": [
+    {
+     "so": 25.8,
+     "nhan": "25,8 tấn",
+     "chu": "XGC100A"
+    },
+    {
+     "so": 20.6,
+     "nhan": "20,6 tấn",
+     "chu": "XGC85"
+    },
+    {
+     "so": 12.2,
+     "nhan": "12,2 tấn",
+     "chu": "XGC65"
+    }
+   ],
+   "sau": [
+    "Khoảng cách từ 65 lên 85 lớn hơn từ 85 lên 100. Vì vậy ai đang chật vật với máy 65 tấn thì lên XGC85 thấy khác ngay, còn lên hẳn 100 tấn chỉ đáng khi hàng vượt quá 19 tấn ở tầm này."
+   ],
+   "nguon": "Theo bảng tải cần chính trong catalogue XGC65, XGC85 và XGC100A của XCMG, mỗi máy lắp đủ đối trọng."
+  },
+  {
+   "loai": "goi",
+   "cau": "Phân vân giữa 65, 85 và 100 tấn? Nhắn trọng lượng cấu kiện, chúng tôi đặt ba bảng tải cạnh nhau cho anh chị xem.",
+   "zalo": "Nhờ so ba máy"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Nối cần quá 50 mét, mức gió cho phép tụt hẳn",
+   "doan": "Catalogue XGC85 đặt hai mức gió theo chiều dài cần. Nhiều đội chỉ nhớ mức đầu.",
+   "thanh": [
+    {
+     "so": 14.1,
+     "nhan": "14,1 m/s",
+     "chu": "cần từ 50 m trở xuống"
+    },
+    {
+     "so": 9.8,
+     "nhan": "9,8 m/s",
+     "chu": "cần dài trên 50 m"
+    }
+   ],
+   "sau": "Vì thế nếu cần 49 m đã đủ cao thì đừng nối lên 55 hay 58 m cho rộng. Cần ngắn hơn vừa nâng khỏe hơn, vừa đỡ phải nghỉ vì gió.",
+   "nguon": "Mục điều kiện làm việc, catalogue XCMG XGC85. Nhiệt độ cho phép -20°C đến 40°C."
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu đầy đủ của XGC85",
+   "ten": "Cẩu bánh xích 85 tấn XCMG XGC85",
+   "nhom": [
+    [
+     "PHẦN NÂNG",
+     [
+      [
+       "Nâng lớn nhất, cần chính",
+       "85 tấn"
+      ],
+      [
+       "Mô-men tải lớn nhất",
+       "341 tấn·m"
+      ],
+      [
+       "Cần chính",
+       "13 – 58 m, góc -3° đến 80°"
+      ],
+      [
+       "Cần phụ cố định",
+       "7 – 19 m, góc 10° hoặc 30°, nâng tối đa 12 tấn"
+      ],
+      [
+       "Puly đơn đầu cần",
+       "Nâng tối đa 8 tấn"
+      ],
+      [
+       "Tời chính",
+       "Lực kéo 8 tấn, cáp 22 mm × 240 m"
+      ],
+      [
+       "Tời phụ",
+       "Lực kéo 8 tấn, cáp 22 mm × 145 m"
+      ],
+      [
+       "Tời nâng hạ cần",
+       "Lực kéo 6 tấn, cáp 20 mm × 140 m, khóa bánh cóc thủy lực"
+      ],
+      [
+       "Tốc độ dây đơn",
+       "Nâng hàng 120 m/phút, nâng cần 70 m/phút"
+      ],
+      [
+       "Quay toa",
+       "360°, 2,0 vòng/phút"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ VÀ THỦY LỰC",
+     [
+      [
+       "Động cơ",
+       "Weichai WP7G270E301"
+      ],
+      [
+       "Công suất",
+       "199 kW tại 2.000 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.200 N·m tại 1.500 vòng/phút"
+      ],
+      [
+       "Khí thải",
+       "Tiêu chuẩn GB của Trung Quốc"
+      ],
+      [
+       "Thủy lực",
+       "LUDV cảm biến tải, dầu 400 lít"
+      ],
+      [
+       "Điện",
+       "24V, PLC, mạng CAN-bus"
+      ]
+     ]
+    ],
+    [
+     "GẦM VÀ VẬN CHUYỂN",
+     [
+      [
+       "Đối trọng",
+       "28,2 tấn"
+      ],
+      [
+       "Khối lượng toàn máy",
+       "71,5 tấn, cần 13 m và móc 85 tấn"
+      ],
+      [
+       "Áp lực lên nền",
+       "0,087 MPa"
+      ],
+      [
+       "Di chuyển / leo dốc",
+       "0,9 km/h / 30%"
+      ],
+      [
+       "Thân máy còn nguyên xích",
+       "41,2 tấn, 13,05 × 3,4 × 3,3 m"
+      ],
+      [
+       "Thân máy đã tháo xích",
+       "23 tấn, 13,05 × 3,4 × 2,8 m"
+      ],
+      [
+       "Mỗi dải xích",
+       "9,5 tấn, 6,37 × 1,18 × 1,13 m"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: catalogue XCMG XGC85. Kiểm lại theo tem và hồ sơ của máy khi bàn giao."
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhận máy thì soi những gì",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-xich-85-tan-0001-vietnhatcorp_438f88c5f16d4ef88267727dd13b84e1.jpg",
+     "alt": "Tranh cẩu bánh xích 85 tấn XGC85 và một đốt cần đặt dưới đất",
+     "h3": "Đếm đốt cần, soi mối hàn",
+     "doan": "Đủ bộ 58 m gồm gốc và ngọn mỗi đoạn 6,5 m, bốn đốt 9 m, một đốt 6 m, một đốt 3 m. Ống giằng móp hoặc hàn lại là chỗ phải hỏi ngay.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-xich-85-tan-0000-vietnhatcorp_cecbe8a43c3142cf81fb56aef871cbbc.jpg",
+     "alt": "Cẩu bánh xích XGC85 với các khối đối trọng phía sau",
+     "h3": "Khối nặng nhất chỉ 6 tấn",
+     "doan": "Đối trọng gồm mâm 6 tấn, sáu khối bên 2 tấn và hai khối giữa 5,1 tấn. Vì không khối nào quá 6 tấn nên một cẩu nhỏ là đủ để lắp.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-xich-85-tan-0002-vietnhatcorp__1__1fd6d110889740d7b2a9b6e71d172619.jpg",
+     "alt": "Cẩu bánh xích XGC85 trên đường đất gần trang trại điện gió",
+     "h3": "Xem tời khi cáp đang chạy",
+     "doan": "Cho nhả cáp rồi cuốn lại nhiều lớp. Tang trống có rãnh kép để cáp xếp đều. Cáp chồng hoặc lệch rãnh thì phải chỉnh trước khi nhận.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Điểm yếu của XGC85",
+   "doan": [
+    "Máy ép xuống nền 0,087 MPa, khoảng 8,7 tấn trên mỗi mét vuông. XGC100A nặng hơn nhưng chỉ 0,079 MPa, còn XGC65 là 0,06 MPa. Vì vậy trên đất yếu, XGC85 là máy cần lót tấm thép sớm nhất trong ba máy.",
+    "Chở nguyên xích thì kiện nặng 41,2 tấn, phải có xe đầu kéo và rơ-moóc phù hợp. Tháo hai dải xích ra thì thân máy còn 23 tấn nhưng tốn thêm công lắp lại."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn việc vừa tay XGC85",
+   "the": [
+    [
+     "Hạ dầm cầu nhỏ",
+     "Dầm 18 tấn đặt ở tầm 12 m vẫn nằm trong bảng khi dùng cần 25 m trở xuống, đã chừa phần cho móc và cáp."
+    ],
+    [
+     "Dựng cột thép nhà máy",
+     "Cần 40 m nâng 15,6 tấn ở tầm 14 m. Cột dài nên giữ chân bằng dây hoặc một cẩu phụ."
+    ],
+    [
+     "Lắp mái, xà gồ",
+     "Dùng puly đơn đầu cần, tối đa 8 tấn, nhẹ và nhanh hơn móc chính."
+    ],
+    [
+     "Bốc máy ở cảng, bãi",
+     "Máy quay 2 vòng mỗi phút, có mạch đệm cho lúc dừng. Hàng nặng thì quay chậm, tránh lắc."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Dừng tay nếu thấy một trong các dấu hiệu",
+   "muc": [
+    "Nền nghiêng quá 1% mà chưa kê lại.",
+    "Cần dài hơn 50 m trong khi gió đã trên 9,8 m/s.",
+    "Móc phải kéo xiên mới chạm hàng.",
+    "Hai cẩu cùng nhấc một kiện mà chưa ai giảm tải theo tính toán."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Tự trả lời trước khi chọn cấu hình",
+   "cau": [
+    "Cục hàng nặng nhất cộng móc là bao nhiêu, đặt ở tầm nào?",
+    "Cần 49 m có đủ cao không, hay buộc phải trên 50 m?",
+    "Chở máy nguyên xích hay tháo xích, đường và cầu có qua được không?",
+    "Phải lấy cần phụ 19 m, hay puly đơn đầu cần là đủ?"
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Các máy nên so cùng",
+   "link": [
+    [
+     "/products/cau-xich-65-tan-xgc65",
+     "Nhẹ, dễ chuyển bãi",
+     "Cẩu bánh xích 65 tấn XCMG XGC65"
+    ],
+    [
+     "/products/cau-banh-xich-75-tan",
+     "Kém 10 tấn",
+     "Cẩu bánh xích 75 tấn XCMG XGC75"
+    ],
+    [
+     "/products/can-xich-xcmg-xgc100a",
+     "Hàng trên 20 tấn ở tầm 12 m",
+     "Cẩu bánh xích 100 tấn XCMG XGC100A"
+    ],
+    [
+     "/products/cau-lop-85-tan-xcmg-qy85kh",
+     "Cùng 85 tấn, chạy bánh lốp",
+     "Cẩu bánh lốp 85 tấn XCMG QY85KH"
+    ],
+    [
+     "/collections/cau-xich",
+     "Tất cả mẫu",
+     "Danh mục cẩu bánh xích"
+    ],
+    [
+     "/collections/cau-lop",
+     "Cần tự chạy đường",
+     "Danh mục cẩu bánh lốp"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Chở kèm cẩu nhỏ",
+     "Xe tải gắn cẩu"
+    ],
+    [
+     "https://drive.google.com/file/d/1FKnyQHiqarPeez3bNxQk3-wPPFtmk8KB/view?usp=sharing",
+     "PDF gốc tiếng Trung, tiếng Anh",
+     "Catalogue XGC85"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "XGC85: hỏi ngắn, đáp ngắn",
+   "cau": [
+    [
+     "Ở tầm 20 mét máy còn nâng được mấy tấn?",
+     "10,3 tấn với cần 25 m, 9,7 tấn với cần 40 m và 8,7 tấn với cần 58 m. Các số này đã gồm móc và cáp."
+    ],
+    [
+     "Máy ăn bao nhiêu dầu một giờ?",
+     "Catalogue không ghi. Động cơ là loại 199 kW, mức thật tùy tải, thời gian chờ và cách lái. Hãy theo dõi vài ca đầu để có định mức riêng."
+    ],
+    [
+     "Đối trọng có dùng chung với máy khác được không?",
+     "Hãng thiết kế khối bên, móc, cần phụ và puly đơn dùng chung cho các máy cùng nền. Muốn mượn phải so mã từng món."
+    ],
+    [
+     "Có bản nâng trên 58 m không?",
+     "Cần chính dừng ở 58 m. Muốn móc vươn cao hơn thì gắn cần phụ, khi đó sức nâng lớn nhất còn 12 tấn."
+    ],
+    [
+     "Khung chữ A dựng lên bằng gì?",
+     "Khung tự dựng nhờ cần gốc, không cần xi lanh riêng. Lúc chở thì hạ xuống cho thấp."
+    ],
+    [
+     "Công ty có sẵn máy để xem không?",
+     "Tùy đợt hàng. Anh chị gọi 0918 666 480 hỏi máy đang có và lịch về, rồi hẵng sắp xếp đi xem."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đừng trả tiền cho 20 tấn mình không dùng tới",
+   "phu": "Đưa chúng tôi danh sách cấu kiện. Nếu XGC65 làm được, chúng tôi báo giá XGC65.",
+   "tags": "cẩu bánh xích 85 tấn XCMG | XGC85 | bảng tải XGC85 | cẩu xích 85 tấn cần 58 m | catalogue XGC85",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
