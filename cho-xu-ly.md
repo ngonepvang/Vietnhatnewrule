@@ -53,6 +53,8 @@
 - Isuzu FRR gắn URV375K: xác nhận đời FRR90NE5. Hyundai W11XL gắn UR-V375, Dongfeng D8 gắn URV555: cần tải, tự trọng trên giấy.
 - Thư viện ảnh nhóm Dongyang và Ollin còn ảnh có logo CDVN, Hải Âu, lộ biển số: nên thay khi cập nhật ảnh.
 - Xe chữa cháy: giấy chứng nhận Dongfeng 2,5 khối (động cơ, khối lượng), Dongfeng 5 khối (121 hay 125 kW), Isuzu FVR34 (tự trọng, số chỗ, lăng điều khiển từ xa hay tay). Isuzu FVR34 vừa chạy vừa phun được không: hỏi xưởng.
+- Kanglim KS2056T-S: chưa có catalogue và biểu đồ tải đúng mã (tài liệu trên mạng là KS2056 thường). Bộ ngắt quá tải có sẵn hay đặt thêm?
+- Dongfeng N270 gắn KS2056T-S: tự trọng 15.070 hay 15.370 kg, tải 8.500 hay 8.800 kg. Chenglong 3 chân: giấy ghi 6×4 hay 6×2. Isuzu FVZ: giấy ghi 24 hay 25 tấn, chiều dài thùng.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
