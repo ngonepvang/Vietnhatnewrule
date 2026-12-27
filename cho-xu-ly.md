@@ -44,6 +44,9 @@
 - Isuzu NQR75E phun nước 5 khối: khối lượng bản thân, tổng tải, mã và lưu lượng bơm; ảnh thật.
 - Dongfeng Captain 9 khối: ảnh sạch (ảnh trên web có logo đơn vị khác, lộ số tạm); giấy ghi 2 hay 3 người; mã bơm.
 - Chenglong 21 khối: giấy chứng nhận, mã xe, bơm, số chỗ. Howo 16 khối: mã xe, giấy chứng nhận, ảnh đuôi xe không có chữ đơn vị khác.
+- XCMG XCA500, XCA1600: thiếu catalogue và bảng tải; XCA500 thiếu cân nặng từng cấu hình.
+- XCMG XCA700: số lấy từ tài liệu hãng bản 1/2023 dành cho Úc, máy bán ở VN có thể khác động cơ và đối trọng.
+- Ảnh thật cần: XCA100 (4 trục; 7 ảnh cũ là XCT100/XCT130), XCA500, XCA700, XCA1600 không dính logo đơn vị khác.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
