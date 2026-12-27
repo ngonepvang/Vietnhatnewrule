@@ -136,6 +136,7 @@ Ví dụ:
 ## 9. Chống giống nhau giữa các bài
 
 - Trước khi viết, mở 2 bài gần nhất cùng loại. Mở bài, tiêu đề, câu dẫn CTA và FAQ không được trùng.
+- Trang mẫu cẩu nói về **cẩu**. Trang xe nền gắn cẩu đó nói về **cả chiếc xe**: cabin, tuyến đường, tiền dầu, thùng, tải còn lại. Phần giải thích cẩu chỉ nhắc một câu rồi link về trang mẫu cẩu.
 - Giữ khung, đổi cách mở. Lần lượt mở bằng: nhầm lẫn hay gặp, một phép tính, một điều kiện công trường, một câu khách hỏi, một điểm yếu của xe.
 - Tiêu đề trong `mau-product.html` chỉ thuộc về bài đó. Bài khác phải đặt tiêu đề theo mẫu xe của mình.
 - Thông tin công ty giữ nguyên: thành lập 2019, đội ngũ trên 10 năm kinh nghiệm.
