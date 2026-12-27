@@ -27,7 +27,10 @@ Chủ web yêu cầu tham khảo thêm các trang web khác (27/12/2026). Mỗi 
 2. Xem 2–3 trang đang đứng đầu Google cho từ khoá chính: khách hay hỏi gì, họ trả lời thiếu chỗ nào. Bài mình phải trả lời được chỗ thiếu đó.
 3. Tìm quy định, tiêu chuẩn còn hiệu lực: ưu tiên trang cơ quan nhà nước.
 
+**Nơi chủ web hay xem catalogue:** `https://hungtrieu.vn/san-pham` (4 trang, `?p=2` tới `?p=4`; chủ yếu cẩu lốp, cẩu xích, máy khoan XCMG) và các trang nước ngoài. Vào trang đúng mã để tìm thông số, file catalogue. Đây là đơn vị bán hàng khác: chỉ lấy số liệu kỹ thuật của hãng, không chép chữ, không lấy ảnh. Số trên trang họ lệch tài liệu XCMG thì theo tài liệu XCMG.
+
 **Luật dùng**
+- Ảnh có chữ "HTCM", "Hưng Triều" hoặc logo đơn vị bán hàng khác: không dùng, kể cả ảnh đang có sẵn trên web mình. Gặp thì gỡ.
 - Phải đúng mã, đúng đời, đúng cấu hình. Cùng tên mà khác động cơ hay chiều dài cần là hai bản khác nhau, không trộn số.
 - Số từ hãng: dùng được, ghi nguồn dưới bảng. Số chỉ có ở đại lý hoặc web bán hàng: cần hai nguồn độc lập khớp nhau, không thì bỏ.
 - Bảng tải chỉ lấy từ tài liệu hãng đọc rõ từng ô. Bản mờ, bản trích bị lệch cột: không đăng.
