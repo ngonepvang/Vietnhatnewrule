@@ -1,0 +1,495 @@
+{
+ "url": "/products/cau-gap-sunhunk-h3480-80-tan",
+ "type": "product",
+ "id": "1075618454",
+ "breadcrumb": [
+  [
+   "/collections/cau-gap-sieu-trong",
+   "Cẩu gập siêu trọng"
+  ],
+  "Sunhunk H3480 80 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Bỏ đối trọng ở nhà, sức nâng ở tầm 5,5 mét rơi từ 59 xuống 30 tấn",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/cau-gap-sunhunk-h3480-80-tan__2__._d6c0a5c2089046b7bc5d380c754b2bc0.jpg",
+    "alt": "Cẩu gập Sunhunk H3480 trên xe HOWO 4 trục, chân chống mở tại bãi"
+   },
+   "so": [
+    [
+     "80",
+     "tấn",
+     "Tải lớn nhất, ở tầm 4 m"
+    ],
+    [
+     "348",
+     "t.m",
+     "Mô-men nâng định mức"
+    ],
+    [
+     "21,3",
+     "m",
+     "Tầm với xa nhất"
+    ],
+    [
+     "10,1",
+     "m",
+     "Chiều dài xe, chưa đeo đối trọng"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu gập Sunhunk H3480 80 tấn</strong> nằm trên xe 4 trục, dài hơn 10 m một chút. Trong ba mẫu dòng H ở đây, chỉ xe này ngắn và nhẹ cỡ đó: 41 tấn, so với hơn 54 tấn của H7280.",
+    "Đọc báo giá H3480 thì tìm dòng đối trọng trước tiên. Đối trọng 5, 10, 15 tấn đều là hàng đặt thêm. Thiếu nó, xe vẫn chạy, vẫn cẩu, nhưng không còn là cẩu 80 tấn nữa."
+   ],
+   "ten_hop": "H3480 vừa tay khi",
+   "hop": [
+    "Khối 15–40 tấn, đặt cách xe 7–12 m",
+    "Cổng và đường nội bộ không nhận xe 5 trục",
+    "Lâu lâu cần với xa bằng cần phụ"
+   ],
+   "ten_khong": "Chưa vừa khi",
+   "khong": [
+    "Thường xuyên trên 50 tấn",
+    "Không có xe chở kèm đối trọng",
+    "Muốn chở máy trên sàn rồi tự hạ: xem K2680"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Một chiếc xe, bốn mức sức nâng",
+   "doan": [
+    "Móc cách tâm quay 5,5 m, cần thẳng ra đuôi. Chỉ đổi số tấn đối trọng treo phía sau:"
+   ],
+   "thanh": [
+    {
+     "so": 30,
+     "nhan": "30 tấn",
+     "chu": "không đối trọng",
+     "mau": "#d6c8ee"
+    },
+    {
+     "so": 42,
+     "nhan": "42 tấn",
+     "chu": "đối trọng 5 tấn",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 48,
+     "nhan": "48 tấn",
+     "chu": "đối trọng 10 tấn",
+     "mau": "#9b7fd1"
+    },
+    {
+     "so": 59,
+     "nhan": "59 tấn",
+     "chu": "đủ 15 tấn",
+     "mau": "#7c3aed"
+    }
+   ],
+   "sau": [
+    "Thêm 15 tấn sắt ở đuôi, móc nâng thêm được 29 tấn. Đường tải chính trong catalogue, nơi có con số 80 tấn, trùng với mức 15 tấn này. Ai chào giá thấp hẳn thì hỏi ngay: đã gồm mấy tấn đối trọng?"
+   ],
+   "nguon": "Bốn biểu đồ tải toàn vòng, catalogue Sunhunk H3480 trang 12 và 13."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Tra tải H3480 theo đối trọng đang đeo",
+   "doan": "Cần thẳng ra đuôi xe, đơn vị tấn.",
+   "ten": "Sức nâng H3480 phía đuôi (tấn)",
+   "cot": [
+    "Tầm với",
+    "0 tấn",
+    "5 tấn",
+    "10 tấn",
+    "15 tấn"
+   ],
+   "hang": [
+    [
+     "5,5 m",
+     "30",
+     "42",
+     "48",
+     "59"
+    ],
+    [
+     "7 m",
+     "21",
+     "35",
+     "39",
+     "43,5"
+    ],
+    [
+     "8,8 m",
+     "14",
+     "22",
+     "30",
+     "34"
+    ],
+    [
+     "10,6 m",
+     "11",
+     "16",
+     "22",
+     "26"
+    ],
+    [
+     "12,6 m",
+     "9",
+     "12",
+     "16",
+     "21"
+    ],
+    [
+     "14,6 m",
+     "8",
+     "10",
+     "14",
+     "18"
+    ],
+    [
+     "16,7 m",
+     "7",
+     "9",
+     "12",
+     "15"
+    ],
+    [
+     "19,1 m",
+     "6",
+     "8",
+     "10",
+     "11"
+    ],
+    [
+     "21,3 m",
+     "5",
+     "7",
+     "8",
+     "9"
+    ]
+   ],
+   "nguon": "Catalogue Sunhunk H3480, trang 11 đến 13. Đường tải chính còn hai mốc gần hơn: 4 m nâng 80 tấn, 4,5 m nâng 70 tấn.",
+   "sau": [
+    "Bảng này chỉ cho phía đuôi. Quay lệch sang bên thì giảm tiếp: ra hết 21,3 m, đeo đủ 15 tấn, chếch lên phía cabin chỉ còn 3 tấn. Phía trước cabin hãng không cho số."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Có cân nặng của hàng và tầm với rồi thì gửi qua, chúng tôi chọn mức đối trọng vừa đủ để khỏi mua thừa.",
+   "zalo": "Hỏi mức đối trọng"
+  },
+  {
+   "loai": "anh",
+   "h2": "Ngắn, gọn, nhưng đuôi xe có nhiều thứ",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-gap-sunhunk-h3480-80-tan_._8b0ef4ef75954c8d8d18b2606e76b2d2.jpg",
+     "alt": "Đuôi xe cẩu gập Sunhunk H3480, cần gập phía trên sàn",
+     "h3": "Hai chân nhỏ ở đuôi",
+     "doan": "Bốn chân lớn mở ngang tới 8,19 m, hai chân đuôi chỉ cách nhau 67 cm nhưng chìa ra sau được. Cụm van có tay gạt nằm lộ bên hông mâm quay, dùng khi điều khiển từ xa trục trặc. Bảo thợ chỉ cho cách dùng ngay lúc nhận xe."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-gap-sunhunk-h3480-80-tan_._master.png",
+     "alt": "Xe cẩu Sunhunk H3480 nhìn ngang, 4 trục, cần gập gọn",
+     "h3": "Cần hạ thấp để qua cổng",
+     "doan": "Hãng vẽ riêng một tư thế chạy đường với cần nghiêng xuống, xe cao 3,183 m. Để cần nằm bình thường thì cao 3,337 m. Hình nhìn từ đuôi ghi tới 3,54 m, vì vậy gặp cổng sát mức này nên đo xe thật."
+    }
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Lắp cần phụ FJ20, với tới gần 40 mét",
+   "doan": "Cần chính ra hết và nằm ngang, cần phụ kéo dần ra. Đọc hàng dưới sẽ thấy vì sao cần phụ chỉ để làm hàng nhẹ.",
+   "ten": "H3480 lắp FJ20, cần chính ra hết",
+   "cot": [
+    "Tầm với",
+    "25,9 m",
+    "28,4 m",
+    "30,2 m",
+    "32,5 m",
+    "34,8 m",
+    "37,1 m",
+    "39,5 m"
+   ],
+   "hang": [
+    [
+     "Tải (kg)",
+     "3.200",
+     "2.100",
+     "1.400",
+     "1.000",
+     "700",
+     "600",
+     "500"
+    ]
+   ],
+   "nguon": "Biểu đồ tải FJ20, catalogue H3480 trang 10. Cần phụ dài 17,425 m, là hàng đặt thêm.",
+   "sau": [
+    "Dựng cần chính lên thì khác hẳn. Đầu cần phụ lên cao trên 40 m, vùng ngoài cùng nâng 1.400 kg. Bó tôn, máy lạnh mái, giàn thép nhẹ là vừa."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "H3480: số liệu theo catalogue hãng",
+   "ten": "Cẩu gập Sunhunk H3480 (Trung Quốc)",
+   "nhom": [
+    [
+     "NÂNG",
+     [
+      [
+       "Tải định mức",
+       "80 tấn ở 4 m"
+      ],
+      [
+       "Mô-men",
+       "348 tấn.mét"
+      ],
+      [
+       "Tầm với",
+       "21,3 m"
+      ],
+      [
+       "Độ cao nâng",
+       "23,8 m, chân mở hết"
+      ],
+      [
+       "Sức đẩy cần ở 50°",
+       "55 tấn tới độ cao 8,2 m, 45 tấn tới 9 m"
+      ]
+     ]
+    ],
+    [
+     "CẦN",
+     [
+      [
+       "Số đốt",
+       "8 đốt, 2 đốt tăng lực đẩy"
+      ],
+      [
+       "Kiểu ra cần",
+       "Tuần tự"
+      ],
+      [
+       "Góc nâng",
+       "75°"
+      ],
+      [
+       "Ra cần / Nâng cần",
+       "150 và 85 giây / 105 giây"
+      ],
+      [
+       "Quay",
+       "Liên tục 360°, 90 giây một vòng, giảm tốc 2 hành tinh"
+      ]
+     ]
+    ],
+    [
+     "CHÂN VÀ THỦY LỰC",
+     [
+      [
+       "Chân chống",
+       "6 chân, trước 8.190 mm, sau 7.850 mm, đuôi 670 mm"
+      ],
+      [
+       "Bơm",
+       "Bơm biến lượng và bơm bánh răng, 115 + 50 lít/phút"
+      ],
+      [
+       "Áp suất",
+       "33 MPa"
+      ],
+      [
+       "Van",
+       "Tỷ lệ, bù sau van, hãng châu Âu"
+      ]
+     ]
+    ],
+    [
+     "XE NỀN",
+     [
+      [
+       "Hãng, công suất",
+       "Sinotruk, 460 mã lực"
+      ],
+      [
+       "Dài × Rộng",
+       "10.118 × 2.520 mm"
+      ],
+      [
+       "Dài khi đeo đối trọng",
+       "11.375 mm"
+      ],
+      [
+       "Tự trọng",
+       "41.000 kg"
+      ],
+      [
+       "Điện",
+       "24 V"
+      ]
+     ]
+    ],
+    [
+     "TRANG BỊ",
+     [
+      [
+       "Có sẵn",
+       "Điều khiển Scanreco, giới hạn tải EN12999, chống lật, chống cuốn cáp, chống cần tự ra, cân hàng, khung đối trọng gập, đèn đêm, móc neo 60 tấn"
+      ],
+      [
+       "Đặt thêm",
+       "Đối trọng 5 / 10 / 15 tấn, tời 5 tấn, cần cổ ngỗng 9 đốt, cần phụ J15 hoặc J20"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Catalogue Sunhunk H3480 bản A0. Tốc độ là mức lớn nhất khi không tải. Tầm và độ cao đo với cần thẳng, chưa treo hàng."
+  },
+  {
+   "loai": "the",
+   "h2": "Dùng H3480 vào đâu cho đáng?",
+   "the": [
+    [
+     "Lắp máy trong khu công nghiệp",
+     "Máy 20 tấn, tầm 12,6 m: phải đủ 15 tấn đối trọng, bảng cho 21 tấn. Trừ móc là sát nút, nên tìm cách đứng gần hơn."
+    ],
+    [
+     "Dỡ khối nặng ở cảng, bãi",
+     "Đứng sát rơ moóc, tầm 7 m được 43,5 tấn. Đây là vùng xe làm nhàn nhất."
+    ],
+    [
+     "Dầm bê tông cầu nhỏ",
+     "Tính theo điểm đặt xa nhất. Tầm 10,6 m chỉ còn 26 tấn dù đã đeo đủ."
+    ],
+    [
+     "Thiết bị trên mái",
+     "Dùng cần phụ. Hàng vài trăm ký tới hơn một tấn, buộc dây lái vì ở cao gió giật mạnh."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Hỏi người bán H3480 bốn câu",
+   "cau": [
+    "Báo giá có mấy tấn đối trọng, giao cùng lúc với xe không?",
+    "Cần cổ ngỗng loại nào? Loại cố định chịu 20 tấn, loại chỉnh góc chịu 15 tấn.",
+    "Cần phụ J15 hay J20, có kèm bảng tải riêng không?",
+    "Bảo hành mấy tháng, tính cho cả xe nền lẫn phần cẩu?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Sai một ly với cẩu 80 tấn",
+   "muc": [
+    "Lấy bảng 15 tấn ra tính trong khi xe đang đeo 5 tấn.",
+    "Đứng trong vòng quay của đuôi đối trọng, bán kính 3,2 m khi đẩy ra hết.",
+    "Cho ra cần khi hàng vượt mức đẩy, cần đứng khựng rồi giật.",
+    "Chất cả 15 tấn đối trọng lên xe rồi chạy như xe 41 tấn. Phải tính lại tải cầu và giấy phép."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi thêm về H3480",
+   "cau": [
+    [
+     "Ở tầm 10 mét H3480 nâng được mấy tấn?",
+     "Lấy mốc 10,6 m: 26 tấn khi đeo đủ 15 tấn đối trọng, 11 tấn khi không đeo."
+    ],
+    [
+     "Chữ 3480 nói lên điều gì?",
+     "Ba số đầu trùng với mô-men 348 tấn.mét. Tải lớn nhất là 80 tấn, chỉ ở tầm 4 m."
+    ],
+    [
+     "348 chia 21,3 ra 16 tấn, sao bảng ghi 9?",
+     "Vì ở xa xe dễ lật hơn và bản thân cần cũng nặng. Tải thật luôn theo bảng, không theo phép chia."
+    ],
+    [
+     "Cần 8 đốt có gập xuống sát đất được không?",
+     "Phần cần ngoài gập được quanh khớp giữa. Muốn luồn móc dưới dầm hay qua ô cửa thì xem thêm đầu cổ ngỗng."
+    ],
+    [
+     "Đứng một chỗ làm hết xung quanh được không?",
+     "Quay được trọn vòng nhưng sức nâng mỗi hướng một khác. Hàng nặng luôn để phía đuôi."
+    ],
+    [
+     "Xe về Việt Nam có đủ hồ sơ không?",
+     "Chúng tôi hỗ trợ CO/CQ, đăng kiểm và vay ngân hàng. Xe 41 tấn vẫn cần xem giấy phép lưu hành theo tuyến."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So thêm và đọc thêm",
+   "link": [
+    [
+     "https://drive.google.com/file/d/1uLWsHsOzAuNTDHIs3QvKRxFo9gIqy39Y/view?usp=sharing",
+     "Bản PDF của hãng, đủ 4 mức đối trọng",
+     "Catalogue Sunhunk H3480"
+    ],
+    [
+     "/products/cau-gap-sunhunk-k2680-60-tan",
+     "Có sàn chở máy, với 23 m",
+     "Cẩu gập Sunhunk K2680 60 tấn"
+    ],
+    [
+     "/products/cau-gap-160-tan-sunhunk-h7280",
+     "Khối trên 50 tấn",
+     "Cẩu gập Sunhunk H7280 160 tấn"
+    ],
+    [
+     "/blogs/news/cau-gap-sieu-trong-40-220-tan",
+     "Chưa chắc cỡ nào",
+     "Chọn cẩu gập 40–220 tấn theo việc"
+    ],
+    [
+     "/collections/cau-gap-sieu-trong",
+     "Cùng nhóm",
+     "Danh mục cẩu gập siêu trọng"
+    ],
+    [
+     "/collections/cau-gap",
+     "Cỡ nhỏ",
+     "Cẩu gập robot"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-chon-xe-tai-gan-cau",
+     "Trước khi so giá",
+     "Kinh nghiệm chọn xe tải gắn cẩu"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+     "Kiểm định phần cẩu",
+     "Pháp lý xe cẩu chuyên dùng"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Đăng kiểm phần xe",
+     "Đăng kiểm xe gắn cẩu, QCVN 09:2024"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Loại phổ thông",
+     "Xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Việc của anh chị cần 5, 10 hay đủ 15 tấn đối trọng?",
+   "phu": "Kể khối hàng nặng nhất và chỗ đặt xa nhất. Chúng tôi tra bảng ở trên, chỉ luôn mức nào là đủ.",
+   "ly_do": [
+    "Báo giá tách riêng xe, cẩu, đối trọng, cần phụ",
+    "Gửi catalogue gốc để tự tra",
+    "Hỗ trợ CO/CQ, đăng kiểm, vay ngân hàng",
+    "Giao xe toàn quốc"
+   ],
+   "tags": "cẩu gập Sunhunk H3480 80 tấn | bảng tải H3480 | cẩu gập 348 tấn.mét | cẩu gấp 80 tấn 4 trục",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

@@ -73,7 +73,7 @@ Tiêu đề, câu hỏi, câu dẫn không chép giữa các trang. Đổi thứ
 `cho-dang.csv` là các bài đã soạn và đã soát, chưa đăng vì máy chủ web tắt. Đầu mỗi lượt:
 
 1. Đọc lại `updated_at` của từng trang bằng `read_many` hoặc `haravan_get_by_url`.
-2. Trùng `updated_at_luc_soan` thì đăng bằng `publish_from_repo`, sha256 tính từ file HTML trên nhánh main. Khác thì so bài trên web với bài lúc soạn, trang đã bị người khác sửa thì để lại và ghi vào `cho-xu-ly.md`.
+2. Trùng `updated_at_luc_soan` thì đăng bằng `publish_from_repo`, sha256 tính từ file HTML trên nhánh main. Cột `updated_at_luc_soan` để trống nghĩa là lúc soạn chưa đọc được: đọc bài đang có trên web, thấy không ai sửa gì mới so với bài soạn thì đăng với `updated_at` vừa đọc. Khác thì so bài trên web với bài lúc soạn, trang đã bị người khác sửa thì để lại và ghi vào `cho-xu-ly.md`.
 3. Đổi tên trang theo cột `ten_moi`. Dòng không có slug là trang đã đăng, chỉ còn đổi tên.
 4. Đăng xong thì xoá dòng đó khỏi `cho-dang.csv` và ghi `da-lam.csv`. Trang còn nằm trong `cho-dang.csv` thì không soạn lại.
 

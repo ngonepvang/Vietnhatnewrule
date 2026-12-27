@@ -1,0 +1,461 @@
+{
+ "url": "/products/cau-gap-160-tan-sunhunk-h7280",
+ "type": "product",
+ "id": "1075604685",
+ "breadcrumb": [
+  [
+   "/collections/cau-gap-sieu-trong",
+   "Cẩu gập siêu trọng"
+  ],
+  "Sunhunk H7280 160 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Quay sang bên hông là mất 12 tấn, cùng chỗ đứng, cùng tầm 12,2 mét",
+   "so": [
+    [
+     "160",
+     "tấn",
+     "Tải lớn nhất, ở tầm 4,5 m"
+    ],
+    [
+     "728",
+     "t.m",
+     "Mô-men nâng định mức"
+    ],
+    [
+     "24",
+     "tấn",
+     "Còn lại ở tầm 19,2 m"
+    ],
+    [
+     "54,65",
+     "tấn",
+     "Tự trọng cả xe"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu gập Sunhunk H7280 160 tấn</strong> nâng đúng 160 tấn ở tầm 4,5 m, cần hướng thẳng ra đuôi xe. Đổi hướng hoặc lùi ra xa là số khác. Catalogue hãng có cả hai thứ đó, và chúng tôi chép ra đây để anh chị tự tra.",
+    "Mẫu này hợp với đội lắp máy hay gặp khối 40–100 tấn ở tầm 7–12 m. Dưới 20 tấn thì xe quá nặng và quá đắt so với việc."
+   ],
+   "ten_hop": "Đúng việc",
+   "hop": [
+    "Đặt máy biến áp, máy dập, bồn nặng 50–90 tấn",
+    "Lùi được đuôi xe về phía chỗ đặt hàng",
+    "Một tuần đi hai ba công trường"
+   ],
+   "ten_khong": "Sai việc",
+   "khong": [
+    "Phải cẩu qua phía đầu cabin",
+    "Cần độ cao trên 22 m bằng cần chính",
+    "Bốc dỡ hàng nhẹ hằng ngày"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đỗ xe sai hướng, 54 tấn chỉ còn 40",
+   "doan": [
+    "Cẩu gập nằm trên xe tải nên không khỏe đều bốn phía. Cùng đối trọng 30 tấn, cùng móc cách tâm quay 12,2 m, hãng cho bốn con số khác nhau theo hướng cần:"
+   ],
+   "thanh": [
+    {
+     "so": 54,
+     "nhan": "54 tấn",
+     "chu": "thẳng ra đuôi xe"
+    },
+    {
+     "so": 48,
+     "nhan": "48 tấn",
+     "chu": "lệch đuôi, trong khoảng 40° mỗi bên",
+     "mau": "#9b7fd1"
+    },
+    {
+     "so": 42,
+     "nhan": "42 tấn",
+     "chu": "tiếp theo, cho tới ngang hông xe",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 40,
+     "nhan": "40 tấn",
+     "chu": "quá hông, chếch lên phía cabin 45°",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Góc 90° còn lại ngay trước cabin, biểu đồ để trống, không có số nào. Vì vậy trước khi hạ chân chống, hãy xem đuôi xe đang quay về đâu. Đỗ lại một lần mất mươi phút, rẻ hơn nhiều so với thuê thêm cẩu."
+   ],
+   "nguon": "Biểu đồ tải toàn vòng, đối trọng 30 tấn, catalogue Sunhunk H7280 trang 14."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tải H7280 theo tầm và theo hướng",
+   "doan": "Đơn vị là tấn, đối trọng 30 tấn, chân chống mở hết.",
+   "ten": "Sức nâng H7280 (tấn)",
+   "cot": [
+    "Tầm với",
+    "Thẳng đuôi",
+    "Lệch tới 40°",
+    "Tới ngang hông",
+    "Quá hông 45°"
+   ],
+   "hang": [
+    [
+     "4,5 m",
+     "160",
+     "155",
+     "145",
+     "145"
+    ],
+    [
+     "7,5 m",
+     "93",
+     "91",
+     "88",
+     "88"
+    ],
+    [
+     "9,6 m",
+     "70",
+     "62",
+     "58",
+     "54"
+    ],
+    [
+     "12,2 m",
+     "54",
+     "48",
+     "42",
+     "40"
+    ],
+    [
+     "14,1 m",
+     "42,5",
+     "35",
+     "32",
+     "30"
+    ],
+    [
+     "16,7 m",
+     "30,5",
+     "28",
+     "26",
+     "24"
+    ],
+    [
+     "19,2 m",
+     "24",
+     "22",
+     "21",
+     "20"
+    ]
+   ],
+   "nguon": "Catalogue Sunhunk H7280, trang 12 và 14. Cột thẳng đuôi lấy theo đường tải chính, ở đó còn mốc 5,6 m nâng 128 tấn. Khi cẩu dùng bảng tải đi theo xe.",
+   "sau": [
+    "Lấy 728 chia cho 19,2 được gần 38 tấn, trong khi bảng chỉ cho 24. Mô-men dùng để xếp hạng cỡ máy, không dùng để suy ra tải ở tầm xa. Rơi vào giữa hai mốc thì lấy số của mốc xa hơn."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi sơ đồ mặt bằng, chúng tôi chỉ chỗ đỗ xe để cần làm việc ở phía đuôi.",
+   "zalo": "Gửi sơ đồ mặt bằng"
+  },
+  {
+   "loai": "chu",
+   "h2": "Thử ba ca cẩu",
+   "doan": [
+    "<strong>Máy biến áp 60 tấn, tầm 9,6 m.</strong> Thẳng đuôi có 70 tấn, lệch dưới 40° còn 62, ngang hông chỉ 58. Vậy chỉ làm được khi quay đuôi về phía máy, và phải trừ thêm móc với cáp.",
+    "<strong>Dầm 25 tấn, tầm 16,7 m.</strong> Ngang hông được 26 tấn, nhưng móc với xà treo có thể ăn hết phần dư. Chọn hướng đuôi để có 30,5 tấn.",
+    "<strong>Khối 100 tấn, tầm 7,5 m.</strong> Không làm được ở hướng nào, bảng cao nhất 93 tấn. Phải lùi xe vào gần, mốc 5,6 m có 128 tấn."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Khung đối trọng và kích thước khi chạy",
+   "the": [
+    [
+     "Khung đối trọng chìa ra phía sau",
+     "Theo bản vẽ H7280, đuôi đối trọng quét một vòng bán kính 5,34 m khi đẩy ra hết. Người, giàn giáo, xe con phải ở ngoài vòng đó."
+    ],
+    [
+     "Gập lại để chạy",
+     "H7280 dài 12,125 m khi không có khung đối trọng, 12,68 m khi lắp khung, 13,29 m khi đeo cả đối trọng. Cao 3,515 m. Sàn xe bị cần chiếm gần hết, đừng tính chở hàng theo."
+    ]
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Nối thêm cần thì còn mấy tấn?",
+   "doan": "Cần chính với 19,2 m. Muốn xa hơn, hãng có cần tay lắp thêm từng đoạn:",
+   "thanh": [
+    {
+     "so": 22,
+     "nhan": "Tối đa 22 tấn",
+     "chu": "thêm 2,4 m, tới khoảng 21,6 m"
+    },
+    {
+     "so": 16,
+     "nhan": "Tối đa 16 tấn",
+     "chu": "thêm đoạn nữa, tới khoảng 24,2 m"
+    },
+    {
+     "so": 10,
+     "nhan": "Tối đa 10 tấn",
+     "chu": "đủ ba đoạn, tới khoảng 26,8 m"
+    }
+   ],
+   "sau": [
+    "Còn hai kiểu nữa: đầu cần cổ ngỗng chịu tối đa 30 tấn, hợp khi phải luồn móc dưới xà; cần phụ J20 dài 17,4 m cho hàng nhẹ ở rất xa."
+   ],
+   "nguon": "Catalogue H7280 trang 10 và 11. Tầm với cộng từ 19,2 m, đây là mức trần của cần tay chứ không phải bảng tải."
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Sunhunk H7280",
+   "ten": "Cẩu gập Sunhunk H7280, xe nền Sinotruk 5 trục",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Mô-men định mức",
+       "728 tấn.mét"
+      ],
+      [
+       "Tải định mức",
+       "160 tấn ở 4,5 m"
+      ],
+      [
+       "Cần thủy lực",
+       "6 đốt, 4 đốt tăng lực đẩy, ra tuần tự"
+      ],
+      [
+       "Tầm với / Độ cao",
+       "19,2 m / 22 m"
+      ],
+      [
+       "Sức đẩy cần ở góc 50°",
+       "110 tấn tới độ cao 9,6 m, 103 tấn tới 11,1 m, 95 tấn tới 12,6 m, 80 tấn tới 14,4 m"
+      ],
+      [
+       "Góc nâng lớn nhất",
+       "75°"
+      ],
+      [
+       "Quay",
+       "Liên tục 360°, 190 giây một vòng, giảm tốc 3 hành tinh"
+      ],
+      [
+       "Nâng cần",
+       "120 giây"
+      ],
+      [
+       "Ra cần",
+       "150 / 80 giây"
+      ]
+     ]
+    ],
+    [
+     "CHÂN CHỐNG VÀ THỦY LỰC",
+     [
+      [
+       "Chân chống",
+       "6 chân, điều khiển từ xa"
+      ],
+      [
+       "Bề ngang trước / sau / đuôi",
+       "7.830 / 7.860 / 1.600 mm"
+      ],
+      [
+       "Lưu lượng",
+       "190 + 50 lít/phút"
+      ],
+      [
+       "Áp suất",
+       "33 MPa"
+      ],
+      [
+       "Van chính",
+       "Tỷ lệ toàn phần, bù sau van"
+      ]
+     ]
+    ],
+    [
+     "XE",
+     [
+      [
+       "Xe nền",
+       "Sinotruk, 460 mã lực, điện 24 V"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "12.125 × 2.550 × 3.515 mm"
+      ],
+      [
+       "Dài khi có khung / có đối trọng",
+       "12.680 / 13.290 mm"
+      ],
+      [
+       "Tự trọng",
+       "54.650 kg"
+      ]
+     ]
+    ],
+    [
+     "THEO XE",
+     [
+      [
+       "Có sẵn",
+       "Điều khiển Scanreco, giới hạn tải EN12999, chống lật, cân hàng, két làm mát dầu, lọc cao áp, đèn đêm, móc neo 100 tấn"
+      ],
+      [
+       "Đặt thêm",
+       "Đối trọng 10 / 20 / 30 tấn, khung đối trọng tháo rời, tời 5 tấn, bơm mỡ tập trung, cần nối, cần cổ ngỗng, cần phụ J20"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Catalogue Sunhunk H7280. Tốc độ đo khi không tải, dầu 45–55°C. Độ cao đo với cần thẳng, có hàng thì cần võng xuống."
+  },
+  {
+   "loai": "the",
+   "h2": "Việc nào khai thác hết H7280?",
+   "the": [
+    [
+     "Trạm biến áp",
+     "Máy nặng, bệ gần đường nội bộ. Lùi đuôi vào, giữ tầm dưới 10 m là vùng máy khỏe."
+    ],
+    [
+     "Dây chuyền trong nhà máy",
+     "Đo cửa trước: xe cao 3,515 m, chân mở 7,86 m. Lọt cửa nhưng không đủ chỗ xòe chân thì cũng chịu."
+    ],
+    [
+     "Dầm và khung thép",
+     "Tính ở tầm xa nhất trong cả đường đi của dầm, không tính ở lúc nhấc lên."
+    ],
+    [
+     "Cứu hộ xe siêu nặng",
+     "Móc neo 100 tấn có sẵn. Lề đường thường yếu, phải mang theo tấm kê lớn."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Dễ lật nhất là lúc nào?",
+   "muc": [
+    "Nhấc phía đuôi rồi quay sang hông, quên rằng tải cho phép đang giảm.",
+    "Tháo bớt đối trọng nhưng vẫn tra bảng 30 tấn.",
+    "Nâng vượt 85% tải gây lật. Hãng ghi rõ giới hạn này dưới biểu đồ.",
+    "Tắt hoặc chế bộ báo quá tải cho đỡ kêu."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Kiểm lại trước khi đặt H7280",
+   "cau": [
+    "Chỗ đặt hàng có cho lùi đuôi xe vào không, hay chỉ đỗ ngang được?",
+    "Mua bao nhiêu tấn đối trọng? Bảng ở trên là mức 30 tấn, đó là hàng đặt thêm.",
+    "Có bảng tải cho mức 0, 10, 20 tấn chưa?",
+    "Ai xin giấy phép lưu hành cho xe 54,65 tấn?"
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi nhanh về H7280",
+   "cau": [
+    [
+     "Xe có mấy trục?",
+     "5 trục theo bản vẽ của hãng: hai trục phía trước, ba trục phía sau."
+    ],
+    [
+     "Không đeo đối trọng thì nâng được bao nhiêu?",
+     "Chúng tôi chưa có bảng của hãng cho mức này. Chắc chắn thấp hơn bảng 30 tấn, phải xin hãng số chính xác trước khi làm."
+    ],
+    [
+     "H7280 chui vào chỗ trần thấp được không?",
+     "Xe cao 3,515 m khi gập. Lúc nâng thì cần phải dựng lên, trần thấp bao nhiêu còn làm được phải vẽ theo từng ca."
+    ],
+    [
+     "Cẩu quay hết một vòng mất bao lâu?",
+     "190 giây khi không tải. Có hàng thì quay chậm hơn để khỏi đung đưa."
+    ],
+    [
+     "Tự chạy tới công trường được không?",
+     "Được, máy 460 mã lực. Đường dài phải có giấy phép lưu hành và xem tải cầu trên tuyến."
+    ],
+    [
+     "Giá và thời gian giao thế nào?",
+     "Xe nhập theo đơn nên cả hai thay đổi theo đợt và cấu hình. Gọi để lấy báo giá, có hỗ trợ vay ngân hàng."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Tài liệu và mẫu gần kề",
+   "link": [
+    [
+     "https://drive.google.com/file/d/1q8I1CK876EJXhMryi6YP5cL35sXLJ4Fx/view?usp=sharing",
+     "Bản PDF của hãng, có bản vẽ",
+     "Catalogue Sunhunk H7280"
+    ],
+    [
+     "/products/cau-gap-sunhunk-h8280",
+     "Hơn 25 tấn ở tầm gần, tầm xa bằng nhau",
+     "Cẩu gập Sunhunk H8280 185 tấn"
+    ],
+    [
+     "/products/cau-gap-sunhunk-h3480-80-tan",
+     "Nhẹ hơn 13 tấn, với xa hơn 2 mét",
+     "Cẩu gập Sunhunk H3480 80 tấn"
+    ],
+    [
+     "/blogs/news/cau-gap-sieu-trong-40-220-tan",
+     "Chọn cỡ theo khối hàng",
+     "Ứng dụng cẩu gập 40–220 tấn"
+    ],
+    [
+     "/collections/cau-gap-sieu-trong",
+     "Toàn bộ nhóm",
+     "Cẩu gập siêu trọng"
+    ],
+    [
+     "/collections/cau-gap",
+     "Cỡ dưới 40 tấn",
+     "Danh mục cẩu gập"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+     "Trước khi đưa xe ra đường",
+     "Kiểm định và pháp lý xe cẩu"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Hàng nhẹ, đi nhiều",
+     "Xe tải gắn cẩu"
+    ],
+    [
+     "/pages/xe-tai-gan-cau",
+     "Kiến thức nền",
+     "Xe tải gắn cẩu là gì"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đuôi xe quay được về phía khối hàng không?",
+   "phu": "Chụp mặt bằng, ghi cân nặng và khoảng cách. Chúng tôi tra đúng cột trong bảng rồi trả lời.",
+   "ly_do": [
+    "Tra tải theo hướng đỗ xe, không nói theo số lớn nhất",
+    "Đưa catalogue gốc của hãng để tự đối chiếu",
+    "Hỗ trợ CO/CQ, đăng kiểm, vay ngân hàng",
+    "Giao xe toàn quốc"
+   ],
+   "tags": "cẩu gập Sunhunk H7280 160 tấn | bảng tải H7280 | cẩu gập 728 tấn.mét | cẩu gập 160 tấn",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

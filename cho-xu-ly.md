@@ -38,6 +38,9 @@
 - Isuzu NPR 400: ảnh xe thật (ảnh trên web đều là AI).
 - Dongfeng B180 thùng dài: giấy chứng nhận (tự trọng, tải, kích thước), ảnh thật không lộ biển tạm.
 - Chenglong 6x4 thùng lửng: khách Công ty Minh Vạn (Thạch Thất) trong bài cũ, có thật thì gửi số lượng, năm giao.
+- Sunhunk H8280: catalogue, bảng tải; giấy xe (cửa xe sơn 55.000 kg, hồ sơ ghi tự trọng 55.200 kg).
+- Sunhunk K2680: catalogue, bảng tải cần chính, tải được chở. H7280: bảng tải đối trọng 0/10/20 tấn.
+- Thư viện ảnh Sunhunk: trang H7280 toàn ảnh H8280, trang K2680 lẫn ảnh H8280 và H5280, trang H3480 có 3 ảnh AI. Nên thay trong Haravan.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
@@ -46,6 +49,8 @@
 - `/pages/xe-tuoi-nuoc-rua-duong`: ảnh Isuzu 13,4 khối lặp tiền tố https://cdn…, xem có vỡ không.
 - `/pages/cau-lop-liugong`: ghi nhóm 35–55 tấn là 3 trục, tài liệu hãng ghi 4 trục.
 - `/products/chenglong-gan-kanglim-ks2056t-s`: ghi 6x2, các trang Chenglong LZ1250 khác ghi 6x4, đối chiếu giấy.
+- `/blogs/news/cau-gap-sieu-trong-40-220-tan`: "120 tấn ở 9,9 m" là độ cao đẩy cần, dễ hiểu nhầm thành tầm với.
+- `/collections/cau-gap-sieu-trong`: kiểm link kiểu /products/sunhunk-h3480, mục H8280 trỏ nhầm H7280.
 - `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: LTC550L5 đúng là 80 km/h, 40.800 kg, ra cần 95 giây; breadcrumb trỏ nhầm sang Cẩu Soosan.
 - `/blogs/news/quy-dinh-dang-kiem-va-mua-xe-phun-nuoc-rua-duong-tra-gop`: đoạn bằng lái C1/C chưa rõ, đối chiếu luật hiện hành.
 - `/collections/xe-hyundai`: chưa có nội dung.
