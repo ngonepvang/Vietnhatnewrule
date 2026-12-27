@@ -1,0 +1,420 @@
+{
+ "url": "/products/xe-phun-nuoc-rua-duong-dongfeng-captain-9-khoi",
+ "type": "product",
+ "id": "1078634146",
+ "breadcrumb": [
+  [
+   "/collections/xe-mt",
+   "Xe môi trường"
+  ],
+  [
+   "/collections/xe-phun-nuoc-rua-duong",
+   "Xe phun nước rửa đường"
+  ],
+  "Dongfeng Captain 9 khối CLQ5160GSS5E"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Máy 6 xi lanh 5,9 lít chỉ lấy 180 mã lực, chở đúng 9 khối nước",
+   "so": [
+    [
+     "9.000",
+     "lít",
+     "Theo giấy chứng nhận"
+    ],
+    [
+     "180",
+     "HP",
+     "Cummins 6 xi lanh"
+    ],
+    [
+     "7,71",
+     "m",
+     "Dài toàn xe"
+    ],
+    [
+     "2026",
+     "",
+     "Năm sản xuất"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe phun nước rửa đường Dongfeng Captain 9 khối</strong> mang mã CLQ5160GSS5E, 2 trục, máy Cummins ISB180 50. Người chọn chiếc này thường không cần xe khỏe nhất, họ cần xe dễ sửa ở huyện, ở tỉnh.",
+    "Dongfeng còn một bản 9 khối khác máy 260HP. Hai xe chở cùng lượng nước, dài gần như nhau, chênh nhau ở cách làm việc của máy. Phần dưới so thẳng hai bản để anh chị khỏi mua theo số mã lực."
+   ],
+   "ten_hop": "Captain hợp khi",
+   "ten_khong": "Lấy bản 260HP khi",
+   "hop": [
+    "Rửa đường bằng, khu công nghiệp, tưới cây",
+    "Đội xe đã quen máy Cummins 6 xi lanh",
+    "Gói thầu ghi đủ 9 m³, xe sản xuất 2026"
+   ],
+   "khong": [
+    "Tuyến có đèo hoặc dốc dài phải chở đầy",
+    "Hồ sơ mời thầu đòi khí thải Euro VI",
+    "Phải chạy nhanh giữa các điểm cách xa nhau"
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Hai chiếc Dongfeng 9 khối đặt cạnh nhau",
+   "ten": "Captain 180HP và bản 260HP",
+   "cot": [
+    "Mục",
+    "Captain CLQ5160GSS5E",
+    "YFY5182GPSE6"
+   ],
+   "hang": [
+    [
+     "Máy",
+     "6 xi lanh, 5.900 cm³",
+     "4 xi lanh, 4.750 cm³"
+    ],
+    [
+     "Công suất",
+     "180HP, 2.500 vòng/phút",
+     "260HP, 2.300 vòng/phút"
+    ],
+    [
+     "Nước",
+     "9.000 lít",
+     "9.000 lít"
+    ],
+    [
+     "Tự trọng",
+     "6.800 kg",
+     "6.870 kg"
+    ],
+    [
+     "Tổng tải",
+     "15.995 kg",
+     "16.000 kg"
+    ],
+    [
+     "Dài xe",
+     "7.710 mm",
+     "8.090 mm"
+    ],
+    [
+     "Chiều dài cơ sở",
+     "4.500 mm",
+     "4.500 mm"
+    ]
+   ],
+   "nguon": "Nguồn: giấy chứng nhận 26KOT/276387 (Captain) và 26KOT/265516 (bản 260HP).",
+   "sau": [
+    "Captain ngắn hơn 38 cm, đỗ bãi dễ hơn một chút. Nhưng khoảng cách trục bằng nhau nên vòng cua của hai xe không khác nhiều. Đừng mua Captain chỉ vì nghĩ nó quay đầu gọn hơn hẳn."
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Mỗi lít máy gánh bao nhiêu mã lực?",
+   "doan": [
+    "Lấy công suất chia dung tích xi lanh sẽ thấy máy nào phải làm căng hơn khi đạp hết ga:"
+   ],
+   "thanh": [
+    {
+     "so": 54.7,
+     "nhan": "54,7 HP mỗi lít",
+     "chu": "bản 260HP, máy 4,75 lít"
+    },
+    {
+     "so": 30.5,
+     "nhan": "30,5 HP mỗi lít",
+     "chu": "Captain, máy 5,9 lít"
+    }
+   ],
+   "sau": [
+    "Máy to lấy ít mã lực thì yếu hơn khi leo dốc, đổi lại mỗi xi lanh chịu tải nhẹ hơn. Việc rửa đường là chạy chậm nhiều giờ, không phải đua công suất, nên số nhỏ ở đây lại là điểm cộng.",
+    "Đổi sang tuyến dốc thì phép tính quay ngược. Đầy bồn, Captain có 11,3 HP cho mỗi tấn, bản kia có 16,3 HP."
+   ],
+   "nguon": "Phép chia: 180 ÷ 5,9; 260 ÷ 4,75; 180 ÷ 15,995; 260 ÷ 16. Dùng để so hai xe, không phải số đo tuổi thọ máy."
+  },
+  {
+   "loai": "goi",
+   "cau": "Tuyến của anh chị có đoạn dốc nào phải chở đầy nước lên không? Nói giúp dài bao nhiêu, chúng tôi chọn giữa hai bản.",
+   "zalo": "Hỏi 180HP hay 260HP"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Đầy nước, đủ hai người, còn dư 65 kg",
+   "doan": "Giấy chứng nhận cho tổng cộng 15.995 kg. Cộng từng phần được 15.930 kg:",
+   "thanh": [
+    {
+     "so": 9000,
+     "nhan": "9.000 kg",
+     "chu": "nước đầy bồn"
+    },
+    {
+     "so": 6800,
+     "nhan": "6.800 kg",
+     "chu": "xe, bồn và bơm"
+    },
+    {
+     "so": 130,
+     "nhan": "130 kg",
+     "chu": "hai người trên cabin"
+    },
+    {
+     "so": 65,
+     "nhan": "65 kg",
+     "chu": "phần còn trống"
+    }
+   ],
+   "sau": [
+    "65 kg đủ cho cuộn vòi, chõ lọc và hộp đồ nghề. Đóng thêm thùng sắt hoặc chở bao hóa chất rửa đường thì phải rút bớt nước. Bù lại, xe dưới 16 tấn nên đi được những tuyến cắm biển hạn chế 16 tấn."
+   ],
+   "nguon": "Phép cộng từ giấy chứng nhận 26KOT/276387, mỗi người tính 65 kg."
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu ghi trên giấy chứng nhận",
+   "ten": "Dongfeng Captain CLQ5160GSS5E, 4×2",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Nhãn hiệu, mã xe",
+       "DONGFENG CLQ5160GSS5E"
+      ],
+      [
+       "Giấy chứng nhận",
+       "26KOT/276387, cấp 04/05/2026"
+      ],
+      [
+       "Năm sản xuất",
+       "2026, xe nhập khẩu"
+      ],
+      [
+       "Công thức bánh xe",
+       "4×2"
+      ],
+      [
+       "Số người cho phép",
+       "2 người ngồi"
+      ],
+      [
+       "Động cơ",
+       "Cummins ISB180 50, diesel 4 kỳ, 6 xi lanh thẳng hàng, tăng áp"
+      ],
+      [
+       "Thể tích làm việc",
+       "5.900 cm³"
+      ],
+      [
+       "Công suất lớn nhất",
+       "132 kW (180HP) tại 2.500 vòng/phút"
+      ],
+      [
+       "Lốp",
+       "10.00R20: 2 lốp trước, 4 lốp sau"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG, KÍCH THƯỚC",
+     [
+      [
+       "Khối lượng bản thân",
+       "6.800 kg"
+      ],
+      [
+       "Tải thiết kế / cho phép",
+       "9.000 / 9.000 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "15.995 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "7.710 × 2.470 × 2.890 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "4.500 mm"
+      ],
+      [
+       "Vết bánh trước / sau",
+       "1.949 / 1.865 mm"
+      ]
+     ]
+    ],
+    [
+     "BỒN VÀ BỘ PHUN",
+     [
+      [
+       "Dung tích bồn",
+       "9,0 m³ (9.000 lít)"
+      ],
+      [
+       "Kích thước ngoài bồn",
+       "4.580/4.420 × 2.100 × 1.250 mm"
+      ],
+      [
+       "Phun trước",
+       "Cụm bép rửa đường"
+      ],
+      [
+       "Phun sau",
+       "Bép phun sau, vòi tưới hai bên"
+      ],
+      [
+       "Súng phun",
+       "Súng áp lực cao, có sàn đứng và lan can"
+      ],
+      [
+       "An toàn",
+       "Cản hông, cản sau có vạch phản quang, chắn bùn"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: giấy chứng nhận chất lượng ATKT và BVMT số 26KOT/276387. Mã bơm, lưu lượng và tầm súng lấy theo nhãn trên xe giao.",
+   "sau": [
+    "Bơm không có trên tờ giấy này. Khi nhận báo giá, xin ảnh chụp nhãn bơm, trong đó có lưu lượng và cột áp. Hai số đó quyết định đầy bồn mất mấy phút."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Cổng 3 mét, xe 2,89 mét: đủ mà sát",
+   "doan": [
+    "Khu công nghiệp cũ và làng nghề hay có cổng chào 3 m. Captain cao 2,89 m, khe hở còn 11 cm. Đi thẳng, chậm thì qua. Gặp gờ giảm tốc ngay dưới cổng thì bánh trước nâng cabin lên và khe hở ấy hẹp lại.",
+    "Lúc bồn cạn, nhíp nhả ra, xe cao hơn lúc đầy. Vì thế hãy thử cổng khi xe rỗng. Lan can trên nóc bồn cũng là chỗ dễ quẹt nhất, nhắc lái nhìn cả phía sau."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Việc của xe 9 khối hai trục",
+   "the": [
+    [
+     "Đội công ích quận, huyện",
+     "Ca đêm rửa trục chính, ca sáng tưới cây. Hai việc dùng hai bộ vòi khác nhau, van khóa riêng từng nhánh."
+    ],
+    [
+     "Đường nhà máy gạch, xi măng",
+     "Bụi mịn gặp nước ít sẽ thành bùn trơn. Phun đủ ướt rồi gạt vào mép, đừng phun lấy lệ."
+    ],
+    [
+     "Công trình cầu đường",
+     "Giữ ẩm lớp cấp phối trước khi lu. Hỏi giám sát độ ẩm yêu cầu, tưới quá tay phải phơi lại."
+    ],
+    [
+     "Cây xanh tuyến phố",
+     "Người phụ đứng sàn sau, xe đi sát dải phân cách. Bật đèn cảnh báo suốt lúc tưới."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Kiểm tại bãi trong nửa tiếng",
+   "cau": [
+    "Mã trên giấy có đúng CLQ5160GSS5E không, hay là bản Dongfeng 9 khối khác?",
+    "Nổ máy, gài PTO, giữ ga đều: đồng hồ áp nước có đứng yên không?",
+    "Mở riêng từng nhánh trước, sau, súng: nhánh nào rỉ nước ở khớp nối?",
+    "Lọc dầu, lọc nhiên liệu dùng mã nào, cửa hàng gần đơn vị mình có bán không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng làm với máy 180HP chở đầy nước",
+   "muc": [
+    "Ép số cao lên dốc cho đỡ tốn dầu. Máy ì, nóng, hại côn.",
+    "Vừa lên dốc vừa phun hết các bép. Tắt bơm, để dành sức máy cho bánh xe.",
+    "Rửa đường bằng nước mặn hoặc nước thải chưa lọc. Bơm và đáy bồn hỏng trước.",
+    "Trèo nóc bồn khi máy còn nổ, sàn ướt rất trơn."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Còn phân vân thì mở tiếp",
+   "link": [
+    [
+     "/products/xe-phun-nuoc-rua-duong-dongfeng-9-khoi",
+     "Mạnh hơn 80HP, Euro VI",
+     "Xe phun nước Dongfeng 9 khối 260HP"
+    ],
+    [
+     "/blogs/news/so-sanh-xe-phun-nuoc-9-khoi-chenglong-howo-dongfeng-foton",
+     "Đặt nhiều hãng lên một bảng",
+     "So sánh các xe phun nước 9 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-howo-9-2-khoi",
+     "Thêm 200 lít, Euro VI",
+     "Xe phun nước Howo 9,2 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-dongfeng-5-3-khoi",
+     "Đường hẹp, bồn nhỏ hơn",
+     "Xe phun nước Dongfeng 5,3 khối"
+    ],
+    [
+     "/blogs/news/quy-dinh-dang-kiem-va-mua-xe-phun-nuoc-rua-duong-tra-gop",
+     "Giấy tờ, trả góp",
+     "Đăng kiểm xe tưới nước, mua trả góp"
+    ],
+    [
+     "/pages/xe-tuoi-nuoc-rua-duong",
+     "Hiểu cấu tạo trước khi mua",
+     "Cẩm nang xe tưới nước rửa đường"
+    ],
+    [
+     "/collections/xe-phun-nuoc-rua-duong",
+     "Các cỡ bồn khác",
+     "Danh mục xe phun nước rửa đường"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Sáu câu về Dongfeng Captain",
+   "cau": [
+    [
+     "Captain và Dongfeng 9 khối thường khác nhau chỗ nào?",
+     "Khác máy là chính. Captain dùng Cummins 6 xi lanh 180HP, dài 7,71 m. Bản kia dùng máy 4 xi lanh 260HP Euro VI, dài 8,09 m."
+    ],
+    [
+     "180HP có yếu không?",
+     "Đường bằng và dốc ngắn thì đủ. Dốc dài chở đầy sẽ chậm, phải về số sớm. Tuyến đèo nên lấy bản 260HP."
+    ],
+    [
+     "Cabin ngồi được ba người không?",
+     "Không. Giấy chứng nhận ghi 2 người ngồi. Thêm người phụ thứ hai phải đi xe khác."
+    ],
+    [
+     "Phụ tùng Cummins ISB có dễ tìm không?",
+     "Đây là dòng máy gặp nhiều trên xe tải ở Việt Nam, lọc và gioăng dễ mua. Vẫn nên ghi lại mã lọc theo số máy ngay khi nhận xe."
+    ],
+    [
+     "Tài xế phải có bằng gì?",
+     "Bằng C, vì khối lượng toàn bộ 15.995 kg, vượt mức 7.500 kg của C1."
+    ],
+    [
+     "Bao lâu thì xe ra đường được?",
+     "Đăng ký và đăng kiểm trọn gói thường 7–15 ngày. Ngân hàng cho vay 70–80%, dài nhất 60 tháng, tùy hồ sơ. Giá theo từng đợt xe, gọi 0918 666 480."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "180HP hay 260HP cho tuyến của anh chị?",
+   "phu": "Gửi tên tuyến và chỗ dốc nhất. Nếu bản 260HP đáng tiền hơn, chúng tôi sẽ nói thẳng.",
+   "ly_do": [
+    "Có giấy chứng nhận 26KOT/276387 để đối chiếu",
+    "Xe nhập khẩu, CO/CQ đầy đủ",
+    "Tư vấn đúng cỡ bồn, công thức bánh xe",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Bàn giao và hướng dẫn vận hành tận nơi"
+   ],
+   "tags": "xe phun nước rửa đường Dongfeng Captain 9 khối | CLQ5160GSS5E | Cummins ISB180 50 | xe tưới nước 9 khối",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
