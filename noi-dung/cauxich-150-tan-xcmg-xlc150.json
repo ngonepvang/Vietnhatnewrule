@@ -1,0 +1,598 @@
+{
+ "url": "/products/cauxich-150-tan-xcmg-xlc150",
+ "type": "product",
+ "id": "1070293900",
+ "breadcrumb": [
+  [
+   "/collections/cau-xich",
+   "Cẩu bánh xích"
+  ],
+  "Cẩu bánh xích 150 tấn XCMG XLC150"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Đeo thêm 10 tấn đối trọng thì mất luôn con số 150 tấn",
+   "so": [
+    [
+     "150",
+     "tấn",
+     "Tầm 5 m, cần 20 m, đối trọng 45 tấn"
+    ],
+    [
+     "77",
+     "m",
+     "Cần chính dài nhất"
+    ],
+    [
+     "2",
+     "mức",
+     "Đối trọng đuôi 45 hoặc 55 tấn"
+    ],
+    [
+     "128",
+     "tấn",
+     "Cả máy với cần 20 m, đối trọng 45 tấn"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh xích 150 tấn XCMG XLC150</strong> là máy cần giàn, cần chính 20–77 m, có hai mức đối trọng đuôi để chọn. Nghe thì tưởng cứ đeo nặng là khỏe. Thực ra ô 150 tấn trong bảng tải chỉ có ở mức nhẹ hơn.",
+    "Bài này đặt hai bảng tải của hãng cạnh nhau, rồi so luôn với người anh em cùng 150 tấn là XGC150-I. Đọc xong anh chị sẽ biết việc của mình nằm ở ô nào."
+   ],
+   "ten_hop": "Nên để mắt tới XLC150 khi",
+   "hop": [
+    "Kiện 20–30 tấn phải đặt xa 18–24 m",
+    "Cần dài trên 70 m mà hàng vẫn nặng",
+    "Có công trình lúc gần lúc xa, muốn đổi mức đối trọng theo việc"
+   ],
+   "ten_khong": "Chọn máy khác nếu",
+   "khong": [
+    "Cần chính cộng cần phụ phải dài hơn 84 m",
+    "Quay toa liên tục, nhịp bốc nhanh",
+    "Hàng dưới 10 tấn, tầm gần: cỡ 50–85 tấn là đủ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Thêm 10 tấn sau đuôi, càng ra xa càng thấy lãi",
+   "doan": [
+    "Cùng XLC150, cùng cần 77 m, chỉ đổi đối trọng đuôi từ 45 lên 55 tấn. Phần sức nâng được thêm ở mỗi tầm với:"
+   ],
+   "thanh": [
+    {
+     "so": 0,
+     "nhan": "0%",
+     "chu": "tầm 16 m, cả hai mức đều 28,9 tấn",
+     "mau": "#d6c8ee"
+    },
+    {
+     "so": 16.6,
+     "nhan": "Khoảng 17%",
+     "chu": "tầm 20 m, từ 22,9 lên 26,7 tấn",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 24,
+     "nhan": "24%",
+     "chu": "tầm 40 m, từ 7,5 lên 9,3 tấn",
+     "mau": "#9b7fd1"
+    },
+    {
+     "so": 37.5,
+     "nhan": "Gần 38%",
+     "chu": "tầm 56 m, từ 3,2 lên 4,4 tấn",
+     "mau": "#7c3aed"
+    }
+   ],
+   "sau": [
+    "Đứng gần với cần dài, giới hạn không nằm ở đuôi máy nên đeo thêm cũng vô ích. Ra xa, máy chực chúi về trước, lúc đó 10 tấn sau lưng mới có việc để làm.",
+    "Còn cần ngắn nhất 20 m thì hãng cấm dựng cùng mức 55 tấn. Vì vậy hai ô to nhất, 150 tấn ở 5 m và 145,8 tấn ở 6 m, chỉ thuộc về máy đeo 45 tấn."
+   ],
+   "nguon": "Tính từ bảng tải cần chính và bảng dựng cần trong tài liệu XCMG XLC150. Cả hai mức đều kèm 6 tấn đối trọng dưới gầm."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Tầm này thì đeo 45 hay 55 tấn?",
+   "doan": "Tìm tầm với của anh chị ở cột đầu, rồi so hai mức đối trọng. Đơn vị là tấn.",
+   "ten": "Sức nâng XLC150 theo mức đối trọng (tấn)",
+   "cot": [
+    "Tầm với",
+    "Cần 41 m, đuôi 45 t",
+    "Cần 41 m, đuôi 55 t",
+    "Cần 77 m, đuôi 45 t",
+    "Cần 77 m, đuôi 55 t"
+   ],
+   "hang": [
+    [
+     "10 m",
+     "62,5",
+     "71,2",
+     "–",
+     "–"
+    ],
+    [
+     "12 m",
+     "51,1",
+     "58,4",
+     "–",
+     "–"
+    ],
+    [
+     "14 m",
+     "42,7",
+     "48,8",
+     "30",
+     "30"
+    ],
+    [
+     "16 m",
+     "35,4",
+     "40,5",
+     "28,9",
+     "28,9"
+    ],
+    [
+     "20 m",
+     "25,8",
+     "29,7",
+     "22,9",
+     "26,7"
+    ],
+    [
+     "26 m",
+     "17,7",
+     "20,6",
+     "16,3",
+     "19,2"
+    ],
+    [
+     "30 m",
+     "14,3",
+     "16,8",
+     "12,9",
+     "15,3"
+    ],
+    [
+     "36 m",
+     "10,7",
+     "12,8",
+     "9,3",
+     "11,3"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "7,5",
+     "9,3"
+    ],
+    [
+     "50 m",
+     "–",
+     "–",
+     "4,5",
+     "5,9"
+    ],
+    [
+     "56 m",
+     "–",
+     "–",
+     "3,2",
+     "4,4"
+    ]
+   ],
+   "nguon": "Trích tài liệu XCMG XLC150, chế độ cần chính, không lắp puly đơn đầu cần. Dùng để chọn máy; khi cẩu phải theo bảng tải đi kèm máy.",
+   "sau": [
+    "Số trong bảng chưa trừ móc, dây cáp buộc và phần cáp treo ở đầu cần. Móc 80 tấn nặng 0,96 tấn, móc 150 tấn nặng 2,2 tấn.",
+    "Thử một ca: kiện 30 tấn, tầm 18 m, cần 41 m. Mức 45 tấn cho đúng 30 tấn, trừ móc là hụt. Mức 55 tấn cho 34,4 tấn, trừ móc 0,96 tấn còn 33,44 tấn, đủ chỗ cho dây buộc."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chưa biết việc của mình cần mức đối trọng nào? Nhắn cân nặng kiện hàng và khoảng cách, chúng tôi so hai bảng rồi trả lời.",
+   "zalo": "Nhờ so hai mức đối trọng"
+  },
+  {
+   "loai": "luoi",
+   "h2": "XLC150 hay XGC150-I: cùng 150 tấn, ai lấy máy nào?",
+   "doan": "Lấy chiều dài cần gần nhau nhất để so cho công bằng: 40 với 41 m, 76 với 77 m.",
+   "ten": "Hai máy 150 tấn của XCMG, sức nâng (tấn)",
+   "cot": [
+    "Vị trí",
+    "XGC150-I",
+    "XLC150, đuôi 45 t",
+    "XLC150, đuôi 55 t"
+   ],
+   "hang": [
+    [
+     "Tầm 10 m, cần 40/41 m",
+     "60",
+     "62,5",
+     "71,2"
+    ],
+    [
+     "Tầm 20 m, cần 40/41 m",
+     "25,1",
+     "25,8",
+     "29,7"
+    ],
+    [
+     "Tầm 30 m, cần 40/41 m",
+     "14,2",
+     "14,3",
+     "16,8"
+    ],
+    [
+     "Tầm 20 m, cần 76/77 m",
+     "16,5",
+     "22,9",
+     "26,7"
+    ],
+    [
+     "Tầm 40 m, cần 76/77 m",
+     "7,1",
+     "7,5",
+     "9,3"
+    ],
+    [
+     "Tầm 50 m, cần 76/77 m",
+     "4,3",
+     "4,5",
+     "5,9"
+    ]
+   ],
+   "nguon": "Theo tài liệu XCMG của từng máy. XGC150-I đeo 48 tấn đối trọng đuôi.",
+   "sau": [
+    "Để mức 45 tấn thì hai máy gần như ngang nhau ở cần tầm trung. Khoảng cách chỉ bật ra khi XLC150 đeo 55 tấn, hoặc khi cần dài mà hàng nằm khá gần."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Chốt nhanh giữa hai máy",
+   "the": [
+    [
+     "Lấy XLC150 nếu việc nằm ở xa",
+     "Cần 77 m, tầm 20 m, máy nâng 26,7 tấn; XGC150-I cần 76 m được 16,5 tấn. Lắp dầm, giàn mái sâu trong khối nhà sẽ thấy khác ngay."
+    ],
+    [
+     "Lấy XGC150-I nếu cần với cao",
+     "Cần chính cộng cần phụ của XGC150-I tới 64 + 31 m. XLC150 dừng ở 53 + 31 m, tức ngắn hơn 11 m."
+    ],
+    [
+     "Bốc nhịp nhanh thì nghiêng về XGC150-I",
+     "Máy đó quay toa tối đa 2 vòng mỗi phút, XLC150 là 1 vòng. Lắp cấu kiện nặng thì chậm lại hay, bốc hàng liên tục thì sốt ruột."
+    ],
+    [
+     "Đường vào chật, xem kiện nặng nhất",
+     "Thân XLC150 khi chở là 34,5 tấn, XGC150-I là 36,2 tấn. Tháo gọn thêm thì còn 31 tấn và 29 tấn."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "HB, HF, HW trên giấy tờ XLC150 là gì?",
+   "doan": [
+    "<strong>HB</strong> là chỉ dùng cần chính, số đi sau là chiều dài. Thấy HB41 thì hiểu là cần chính 41 m. Đây là chế độ cho ra 150 tấn.",
+    "<strong>HF</strong> là lắp thêm cần phụ cố định 13–31 m ở ngọn. HF1 cho tải nặng, tối đa 50 tấn; HF2 cho tải nhẹ. Ví dụ cần chính 53 m cộng cần phụ 28 m, góc lệch 10°, ở tầm 40 m nâng được 10 tấn.",
+    "<strong>HW</strong> là cần tháp: cần chính dựng gần đứng, cần phụ 22–52 m gập lên xuống riêng, tối đa 45 tấn. Tài liệu xuất khẩu chúng tôi dùng để tra không in bảng tải HW và coi một số món của bộ này là tùy chọn. Ai mua XLC150 vì cần tháp thì phải đòi hãng ghi rõ bộ này trong cấu hình, kèm bảng tải."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Vài chỗ nên nhìn khi đứng trước máy",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-xich-150-tan-xcmg-xcl150__2__35d3a61bb8f8448090acf8be55233166.jpg",
+     "alt": "Cẩu bánh xích XCMG cần giàn màu vàng đứng trên nền đất đỏ",
+     "h3": "Đếm khối đối trọng ở đuôi",
+     "doan": "Mức 45 tấn là một mâm 15 tấn cộng sáu khối 5 tấn, mức 55 tấn là tám khối. Đếm ra sáu khối mà báo giá ghi 55 tấn thì hỏi lại ngay.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-xich-150-tan-xcmg-xcl150__4__grande.jpg",
+     "alt": "Hai cẩu bánh xích XCMG trong bãi, nhìn từ trên cao",
+     "h3": "Khoảng sân phía sau máy",
+     "doan": "Đuôi máy quét một vòng khi quay toa. Người và xe tải không được đứng trong vòng đó, nên lúc chọn chỗ đặt máy phải chừa cả phía sau lưng, đừng chỉ đo phía cần.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-xich-150-tan-xcmg-xcl150__3__grande.jpg",
+     "alt": "Hai cẩu bánh xích XCMG cần ngắn dựng trước sân vận động",
+     "h3": "Cần ngắn thì nhìn lại đối trọng",
+     "doan": "Máy dựng cần ngắn trông gọn và chắc. Nhưng đúng cần 20 m thì chỉ được để mức 45 tấn. Muốn đeo 55 tấn, cần phải từ 23 m trở lên.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu XLC150 theo tài liệu hãng",
+   "ten": "Cẩu bánh xích 150 tấn XCMG XLC150",
+   "nhom": [
+    [
+     "SỨC NÂNG",
+     [
+      [
+       "Cần chính (HB)",
+       "150 tấn / 5 m, 12 nhánh cáp"
+      ],
+      [
+       "Cần phụ cố định tải nặng (HF1)",
+       "50 tấn / 10 m"
+      ],
+      [
+       "Cần tháp (HW)",
+       "45 tấn, hỏi rõ khi đặt máy"
+      ],
+      [
+       "Puly đơn đầu cần",
+       "13,5 tấn"
+      ],
+      [
+       "Mô-men tải lớn nhất",
+       "874,8 tấn·m (145,8 tấn × 6 m)"
+      ]
+     ]
+    ],
+    [
+     "CẦN",
+     [
+      [
+       "Cần chính",
+       "20 – 77 m"
+      ],
+      [
+       "Cần phụ cố định",
+       "13 – 31 m"
+      ],
+      [
+       "Cần tháp",
+       "22 – 52 m"
+      ],
+      [
+       "Cần chính + cần phụ dài nhất",
+       "53 + 31 m"
+      ],
+      [
+       "Vật liệu",
+       "Ống thép liền mạch cường độ cao"
+      ]
+     ]
+    ],
+    [
+     "TỜI, MÓC, TỐC ĐỘ",
+     [
+      [
+       "Lực kéo một nhánh cáp",
+       "13,5 tấn, cáp 26 mm"
+      ],
+      [
+       "Chiều dài cáp chính / phụ",
+       "350 m / 250 m"
+      ],
+      [
+       "Cáp nâng hàng",
+       "Tối đa 120 m/phút"
+      ],
+      [
+       "Cáp nâng cần",
+       "Tối đa 60 m/phút"
+      ],
+      [
+       "Quay toa",
+       "1,0 vòng/phút"
+      ],
+      [
+       "Tốc độ bò",
+       "1,3 km/h"
+      ],
+      [
+       "Leo dốc",
+       "30%"
+      ],
+      [
+       "Móc",
+       "80 và 13,5 tấn; móc 150 và 32 tấn là tùy chọn"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ, TRỌNG LƯỢNG",
+     [
+      [
+       "Động cơ",
+       "Weichai WP10G336E344, 6 xi lanh"
+      ],
+      [
+       "Công suất",
+       "247 kW tại 1.900 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.550 N·m"
+      ],
+      [
+       "Khí thải",
+       "Off-road Stage III"
+      ],
+      [
+       "Thùng dầu",
+       "600 lít"
+      ],
+      [
+       "Đối trọng đuôi",
+       "55 tấn (15 + 8 × 5) hoặc 45 tấn (15 + 6 × 5)"
+      ],
+      [
+       "Đối trọng dưới gầm",
+       "6 tấn (2 × 3)"
+      ],
+      [
+       "Trọng lượng máy",
+       "128 tấn, cần 20 m, móc 150 tấn, đuôi 45 tấn"
+      ],
+      [
+       "Áp lực trung bình lên nền",
+       "0,095 MPa"
+      ]
+     ]
+    ],
+    [
+     "ĐIỀU KHIỂN, AN TOÀN",
+     [
+      [
+       "Thủy lực",
+       "LUDV cảm biến tải, làm nhiều động tác cùng lúc"
+      ],
+      [
+       "Điện",
+       "PLC, mạng CAN-bus, tự báo lỗi"
+      ],
+      [
+       "Bảo vệ",
+       "Giới hạn mô-men, chống cuốn móc, chống nhả hết cáp, khóa cóc tời nâng cần, hộp đen"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu XCMG XLC150 bản xuất khẩu và hồ sơ mẫu xe. Hãng có thể đổi trang bị theo lô, đối chiếu tem máy khi nhận.",
+   "sau": [
+    "Đeo mức 55 tấn thì cộng thêm 10 tấn, cả máy lên khoảng 138 tấn. Người tính nền phải lấy con số này rồi cộng hàng, đừng lấy 128."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Xếp lên xe chở thành mấy món?",
+   "the": [
+    [
+     "Thân máy",
+     "Kiện 34,5 tấn, dài 11,5 m, rộng 3 m, cao 3,2 m. Tháo tời nâng cần và khung nâng cần ra thì còn 31 tấn, dài 10 m."
+    ],
+    [
+     "Hai dải xích",
+     "Mỗi bên 15,4 tấn, dài 8,4 m, rộng 1,5 m."
+    ],
+    [
+     "Mâm đối trọng",
+     "Một miếng 15 tấn, dài 6,74 m. Các khối 5 tấn đi riêng. Việc chỉ cần mức 45 tấn thì để hai khối ở nhà, bớt 10 tấn phải chở."
+    ],
+    [
+     "Gốc cần",
+     "Dài 9,7 m, nặng 6,6 tấn, đã gồm tời chính, tời phụ và cáp."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn chỗ dễ trả giá trên XLC150",
+   "muc": [
+    "Dựng cần 20 m khi đuôi đang đeo 55 tấn. Bảng dựng cần của hãng ghi cấm.",
+    "Dựng cần 77 m với mức 45 tấn mà không kê nêm. Hãng yêu cầu có khối nêm đỡ ở trường hợp này.",
+    "Quên trả máy về chế độ làm việc sau khi ráp. Ở chế độ lắp ráp, giới hạn mô-men và giới hạn góc cần bị tắt.",
+    "Nhấc cụm móc sớm khi cần dài từ 60 m. Phải đưa cần lên ít nhất 30° rồi mới nhấc móc khỏi đất."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Hỏi người bán đúng bốn câu này",
+   "cau": [
+    "Máy đi kèm sáu hay tám khối đối trọng 5 tấn?",
+    "Có móc 150 tấn chưa, hay chỉ có móc 80 tấn?",
+    "Có bộ cần tháp không, bảng tải HW đâu?",
+    "Tổng chiều dài cần giao kèm là bao nhiêu mét, đủ 77 m chưa?"
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi nhanh về XLC150",
+   "cau": [
+    [
+     "Tầm 10 mét XLC150 nâng được mấy tấn?",
+     "Cần 41 m thì 62,5 tấn với đuôi 45 tấn, 71,2 tấn với đuôi 55 tấn. Cần 20 m, đuôi 45 tấn được 70,5 tấn. Tất cả chưa trừ móc và dây buộc."
+    ],
+    [
+     "XLC150 nặng bao nhiêu?",
+     "128 tấn với cần 20 m, móc 150 tấn và đuôi 45 tấn. Đeo mức 55 tấn thì khoảng 138 tấn."
+    ],
+    [
+     "Có phải lúc nào cũng nên đeo 55 tấn không?",
+     "Không. Mức này không dùng được với cần 20 m, phải chở thêm hai khối 5 tấn, và ở cần 77 m tầm 14–16 m thì chẳng nâng thêm được gì."
+    ],
+    [
+     "Vì sao có chỗ ghi lực kéo tời 14,1 tấn?",
+     "Tài liệu XCMG chúng tôi đối chiếu ghi 13,5 tấn cho mỗi nhánh cáp, nên bài dùng số này. Máy cụ thể thì xem tem trên tời."
+    ],
+    [
+     "Hộp đen trên cẩu dùng làm gì?",
+     "Nó lưu lại quá trình vận hành. Khi máy báo lỗi hoặc nghi từng quá tải, thợ đọc lại để biết chuyện đã xảy ra."
+    ],
+    [
+     "Muốn biết giá thì cần nói trước những gì?",
+     "Mức đối trọng, tổng chiều dài cần, có cần phụ hay cần tháp, cỡ móc. Thiếu bốn thứ này thì hai báo giá không so được với nhau. Máy được bảo hành chính hãng, thời hạn ghi trong hợp đồng."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem thêm máy khác, bài khác",
+   "link": [
+    [
+     "/products/cau-xich-150-tan-xcmg-xgc150i",
+     "Máy 150 tấn còn lại",
+     "Cẩu bánh xích 150 tấn XCMG XGC150-I"
+    ],
+    [
+     "/products/cau-xich-180-tan-xcmg-xgc180",
+     "Khi 55 tấn đối trọng vẫn chưa đủ",
+     "Cẩu bánh xích 180 tấn XCMG XGC180"
+    ],
+    [
+     "/products/can-xich-xcmg-xgc100a",
+     "Bớt một cỡ",
+     "Cẩu bánh xích 100 tấn XCMG XGC100A"
+    ],
+    [
+     "/products/cau-xich-85-tan-xgc85",
+     "Nhà thép, cầu vừa",
+     "Cẩu bánh xích 85 tấn XCMG XGC85"
+    ],
+    [
+     "/products/cau-xich-65-tan-xgc65",
+     "Chuyển công trình thường xuyên hơn",
+     "Cẩu bánh xích 65 tấn XCMG XGC65"
+    ],
+    [
+     "/products/can-cau-banh-xich-xgc50",
+     "Hàng nhẹ, tầm gần",
+     "Cẩu bánh xích 50 tấn XCMG XGC50"
+    ],
+    [
+     "/collections/cau-xich",
+     "Tất cả các cỡ",
+     "Danh mục cẩu bánh xích"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Giá đi theo những gì",
+     "Bảng giá cẩu XCMG"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "45 hay 55 tấn? Gửi việc của anh chị, chúng tôi tra",
+   "phu": "Cho biết kiện nặng nhất, tầm với xa nhất và chiều cao đặt hàng. Chúng tôi so XLC150 với XGC150-I trên đúng ca đó.",
+   "ly_do": [
+    "So hai mức đối trọng bằng số của hãng, không ước chừng",
+    "Nói thẳng khi XGC150-I hoặc cỡ nhỏ hơn hợp việc hơn",
+    "Soát giúp danh sách khối đối trọng, móc và đốt cần trong báo giá",
+    "Tư vấn miễn phí qua điện thoại và Zalo"
+   ],
+   "tags": "cẩu bánh xích 150 tấn XCMG | XLC150 | đối trọng cẩu xích | bảng tải XLC150 | so sánh XLC150 và XGC150-I",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

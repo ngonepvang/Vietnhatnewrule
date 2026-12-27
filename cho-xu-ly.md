@@ -26,6 +26,10 @@
 - Dongfeng L315 nâng đầu: số giấy chứng nhận, bảo hành. Bài nói rõ mô tơ tời là đồ Nhật bãi, xem có muốn giữ không.
 - Hino XZU720 cứu hộ: ảnh thật, góc sàn, sức kéo tời, số giấy chứng nhận.
 - Đầu kéo GX450: giá 1,20–1,28 tỷ là số từ 2024, cập nhật nếu đổi; năm sản xuất, bảo hành. Thư viện ảnh còn logo CDVN.
+- Xe nâng người XCMG 15 m: chưa viết vì thiếu số có nguồn. Cần catalogue hoặc tem GKS15 bản ô tô.
+- GKS28 bản ô tô: xác nhận cần hợp kim nhôm, giỏ xoay 360°, Euro 5 hay Euro 6; biểu đồ tầm với, tự trọng, chân chống. Ảnh đầu thư viện là infographic AI, nên thay.
+- GKS18: biểu đồ tầm với, tự trọng, ảnh thật không có logo khác.
+- XLC150: bảng tải cần tháp HW. Link Drive cũ là catalogue XCA130, đã gỡ khỏi bài.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
