@@ -169,7 +169,15 @@
       ],
       [
        "Công suất",
-       "120 PS"
+       "120 PS (88 kW) tại 2.900 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "290 Nm tại 1.500 – 2.900 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "MSB5K, 5 số tiến, 1 số lùi"
       ],
       [
        "Dài × Rộng × Cao",
@@ -243,7 +251,7 @@
      ]
     ]
    ],
-   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp, trọng lượng bản thân theo tem trên cửa xe. Khi nhận xe đối chiếu giấy đăng kiểm."
+   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp, phần động cơ và hộp số theo Isuzu Việt Nam, trọng lượng bản thân theo tem trên cửa xe. Khi nhận xe đối chiếu giấy đăng kiểm."
   },
   {
    "loai": "chu",
