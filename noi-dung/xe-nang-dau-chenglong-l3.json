@@ -1,0 +1,406 @@
+{
+ "url": "/products/xe-nang-dau-chenglong-l3",
+ "type": "product",
+ "id": "1070236718",
+ "breadcrumb": [
+  [
+   "/collections/nangdau",
+   "Xe nâng đầu chở máy"
+  ],
+  "Chenglong L3 160HP chở máy 7 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Xe 2 chân, sàn 6,3 mét, máy tự bò lên không cần cẩu",
+   "so": [
+    [
+     "6.350",
+     "kg",
+     "Tải cho phép chở"
+    ],
+    [
+     "6,3",
+     "m",
+     "Chiều dài sàn"
+    ],
+    [
+     "160",
+     "HP",
+     "Động cơ YuChai Euro 5"
+    ],
+    [
+     "9,34",
+     "m",
+     "Chiều dài cả xe"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe nâng đầu Chenglong L3 160HP chở máy 7 tấn</strong> là xe tải 2 chân có chân chống thủy lực nhấc đầu xe lên, làm sàn dốc về sau. Máy đào, máy gặt chạy qua cầu dẫn rồi tự bò lên sàn.",
+    "Gọi là xe 7 tấn, nhưng tải cho phép ghi 6.350 kg. Người cho thuê máy mini rất hợp với xe này. Ai có máy đào cỡ 7–8 tấn thì nên bỏ qua ngay từ đầu, kẻo mua về lại chở quá tải."
+   ],
+   "ten_hop": "Chở ổn",
+   "hop": [
+    "Máy đào mini, máy gặt, lu nhỏ",
+    "Máy nén khí, máy phát đặt trên khung",
+    "Đường xã, đường công trình cho xe 2 chân"
+   ],
+   "ten_khong": "Đừng dùng cho",
+   "khong": [
+    "Máy đào từ 7 tấn trở lên",
+    "Máy lu lớn, máy ủi nặng",
+    "Bãi lún, chân chống không có chỗ tì"
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Máy của anh chị có dưới 6.350 kg không?",
+   "doan": "Lật xem tem máy hoặc đem cân, vì gầu thay thế và búa phá có thể nặng thêm vài trăm ký. Mức dưới đây là thường gặp:",
+   "thanh": [
+    {
+     "so": 6.35,
+     "nhan": "6.350 kg",
+     "chu": "mức cho phép của Chenglong L3"
+    },
+    {
+     "so": 3,
+     "nhan": "khoảng 3 tấn",
+     "chu": "máy gặt liên hợp cỡ phổ biến",
+     "mau": "#5f94c9"
+    },
+    {
+     "so": 3.5,
+     "nhan": "khoảng 3–4 tấn",
+     "chu": "máy đào mini cỡ 35",
+     "mau": "#5f94c9"
+    },
+    {
+     "so": 5.5,
+     "nhan": "khoảng 5–5,7 tấn",
+     "chu": "máy đào cỡ 55",
+     "mau": "#8fb4da"
+    },
+    {
+     "so": 7.8,
+     "nhan": "khoảng 7–8 tấn",
+     "chu": "máy đào cỡ 75, vượt tải",
+     "mau": "#c0392b"
+    }
+   ],
+   "nguon": "Trọng lượng máy là mức ước chừng để hình dung, thay đổi theo hãng, đời máy và bộ công tác."
+  },
+  {
+   "loai": "tim",
+   "h2": "Sàn dài nhất trong ba xe nâng đầu cỡ nhỏ",
+   "doan": [
+    "Ba xe 2 chân cỡ 6–7 tấn chúng tôi đang bán khác nhau rõ ở chiều dài sàn. L3 hơn mẫu ngắn nhất 60 cm:"
+   ],
+   "thanh": [
+    {
+     "so": 6.3,
+     "nhan": "6,3 m",
+     "chu": "Chenglong L3"
+    },
+    {
+     "so": 5.98,
+     "nhan": "5,98 m",
+     "chu": "JAC N750 Plus"
+    },
+    {
+     "so": 5.7,
+     "nhan": "5,7 m",
+     "chu": "Isuzu FRR650"
+    }
+   ],
+   "sau": [
+    "Khoảng dư đó dùng để gập cần máy đào cho gọn, hoặc đẩy máy tới lui cho cân hai cầu. Đổi lại xe dài 9,34 m, xoay trong sân hẹp sẽ khó hơn JAC N750 dài 8,56 m."
+   ],
+   "nguon": "Theo bảng thông số từng xe đang đăng tại VietNhatCorp."
+  },
+  {
+   "loai": "anh",
+   "h2": "Xe nâng đầu làm việc ra sao",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/ket-qua-0001-vietnhatcorp_1024x1024.jpg",
+     "alt": "Minh họa xe nâng đầu Chenglong L3 với chân chống sau cabin và cầu dẫn đuôi",
+     "h3": "Hai trụ đứng sau cabin để nhấc đầu xe",
+     "doan": "Chân thủy lực đẩy xuống đất, đầu xe nhấc lên, sàn thành con dốc. Hai cầu dẫn ở đuôi hạ xuống nối tiếp mặt đất. Hạ xong nên đứng ngang xe nhìn thử, dốc còn gắt thì tìm chỗ đất cao hơn ở phía đuôi.",
+     "chu_thich": "Ảnh minh họa, không phải ảnh chụp xe thật."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/xe_nang_dau_chenglong_l3-vietnhatcorp__6__1024x1024.jpg",
+     "alt": "Minh họa xe chở máy Chenglong L3 trên đường công trình nông thôn",
+     "h3": "Vào được đường xe 3 chân ngại vào",
+     "doan": "Xe có hai cầu, rộng 2,5 m, cao 3,16 m. Đường đê, đường nội đồng vẫn phải xem biển hạn chế, vì đầy tải xe gần 13 tấn.",
+     "chu_thich": "Ảnh minh họa, không phải ảnh chụp xe thật."
+    }
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp tem máy gửi sang, chúng tôi trả lời luôn L3 chở được hay không.",
+   "zalo": "Gửi ảnh tem máy"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Đặt cạnh ba xe 2 chân khác",
+   "doan": "Nếu chỉ cần thêm chút tải, nhìn cột đầu. Nếu máy dài, nhìn cột thứ hai.",
+   "ten": "Xe nâng đầu 2 chân tại VietNhatCorp",
+   "cot": [
+    "Xe",
+    "Tải chở",
+    "Sàn dài",
+    "Xe dài"
+   ],
+   "hang": [
+    [
+     "Chenglong L3",
+     "6.350 kg",
+     "6,3 m",
+     "9,34 m"
+    ],
+    [
+     "JAC N750 Plus E5",
+     "6.550 kg",
+     "5,98 m",
+     "8,56 m"
+    ],
+    [
+     "Isuzu FRR650",
+     "5.500 kg",
+     "5,7 m",
+     "8,64 m"
+    ],
+    [
+     "JAC N900 Plus",
+     "8.000 kg",
+     "6,8 m",
+     "9,52 m"
+    ]
+   ],
+   "nguon": "Số lấy từ bảng thông số trên trang của từng xe. Đối chiếu giấy chứng nhận khi mua.",
+   "sau": [
+    "Máy cỡ 7–8 tấn thì xem JAC N900 Plus, nhưng phải cân máy trước vì mức cho phép là 8.000 kg."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Chenglong L3 nâng đầu",
+   "ten": "Chenglong L3 160HP nâng đầu chở máy",
+   "nhom": [
+    [
+     "TẢI VÀ KÍCH THƯỚC",
+     [
+      [
+       "Tải cho phép chở",
+       "6.350 kg"
+      ],
+      [
+       "Trọng lượng toàn bộ",
+       "12.990 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "9.340 × 2.500 × 3.160 mm"
+      ],
+      [
+       "Sàn dài × rộng",
+       "6.300 × 2.500 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "5.100 mm"
+      ]
+     ]
+    ],
+    [
+     "MÁY VÀ GẦM",
+     [
+      [
+       "Công thức bánh",
+       "4×2"
+      ],
+      [
+       "Động cơ",
+       "YuChai YC4SA160-50, 4 kỳ, 4 xi-lanh, tăng áp"
+      ],
+      [
+       "Khí thải",
+       "Euro 5"
+      ],
+      [
+       "Dung tích",
+       "3.767 cc"
+      ],
+      [
+       "Công suất",
+       "160 HP tại 2.200 vòng/phút"
+      ],
+      [
+       "Lốp trước / sau",
+       "8.25R16"
+      ],
+      [
+       "Phanh",
+       "Tang trống khí nén, phanh đỗ tự hãm"
+      ],
+      [
+       "Lái",
+       "Trục vít – ê cu bi, trợ lực thủy lực"
+      ]
+     ]
+    ],
+    [
+     "PHẦN CHỞ MÁY",
+     [
+      [
+       "Nâng đầu",
+       "Chân chống thủy lực"
+      ],
+      [
+       "Cầu dẫn",
+       "Kiểu gập ở đuôi xe"
+      ],
+      [
+       "Cố định máy",
+       "Cơ cấu chằng buộc trên sàn"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: bảng thông số Chenglong L3 nâng đầu tại VietNhatCorp. Tải chở và khối lượng xe phải xem trên giấy chứng nhận của chiếc xe sắp nhận."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn kiểu chuyến thường gặp",
+   "the": [
+    [
+     "Đưa máy đào mini đi thầu",
+     "Lùi máy hay tiến máy tùy phía nặng. Cabin máy đào thường để gần giữa hai cầu xe."
+    ],
+    [
+     "Mùa gặt",
+     "Máy gặt nhẹ nhưng cồng kềnh. Đo bề ngang hàm cắt so với sàn 2,5 m rồi mới nhận chuyến."
+    ],
+    [
+     "Chở lu nhỏ",
+     "Bánh thép trơn, sàn ướt rất dễ trượt. Rải ván hoặc cao su trước khi cho lu lên."
+    ],
+    [
+     "Giao máy cho thuê",
+     "Chụp ảnh máy lúc đã chằng xong ở cả hai đầu. Có trầy xước thì dễ nói chuyện với khách."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Hỏi người bán trước khi xuống cọc",
+   "cau": [
+    "Giấy chứng nhận ghi loại phương tiện là gì, tải chở có đúng 6.350 kg không?",
+    "Cầu dẫn chịu được máy nặng mấy tấn, bản rộng bao nhiêu?",
+    "Chân nâng đầu đẩy cao mấy mét, sàn dốc bao nhiêu độ?",
+    "Có lắp tời kéo cho máy hỏng không, sức kéo ghi mấy tấn?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lúc lên xuống máy, chú ý",
+   "muc": [
+    "Không để ai đứng sau hoặc hai bên cầu dẫn khi máy đang bò.",
+    "Chèn bánh và kéo phanh tay trước khi nhấc đầu xe.",
+    "Máy lên sàn rồi phải hạ gầu, tắt máy, khóa toa và chằng đủ bốn góc.",
+    "Không hạ chân chống lên nắp cống, vỉa hè lát gạch hoặc đất mới đắp."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giá và giấy tờ",
+   "doan": [
+    "Xe này chưa niêm yết giá trên trang. Báo giá đi theo xe nền, bộ chân nâng đầu, cầu dẫn và đồ lắp thêm như tời hay thùng đồ nghề. Khi so hai nơi, yêu cầu ghi rõ độ dày tôn sàn và cỡ chân thủy lực.",
+    "Loại phương tiện trên giấy rất đáng xem kỹ. Xe chở máy cần đúng công năng ghi trong chứng nhận để đi đường và đăng kiểm về sau không vướng."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Máy to hơn, nhỏ hơn thì xem",
+   "link": [
+    [
+     "/products/xe-nang-dau-jac-n750-plus-e5-7-tan",
+     "Xe ngắn hơn, dễ xoay",
+     "Xe nâng đầu JAC N750 Plus E5"
+    ],
+    [
+     "/products/xe-nang-dau-isuzu-frr650-6-tan",
+     "Máy dưới 5,5 tấn, thích Isuzu",
+     "Xe nâng đầu Isuzu FRR650"
+    ],
+    [
+     "/products/xe-nang-dau-cho-may-9-tan-jac-n900-plus",
+     "Máy tới 8 tấn",
+     "Xe nâng đầu JAC N900 Plus"
+    ],
+    [
+     "/products/xe-nang-dau-3-chan-chenglong-noc-thap",
+     "Máy khoảng 12 tấn",
+     "Chenglong 3 chân nóc thấp"
+    ],
+    [
+     "/products/chenglong-l3-gan-cau-xcmg-gsqs84vn-5-4-tan",
+     "Cùng xe L3 nhưng cần cẩu",
+     "Chenglong L3 gắn cẩu XCMG 4 tấn"
+    ],
+    [
+     "/collections/nangdau",
+     "Tất cả cỡ",
+     "Xe nâng đầu chở máy công trình"
+    ],
+    [
+     "/blogs/news/xe-nang-dau",
+     "Lần đầu mua",
+     "Kinh nghiệm mua xe nâng đầu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi nhanh về L3 nâng đầu",
+   "cau": [
+    [
+     "Sao gọi 7 tấn mà chỉ chở 6.350 kg?",
+     "7 tấn là cách gọi theo cỡ xe. Đi đường thì theo mức trên giấy, bảng thông số ghi 6.350 kg."
+    ],
+    [
+     "Xe chở được máy đào nào?",
+     "Các máy đào mini cỡ 30 đến 55 thường nằm trong tải. Cỡ 75 nặng khoảng 7–8 tấn nên không chở được."
+    ],
+    [
+     "Sàn dài 6,3 m hay 6,5 m?",
+     "6,3 m, bảng thông số ghi 6.300 × 2.500 mm. Chỗ nào chào sàn 6,5 m thì yêu cầu đo lại và xem giấy chứng nhận."
+    ],
+    [
+     "Khác gì xe tải gắn cẩu?",
+     "Xe nâng đầu chỉ hợp với máy tự di chuyển được, hoặc có tời kéo lên. Hàng không có bánh, có xích thì nên dùng xe gắn cẩu."
+    ],
+    [
+     "Máy hỏng không nổ được thì đưa lên kiểu gì?",
+     "Cần tời hoặc máy khác đẩy. Tời không nằm trong bảng thông số hiện có, muốn lắp thì ghi vào hợp đồng."
+    ],
+    [
+     "Động cơ 160HP có yếu khi chở đầy không?",
+     "Với tổng khối lượng 12.990 kg, chạy đường bằng thì đủ. Hay leo dốc dài thì nên chở thử một chuyến đầy tải trước khi mua."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Máy nặng mấy tấn, L3 có chở nổi không?",
+   "phu": "Đọc cho chúng tôi hãng, đời máy và bộ công tác đang gắn. Vượt tải thì chúng tôi chỉ sang xe lớn hơn.",
+   "tags": "xe nâng đầu Chenglong L3 | Chenglong L3 160HP | xe chở máy 7 tấn | xe nâng đầu 2 chân | xe chở máy đào mini",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
