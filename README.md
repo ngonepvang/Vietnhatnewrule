@@ -10,7 +10,7 @@
 
 ## 1. Quy trình 5 bước bắt buộc trước khi viết / sửa
 
-1. **Đọc `00-LOAD-mrtu.md`** → nạp đúng bộ 4 file theo thứ tự: `mrtu-v6.0-core.md` → `Haravan.md` → `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` → bản con `6.x` của hãng.
+1. **Đọc `00-LOAD-mrtu.md`** → nạp đúng bộ 5 file theo thứ tự: `mrtu-v6.0-core.md` → `Haravan.md` → `SKILL_Cach_Viet.md` → `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` → bản con `6.x` của hãng.
 2. **Tra `phan-vai-url.csv`** (sổ chính, toàn web), rồi mới xem chi tiết cụm ở `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` mục 2 & 7:
    - Mỗi cụm từ khóa = **đúng 1 URL sở hữu duy nhất**.
    - Nếu cụm từ khóa đã có URL đang sống → **CẤM viết bài mới**, chỉ nâng cấp đúng URL đó.
@@ -27,6 +27,7 @@
    - **Cấm tuyệt đối** lộ thuật ngữ SEO nội bộ (`"Pillar..."`, `"Cluster..."`, `"Hub..."`) trong anchor text hoặc nội dung hiển thị trên web.
 6. **Cấm gắn Blog Tags hệ thống trên Haravan:**
    - Khi đăng mới hoặc cập nhật bất kỳ bài viết nào trong `/blogs/news/...`, **luôn để trống trường `Tags` (`""`)** trên Haravan Admin và API (`haravan_create_article` / `haravan_update_article`). Không để Haravan tự sinh các URL rác `/blogs/news/tagged/...` gây thin content và lỗi SEO.
+7. **Tác giả bài `/blogs/...` luôn là Cao Hà** (`author: "Cao Hà"`), không để tên công cụ như `Antigravity MCP`.
 
 ---
 
@@ -39,8 +40,10 @@
 | `phan-vai-url.csv` | Sổ phân vai: mỗi URL 1 dòng |
 | `kiem_tra.py` | Kiểm bài trước khi ghi web, kiểm repo trước khi gộp |
 | `00-LOAD-mrtu.md` | Bộ nạp & luật ưu tiên khi xung đột giữa các file |
-| `mrtu-v6.0-core.md` | Quy chuẩn nội dung Mr Tú v6.0.15 (intent, chống ăn thịt, luật khuyết dữ liệu 10.1, Quality Gate C1–C25) |
-| `Haravan.md` | Quy chuẩn HTML inline CSS Haravan v6.H.6 (bảng màu, khối HTML, định mức chữ, bảng kiểm P1–P22) |
+| `mrtu-v6.0-core.md` | Quy chuẩn nội dung Mr Tú v6.0.16 (intent, chống ăn thịt, luật khuyết dữ liệu 10.1, Quality Gate C1–C25) |
+| `Haravan.md` | Quy chuẩn HTML inline CSS Haravan v6.H.8 (bảng màu, khối HTML, định mức chữ, bảng kiểm P1–P22) |
+| `SKILL_Cach_Viet.md` | Cách viết riêng cho Product, Cluster, Blog, Collection, Pillar; tác giả Cao Hà |
+| `mau-product.html` | Bài Product mẫu đã duyệt (thân bài sạch) |
 | `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` | Sitemap 10 tầng, Ma trận phân vai, Sổ đăng ký từ khóa & Danh sách xung đột cụm Xe tải gắn cẩu |
 | `nghien-cuu-tu-khoa-xe-tai-gan-cau.md` | Báo cáo nghiên cứu từ khóa tổng thể (GSC + Google Suggest VN + phân vai đồng nghĩa) |
 | `bo_tu_khoa_xe_tai_gan_cau.csv` | Bảng hạt giống từ khóa kèm số GSC thực tế để nạp Keyword Planner / Spineditor / Ahrefs |

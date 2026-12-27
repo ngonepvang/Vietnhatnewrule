@@ -1,5 +1,5 @@
 # 00-LOAD-mrtu.md — BỘ NẠP hệ Instruction Mr Tú
-Phiên bản: LOAD-2.7 · 27/12/2026 · Đọc file này TRƯỚC MỌI VIỆC
+Phiên bản: LOAD-2.8 · 27/12/2026 · Đọc file này TRƯỚC MỌI VIỆC
 
 File này KHÔNG chứa quy tắc viết bài. Nhiệm vụ duy nhất: nạp file nào, thứ tự nào, xung đột xử lý ra sao.
 
@@ -20,8 +20,10 @@ Ghép: BASE + tên file. Tên file phải khớp tuyệt đối, sai 1 ký tự 
 | `PHAN_VAI_TU_KHOA_VIETNHATCORP.md` | Luật phân vai, chuyển quyền từ khoá 3 nấc, luật link, thứ tự triển khai | `—` |
 | `kiem_tra.py` | Script kiểm bài trước khi ghi web và kiểm repo trước khi gộp | `—` |
 | `README.md` | Kim chỉ nam khởi đầu & Checklist 5 bước chống ăn thịt từ khoá | `—` |
-| `mrtu-v6.0-core.md` | Bản TỔNG v6.0.15: intent · kiến trúc URL · hệ lệnh · chống ăn thịt (luật đồng nghĩa & ranh giới 15T) · luật khuyết dữ liệu (10.1) · Quality Gate C1–C25 | `~~6.0` |
-| `Haravan.md` | Tầng TRÌNH BÀY v6.H.6 (SKILL): thẻ/CSS inline · bảng màu · typography · thư viện HTML · CTA · khối chốt · định mức chữ · bảng kiểm **P1–P22** | `~~6.H` |
+| `mrtu-v6.0-core.md` | Bản TỔNG v6.0.16: intent · kiến trúc URL · hệ lệnh · chống ăn thịt (luật đồng nghĩa & ranh giới 15T) · luật khuyết dữ liệu (10.1) · Quality Gate C1–C25 | `~~6.0` |
+| `Haravan.md` | Tầng TRÌNH BÀY v6.H.8 (SKILL): thẻ/CSS inline · bảng màu · typography · thư viện HTML · CTA · khối chốt · định mức chữ · bảng kiểm **P1–P22** | `~~6.H` |
+| `SKILL_Cach_Viet.md` | **Cách viết:** giọng văn, mạch bài, ảnh cho Product · Cluster · Blog · Collection · Pillar; tác giả Cao Hà | `—` |
+| `mau-product.html` | Thân bài Product mẫu đã duyệt. Lấy mã HTML các khối trực quan, không chép câu | `—` |
 | `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` | Sitemap tổng & Sổ đăng ký từ khoá 10 tầng cụm **Xe tải gắn cẩu** (bắt buộc tra trước khi viết/sửa bất kỳ URL xe tải gắn cẩu nào) | `—` |
 | `nghien-cuu-tu-khoa-xe-tai-gan-cau.md` | Nghiên cứu từ khoá tổng thể (GSC + Suggest VN + Ma trận đồng nghĩa `tự hành / cẩu thùng / tải cẩu`) & `bo_tu_khoa_xe_tai_gan_cau.csv` | `—` |
 | `mrtu-v6.1-everdigm.md` | Bản con 6.1 — cụm Hyundai Everdigm: sitemap · slug · model · registry | `~~6.1` |
@@ -32,7 +34,7 @@ Ghép: BASE + tên file. Tên file phải khớp tuyệt đối, sai 1 ký tự 
 | `mrtu-v6.6-cau-cu.md` | Bản con 6.6 — cụm cẩu cũ (cẩu bánh lốp · cẩu địa hình · cẩu bánh xích đã qua sử dụng): site map · slug · mã model · registry | `~~6.6` |
 | `SKILL_Xe_Cuu_Hoa_Sitemap.md` | Sitemap cụm xe cứu hoả | `—` |
 
-Tất cả file markdown đều mang đuôi `.md`; `phan-vai-url.csv`, `bo_tu_khoa_xe_tai_gan_cau.csv` và `kiem_tra.py` giữ đúng đuôi của mình. Không tự suy ra tên file ngoài bảng này.
+Tất cả file markdown đều mang đuôi `.md`; `phan-vai-url.csv`, `bo_tu_khoa_xe_tai_gan_cau.csv`, `mau-product.html` và `kiem_tra.py` giữ đúng đuôi của mình. Không tự suy ra tên file ngoài bảng này.
 
 Đổi tên bất kỳ file nào ⇒ phải cập nhật đồng thời: bảng L2 này (`~~load`) **và** dòng `companions` trong frontmatter `Haravan.md` (`~~6.H`).
 
@@ -48,7 +50,7 @@ Sự cố thật 09/09/2026: `Haravan.md` bị ghi bằng nội dung của `mrtu
 
 ## ▶️ L3. Nạp theo lệnh — chỉ nạp đúng thứ cần
 
-**Mọi lệnh viết hoặc sửa bài:** nạp thêm `LUAT_AN_TOAN_DU_LIEU.md` + `PHAN_VAI_TU_KHOA_VIETNHATCORP.md`, và **tra dòng của URL trong `phan-vai-url.csv`**. Không có dòng thì không viết.
+**Mọi lệnh viết hoặc sửa bài:** nạp thêm `LUAT_AN_TOAN_DU_LIEU.md` + `PHAN_VAI_TU_KHOA_VIETNHATCORP.md` + `SKILL_Cach_Viet.md`, và **tra dòng của URL trong `phan-vai-url.csv`**. Không có dòng thì không viết.
 
 | Lệnh | Nạp |
 | --- | --- |
@@ -60,11 +62,11 @@ Sự cố thật 09/09/2026: `Haravan.md` bị ghi bằng nội dung của `mrtu
 
 **Bản con của cụm:** mọi bài về xe tải gắn cẩu **bắt buộc** tra `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` trước khi chốt slug/Title · bài về Hyundai Everdigm → 6.1 · bài về Soosan → 6.2 · bài về Kanglim → 6.4 · bài về Dongyang → 6.5 · bài về mâm quay toa xe tải gắn cẩu → 6.3 · bài về cẩu cũ (cẩu bánh lốp, cẩu địa hình, cẩu bánh xích đã qua sử dụng — không gồm xe tải gắn cẩu) → 6.6 · bài về xe chữa cháy, xe cứu hoả → `SKILL_Xe_Cuu_Hoa_Sitemap.md` · cụm khác (Tadano, Unic, Palfinger, XCMG gắn xe, Sunhunk) → dùng `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` + v6.0 + v6.H.
 
-**Thứ tự nạp:** v6.0-core → Haravan → `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` → bản con 6.x.
+**Thứ tự nạp:** v6.0-core → Haravan → `SKILL_Cach_Viet.md` → `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` → bản con 6.x.
 
 ## ▶️ L4. Lệnh `~load`
 
-- `~load` = nạp v6.0-core + Haravan + `SKILL_Xe_Tai_Gan_Cau_Sitemap.md`.
+- `~load` = nạp v6.0-core + Haravan + `SKILL_Cach_Viet.md` + `SKILL_Xe_Tai_Gan_Cau_Sitemap.md`.
 - `~load 6.1` / `~load 6.2` / `~load 6.3` / `~load 6.4` / `~load 6.5` / `~load 6.6` = nạp thêm bản con tương ứng.
 - `~load nhẹ` = chỉ v6.0-core (dùng cho `~A`, `~audit`).
 
@@ -81,7 +83,7 @@ Lệnh HTML mà chưa nạp được `Haravan.md`, hoặc `Haravan.md` sai vai t
 
 ## ▶️ L6. Luật xung đột
 
-1. Trình bày (màu · HTML · số chữ · thứ tự khối · quy cách file đầu ra) → **Haravan.md thắng**.
+1. Trình bày (màu · HTML · số chữ · quy cách file đầu ra) → **Haravan.md thắng**. Giọng văn · mạch bài từng loại trang · tên tác giả → **`SKILL_Cach_Viet.md` thắng**.
 2. Intent · vai URL · registry · dữ liệu · giá · **luật khuyết dữ liệu (v6.0 mục 10.1)** → **v6.0-core thắng**.
 3. Mã model · thông số · trạng thái Product → **bản con 6.x thắng**. Vai URL · từ khoá chính · từ cấm → **`phan-vai-url.csv` thắng** mọi file.
    Ghi web · xoá · 301 · khôi phục → **`LUAT_AN_TOAN_DU_LIEU.md` thắng** mọi file.
@@ -100,6 +102,7 @@ Không in lại nội dung file đã nạp ra chat. Không tự tóm tắt/rút 
 
 ## ▶️ L9. Nhật ký
 
+- **27/12/2026 — LOAD-2.8.** Thêm `SKILL_Cach_Viet.md` và `mau-product.html` vào L2, L3, L4, L6. Đồng bộ v6.0.16 và 6.H.8.
 - **27/12/2026 — LOAD-2.7.** Thêm `LUAT_AN_TOAN_DU_LIEU.md`, `PHAN_VAI_TU_KHOA_VIETNHATCORP.md`, `phan-vai-url.csv`, `kiem_tra.py` vào L2, L3, L6. Chỉ định file nạp cho bài xe chữa cháy. Đồng bộ số bản v6.0.14 và 6.H.6.
 - **14/12/2026 — LOAD-2.6.** Chuyển repo kim chỉ nam chính về `https://github.com/ngonepvang/Vietnhatnewrule/`; bổ sung vào L2 `README.md`, `SKILL_Xe_Tai_Gan_Cau_Sitemap.md`, `nghien-cuu-tu-khoa-xe-tai-gan-cau.md`, `mrtu-v6.5-dongyang.md` (đuôi `.md`), `SKILL_Xe_Cuu_Hoa_Sitemap.md`; bắt buộc tra `SKILL_Xe_Tai_Gan_Cau_Sitemap.md` trước mọi bài xe tải gắn cẩu để chống ăn thịt từ khoá. Đồng bộ `mrtu-v6.0-core.md` lên **v6.0.12**.
 - **11/11/2026 — LOAD-2.5.** Thêm bản con **6.4 — cụm xe tải gắn cẩu Kanglim** (`mrtu-v6.4-kanglim.md`, bản 6.4.0) vào bảng L2, lệnh `~~6.4` ở L3, quy tắc chọn bản con ở L3 (bài về Kanglim → 6.4), `~load 6.4` ở L4; L2 đổi "7 file" → "8 file". Không đổi luật nạp, luật xung đột, xử lý fetch lỗi. Nhắc: cập nhật dòng `companions` trong frontmatter `Haravan.md` (`~~6.H`) để thêm 6.4 và LOAD-2.5.
