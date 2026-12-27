@@ -21,6 +21,11 @@
 - Xe phun nước Chenglong 14 khối (WLW5250GSSLZ1): giấy chứng nhận, kích thước, mã bơm, tầm súng, độ dày bồn.
 - Xe hút Hyundai 5 khối: xe nền là W110S hay W11S, công suất 125 hay 110 kW; ảnh thật xe nền Hyundai (web đang có ảnh nền Hino).
 - Xe hút Hyundai W11S 6 khối: chiều dài ống hút, chân không tối đa của bơm.
+- Chenglong H7 5 chân: giấy đang có cấp 2021, cần bản còn hiệu lực; khoảng cách trục, hộp số. Thư viện ảnh còn ảnh có số tạm, biển đơn vị khác, nên gỡ.
+- HOWO 4 chân nâng đầu: hộp số, mô-men, có tời không, bảo hành. Khách Công ty Hà Quy (Lào Cai) trong bài cũ: có thật thì gửi số lượng, năm giao để thêm lại.
+- Dongfeng L315 nâng đầu: số giấy chứng nhận, bảo hành. Bài nói rõ mô tơ tời là đồ Nhật bãi, xem có muốn giữ không.
+- Hino XZU720 cứu hộ: ảnh thật, góc sàn, sức kéo tời, số giấy chứng nhận.
+- Đầu kéo GX450: giá 1,20–1,28 tỷ là số từ 2024, cập nhật nếu đổi; năm sản xuất, bảo hành. Thư viện ảnh còn logo CDVN.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)

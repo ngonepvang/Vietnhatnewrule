@@ -1,0 +1,416 @@
+{
+ "url": "/products/gx450",
+ "type": "product",
+ "id": "1055255826",
+ "breadcrumb": [
+  [
+   "/collections/xe-chuyen-dung",
+   "Xe chuyên dùng"
+  ],
+  "Đầu kéo Dongfeng GX450"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Máy 11 lít, 450 mã lực, bình dầu 600 lít cho tuyến dài",
+   "so": [
+    [
+     "450",
+     "HP",
+     "Động cơ dCi450-51"
+    ],
+    [
+     "2.100",
+     "Nm",
+     "Mô-men xoắn cực đại"
+    ],
+    [
+     "9",
+     "tấn",
+     "Khối lượng bản thân"
+    ],
+    [
+     "600",
+     "lít",
+     "Thùng nhiên liệu"
+    ]
+   ],
+   "anh": {
+    "src": "https://file.hstatic.net/200000335365/file/gia_xe_dongfeng_gx450_588872d9c8764e508706afffc30d8469_grande.jpg",
+    "alt": "Dãy đầu kéo Dongfeng GX450 màu trắng và đỏ có hình rồng trên cabin, đỗ tại bãi"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Đầu kéo Dongfeng GX450</strong> là xe 3 chân dùng kéo mooc container, mooc sàn, mooc ben, chạy tuyến dài là chính. Bản này hay được gọi là “Rồng Thiêng” vì hình rồng dán bên hông cabin.",
+    "Xe hợp với nhà xe chạy Bắc – Nam, tài xế ăn ngủ trên cabin. Còn kéo container quanh cảng, mỗi chuyến vài chục cây số, thì một đầu kéo máy nhỏ và cabin thấp sẽ đỡ tiền hơn."
+   ],
+   "ten_hop": "Đúng việc",
+   "hop": [
+    "Đường dài, chở nặng đều quanh năm",
+    "Hai tài xế thay nhau, cần hai giường",
+    "Kéo mooc 3 trục, tổng xe và hàng gần 48 tấn"
+   ],
+   "ten_khong": "Sai việc",
+   "khong": [
+    "Chạy loanh quanh cảng, kho nội đô",
+    "Đường, cổng khống chế chiều cao dưới 4 m",
+    "Công trường lầy, dốc gắt không có nền cứng"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Giấy cho kéo 39,8 tấn, ra đường chỉ còn 38,8 tấn",
+   "doan": [
+    "Xe nặng 9.000 kg, được kéo theo 39.805 kg, thêm ba người là 49.000 kg. Nhưng đường bộ chỉ cho tổ hợp 6 trục nặng tối đa 48 tấn. Trừ đầu kéo và người, phần cho mooc cộng hàng tùy vào mooc anh chị móc:"
+   ],
+   "thanh": [
+    {
+     "so": 39.8,
+     "nhan": "39,8 tấn",
+     "chu": "sức kéo theo ghi trong thông số xe",
+     "mau": "#d6c8ee"
+    },
+    {
+     "so": 38.8,
+     "nhan": "38,8 tấn",
+     "chu": "mooc 3 trục, chốt kéo cách trục đầu của mooc trên 6,5 m",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 34.8,
+     "nhan": "34,8 tấn",
+     "chu": "mooc 3 trục, khoảng cách đó trên 4,5 tới 6,5 m",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 32.8,
+     "nhan": "32,8 tấn",
+     "chu": "mooc 2 trục, khoảng cách trên 4,5 m",
+     "mau": "#b9a3dd"
+    }
+   ],
+   "sau": [
+    "Đây là mooc và hàng cộng lại. Mooc nặng 7 tấn thì hàng còn khoảng 31,8 tấn ở trường hợp tốt nhất. Chọn sai mooc mất đứt 4 tấn mỗi chuyến, nhiều hơn mọi chênh lệch giữa hai đầu kéo cùng cỡ.",
+    "Vì vậy khi mua GX450, mang theo thông số mooc đang có. Đo từ chốt kéo tới tâm trục đầu tiên của mooc là biết."
+   ],
+   "nguon": "9.000 + 195 + 39.805 = 49.000 kg. Mức 48, 44, 42 tấn theo Thông tư 39/2024/TT-BGTVT; phần còn lại do chúng tôi trừ ra."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Đầy bình 600 lít đi được tới đâu?",
+   "doan": "Nhà phân phối Hoàng Huy công bố 25–28 lít mỗi 100 km khi đủ tải trên đường bằng. Lấy 600 lít chia ra, thêm một mức ăn dầu cao hơn để phòng đèo dốc:",
+   "thanh": [
+    {
+     "so": 2400,
+     "nhan": "2.400 km",
+     "chu": "nếu ăn 25 lít mỗi 100 km",
+     "mau": "#1a3c6e"
+    },
+    {
+     "so": 2140,
+     "nhan": "khoảng 2.140 km",
+     "chu": "nếu ăn 28 lít mỗi 100 km",
+     "mau": "#5f94c9"
+    },
+    {
+     "so": 1710,
+     "nhan": "khoảng 1.710 km",
+     "chu": "nếu ăn 35 lít mỗi 100 km",
+     "mau": "#f9a825"
+    }
+   ],
+   "sau": "Hà Nội vào TP.HCM khoảng 1.700 km. Trên giấy thì một bình là tới, thực tế nên đổ thêm dọc đường, vì không ai chạy đường bằng suốt và dầu cạn dễ hút cặn. Mức ăn dầu của xe mình thì đo bằng cách đổ đầy hai lần trên cùng một tuyến.",
+   "nguon": "25–28 lít là số của nhà phân phối. Mức 35 lít là giả định của chúng tôi để tính dự phòng."
+  },
+  {
+   "loai": "goi",
+   "cau": "Đang có mooc sẵn? Nhắn số trục và khoảng cách từ chốt kéo tới trục đầu, chúng tôi tính tải hàng với GX450.",
+   "zalo": "Gửi thông số mooc"
+  },
+  {
+   "loai": "anh",
+   "h2": "Ba chỗ nên nhìn kỹ",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/dong_co_xe_gx450_99c9df5a79e24481be31654ddf8e225c_grande.jpg",
+     "alt": "Động cơ dCi450-51 sáu xi lanh của đầu kéo Dongfeng GX450 khi lật cabin",
+     "h3": "Máy dCi450-51, 11,12 lít",
+     "doan": "Sáu xi lanh thẳng hàng, tăng áp, Euro 5 có xử lý khí thải. Mô-men 2.100 Nm. Lật cabin lên rồi nhìn dọc nắp máy và cổ xả: chỗ nào ướt dầu hoặc bám muội đen thì hỏi ngay."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/he-thong-cau-xe-dau-keo-gx450_089bfbd6daed4769b0aafd4d3cda7c99_grande.jpg",
+     "alt": "Cầu sau DANA của đầu kéo Dongfeng GX450 với hai bầu phanh hơi",
+     "h3": "Cầu DANA, chọn tỷ số 4.10 hay 4.44",
+     "doan": "Hai cầu sau loại 13 tấn, cầu trước 7 tấn. Tỷ số 4.10 máy quay chậm hơn khi chạy nhanh, hợp quốc lộ, cao tốc. Số 4.44 kéo khỏe hơn lúc đề pa và leo dốc, đổi lại tốn dầu hơn khi chạy đều."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/guong_say_dien_gx450_72abd2c1034d4d2d9c8613288c689e58_grande.jpg",
+     "alt": "Kính lái và cặp gương sấy điện trên đầu kéo Dongfeng GX450 màu đỏ",
+     "h3": "Gương sấy, camera 270 độ",
+     "doan": "Gương sấy điện đỡ mờ khi mưa và sương. Xe có camera 270 độ, cảnh báo điểm mù và xe vượt. Trước khi nhận, bật từng món lên thử. Đèn pha LED có thấu kính cũng nên xem lúc trời tối."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số đầu kéo GX450",
+   "ten": "Dongfeng GX450, đầu kéo 3 trục",
+   "nhom": [
+    [
+     "KHỐI LƯỢNG",
+     [
+      [
+       "Khối lượng bản thân",
+       "9.000 kg"
+      ],
+      [
+       "Khối lượng kéo theo cho phép",
+       "39.805 kg"
+      ],
+      [
+       "Khối lượng toàn bộ của đầu kéo",
+       "24.000 kg"
+      ]
+     ]
+    ],
+    [
+     "KÍCH THƯỚC",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "6.990 × 2.500 × 3.960 mm"
+      ],
+      [
+       "Chiều dài cơ sở",
+       "3.350 + 1.350 mm"
+      ]
+     ]
+    ],
+    [
+     "TRUYỀN ĐỘNG",
+     [
+      [
+       "Động cơ",
+       "dCi450-51, 6 xi lanh, tăng áp, Euro 5"
+      ],
+      [
+       "Dung tích",
+       "11.120 cm³"
+      ],
+      [
+       "Công suất",
+       "450 mã lực"
+      ],
+      [
+       "Mô-men xoắn",
+       "2.100 Nm"
+      ],
+      [
+       "Hộp số",
+       "FAST 12JSDX220TA-B, 12 số tiến, 2 số lùi"
+      ],
+      [
+       "Cầu trước / sau",
+       "7 tấn / DANA 13 tấn"
+      ],
+      [
+       "Tỷ số truyền cầu",
+       "4.10 hoặc 4.44"
+      ]
+     ]
+    ],
+    [
+     "GẦM VÀ PHANH",
+     [
+      [
+       "Nhíp trước / sau",
+       "3 lá / 4 lá"
+      ],
+      [
+       "Lốp",
+       "12R22.5"
+      ],
+      [
+       "Phanh",
+       "Khí nén 2 dòng, hệ thống Wabco"
+      ],
+      [
+       "Trợ lực lái",
+       "Bosch"
+      ],
+      [
+       "Thùng dầu",
+       "600 lít"
+      ]
+     ]
+    ],
+    [
+     "CABIN",
+     [
+      [
+       "Kiểu",
+       "D760, đầu cao, sàn phẳng, 2 giường"
+      ],
+      [
+       "Giảm xóc cabin",
+       "4 bóng hơi trước và sau"
+      ],
+      [
+       "Ghế",
+       "Ghế hơi, chỉnh nhiều hướng"
+      ],
+      [
+       "Màn hình",
+       "LCD 7 inch, nối điện thoại, camera lùi"
+      ],
+      [
+       "Đồ dùng",
+       "Tủ lạnh, bàn làm việc, ổ 220V, cửa sổ trời"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe tại VietNhatCorp. Trang bị cabin khác nhau theo lô, đối chiếu trên xe thật."
+  },
+  {
+   "loai": "chu",
+   "h2": "Tải đè lên mâm được bao nhiêu?",
+   "doan": [
+    "Đầu kéo 3 trục nặng tối đa 24.000 kg. Trừ xe 9.000 kg và ba người, mâm chịu được khoảng 14,8 tấn. Hàng xếp dồn về đầu mooc có thể vượt mức này dù tổng cân vẫn đúng.",
+    "Dấu hiệu dễ thấy là đuôi đầu kéo xệ, lái nặng, lốp cầu sau mòn nhanh. Xếp hàng nặng quanh khoảng giữa hai cụm trục, rồi cân từng cụm một lần cho mỗi loại hàng hay chở."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Kéo mooc gì thì để ý gì",
+   "the": [
+    [
+     "Mooc container 40 feet",
+     "Chở container được cao tối đa 4,35 m tính từ mặt đường. Cont cao đặt lên mooc sàn cao rất dễ chạm mức này, đo rồi hãy chạy."
+    ],
+    [
+     "Mooc sàn chở thép, máy",
+     "Hàng nặng mà ngắn thì chằng giữa mooc, đừng đẩy sát cabin cho gọn."
+    ],
+    [
+     "Mooc sàn thấp chở máy lớn",
+     "Máy đào hai mươi tấn trở lên đi kiểu này. Xin giấy phép nếu hàng quá khổ, quá tải."
+    ],
+    [
+     "Mooc ben",
+     "Dừng trên nền phẳng mới nâng. Hỏi thêm bơm thủy lực cho mooc khi đặt xe, vì bản tiêu chuẩn chưa ghi món này."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giá xe và phần phải tính thêm",
+   "doan": [
+    "GX450 được chào ở khoảng 1,20–1,28 tỷ đồng tùy phiên bản và thời điểm. Đây là mức tham khảo trên trang từ trước, gọi để có giá hiện tại.",
+    "Giá đầu kéo chưa có mooc. Cộng thêm lệ phí trước bạ, biển số, bảo hiểm và phí đường bộ thì mới ra số tiền phải chuẩn bị. Chúng tôi tư vấn vay trả góp, bảo hành, bảo dưỡng và phụ tùng thay thế chính hãng.",
+    "Muốn xem thêm hình xe, mở <a href=\"https://www.youtube.com/watch?v=WnoNmEWGNE8\" style=\"color:#1a3c6e;\">video nhạc rap giới thiệu GX450</a> do chúng tôi biên tập trên YouTube."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Chốt cấu hình bằng bốn câu này",
+   "cau": [
+    "Lấy cầu 4.10 hay 4.44, đã hợp tuyến mình chạy chưa?",
+    "Xe sản xuất năm nào, bản cabin nào, có đủ tủ lạnh và ổ 220V không?",
+    "Bảo hành tính theo km hay theo tháng, bộ xử lý khí thải có nằm trong đó không?",
+    "Mâm kéo cỡ chốt bao nhiêu, có khớp mooc đang dùng không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lỗi móc mooc hay gặp",
+   "muc": [
+    "Lùi vào mà không xuống xem khóa mâm đã ôm chốt chưa.",
+    "Quên quay chân mooc lên hết.",
+    "Chưa cắm đủ dây hơi, dây điện đã chạy. Mooc không phanh sẽ húc đầu kéo khi dừng gấp.",
+    "Bẻ lái quá gấp lúc lùi, góc mooc đập vào lưng cabin."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Các đầu kéo và xe Dongfeng khác",
+   "link": [
+    [
+     "/products/dau-keo-dien-byd-2026",
+     "Chạy điện, tuyến ngắn",
+     "Đầu kéo điện BYD"
+    ],
+    [
+     "/products/dau-keo-dien-sany-425",
+     "Pin 425 kWh",
+     "Đầu kéo điện Sany 425"
+    ],
+    [
+     "/products/dau-keo-howo-6x4-cau-gap-palfinger-pk32080c",
+     "Tự cẩu hàng lên mooc",
+     "Đầu kéo HOWO gắn cẩu Palfinger"
+    ],
+    [
+     "/products/dau-keo-shacman-s6000-gan-cau-gap-sunhunk-k268",
+     "Đầu kéo có cẩu gập",
+     "Shacman S6000 gắn Sunhunk K268"
+    ],
+    [
+     "/collections/dau-keo-gan-cau",
+     "Cả nhóm có cẩu",
+     "Đầu kéo gắn cẩu"
+    ],
+    [
+     "/products/xe-nang-dau-cho-may-dongfeng-4-chan-l315",
+     "Chở máy dưới 15,7 tấn, không cần mooc",
+     "Dongfeng 4 chân L315 nâng đầu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người mua đầu kéo hay hỏi",
+   "cau": [
+    [
+     "Lái GX450 cần bằng gì?",
+     "Hạng CE khi kéo sơ mi rơ moóc, trước đây gọi là FC."
+    ],
+    [
+     "Máy này có phải máy Volvo không?",
+     "Mã máy là dCi450-51 lắp trên xe Dongfeng. Dòng GX được giới thiệu là có hợp tác với Volvo Trucks, nhưng phụ tùng nên tra theo mã máy, đừng tra theo tên Volvo."
+    ],
+    [
+     "Kéo được máy đào PC200 không?",
+     "Được nếu dùng mooc sàn thấp phù hợp. Máy cỡ này khoảng 20–22 tấn, dưới mức hàng của tổ hợp, chỉ còn phải xem chiều cao và bề rộng."
+    ],
+    [
+     "Xe cao 3,96 m có vào được cảng, qua hầm không?",
+     "Phần lớn quốc lộ, cảng đi được. Hầm chui nội đô, cổng kho cũ thì phải xem biển hạn chế chiều cao."
+    ],
+    [
+     "12 cấp số lái có khó không?",
+     "Tài xế quen số tầng làm quen nhanh. Chạy không hàng có thể bỏ bớt số, chở nặng thì đi đủ."
+    ],
+    [
+     "Có bán cả mooc không?",
+     "Hỏi trực tiếp để biết loại đang có. Nếu mua mooc nơi khác, chúng tôi xem giúp thông số có khớp GX450 không."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Mua đầu kéo, bắt đầu từ cái mooc",
+   "phu": "Nhắn loại mooc, hàng hay chở và tuyến chạy. Chúng tôi tính tải hàng, chọn tỷ số cầu rồi mới báo giá.",
+   "ly_do": [
+    "Tính tải hàng theo đúng mooc đang có",
+    "Tư vấn chọn cầu 4.10 hay 4.44 theo tuyến",
+    "Bảo hành, bảo dưỡng và phụ tùng chính hãng",
+    "Hỗ trợ hồ sơ trả góp"
+   ],
+   "tags": "đầu kéo Dongfeng GX450 | Dongfeng GX 450HP | đầu kéo 3 chân | dCi450-51",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
