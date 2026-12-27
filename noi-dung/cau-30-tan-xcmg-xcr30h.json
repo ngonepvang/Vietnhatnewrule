@@ -1,0 +1,413 @@
+{
+ "url": "/products/cau-30-tan-xcmg-xcr30h",
+ "type": "product",
+ "id": "1069311387",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu địa hình 30 tấn XCMG XCR30H"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Leo được dốc 90%, nhưng đi xa lại phải nằm trên xe khác",
+   "anh": {
+    "src": "https://file.hstatic.net/200000335365/file/c_u_d_a_h_nh_30_t_n_xcmg__10__grande.png",
+    "alt": "Cẩu địa hình XCMG XCR30H nằm trên rơ moóc sàn thấp"
+   },
+   "so": [
+    [
+     "30",
+     "tấn",
+     "Nâng tối đa"
+    ],
+    [
+     "35",
+     "m",
+     "Cần chính ra hết"
+    ],
+    [
+     "5",
+     "m",
+     "Bán kính quay vòng nhỏ nhất"
+    ],
+    [
+     "40",
+     "km/h",
+     "Tốc độ chạy tối đa"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu địa hình 30 tấn XCMG XCR30H</strong> chỉ có hai trục, bốn bánh lớn và một cabin dùng chung cho cả lái xe lẫn điều khiển cẩu. Nó sinh ra để ở trong công trường: leo dốc, quay đầu trong bãi hẹp, đi chéo sang bên như con cua.",
+    "Đổi lại, máy không hợp chạy đường dài. Nếu tuần nào anh chị cũng đi ba bốn tỉnh thì đừng mua loại này, một chiếc cẩu 30 tấn kiểu xe tải sẽ đỡ tốn hơn nhiều."
+   ],
+   "ten_hop": "Nên nghĩ tới XCR30H khi",
+   "hop": [
+    "Làm lâu trong mỏ, thủy điện, bãi điện gió, khu đang san nền",
+    "Đường nội bộ dốc, xấu, ít chỗ quay đầu",
+    "Cẩu phải dời chỗ nhiều lần trong ngày"
+   ],
+   "ten_khong": "Bỏ qua nếu",
+   "khong": [
+    "Mỗi ngày một công trình, cách nhau hàng chục cây số",
+    "Không có sẵn rơ moóc sàn thấp để chở máy",
+    "Bãi bằng, nền cứng, vào ra dễ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Dốc 90% là dốc cỡ nào?",
+   "doan": [
+    "90% không phải 90 độ. Nó nghĩa là đi ngang 10 m thì lên cao 9 m, tính ra khoảng 42 độ. Đặt cạnh hai mẫu cẩu kiểu xe tải cùng hãng:"
+   ],
+   "thanh": [
+    {
+     "so": 90,
+     "nhan": "90%",
+     "chu": "XCR30H, khoảng 42 độ"
+    },
+    {
+     "so": 45,
+     "nhan": "45%",
+     "chu": "QY50KD, cẩu 50 tấn 4 trục, khoảng 24 độ",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 40,
+     "nhan": "40%",
+     "chu": "QY30K5C, cũng 30 tấn, khoảng 22 độ",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Đây là sức leo của xe khi không treo hàng. Leo lên được không có nghĩa là đứng đó mà cẩu: lúc nâng, máy vẫn phải kê chân và cân cho phẳng."
+   ],
+   "nguon": "Số XCR30H và QY30K5C theo thông số XCMG công bố; QY50KD theo catalogue XCMG bản tháng 3/2021. Số độ do chúng tôi quy đổi."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn kiểu bẻ lái, mỗi kiểu gỡ một thế kẹt",
+   "doan": "Cả hai trục của XCR30H đều lái được. Người lái chọn một trong bốn kiểu:",
+   "the": [
+    [
+     "Chỉ lái trục trước",
+     "Giống xe thường. Dùng khi chạy nhanh trên đường nội bộ vì tay lái dễ đoán nhất."
+    ],
+    [
+     "Chỉ lái trục sau",
+     "Đuôi tự dạt sang bên. Có ích khi đầu máy đã áp sát tường hoặc trụ, chỉ còn phần sau xoay được."
+    ],
+    [
+     "Quay chặt",
+     "Bánh trước và bánh sau bẻ ngược nhau. Bán kính quay nhỏ nhất còn 5 m, nhưng phải trông chừng đầu cần nhô ra trước."
+    ],
+    [
+     "Đi kiểu cua",
+     "Bốn bánh bẻ cùng phía, máy trượt chéo mà thân không xoay. Áp vào mép nhà hay dạt khỏi mép hố đều nhanh."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Thử tính: đoạn dốc này xe nào lên nổi?",
+   "doan": [
+    "<strong>Dốc thứ nhất.</strong> Đường vào mỏ dài 20 m, lên cao 6 m. Lấy 6 chia 20 được 30%. Cả XCR30H lẫn QY30K5C đều nằm trong sức leo hãng ghi, còn lại là chuyện mặt đường có trơn không.",
+    "<strong>Dốc thứ hai.</strong> Đoạn tránh tạm dài 10 m, cao 5 m, tức 50%. QY30K5C chỉ ghi 40% nên bị loại. XCR30H còn dư sức.",
+    "<strong>Dốc thứ ba.</strong> Cũng 50% nhưng vừa mưa xong, đất nhão. Lúc này con số trên giấy hết tác dụng, vì bánh trượt trước khi máy hết sức kéo. Rải đá, chờ khô rồi hãy lên."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp con dốc và chỗ quay đầu trong công trường gửi qua. Chúng tôi xem giúp nên dùng cẩu địa hình hay cẩu thường.",
+   "zalo": "Gửi ảnh hiện trường"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Cùng 30 tấn, XCR30H khác QY30K5C ở đâu?",
+   "doan": "Hai máy cùng hãng, cùng tải danh nghĩa mà nghề khác hẳn nhau.",
+   "ten": "Cẩu địa hình và cẩu kiểu xe tải, cùng 30 tấn",
+   "cot": [
+    "Mục",
+    "XCR30H",
+    "QY30K5C"
+   ],
+   "hang": [
+    [
+     "Cần chính",
+     "11,3 – 35 m",
+     "10,8 – 42 m"
+    ],
+    [
+     "Cần chính + phụ",
+     "44 m",
+     "51 m"
+    ],
+    [
+     "Số trục",
+     "2",
+     "3"
+    ],
+    [
+     "Tốc độ tối đa",
+     "40 km/h",
+     "90 km/h"
+    ],
+    [
+     "Leo dốc",
+     "90%",
+     "40%"
+    ],
+    [
+     "Công suất máy",
+     "164 kW",
+     "221 kW"
+    ]
+   ],
+   "nguon": "Theo thông số XCMG của từng mẫu. Chiều dài 51 m là cần chính 42 m cộng cần phụ 9 m.",
+   "sau": [
+    "Nhìn bảng thì QY30K5C vươn dài hơn và chạy nhanh hơn. XCR30H thắng ở đúng một việc: vào được chỗ xe kia không vào nổi. Không có chỗ khó thì không cần trả tiền cho khả năng đó."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn dáng máy là đoán ra nghề của nó",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/c_u_d_a_h_nh_30_t_n_xcmg__11__grande.png",
+     "alt": "Cẩu địa hình XCR30H nhìn ngang, hai trục bánh lớn và chân chống hai đầu",
+     "h3": "Bánh to, gầm cao, thân ngắn",
+     "doan": "Hai trục nằm gần giữa, chân chống ở hai đầu. Thân ngắn nên quay gọn, bánh lớn nên lăn qua ổ gà, đá hộc dễ hơn lốp xe tải.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/c_u_d_a_h_nh_30_t_n_xcmg__1__grande.png",
+     "alt": "Xe cẩu XCMG XCR30H được chở trên rơ moóc sàn thấp",
+     "h3": "Mỗi lần đổi công trình là một chuyến chở",
+     "doan": "Chạy tối đa 40 km/h thì quãng 100 km mất ít nhất 2,5 giờ, lốp địa hình lại mòn nhanh trên nhựa. Người ta thường đưa máy lên sàn thấp. Nhớ tính tiền chở và chiều cao cả khối khi qua cầu vượt.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/c_u_d_a_h_nh_30_t_n_xcmg__4__grande.png",
+     "alt": "Nhiều cẩu địa hình XCMG XCR30H xếp hàng, cần thu gọn",
+     "h3": "Cabin ngồi một chỗ, làm hai việc",
+     "doan": "Cabin rộng 1,1 m, màn hình cảm ứng 10,4 inch, bấm được khi đeo găng. Sàn đứng bằng hợp kim nhôm chống trượt, có tay nắm và lan can để leo lên.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số XCMG XCR30H",
+   "ten": "Cẩu địa hình 30 tấn XCMG XCR30H",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "30 tấn"
+      ],
+      [
+       "Cần chính",
+       "4 đốt, 11,3 – 35 m"
+      ],
+      [
+       "Cần chính + cần phụ",
+       "Tới 44 m"
+      ],
+      [
+       "Hệ thủy lực",
+       "Hai bơm piston biến thiên, van cảm biến tải"
+      ],
+      [
+       "Hỗ trợ chọn phương án nâng",
+       "Nhập tải, tầm với, độ cao, máy gợi ý cấu hình"
+      ],
+      [
+       "An toàn",
+       "Báo quá tải bằng còi và đèn, tự dừng, tự dò lỗi 285 điểm"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE",
+     [
+      [
+       "Loại",
+       "Cẩu địa hình 2 trục (rough terrain crane)"
+      ],
+      [
+       "Động cơ",
+       "Diesel, 164 kW"
+      ],
+      [
+       "Mô-men xoắn lớn nhất",
+       "949 N.m"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "40 km/h"
+      ],
+      [
+       "Leo dốc",
+       "90%"
+      ],
+      [
+       "Bán kính quay vòng nhỏ nhất",
+       "5 m"
+      ],
+      [
+       "Kiểu lái",
+       "4 kiểu: trục trước, trục sau, quay chặt, đi kiểu cua"
+      ],
+      [
+       "Cabin",
+       "Rộng 1,1 m, màn hình cảm ứng 10,4 inch"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: thông số XCMG công bố cho XCR30H thế hệ G1. Thông số có thể đổi theo đời máy, đối chiếu tem máy khi nhận.",
+   "sau": [
+    "Trên mạng có tài liệu ghi động cơ 145 kW, đó là của bản không có chữ H. Tra thông số hay hỏi phụ tùng đều phải đọc đủ tên XCR30H."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Mấy con số tiết kiệm hãng đưa ra, nên hiểu thế nào?",
+   "doan": "XCMG công bố ba khoản giảm dầu cho đời máy này:",
+   "thanh": [
+    {
+     "so": 15,
+     "nhan": "10 – 15%",
+     "chu": "hệ thủy lực kiểu mới"
+    },
+    {
+     "so": 12,
+     "nhan": "Tới 12%",
+     "chu": "truyền động chạy chậm, mô-men cao"
+    },
+    {
+     "so": 9,
+     "nhan": "5 – 9%",
+     "chu": "chế độ ECO",
+     "mau": "#f9a825"
+    }
+   ],
+   "sau": [
+    "Đừng cộng ba dòng lại thành 36%. Mỗi khoản là một phần khác nhau của máy, đo trong điều kiện của hãng. Muốn biết thật, ghi lít dầu theo giờ máy trong hai tuần đầu rồi lấy đó làm mốc.",
+    "Hãng còn ghi hiệu quả nâng cao hơn 13% so với máy cùng cỡ, máy tự nhận ra 76% lỗi, luồn cáp nhanh hơn 48% vì khỏi tháo đầu chụp. Đều là số của hãng, trong điều kiện thử của hãng."
+   ],
+   "nguon": "Theo công bố của XCMG cho XCR30H. Thanh vẽ theo mức cao nhất của từng khoản."
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn thứ cần hỏi cho ra trước khi chọn cẩu địa hình",
+   "cau": [
+    "Trong công trường, đoạn dốc nhất dài mấy mét và lên cao mấy mét?",
+    "Bảng tải đi kèm có đúng chữ XCR30H và đúng mức mở chân không?",
+    "Một năm phải chở máy sang công trình khác mấy lần?",
+    "Trọng lượng cả máy bao nhiêu, rơ moóc và cầu trên tuyến có chịu nổi không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Khỏe địa hình vẫn đổ như thường, nếu",
+   "muc": [
+    "Treo hàng mà chạy trên nền dốc hoặc gồ ghề. Chỉ được nâng rồi di chuyển khi bảng tải cho phép, chạy rất chậm.",
+    "Không kê chân vì nghĩ bánh to là đủ vững.",
+    "Để kiểu quay chặt rồi tăng tốc, thân máy lắc mạnh và khó giữ lái.",
+    "Đi kiểu cua sát mép hố đào mà không có người đứng ngoài ra tín hiệu."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem tiếp để so cho kỹ",
+   "link": [
+    [
+     "/products/cau-30-tan-xcmg-qy30k5c",
+     "Cùng 30 tấn, chạy được đường dài",
+     "Xe cẩu 30 tấn XCMG QY30K5C"
+    ],
+    [
+     "/products/xe-cau-dia-hinh-xcmg-rt100",
+     "Cũng là cẩu địa hình, cỡ lớn",
+     "Cẩu địa hình 100 tấn XCMG RT100"
+    ],
+    [
+     "/products/cau-lop-25-tan-xcmg-qy25kc",
+     "Việc nhẹ, đường tốt",
+     "Cẩu bánh lốp 25 tấn XCMG QY25KC"
+    ],
+    [
+     "/products/cau-lop-50-tan-xcmg",
+     "Cần nâng nặng hơn",
+     "Cẩu bánh lốp 50 tấn XCMG QY50KD"
+    ],
+    [
+     "/blogs/news/phan-biet-cac-loai-cau-xcmg",
+     "Đọc hiểu tên máy",
+     "Cách đọc mã QY, XCT, XCA, XGC"
+    ],
+    [
+     "/collections/cau-lop",
+     "Cả danh mục",
+     "Các mẫu cẩu bánh lốp"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Giá các dòng",
+     "Bảng giá các sản phẩm XCMG"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp về cẩu địa hình XCR30H",
+   "cau": [
+    [
+     "Cẩu địa hình khác cẩu bánh lốp thường chỗ nào?",
+     "Cẩu địa hình có hai trục, bánh lớn, một cabin, cả hai trục đều lái được và leo dốc khỏe. Cẩu bánh lốp kiểu xe tải có nhiều trục, hai cabin, chạy nhanh trên đường nhựa."
+    ],
+    [
+     "XCR30H có chạy quốc lộ được không?",
+     "Máy chỉ đạt tối đa 40 km/h và lốp không làm cho đường nhựa dài. Đi xa thì chở bằng rơ moóc sàn thấp. Đi ngắn ngoài công trường phải hỏi trước cơ quan quản lý đường."
+    ],
+    [
+     "Cần 35 m có đủ lên mái nhà xưởng không?",
+     "Đủ với phần lớn nhà xưởng một tầng. Phải trừ chiều cao kèo, dây buộc và khoảng lùi vì cần nằm nghiêng. Thiếu một chút thì lắp cần phụ, tổng dài tới 44 m."
+    ],
+    [
+     "Ở tầm 10 m máy nâng được mấy tấn?",
+     "Chúng tôi chưa có bảng tải đúng bản XCR30H để đăng, nên không lấy số của bản khác thay vào. Khi cần, hãy yêu cầu bảng tải kèm số máy."
+    ],
+    [
+     "Quay vòng 5 m thì cần bãi rộng bao nhiêu?",
+     "Tính theo bánh xe, vòng tròn rộng khoảng 10 m. Đầu cần nhô ra trước nên bãi thật phải rộng hơn thế."
+    ],
+    [
+     "Máy báo lỗi thì thợ công trường tự xem được không?",
+     "Màn hình hiện mã lỗi từ 285 điểm theo dõi, theo hãng thì nhận ra 76% trường hợp. Chụp lại mã trước khi tắt máy, thợ sẽ đỡ mò."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Công trường của anh chị có thật sự cần cẩu địa hình?",
+   "phu": "Gửi ảnh đường vào, độ dốc và cục hàng nặng nhất. Đường đủ tốt cho cẩu thường thì chúng tôi nói thẳng.",
+   "ly_do": [
+    "Xem đường vào và chỗ quay đầu qua ảnh, video",
+    "So cẩu địa hình với cẩu kiểu xe tải cho đúng công trường",
+    "Chỉ dùng tài liệu đúng mã máy, thiếu thì nói thiếu",
+    "Thợ và người bán làm nghề trên 10 năm"
+   ],
+   "tags": "cẩu địa hình 30 tấn XCMG | XCR30H | cẩu 30 tấn bánh lốp địa hình | rough terrain crane 30 tấn | cẩu leo dốc",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

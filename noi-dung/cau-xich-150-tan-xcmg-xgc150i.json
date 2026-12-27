@@ -1,0 +1,543 @@
+{
+ "url": "/products/cau-xich-150-tan-xcmg-xgc150i",
+ "type": "product",
+ "id": "1070326624",
+ "breadcrumb": [
+  [
+   "/collections/cau-xich",
+   "Cẩu bánh xích"
+  ],
+  "Cẩu bánh xích 150 tấn XCMG XGC150-I"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Bốn loại đốt cần, xếp ra được 21 chiều dài khác nhau",
+   "so": [
+    [
+     "150",
+     "tấn",
+     "Nâng tối đa, ở tầm 5 m"
+    ],
+    [
+     "76",
+     "m",
+     "Cần chính khi nối hết"
+    ],
+    [
+     "136",
+     "tấn",
+     "Cả máy, cần 16 m, đủ đối trọng"
+    ],
+    [
+     "36,2",
+     "tấn",
+     "Kiện nặng nhất, tháo tiếp còn 29 tấn"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh xích 150 tấn XCMG XGC150-I</strong> có cần giàn dài từ 16 m đến 76 m, cứ 3 m là một nấc. Người ta không chở theo 21 cây cần. Tất cả ghép từ vài loại đốt, giống trò xếp hình.",
+    "Dưới đây chúng tôi mở catalogue gốc của XCMG ra xem các đốt ghép thế nào, nối dài thì mất bao nhiêu sức nâng, và vì sao cáp phải luồn tới 14 nhánh mới nhấc nổi 150 tấn."
+   ],
+   "ten_hop": "Đáng xem nếu anh chị có",
+   "hop": [
+    "Cấu kiện 25–45 tấn đặt cách máy 12–20 m",
+    "Công trình cầu, cảng, nhà máy làm nhiều tháng một chỗ",
+    "Nền yếu, cần máy vừa treo hàng vừa bò"
+   ],
+   "ten_khong": "Nên dừng lại nếu",
+   "khong": [
+    "Hàng 45 tấn mà phải đứng xa hơn 12 m",
+    "Bãi không có chỗ nằm dài cho cần khi ráp",
+    "Vài ngày lại đổi công trình một lần"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cây cần 76 mét chỉ có chín đốt",
+   "doan": [
+    "Đốt gốc 8 m và đốt ngọn 8 m lúc nào cũng có mặt, ghép hai đốt này là ra cần 16 m. Muốn dài hơn thì chèn đốt giữa, có ba cỡ 3 m, 6 m và 12 m. Đếm số đốt phải ráp ở bốn chiều dài:"
+   ],
+   "thanh": [
+    {
+     "so": 2,
+     "nhan": "2 đốt",
+     "chu": "cần 16 m, chỉ gốc và ngọn"
+    },
+    {
+     "so": 4,
+     "nhan": "4 đốt",
+     "chu": "cần 40 m, thêm hai đốt 12 m",
+     "mau": "#9b7fd1"
+    },
+    {
+     "so": 7,
+     "nhan": "7 đốt",
+     "chu": "cần 61 m, thêm một đốt 3 m, một đốt 6 m, ba đốt 12 m",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 9,
+     "nhan": "9 đốt",
+     "chu": "cần 76 m, thêm hai đốt 3 m, một đốt 6 m, bốn đốt 12 m",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Mẹo hay: 40 m là chiều dài dễ ráp nhất trong khoảng tầm trung, vì chỉ dùng hai đốt 12 m. Cần 37 m ngắn hơn mà lại phải ráp tới năm đốt."
+   ],
+   "nguon": "Theo bảng ghép cần chính trong catalogue XCMG XGC150-I. Đốt 12 m nặng 1,54 tấn, đốt 6 m nặng 0,85 tấn, đốt 3 m nặng 0,52 tấn."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Dò sức nâng XGC150-I theo tầm với",
+   "doan": "Đơn vị là tấn. Gạch ngang nghĩa là hãng không cho cẩu ở vị trí đó.",
+   "ten": "Bảng tải cần chính XGC150-I (tấn)",
+   "cot": [
+    "Tầm với",
+    "Cần 16 m",
+    "40 m",
+    "61 m",
+    "76 m"
+   ],
+   "hang": [
+    [
+     "5 m",
+     "150",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "6 m",
+     "131,8",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "8 m",
+     "92,6",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "10 m",
+     "66,6",
+     "60",
+     "–",
+     "–"
+    ],
+    [
+     "12 m",
+     "51,3",
+     "47,7",
+     "37,5",
+     "–"
+    ],
+    [
+     "14 m",
+     "41,4",
+     "39,4",
+     "36,5",
+     "–"
+    ],
+    [
+     "16 m",
+     "–",
+     "33,4",
+     "30,9",
+     "18,2"
+    ],
+    [
+     "20 m",
+     "–",
+     "25,1",
+     "23,3",
+     "16,5"
+    ],
+    [
+     "30 m",
+     "–",
+     "14,2",
+     "13,1",
+     "12,1"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "8",
+     "7,1"
+    ],
+    [
+     "50 m",
+     "–",
+     "–",
+     "5,1",
+     "4,3"
+    ],
+    [
+     "60 m",
+     "–",
+     "–",
+     "–",
+     "2,5"
+    ],
+    [
+     "66 m",
+     "–",
+     "–",
+     "–",
+     "1,7"
+    ]
+   ],
+   "nguon": "Trích catalogue XCMG XGC150-I. Để tra trước khi lên phương án, lúc làm phải theo bảng tải gắn với đúng số máy.",
+   "sau": [
+    "Đọc ngang hàng 30 m sẽ thấy chuyện lạ: cần 76 m gần gấp đôi cần 40 m mà chỉ thua 2,1 tấn. Ở xa, thứ giới hạn sức nâng là độ vững của máy, chiều dài cần ảnh hưởng ít hơn nhiều người nghĩ. Lại gần 16 m thì khác hẳn, 33,4 tấn so với 18,2 tấn."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đố anh chị ba ca cẩu",
+   "doan": [
+    "<strong>Ca 1.</strong> Dầm thép 45 tấn, đặt cách máy 12 m, cần 40 m. Được. Bảng cho 47,7 tấn, trừ móc 80 tấn nặng 0,95 tấn vẫn còn 46,75 tấn. Dây cáp buộc phải nhẹ hơn 1,75 tấn, nên ca này khá sát.",
+    "<strong>Ca 2.</strong> Vẫn dầm đó, vẫn 12 m, nhưng máy đang lắp cần 61 m. Không được, bảng chỉ còn 37,5 tấn. Ráp thừa cần cho “chắc ăn” là tự bỏ đi hơn 10 tấn.",
+    "<strong>Ca 3.</strong> Bồn 12 tấn ở tầm 30 m, cần 76 m. Bảng ghi 12,1 tấn, nhìn thì lọt. Trừ móc 13,5 tấn nặng 0,5 tấn là hụt. Đưa máy vào gần 26 m thì được 15 tấn."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Vì sao một nhánh cáp chỉ nhấc được 13 tấn?",
+   "doan": "Máy 150 tấn nhưng sợi cáp chỉ chịu chừng đó. Muốn nâng nặng, cáp phải luồn qua lại nhiều vòng giữa đầu cần và móc. Hãng ghi sẵn mỗi số nhánh nâng được tới đâu:",
+   "thanh": [
+    {
+     "so": 13,
+     "nhan": "13 tấn",
+     "chu": "1 nhánh, dùng cho puly đơn đầu cần"
+    },
+    {
+     "so": 49.7,
+     "nhan": "49,7 tấn",
+     "chu": "4 nhánh"
+    },
+    {
+     "so": 83.2,
+     "nhan": "83,2 tấn",
+     "chu": "7 nhánh"
+    },
+    {
+     "so": 113.8,
+     "nhan": "113,8 tấn",
+     "chu": "10 nhánh"
+    },
+    {
+     "so": 150,
+     "nhan": "150 tấn",
+     "chu": "14 nhánh"
+    }
+   ],
+   "sau": [
+    "Lấy 13 nhân 14 ra 182, vậy mà bảng chỉ cho 150. Phần hụt là do ma sát, mỗi puly cáp chạy qua ăn mất một ít. Luồn càng nhiều nhánh thì móc lên xuống càng chậm, nên hàng nhẹ đừng để nguyên 14 nhánh mà làm."
+   ],
+   "nguon": "Theo bảng chọn số nhánh cáp trong catalogue XGC150-I."
+  },
+  {
+   "loai": "goi",
+   "cau": "Đang tính một ca cẩu mà chưa biết ráp cần bao nhiêu mét? Nhắn cân nặng, tầm với, độ cao, chúng tôi dò bảng rồi trả lời.",
+   "zalo": "Nhờ dò chiều dài cần"
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn cẩu bánh xích cỡ lớn ngoài công trường",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-xich-130-tan-vietnhatcorp_1_grande.jpg",
+     "alt": "Cẩu bánh xích XCMG dựng cọc bê tông bên bờ sông",
+     "h3": "Dựng cọc dài: vướng chiều cao trước, vướng cân nặng sau",
+     "doan": "Cọc dựng đứng dưới móc thì đầu cần phải cao hơn cọc cộng với cụm móc và dây. Tính chiều cao trước để chọn cần, rồi mới quay lại bảng tải xem tầm đó còn đủ sức không.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-xich-130-tan-vietnhatcorp_grande.jpg",
+     "alt": "Cẩu bánh xích đứng làm việc trên cầu tạm giữa mặt nước",
+     "h3": "Đứng trên cầu tạm thì phải tính cả hàng",
+     "doan": "Riêng máy đã 136 tấn, treo thêm hàng thì lực dồn về một bên xích. Con số 0,092 MPa trong catalogue chỉ là áp lực trung bình khi đứng yên. Sàn cầu tạm phải có người tính kết cấu ký duyệt.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/ket-qua-0007-vietnhatcorp__1__grande.jpg",
+     "alt": "Hàng cẩu bánh xích cần giàn màu vàng xếp trong bãi",
+     "h3": "Nhìn đuôi máy mà đếm đối trọng",
+     "doan": "XGC150-I đeo 48 tấn ở đuôi: một mâm 18 tấn và sáu khối 5 tấn. Dưới gầm còn hai khối 3 tấn. Xem máy ở bãi, đếm thiếu khối nào thì hỏi ngay khối đó đang ở đâu.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu XGC150-I trong catalogue",
+   "ten": "Cẩu bánh xích 150 tấn XCMG XGC150-I",
+   "nhom": [
+    [
+     "NÂNG VÀ VỚI",
+     [
+      [
+       "Sức nâng lớn nhất, cần chính",
+       "150 tấn / 5 m"
+      ],
+      [
+       "Sức nâng lớn nhất, cần phụ cố định",
+       "22 tấn"
+      ],
+      [
+       "Puly đơn đầu cần",
+       "13 tấn, tay dài 1,3 m"
+      ],
+      [
+       "Mô-men tải lớn nhất",
+       "790,8 tấn·m"
+      ],
+      [
+       "Cần chính",
+       "16 – 76 m, góc -3° đến 80°"
+      ],
+      [
+       "Cần phụ cố định",
+       "13 – 31 m, góc 15° hoặc 30°"
+      ],
+      [
+       "Tổ hợp dài nhất có bảng tải",
+       "64 + 31 m"
+      ],
+      [
+       "Móc",
+       "32 / 80 / 100 / 13,5 tấn, móc 150 tấn là tùy chọn"
+      ]
+     ]
+    ],
+    [
+     "TỐC ĐỘ VÀ TỜI",
+     [
+      [
+       "Cáp nâng hàng",
+       "Tối đa 120 m/phút, dây đơn không tải"
+      ],
+      [
+       "Cáp nâng cần",
+       "Tối đa 2 × 50 m/phút"
+      ],
+      [
+       "Tời chính, tời phụ",
+       "Lực kéo 13,5 tấn, cáp 26 mm, dài 315 m và 245 m"
+      ],
+      [
+       "Quay toa",
+       "2,0 vòng/phút"
+      ],
+      [
+       "Tốc độ bò",
+       "1,3 km/h, thay đổi vô cấp"
+      ],
+      [
+       "Leo dốc",
+       "30%"
+      ]
+     ]
+    ],
+    [
+     "MÁY, GẦM, VẬN CHUYỂN",
+     [
+      [
+       "Động cơ",
+       "SC9DK270G3, 200 kW tại 1.800 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.200 N·m"
+      ],
+      [
+       "Khí thải",
+       "Off-road Trung Quốc giai đoạn III"
+      ],
+      [
+       "Đối trọng",
+       "48 tấn trên mâm quay, 6 tấn dưới gầm"
+      ],
+      [
+       "Trọng lượng máy",
+       "136 tấn, cần 16 m"
+      ],
+      [
+       "Áp lực trung bình lên nền",
+       "0,092 MPa"
+      ],
+      [
+       "Dải xích",
+       "Dài 7,83 m, guốc rộng 1,0 m, bề ngang gầm 6,65 m"
+      ],
+      [
+       "Thân máy khi chở",
+       "36,2 tấn, 11,0 × 3,0 × 3,3 m"
+      ],
+      [
+       "Thân máy tháo gọn thêm",
+       "29 tấn, 9,32 × 3,0 × 3,3 m"
+      ],
+      [
+       "Mỗi dải xích khi chở",
+       "16,2 tấn"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: catalogue XCMG XGC150-I, 16 trang đôi. Hãng có thể đổi trang bị theo lô, khi nhận máy hãy đối chiếu tem."
+  },
+  {
+   "loai": "the",
+   "h2": "Tháo ra chở đi thế nào?",
+   "doan": "Catalogue vẽ từng món kèm khối lượng. Xếp lại cho dễ hình dung:",
+   "the": [
+    [
+     "Thân máy: hai cách chở",
+     "Để nguyên khung nâng cần thì 36,2 tấn. Tháo cụm 7,2 tấn đó ra đi riêng thì còn 29 tấn, bề ngang 3 m."
+    ],
+    [
+     "Hai dải xích",
+     "Mỗi dải 16,2 tấn, dài 7,83 m. Bộ tự tháo lắp dùng xi lanh trên khung nâng cần để hạ xích xuống, là trang bị tùy chọn."
+    ],
+    [
+     "Đối trọng",
+     "Mâm 18 tấn là miếng nặng nhất. Sáu khối 5 tấn và hai khối 3 tấn dễ chia đều lên các xe."
+    ],
+    [
+     "Cần chính đủ 76 m",
+     "Cộng chín đốt lại khoảng 15 tấn. Nhẹ, nhưng đốt 12 m rộng hơn 2 m nên tốn chỗ trên sàn xe."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn thứ phải biết trước khi tra bảng",
+   "cau": [
+    "Cấu kiện nặng nhất, tính cả đòn gánh và dây cáp, là bao nhiêu tấn?",
+    "Từ tâm máy tới chỗ đặt hàng mấy mét, có vật gì cản ở giữa?",
+    "Chỗ nằm ráp cần dài được bao nhiêu mét?",
+    "Xe chở có vào được với kiện rộng 3 m, cao 3,3 m trên sàn không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Những chỗ hay hiểu sai trên máy này",
+   "muc": [
+    "Dùng móc 80 tấn mà nghĩ đang có cẩu 150 tấn. Sức nâng luôn theo món yếu nhất: móc, số nhánh cáp hoặc bảng tải.",
+    "Tầm với rơi vào giữa hai dòng thì lấy dòng lớn cho dễ. Phải lấy số nhỏ hơn.",
+    "Quên mốc gió: cần tới 50 m thì dừng ở 13,8 m/s, dài hơn 50 m thì 8,3 m/s đã phải nghỉ.",
+    "Kê máy trên nền nghiêng quá 1%. Bảng tải không còn đúng nữa."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người đọc hay thắc mắc về XGC150-I",
+   "cau": [
+    [
+     "Cẩu xích 150 tấn nâng được bao nhiêu ở tầm 20 mét?",
+     "Cần 40 m cho 25,1 tấn, cần 61 m cho 23,3 tấn, cần 76 m cho 16,5 tấn. Các số này đã gồm móc và cáp buộc."
+    ],
+    [
+     "XGC150-I khác XLC150 chỗ nào?",
+     "Cùng hạng 150 tấn. XLC150 nặng 128 tấn, cần chính 20–77 m và có thêm chế độ cần tháp 22–52 m. XGC150-I nặng 136 tấn, catalogue chỉ có cần phụ cố định."
+    ],
+    [
+     "Lắp thêm cần phụ thì với cao tới đâu?",
+     "Bảng tải của hãng có tới cần chính 64 m cộng cần phụ 31 m, tức 95 m cần. Góc 15°, ở tầm 40 m cấu hình này nâng 5,6 tấn."
+    ],
+    [
+     "Puly đơn đầu cần dùng làm gì?",
+     "Để móc nhẹ lên xuống nhanh bằng một nhánh cáp, tối đa 13 tấn. Hàng dưới mức đó thì khỏi phải dùng cụm móc lớn."
+    ],
+    [
+     "Tự tháo lắp là có sẵn hay phải đặt thêm?",
+     "Catalogue ghi là tùy chọn, gồm tự tháo đối trọng, dải xích và đốt gốc. Nên hỏi rõ máy đang chào có bộ này không."
+    ],
+    [
+     "Máy có ghi lại lúc quá tải không?",
+     "Có hộp đen lưu dữ liệu, đi cùng bộ giới hạn mô-men và giới hạn góc cần. Mua máy đã qua sử dụng thì nên nhờ thợ đọc dữ liệu này."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đọc tiếp cùng nhóm",
+   "link": [
+    [
+     "/products/cauxich-150-tan-xcmg-xlc150",
+     "Cùng 150 tấn, có cần tháp",
+     "Cẩu bánh xích 150 tấn XCMG XLC150"
+    ],
+    [
+     "/products/cau-xich-180-tan-xcmg-xgc180",
+     "Vì sao bảng tải có ba màu",
+     "Cẩu bánh xích 180 tấn XCMG XGC180"
+    ],
+    [
+     "/products/cau-xich-130-tan-xcmg-xgc130-i-2016",
+     "Máy đã qua sử dụng",
+     "Cẩu bánh xích 130 tấn XGC130-I đời 2016"
+    ],
+    [
+     "/products/can-xich-xcmg-xgc100a",
+     "Thấp hơn một cỡ",
+     "Cẩu bánh xích 100 tấn XCMG XGC100A"
+    ],
+    [
+     "/products/cau-xich-85-tan-xgc85",
+     "Hàng 15–20 tấn",
+     "Cẩu bánh xích 85 tấn XCMG XGC85"
+    ],
+    [
+     "/products/cau-banh-xich-75-tan",
+     "Nhà xưởng, cầu vừa",
+     "Cẩu bánh xích 75 tấn XCMG XGC75"
+    ],
+    [
+     "/products/cau-xich-65-tan-xgc65",
+     "Dễ chuyển bãi hơn",
+     "Cẩu bánh xích 65 tấn XCMG XGC65"
+    ],
+    [
+     "/products/can-cau-banh-xich-xgc50",
+     "Cỡ nhỏ",
+     "Cẩu bánh xích 50 tấn XCMG XGC50"
+    ],
+    [
+     "/blogs/news/phan-biet-cac-loai-cau-xcmg",
+     "Đọc mã máy",
+     "XGC, XCA, QY nghĩa là gì?"
+    ],
+    [
+     "https://drive.google.com/file/d/1SG6PLNsOc7iAgbbX3qvsfI0CJJ1o80eO/view?usp=sharing",
+     "Bản gốc của hãng",
+     "Catalogue XCMG XGC150-I"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Có ca cẩu nào tính mãi chưa ra?",
+   "phu": "Gửi cân nặng, tầm với và chiều cao. Chúng tôi chỉ luôn ô nào trong bảng XGC150-I, ráp mấy đốt cần, luồn mấy nhánh cáp.",
+   "ly_do": [
+    "Tra theo catalogue gốc của XCMG, gửi kèm trang có số",
+    "Nói rõ khi máy không đủ sức hoặc thừa sức",
+    "Giải thích ký hiệu trong bảng tải bằng tiếng Việt",
+    "Đội ngũ có trên 10 năm kinh nghiệm với xe cẩu"
+   ],
+   "tags": "cẩu bánh xích 150 tấn XCMG | XGC150-I | bảng tải cẩu 150 tấn | ghép cần cẩu xích | catalogue XGC150-I",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

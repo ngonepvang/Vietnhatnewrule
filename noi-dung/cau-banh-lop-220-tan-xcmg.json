@@ -1,0 +1,515 @@
+{
+ "url": "/products/cau-banh-lop-220-tan-xcmg",
+ "type": "product",
+ "id": "1069984683",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu bánh lốp 220 tấn XCMG XCA220H"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Xe dài hơn 15 mét mà quay đầu gọn hơn cả cẩu 60 tấn",
+   "anh": {
+    "src": "https://cdn.hstatic.net/files/200000335365/file/cau-lop-220-tan-xcmg__4_4_grande.jpg",
+    "alt": "Cẩu bánh lốp XCMG XCA220 năm trục, nhìn từ dưới đầu cần"
+   },
+   "so": [
+    [
+     "220",
+     "tấn",
+     "Cỡ tải danh nghĩa"
+    ],
+    [
+     "72",
+     "m",
+     "Cần chính 7 đốt"
+    ],
+    [
+     "107",
+     "m",
+     "Cao nhất khi nối cần phụ"
+    ],
+    [
+     "72",
+     "tấn",
+     "Đối trọng đủ bộ"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh lốp 220 tấn XCMG XCA220H</strong> là máy 5 trục đi mọi địa hình, cần chính ống lồng 13,3 – 72 m. Cỡ này hay có mặt ở trạm biến áp, nhà máy điện, cảng và các chân cột gió.",
+    "Chuyện thú vị nằm ở chỗ khác: máy to thế nhưng quay đầu gọn hơn cẩu 60 tấn, và trong catalogue nó có tới ba con số cân nặng. Chúng tôi giải thích từng thứ bên dưới."
+   ],
+   "ten_hop": "Dùng đáng tiền khi",
+   "hop": [
+    "Hàng 20 – 60 tấn phải đặt cách máy trên 10 m",
+    "Cần cao trên 60 m nhưng chỉ làm vài ngày",
+    "Đường vào nhiều khúc cua, xe dài khó xoay"
+   ],
+   "ten_khong": "Phí tiền khi",
+   "khong": [
+    "Hàng dưới 10 tấn, tầm dưới 20 m",
+    "Đứng yên một chỗ nhiều tháng: cẩu xích lợi hơn",
+    "Không có xe đi theo chở đối trọng"
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Dấu sao cạnh số 220 nghĩa là gì?",
+   "doan": [
+    "Mở bảng tải XCA220H, hàng đầu tiên ghi “3 m: 220*”. Ngay dưới là một hàng 3 m nữa, ghi 145 tấn. Chú thích của hãng cho dấu sao: đây là cấp tải, tức tên gọi để xếp hạng máy.",
+    "Con số để làm việc quanh 360° với chân mở 9,19 × 8,3 m và đủ 72 tấn đối trọng là 145 tấn. Cách ghi này không riêng gì XCMG, nên tên máy thường đẹp hơn số dùng được.",
+    "Nên khi ai đó chào một chiếc cẩu lớn, hãy hỏi thẳng: “Ở tầm 10 m, 20 m nâng mấy tấn?”. Với XCA220H, câu trả lời là 68,1 tấn với cần 13,3 m và 29,4 tấn với cần 31,3 m mã 111100."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Dò sức nâng XCA220H từ 3 tới 66 mét",
+   "doan": "Tính bằng tấn, đủ 72 tấn đối trọng, quay 360°. Trong ngoặc là mã ra cần vì cùng chiều dài có nhiều cách ra đốt.",
+   "ten": "Sức nâng cần chính XCA220H (tấn)",
+   "cot": [
+    "Tầm với",
+    "13,3 m",
+    "31,3 m (111100)",
+    "53,8 m (222111)",
+    "72 m"
+   ],
+   "hang": [
+    [
+     "3 m",
+     "145",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "5 m",
+     "120,9",
+     "94,6",
+     "–",
+     "–"
+    ],
+    [
+     "8 m",
+     "85",
+     "68,5",
+     "–",
+     "–"
+    ],
+    [
+     "10 m",
+     "68,1",
+     "57",
+     "33",
+     "–"
+    ],
+    [
+     "14 m",
+     "–",
+     "45,1",
+     "27,8",
+     "–"
+    ],
+    [
+     "20 m",
+     "–",
+     "29,4",
+     "19,9",
+     "12,9"
+    ],
+    [
+     "28 m",
+     "–",
+     "17,1",
+     "14,1",
+     "9,3"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "9,2",
+     "6,3"
+    ],
+    [
+     "50 m",
+     "–",
+     "–",
+     "5,9",
+     "4,7"
+    ],
+    [
+     "60 m",
+     "–",
+     "–",
+     "–",
+     "3,5"
+    ],
+    [
+     "66 m",
+     "–",
+     "–",
+     "–",
+     "2,6"
+    ]
+   ],
+   "nguon": "Trích tài liệu kỹ thuật XCMG XCA220H, bản tháng 2/2022. Chỉ để ước lượng, khi cẩu theo bảng tải đi kèm máy.",
+   "sau": [
+    "Móc cũng tính vào tải: móc 75 tấn nặng 1 tấn, móc 35 tấn nặng 700 kg. Ở tầm 66 m, 2,6 tấn trừ móc còn chưa tới 2 tấn hàng."
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cẩu 220 tấn quay đầu gọn hơn cẩu 60 tấn",
+   "doan": [
+    "Nghe ngược đời nhưng số của hãng là vậy. Đường kính vòng quay nhỏ nhất, tính theo bánh xe:"
+   ],
+   "thanh": [
+    {
+     "so": 18.5,
+     "nhan": "18,5 m",
+     "chu": "XCA220H, 5 trục, cả 5 trục đều lái",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 23,
+     "nhan": "23 m",
+     "chu": "XCT130, 5 trục, 3 trục lái",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 24,
+     "nhan": "24 m",
+     "chu": "QY60KH, 4 trục, 2 trục lái",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Xe dài 15,35 m mà xoay được là nhờ trục sau bẻ lái theo. Cần thu gọn vẫn nhô ra trước, nên tính cả đầu cần thì phải chừa 22,5 m. Cổng nhà máy thường kẹt ở phần này, không kẹt ở bánh xe."
+   ],
+   "nguon": "Catalogue XCMG: XCA220H bản 2/2022, XCT130 bản 7/2020, QY60KH bản 5/2021."
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi sơ đồ cổng và chỗ đặt máy, chúng tôi ướm thử vòng quay và chân chống của XCA220H.",
+   "zalo": "Gửi sơ đồ mặt bằng"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Một chiếc xe, ba con số cân nặng",
+   "doan": "Hỏi “xe nặng bao nhiêu” với XCA220H phải hỏi thêm “đang gắn những gì”:",
+   "thanh": [
+    {
+     "so": 74.7,
+     "nhan": "74,7 tấn",
+     "chu": "có chân chống, tời phụ và đế đối trọng 12 tấn",
+     "mau": "#f9a825"
+    },
+    {
+     "so": 60.7,
+     "nhan": "60,7 tấn",
+     "chu": "có chân chống, không đối trọng"
+    },
+    {
+     "so": 55,
+     "nhan": "55 tấn",
+     "chu": "tháo cả dầm chân chống lẫn bàn chân"
+    }
+   ],
+   "sau": [
+    "Con số 55 tấn là lúc xe đã tháo bớt đồ, chia ra ba trục đầu 11,65 tấn, hai trục sau 10 tấn. Mang thêm gì trên xe là tải trục tăng lên, phải xin phép theo đúng cấu hình thật.",
+    "72 tấn đối trọng gồm 7 khối, một khối 12 tấn và sáu khối 10 tấn. Tính xe chở khoảng 30 tấn một chuyến thì mất chừng ba chuyến, chưa kể cần phụ và móc."
+   ],
+   "nguon": "Mục trọng lượng và đối trọng, tài liệu kỹ thuật XCA220H bản 2/2022. Số chuyến là ước lượng của chúng tôi."
+  },
+  {
+   "loai": "anh",
+   "h2": "Xem XCA220 từ hông và từ sau",
+   "doan": "Thân cần trong ảnh ghi XCA220. Khi xem máy thật, đọc tem để chắc là bản XCA220H.",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-lop-220-tan-xcmg___3___fileminimizer__grande.jpg",
+     "alt": "Cẩu XCMG XCA220 nhìn ngang, cần thu gọn trên thân năm trục",
+     "h3": "Mười bánh, mỗi trục hai lốp đơn",
+     "doan": "Xe 10x8: năm trục, bốn trục kéo. Hệ treo dầu khí tự cân thân xe, nâng hạ gầm được khi qua chỗ gồ. Lốp 385/95R25 cỡ lớn, mỗi bánh một chiếc, nổ lốp là phải dừng thay ngay."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-lop-220-tan-xcmg__4___fileminimizer__grande.png",
+     "alt": "Phía sau cẩu bánh lốp XCMG XCA220, thấy tời và khung đuôi",
+     "h3": "Đuôi quay rộng 5,1 mét",
+     "doan": "Khi lắp đối trọng, đuôi máy quét ra 5,1 m tính từ tâm quay. Rào kín vòng này trước khi bắt đầu, đừng để xe hay máy phát đậu phía sau.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-220-tan-xcmg___9___fileminimizer__54f581966a4444cdbce7b01218af72f1.jpg",
+     "alt": "Cẩu XCMG XCA220 kê bốn chân và dựng cần chính",
+     "h3": "Ra hết 72 m mất khoảng 12 phút",
+     "doan": "Bảy đốt cần đẩy ra lần lượt bằng một xi lanh. Dựng cần khoảng 1 phút, ra hết cần khoảng 720 giây. Lên lịch cẩu nhớ cộng thời gian này vào.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Ba ca cẩu, thử đoán trước khi đọc",
+   "doan": "Lấy số từ bảng tải phía trên để kiểm.",
+   "the": [
+    [
+     "Máy biến áp 40 tấn, tầm 14 m",
+     "Cần 31,3 m cho 45,1 tấn. Trừ móc 1 tấn và dây còn quãng 43 tấn. Làm được nhưng đã dùng hơn 90%, nên tìm cách kê máy vào gần hơn."
+    ],
+    [
+     "Cụm thiết bị 10 tấn, tầm 28 m",
+     "Cần 53,8 m cho 14,1 tấn. Trừ móc 700 kg vẫn dư thoải mái, lại đủ cao để qua mái xưởng."
+    ],
+    [
+     "Bó thép 5 tấn, tầm 50 m, cần 72 m",
+     "Không được. Bảng chỉ cho 4,7 tấn, chưa trừ móc. Đổi sang cần 53,8 m thì được 5,9 tấn, trừ móc còn 5,2 tấn, vẫn quá sát."
+    ],
+    [
+     "Cần phụ 40 m để làm gì?",
+     "Để với cao, không để nâng nặng. Phần nối dài tới 40 m gồm đốt nối 8 m và cần phụ 32 m, tải chỉ còn 1 – 2 tấn, hợp việc bảo trì trên cao."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng số liệu kỹ thuật XCA220H",
+   "ten": "Cẩu bánh lốp 220 tấn XCMG XCA220H",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Cấp tải",
+       "220 tấn, 145 tấn khi quay 360° ở tầm 3 m"
+      ],
+      [
+       "Mô-men nâng",
+       "6.664 kN·m cần cơ sở, 2.587 kN·m cần 72 m"
+      ],
+      [
+       "Cần chính",
+       "7 đốt chữ U, 13,3 – 72 m"
+      ],
+      [
+       "Cần phụ",
+       "12 – 40 m, 9 cách ghép, góc 0° / 20° / 40°"
+      ],
+      [
+       "Chiều cao nâng",
+       "72 m cần chính, 107 m khi nối hết"
+      ],
+      [
+       "Chân chống dọc × ngang",
+       "9,19 × 8,3 m, chữ H"
+      ],
+      [
+       "Lực ép xuống chân",
+       "860 kN chân trước, 1.170 kN chân sau"
+      ],
+      [
+       "Đối trọng",
+       "12 / 22 / 32 / 42 / 52 / 72 tấn"
+      ],
+      [
+       "Tốc độ cáp",
+       "0 – 130 m/phút, dây đơn"
+      ],
+      [
+       "Quay toa",
+       "1,5 vòng/phút"
+      ],
+      [
+       "Móc theo máy",
+       "75 tấn, 35 tấn, 11 tấn; móc 150 tấn chọn thêm"
+      ],
+      [
+       "An toàn",
+       "Giới hạn mô-men có hộp ghi, chống cuốn móc, giám sát tời, đo gió"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE",
+     [
+      [
+       "Kiểu dẫn động",
+       "10x8, cả 5 trục đều lái"
+      ],
+      [
+       "Động cơ",
+       "MC13.54-50, 400 kW, hoặc WP13.530E501, 390 kW"
+      ],
+      [
+       "Mô-men xoắn",
+       "2.500 Nm"
+      ],
+      [
+       "Khí thải",
+       "China V hoặc Euro V, tùy động cơ"
+      ],
+      [
+       "Hộp số",
+       "ZF tự động, 12 tiến 2 lùi"
+      ],
+      [
+       "Hệ treo",
+       "Dầu khí, tự cân bằng"
+      ],
+      [
+       "Lốp",
+       "385/95R25, 10 lốp và 1 dự phòng"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "15.350 × 3.000 × 3.950 mm"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "80 km/h"
+      ],
+      [
+       "Leo dốc",
+       "60%"
+      ],
+      [
+       "Tiêu hao nhiên liệu",
+       "72 lít/100 km"
+      ],
+      [
+       "Thùng nhiên liệu",
+       "592 lít"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu kỹ thuật XCMG XCA220H, bản đầu tháng 2/2022. Cấu hình xe giao có thể khác, đối chiếu tem máy và phiếu đóng hàng."
+  },
+  {
+   "loai": "do",
+   "h2": "Máy càng lớn, sai lầm càng đắt",
+   "muc": [
+    "Đọc tên máy thay cho bảng tải. 220 tấn không có ở bất kỳ ô nào dùng được quanh 360°.",
+    "Quên lực ép 1.170 kN ở chân sau, tương đương gần 120 tấn lực dồn xuống một bàn chân 600 × 600 mm.",
+    "Lắp 42 tấn đối trọng mà vẫn tra trang 72 tấn.",
+    "Cố nâng nốt khi gió đang mạnh lên. Hãng chỉ cho làm khi gió dưới 14,1 m/s."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi gọi máy 220 tấn, kiểm bốn việc",
+   "cau": [
+    "Nền dưới chân sau có ai tính chịu lực chưa, tấm kê rộng bao nhiêu?",
+    "Đường vào có cổng, cầu yếu hoặc dây điện thấp hơn 4 m không?",
+    "Chỗ nào để dỡ 7 khối đối trọng và cho xe chở quay đầu?",
+    "Lần cẩu khó nhất nằm ở tầm mấy mét, đã trừ móc chưa?"
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nặng hơn, nhẹ hơn, hoặc đọc thêm",
+   "link": [
+    [
+     "/products/xe-cau-lop-xcmg-xct130",
+     "Cũng 5 trục, nhỏ hơn",
+     "Cẩu bánh lốp 130 tấn XCMG XCT130"
+    ],
+    [
+     "/products/cau-250-tan",
+     "Nhỉnh hơn một nấc",
+     "Cẩu bánh lốp 250 tấn XCMG XCA250H"
+    ],
+    [
+     "/products/xe-cau-banh-lop-300-tan",
+     "Việc nặng, tầm xa",
+     "Cẩu bánh lốp 300 tấn XCMG XCA300H"
+    ],
+    [
+     "/products/cau-xich-180-tan-xcmg-xgc180",
+     "Đứng một chỗ lâu ngày",
+     "Cẩu bánh xích 180 tấn XCMG XGC180"
+    ],
+    [
+     "/products/cau-lop-50-tan-xcmg",
+     "Cẩu phụ đi kèm",
+     "Cẩu bánh lốp 50 tấn XCMG QY50KD"
+    ],
+    [
+     "/products/cau-lop-25-tan-xcmg-qy25kc",
+     "Lắp đối trọng, dọn bãi",
+     "Cẩu bánh lốp 25 tấn XCMG QY25KC"
+    ],
+    [
+     "/products/cau-30-tan-xcmg-xcr30h",
+     "Bãi dốc, đường xấu",
+     "Cẩu địa hình 30 tấn XCMG XCR30H"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Giá các dòng",
+     "Bảng giá các sản phẩm XCMG"
+    ],
+    [
+     "/collections/cau-lop",
+     "Cả nhóm",
+     "Các mẫu cẩu bánh lốp"
+    ],
+    [
+     "https://drive.google.com/open?id=19qDIMs4YnQLCe-GhHY2-yF_bRHrS5vmt&usp=drive_fs",
+     "File PDF 58 trang, đủ bảng cần phụ",
+     "Tài liệu kỹ thuật XCMG XCA220H"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Những câu hay bị hỏi về cẩu 220 tấn",
+   "cau": [
+    [
+     "XCA220H với cao nhất bao nhiêu mét?",
+     "Cần chính ra hết thì móc cao 72 m. Nối thêm 40 m thì tới 107 m, nhưng tải chỉ còn cỡ 1 – 2 tấn."
+    ],
+    [
+     "10x8 có phải xe kéo cả 5 trục không?",
+     "Không. Số 10 là tổng bánh, số 8 là bánh kéo, tức bốn trục kéo, một trục chỉ lăn. Lái thì cả năm trục đều bẻ được."
+    ],
+    [
+     "Ở tầm 40 m còn nâng được mấy tấn?",
+     "9,2 tấn với cần 53,8 m, hoặc 6,3 tấn với cần 72 m, khi đủ 72 tấn đối trọng."
+    ],
+    [
+     "Động cơ nào tốt hơn, 390 hay 400 kW?",
+     "Mô-men xoắn hai máy bằng nhau, 2.500 Nm, nên chạy gần như nhau. Hãy hỏi xưởng quen của mình sửa loại nào tiện hơn."
+    ],
+    [
+     "Cẩu 220 tấn có bơm dầu cẩu bằng máy riêng không?",
+     "Không. XCA220H lấy sức từ động cơ gầm xe để chạy bơm cẩu. Vì vậy lúc cẩu, máy xe vẫn nổ và vẫn tính giờ."
+    ],
+    [
+     "Không lắp đối trọng có cẩu được không?",
+     "Hãng có bảng tải riêng cho mức 0 tấn. Ở tầm 3 m gần như không đổi, nhưng ra 10 m với cần 13,3 m chỉ còn 23,6 tấn thay vì 68,1 tấn."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Kể cho chúng tôi ca cẩu nặng nhất của anh chị",
+   "phu": "Kèm khoảng cách, chiều cao và ảnh bãi. Chúng tôi tra tài liệu rồi nói rõ 220 tấn thừa, đủ hay thiếu.",
+   "ly_do": [
+    "Tra tài liệu gốc của XCMG, không đoán theo tên máy",
+    "Tính luôn đối trọng, móc và số chuyến xe đi kèm",
+    "Góp ý chỗ đặt máy và đường vào",
+    "Kinh nghiệm trên 10 năm với xe chuyên dùng"
+   ],
+   "tags": "cẩu bánh lốp 220 tấn XCMG | XCA220H | bảng tải cẩu 220 tấn | cẩu 5 trục 10x8 | cẩu 220 tấn cần 72 m",
+   "ngay": "27/12/2026"
+  }
+ ]
+}

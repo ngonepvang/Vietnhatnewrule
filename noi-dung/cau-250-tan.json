@@ -1,0 +1,512 @@
+{
+ "url": "/products/cau-250-tan",
+ "type": "product",
+ "id": "1070141734",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu bánh lốp 250 tấn XCMG XCA250H"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cần dài 23,2 mét, hàng cách 10 mét: nâng được 26 tấn hay 73 tấn?",
+   "so": [
+    [
+     "250",
+     "tấn",
+     "Hạng máy, số có dấu sao trong catalogue"
+    ],
+    [
+     "75",
+     "m",
+     "Cần chính 7 đốt ra hết"
+    ],
+    [
+     "114",
+     "m",
+     "Chiều cao nâng khi thêm cần phụ"
+    ],
+    [
+     "55",
+     "tấn",
+     "Xe chạy đường, chưa mang đối trọng"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Câu trả lời là cả hai. <strong>Cẩu bánh lốp 250 tấn XCMG XCA250H</strong> nâng 26,2 tấn hay 73 tấn ở đúng vị trí đó là tùy đốt cần nào được đẩy ra. Phần dưới sẽ giải thích dãy sáu chữ số bí ẩn nằm cuối mỗi cột bảng tải.",
+    "Đây là cẩu địa hình 5 trục, tự chạy trên đường, tài liệu ra đầu năm 2022. Máy to nên phần lớn thời gian chuẩn bị dành cho đối trọng, chân chống và nền đất."
+   ],
+   "ten_hop": "Việc xứng với máy",
+   "hop": [
+    "Lắp thiết bị nhà máy, trạm điện, kết cấu thép nặng",
+    "Hàng vài chục tấn phải với qua 15–20 m",
+    "Việc trên cao 60–100 m nhưng chỉ làm vài ngày"
+   ],
+   "ten_khong": "Dùng là phí",
+   "khong": [
+    "Hàng dưới 10 tấn ở tầm gần",
+    "Bãi không trải nổi chân 9,19 × 8,3 m",
+    "Đứng một chỗ hàng tháng: cẩu bánh xích hợp hơn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng cần, cùng tầm, chênh nhau gần ba lần",
+   "doan": [
+    "Cần chính có một đốt gốc và sáu đốt chui. Bảng tải ghi mã sáu chữ số, mỗi số ứng với một đốt chui: 0 là còn thụt trong, số càng lớn là thò ra càng dài. Cách đọc của chúng tôi: số đầu là đốt to sát gốc, số cuối là đốt nhỏ ở ngọn.",
+    "Cùng ra 23,2 m, cùng tầm 10 m, đối trọng 80 tấn, đổi mã là đổi sức nâng:"
+   ],
+   "thanh": [
+    {
+     "so": 73,
+     "nhan": "73 tấn",
+     "chu": "mã 011000, hai đốt to ra một ít"
+    },
+    {
+     "so": 66.9,
+     "nhan": "66,9 tấn",
+     "chu": "mã 200000, một đốt to nhất ra dài",
+     "mau": "#9b7fd1"
+    },
+    {
+     "so": 41.3,
+     "nhan": "41,3 tấn",
+     "chu": "mã 000011, hai đốt nhỏ ra một ít",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 26.2,
+     "nhan": "26,2 tấn",
+     "chu": "mã 000002, một đốt nhỏ nhất ra dài",
+     "mau": "#d6c8ee"
+    }
+   ],
+   "sau": [
+    "Lý do dễ hiểu: đẩy đốt nhỏ ra thì cả cục hàng treo trên phần cần mảnh nhất. Vì vậy hỏi “cần 23 mét nâng mấy tấn” là chưa đủ, phải hỏi thêm “ra theo mã nào”. Thợ chọn sai mã trên màn hình thì máy sẽ báo quá tải sớm hơn dự tính."
+   ],
+   "nguon": "Theo bảng tải trong tài liệu kỹ thuật XCMG XCA250H, bản tháng 2/2022."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tra nhanh, có ghi cả mã đốt cần",
+   "doan": "Đối trọng 80 tấn, chân mở 9,19 × 8,3 m, quay đủ vòng. Đơn vị là tấn.",
+   "ten": "Sức nâng cần chính XCA250H (tấn)",
+   "cot": [
+    "Tầm với",
+    "Cần 13,8 m",
+    "32,6 m",
+    "51,3 m",
+    "75 m"
+   ],
+   "hang": [
+    [
+     "Mã đốt",
+     "000000",
+     "011110",
+     "221111",
+     "333333"
+    ],
+    [
+     "3 m",
+     "150",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "5 m",
+     "125,9",
+     "101",
+     "–",
+     "–"
+    ],
+    [
+     "8 m",
+     "94,3",
+     "82,5",
+     "–",
+     "–"
+    ],
+    [
+     "10 m",
+     "72",
+     "68,9",
+     "42,4",
+     "–"
+    ],
+    [
+     "14 m",
+     "–",
+     "49",
+     "33",
+     "–"
+    ],
+    [
+     "16 m",
+     "–",
+     "42",
+     "29,5",
+     "12"
+    ],
+    [
+     "20 m",
+     "–",
+     "32",
+     "24,4",
+     "11,4"
+    ],
+    [
+     "28 m",
+     "–",
+     "19",
+     "18",
+     "10"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "10,4",
+     "7,3"
+    ],
+    [
+     "60 m",
+     "–",
+     "–",
+     "–",
+     "4,9"
+    ],
+    [
+     "70 m",
+     "–",
+     "–",
+     "–",
+     "3,1"
+    ]
+   ],
+   "nguon": "Trích tài liệu kỹ thuật XCMG XCA250H, bản tháng 2/2022. Khi làm việc phải theo bảng tải trên máy.",
+   "sau": [
+    "Để ý dòng 3 m: cần ngắn nhất ghi 150 tấn, còn 250 tấn đứng riêng một dòng với dấu sao. Cuối trang hãng chú thích dấu sao là hạng sức nâng của máy. Lên phương án thì lấy số không có sao."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Có bản vẽ lắp dựng mà chưa biết ra cần theo mã nào? Gửi tầm với và chiều cao, chúng tôi dò bảng XCA250H cùng anh chị.",
+   "zalo": "Hỏi mã đốt cần"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Để đối trọng ở nhà thì mất bao nhiêu sức?",
+   "doan": "XCA250H lắp được tám mức đối trọng, từ 0 tới 80 tấn. Cùng cần 42 m, mã 111111, cùng tầm 16 m:",
+   "thanh": [
+    {
+     "so": 41,
+     "nhan": "41 tấn",
+     "chu": "treo đủ 80 tấn đối trọng"
+    },
+    {
+     "so": 14.4,
+     "nhan": "14,4 tấn",
+     "chu": "treo 10 tấn"
+    },
+    {
+     "so": 9.3,
+     "nhan": "9,3 tấn",
+     "chu": "không treo quả nào"
+    }
+   ],
+   "sau": [
+    "Xe chạy tới công trường với 0 hoặc 10 tấn đối trọng. Số còn lại đi xe tải khác. Khi so hai báo giá cẩu, nhớ hỏi giá đó gồm bao nhiêu tấn đối trọng và mấy chuyến xe chở."
+   ],
+   "nguon": "So từ ba bảng tải 80 tấn, 10 tấn và 0 tấn trong cùng tài liệu."
+  },
+  {
+   "loai": "chu",
+   "h2": "Hai ca thử tay, một ca bẫy",
+   "doan": [
+    "<strong>Ca dễ.</strong> Máy biến áp 30 tấn, tầm 14 m, cần 51,3 m. Bảng cho 33 tấn, móc 75 tấn nặng 1 tấn, còn 32 tấn cho hàng và dây. Làm được, nhưng nên tìm cách đứng gần hơn.",
+    "<strong>Ca khó.</strong> Cục hàng 10 tấn, tầm 28 m, cần 75 m. Bảng ghi đúng 10 tấn, trừ móc 11 tấn nặng 460 kg là hụt. Rút cần về 70,1 m thì bảng lên 11,2 tấn, trừ móc 35 tấn nặng 700 kg còn 10,5 tấn.",
+    "<strong>Ca bẫy.</strong> Hàng 200 tấn, tầm 3 m, vì “máy 250 tấn mà”. Không. Ở 3 m bảng tải thật chỉ cho 150 tấn, và móc lớn nhất của máy cũng là loại 150 tấn, phải đặt thêm."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Vài thứ dễ bỏ qua khi nhìn máy",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-lop-250-tan-xca250h_grande.jpg",
+     "alt": "Cẩu bánh lốp 250 tấn XCMG XCA250H màu vàng chạy trên đường qua cánh đồng điện gió",
+     "h3": "Năm trục đều bẻ lái",
+     "doan": "Xe dài 15,85 m nhưng vòng quay nhỏ nhất chỉ 18,5 m đường kính, vì cả năm trục cùng đánh lái. Tính cả đầu cần thì cần chỗ trống 23,5 m. Xe leo dốc 60%, chạy tới 80 km/h.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/cau-banh-lop-250-tan_grande.jpg",
+     "alt": "Cẩu địa hình 250 tấn màu đỏ nhìn từ phía đầu cần, thấy các đốt cần lồng nhau",
+     "h3": "Đếm mép đốt ở đầu cần",
+     "doan": "Nhìn thẳng vào đầu cần sẽ thấy các đốt lồng nhau, dày ở ngoài, mảnh dần vào trong. Một xi lanh duy nhất chạy vào đẩy từng đốt rồi khóa chốt. Vì làm lần lượt nên ra hết 75 m mất khoảng 800 giây, hơn 13 phút.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/untitled__3__grande.jpg",
+     "alt": "Cẩu bánh lốp 5 trục đậu cạnh các xe cẩu nhỏ hơn ở sân kho",
+     "h3": "Cao gần 4 mét, rộng 3 mét",
+     "doan": "Xe cao 3,98 m, rộng 3 m. Cầu vượt thấp, cổng khu công nghiệp và dây điện ngang đường phải khảo sát trước. Hệ thống treo khí nén thủy lực nâng hạ được gầm, đỡ phần nào khi qua chỗ gồ.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số XCA250H",
+   "ten": "Cẩu bánh lốp 250 tấn XCMG XCA250H",
+   "nhom": [
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Hạng sức nâng",
+       "250 tấn"
+      ],
+      [
+       "Sức nâng trong bảng ở tầm 3 m",
+       "150 tấn, cần 13,8 m"
+      ],
+      [
+       "Mô-men nâng, cần ngắn nhất",
+       "7.393 kN·m"
+      ],
+      [
+       "Cần chính",
+       "7 đốt, 13,8 – 75 m, tiết diện chữ U"
+      ],
+      [
+       "Cần phụ",
+       "12 – 44 m, 11 kiểu ghép, góc 0° / 20° / 40°"
+      ],
+      [
+       "Chiều cao nâng",
+       "75 m cần chính, 114 m khi có cần phụ"
+      ],
+      [
+       "Đối trọng",
+       "0 – 80 tấn, treo bằng điều khiển từ xa"
+      ],
+      [
+       "Móc",
+       "11 / 35 / 75 tấn, móc 150 tấn là tùy chọn"
+      ],
+      [
+       "Chân chống dọc × ngang",
+       "9,19 × 8,3 m, tấm kê 600 × 600 mm"
+      ],
+      [
+       "Cáp nâng hàng",
+       "130 m/phút, dây đơn không tải"
+      ],
+      [
+       "Nâng cần / Ra hết cần",
+       "60 giây / 800 giây"
+      ],
+      [
+       "Quay toa",
+       "1,5 vòng/phút"
+      ]
+     ]
+    ],
+    [
+     "PHẦN XE",
+     [
+      [
+       "Động cơ",
+       "Weichai WP13.530E501, 390 kW tại 1.900 vòng/phút, Euro 5"
+      ],
+      [
+       "Mô-men xoắn",
+       "2.500 N·m"
+      ],
+      [
+       "Hộp số",
+       "ZF tự động, 12 số tiến, 2 số lùi, có hãm chậm"
+      ],
+      [
+       "Dẫn động, lốp",
+       "10 × 8, 10 lốp 385/95R25 và 1 dự phòng"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "15.850 × 3.000 × 3.980 mm"
+      ],
+      [
+       "Trọng lượng chạy đường",
+       "54.990 kg, chưa có đối trọng, móc và cáp"
+      ],
+      [
+       "Tải từng trục",
+       "Trục 1–3 khoảng 12 tấn, trục 4–5 mỗi trục 9,5 tấn"
+      ],
+      [
+       "Tốc độ / leo dốc",
+       "80 km/h / 60%"
+      ],
+      [
+       "Đường kính quay vòng",
+       "18,5 m theo bánh, 23,5 m theo đầu cần"
+      ],
+      [
+       "Khoảng sáng gầm",
+       "307 mm"
+      ],
+      [
+       "Tiêu hao, thùng dầu",
+       "72 lít/100 km, thùng 592 lít"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu kỹ thuật XCMG XCA250H, bản tháng 2/2022. Hàng hỏi lúc nào nên xin lại bản của đúng lô máy đó."
+  },
+  {
+   "loai": "the",
+   "h2": "Nâng 250 tấn nghe oai, việc thật thì sao?",
+   "the": [
+    [
+     "Lắp thiết bị trạm điện",
+     "Cục hàng 30–40 tấn đặt cách máy 14–16 m là vừa sức cần 32,6 m. Đường nội bộ trạm phải chịu được chân máy."
+    ],
+    [
+     "Bảo trì trên cao",
+     "Cần phụ đưa móc lên tới 114 m. Lắp cần phụ 12 m trên cần 75 m, tầm 30 m còn nâng 7,5 tấn."
+    ],
+    [
+     "Dựng khung thép nặng",
+     "Tầm 20 m, cần 51,3 m nâng 24,4 tấn. Ghép sẵn cụm lớn dưới đất rồi nhấc một lần đỡ phải leo cao."
+    ],
+    [
+     "Bốc máy móc ở cảng",
+     "Hàng nặng thì áp sát mép. Từ 5 m lùi ra 10 m, cần ngắn nhất tụt từ 125,9 còn 72 tấn."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Hỏi mình bốn câu trước khi gọi cẩu 250 tấn",
+   "cau": [
+    "Hàng nặng bao nhiêu khi tính cả móc, đòn gánh và cáp?",
+    "Có chỗ 9,19 × 8,3 m bằng phẳng, bên dưới không có cống hay bể ngầm?",
+    "Ai chở 80 tấn đối trọng, có cẩu nào phụ dỡ không?",
+    "Trục xe nặng tới 12 tấn, đã hỏi giấy phép lưu hành cho cả tuyến chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Sai một chi tiết là hỏng cả buổi",
+   "muc": [
+    "Kê chân lên nền chưa đầm. Lúc nâng nặng nhất, một chân sau có thể ép xuống khoảng 120–130 tấn lực.",
+    "Tra bảng 80 tấn đối trọng trong khi máy mới treo 50 tấn.",
+    "Đọc nhầm cột: cùng chiều dài cần có tới năm cột, mỗi cột một mã đốt.",
+    "Cẩu tiếp khi gió giật tới 14,1 m/s. Hãng chỉ cho làm dưới cấp 5, cảm biến gió trên đầu cần để nhắc việc này."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Tò mò về cẩu 250 tấn",
+   "cau": [
+    [
+     "Có bao giờ XCA250H nâng đúng 250 tấn không?",
+     "Trong bảng, 250 có dấu sao và là hạng máy. Ô có số thật lớn nhất là 150 tấn, ở tầm 3–3,5 m."
+    ],
+    [
+     "Cẩu 250 tấn tự nặng bao nhiêu?",
+     "Khoảng 55 tấn khi chạy đường và không mang đối trọng. Lắp thêm chân chống, tời phụ và 10 tấn đối trọng thì lên 75,9 tấn."
+    ],
+    [
+     "Chữ XCA khác QY ở chỗ nào?",
+     "XCA là cẩu địa hình, các trục đều lái được và treo khí nén thủy lực. QY là cẩu lốp trên khung xe tải, rẻ hơn, hợp đường tốt."
+    ],
+    [
+     "Ở tầm 40 mét còn nâng được mấy tấn?",
+     "10,4 tấn với cần 51,3 m, mã 221111, và 7,3 tấn khi ra hết 75 m. Đều tính đủ 80 tấn đối trọng."
+    ],
+    [
+     "Sao ra cần lâu vậy, tới hơn 13 phút?",
+     "Vì một xi lanh phải lần lượt đẩy và chốt từng đốt. Đổi lại cần nhẹ, để dành được sức nâng cho hàng ở xa."
+    ],
+    [
+     "Ngồi cabin nhìn lên cao có mỏi cổ không?",
+     "Cabin điều khiển ngả ra sau được 20°, có điều hòa hai chiều. Làm trên 50 m thì khác biệt này thấy rõ."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem lên, xem xuống một cỡ",
+   "link": [
+    [
+     "/products/cau-banh-lop-220-tan-xcmg",
+     "Ngay bên dưới",
+     "Cẩu bánh lốp 220 tấn XCMG XCA220H"
+    ],
+    [
+     "/products/xe-cau-banh-lop-300-tan",
+     "Ngay bên trên",
+     "Cẩu bánh lốp 300 tấn XCMG XCA300H"
+    ],
+    [
+     "/products/cau-lop-70-tan-xcmg-qy70kh",
+     "Dấu sao trong bảng tải là gì",
+     "Cẩu bánh lốp 70 tấn XCMG QY70KH"
+    ],
+    [
+     "/products/cau-lop-50-tan-xcmg",
+     "Chân chống mở nửa thì sao",
+     "Cẩu bánh lốp 50 tấn XCMG QY50KD"
+    ],
+    [
+     "/products/cau-30-tan-xcmg-xcr30h",
+     "Bãi xấu, việc nhẹ",
+     "Cẩu địa hình 30 tấn XCMG XCR30H"
+    ],
+    [
+     "/products/cau-lop-25-tan-xcmg-qy25kc",
+     "Cỡ phổ thông",
+     "Cẩu bánh lốp 25 tấn XCMG QY25KC"
+    ],
+    [
+     "/collections/cau-lop",
+     "Cả nhóm",
+     "Danh mục cẩu bánh lốp"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Tham khảo giá",
+     "Bảng giá cẩu XCMG"
+    ],
+    [
+     "https://drive.google.com/file/d/1rkItRKtjGRnkmJ6BvDk2ipm4bjAE4up3/view?usp=sharing",
+     "81 trang, đủ bảng cần phụ",
+     "Tài liệu kỹ thuật XCA250H"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Thử đố chúng tôi một ca khó cho XCA250H",
+   "phu": "Cân nặng, tầm với, độ cao, loại nền. Chúng tôi trả lời bằng ô cụ thể trong bảng tải, kèm mã đốt cần và mức đối trọng.",
+   "ly_do": [
+    "Đọc cùng anh chị tài liệu 81 trang của hãng",
+    "Chỉ ra lúc nào cẩu nhỏ hơn đã đủ",
+    "Lưu ý trước về tải trục, chân chống và đường vào",
+    "Thành lập từ 2019, đội ngũ hơn 10 năm trong nghề"
+   ],
+   "tags": "cẩu bánh lốp 250 tấn XCMG | XCA250H | bảng tải cẩu 250 tấn | mã đốt cần | cẩu địa hình 5 trục",
+   "ngay": "27/12/2026"
+  }
+ ]
+}
