@@ -14,7 +14,7 @@ Dùng cho Claude khi chạy theo lịch hoặc khi chủ web nhắn "làm tiếp
 - Dừng cả đợt khi có 2 trang liên tiếp lỗi, hoặc `warnings` báo giá, SKU, slug bị đổi.
 
 ## Khoá chạy
-File `dang-chay.txt` ở nhánh main, một dòng giờ UTC dạng ISO. Đầu lượt: nếu giờ trong file mới hơn 75 phút thì lượt khác đang chạy, **dừng ngay, không làm gì**. Nếu không thì ghi giờ hiện tại, gộp vào main rồi làm. Cập nhật lại giờ sau mỗi lô. Kết thúc thì xoá trắng nội dung file.
+File `dang-chay.txt` ở nhánh main, một dòng giờ UTC dạng ISO. Đầu lượt: nếu giờ trong file mới hơn 40 phút thì lượt khác đang chạy, **dừng ngay, không làm gì**. Nếu không thì ghi giờ hiện tại, gộp vào main rồi làm. Cập nhật lại giờ **ít nhất mỗi 20 phút** (sau khi giao việc, sau khi soát, sau khi đăng) để lượt khác biết mình còn chạy. Lịch gọi mỗi giờ một lần, chỉ để nối tiếp khi lượt trước đã dừng. Kết thúc thì xoá trắng nội dung file.
 
 ## Khi `publish_from_repo` báo "ngắn đi quá nửa"
 Không ép. Đọc lại bài cũ bằng `read_many`, tìm thông tin thật bị rơi (thông số, tùy chọn, điều kiện giá, bảo hành), đưa lại vào bài. Không độn chữ. Vẫn bị chặn thì để trang đó vào danh sách chờ hỏi.
