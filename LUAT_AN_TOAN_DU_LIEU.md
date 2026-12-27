@@ -86,3 +86,6 @@ Số mới xuất hiện mà bản cũ không có được báo `CẢNH BÁO`: p
 - 27/12/2026. Thay "thành lập 2013, hơn 10 năm…" bằng "thành lập 2019, đội ngũ trên 10 năm…" ở toàn bộ sản phẩm, bài viết, trang, danh mục còn sót. Quét lại 594 mục: 0 chỗ còn "thành lập 2013". Mỗi trang có bản sao lưu riêng.
 - 27/12/2026. Viết lại `/products/cau-xcmg-8-tan-sqs200-6`. Bỏ câu "chương trình khuyến mãi", "cứu hộ phương tiện" và lời khen chung chung của bản cũ. Bản sao lưu: `2026-12-27T14-39-29-690Z_product_1045951638.json`.
 - 27/12/2026. Viết lại `/products/xe-tai-cau-8-tan-xcmg-sqs200-lap-chenglong`. Bỏ "ra cần 18,83 m / 37 giây" vì không khớp chiều dài cần, bỏ câu "rẻ hơn hàng trăm triệu", "bán chạy". Bản sao lưu: `2026-12-27T14-54-02-280Z_product_1050495632.json`.
+- 27/12/2026. Chủ web giao: tự viết lại và đăng, không cần duyệt từng bài. Việc này KHÔNG bao gồm xoá, ẩn, 301 hoặc đổi slug; các việc đó vẫn phải hỏi theo đúng URL.
+- 27/12/2026. Đăng `/products/howo-6x4-gan-cau-xcmg-sqs200-6-nang-dau`. Bỏ câu chở máy cỡ 70–75 (vượt tải), bỏ "18,83 m / 37 giây", bỏ chiều cao 2.950 mm. Sao lưu: `2026-12-27T15-09-07-366Z_product_1078788100.json`.
+- 27/12/2026. Sửa loạt: thay link chết trong bài, bỏ "giá tốt nhất" ở các câu báo giá, gỡ chữ nháp "[Hình ảnh…]", "[CHÈN VIDEO…]". Mỗi trang có bản sao lưu riêng giờ 15:13–15:19 UTC.
