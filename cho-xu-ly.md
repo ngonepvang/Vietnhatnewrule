@@ -56,6 +56,7 @@
 - Kanglim KS2056T-S: chưa có catalogue và biểu đồ tải đúng mã (tài liệu trên mạng là KS2056 thường). Bộ ngắt quá tải có sẵn hay đặt thêm?
 - Dongfeng N270 gắn KS2056T-S: tự trọng 15.070 hay 15.370 kg, tải 8.500 hay 8.800 kg. Chenglong 3 chân: giấy ghi 6×4 hay 6×2. Isuzu FVZ: giấy ghi 24 hay 25 tấn, chiều dài thùng.
 - Everdigm HLC-8016, HLC-5014, HLC-12015: độ mở chân chống; hộp số, khí thải của các xe nền.
+- Hino FC9JLTC gắn TM-ZE304: khối lượng toàn bộ, trục cơ sở. Hyundai EX8L gắn TM-ZE304: giấy xe (tổng tải, hàng, thùng, dung tích máy 2.891 cm³). JAC N750 gắn SPK8500B: kích thước thùng, hàng được chở. Isuzu FVZ gắn PK18500: bản C hay D, giấy ghi 24 hay 25 tấn.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
@@ -65,6 +66,7 @@
 - `/products/chenglong-gan-kanglim-ks2056t-s`: ghi 6x2, các trang Chenglong LZ1250 khác ghi 6x4, đối chiếu giấy.
 - `/products/xe-phun-nuoc-rua-duong-howo-12-5-khoi`: áp suất bơm 8 MPa và 1.880 vòng/phút vô lý; ghi hai mã máy WP10.350E53 và D10.34-50; tự trọng + tải = 23.850 kg, tổng tải 24.000 kg.
 - Bài pháp lý và các trang xe chữa cháy khác: nhiều chỗ ghi kê khai lưu thông (Mẫu PC24) bắt buộc từ 15/9/2026. Khoản 2 Điều 41 Nghị định 347/2026 cho phần này hiệu lực theo mốc khác. Rà lại khi viết.
+- Các trang khác dùng PK18500: rà số 2.117 kg và 4 đốt (bản với 14,6 m nặng 2.490 kg, 5 đốt). Trang TM-ZE306MH ghi cần ngũ giác, hãng ghi thất giác.
 - `/blogs/news/cau-hyundai-everdigm-5-tan-hlc-5014`: tác giả còn là Hải, lộ câu nháp DỰ ÁN THỰC TẾ, có đường dẫn trong dấu backtick, hai khối chốt.
 - `/blogs/news/cau-gap-sieu-trong-40-220-tan`: "120 tấn ở 9,9 m" là độ cao đẩy cần, dễ hiểu nhầm thành tầm với.
 - `/collections/cau-gap-sieu-trong`: kiểm link kiểu /products/sunhunk-h3480, mục H8280 trỏ nhầm H7280.
