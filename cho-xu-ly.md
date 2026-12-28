@@ -63,6 +63,10 @@
 - Dongyang SS3506: Chenglong 5 chân cần giấy (tự trọng, tải, số số lùi); UD Quester 8x4 cần lòng thùng, tự trọng; N270 gắn SS2036 cần giấy; Hino FL8JT7A cần giấy còn hiệu lực (bản hiện có cấp 2020). Bơm SS3506: VIPEC 113,5, hãng 126 L/phút.
 - Trang N270 gắn SS2036: đã bỏ dự án 'Công ty Xây lắp Phúc Minh, 02 xe, 2023' vì chưa có gì chứng minh. Chủ web xác nhận thì thêm lại.
 - Đổi giá nhóm SS3506 (3,25 / 3,35 / 3,45 / 4,1 tỷ) thì sửa cả phép chia ở trang UD Quester 8x4.
+- Chữa cháy Hino 5,5 khối: cần mã, lưu lượng, tầm phun lăng Shilla; độ sâu hút, thời gian mồi; số chỗ cabin; khối lượng bản thân; năm sản xuất xe nền Euro 4. Số bơm Ebara 4.000 lít/phút ở 10 bar chưa đối chiếu được catalogue hãng.
+- Chữa cháy Isuzu 2,8 khối và 1,5 khối: cùng máy 4KH1CN6LB nhưng hồ sơ ghi Euro 5 và Euro 6, cần xem giấy chứng nhận. Bản 2,8 khối: bồn SUS304 hay SUS316, mã màu sơn (hồ sơ ghi RAL 300, không có mã này).
+- Chữa cháy Dongfeng 8000 lít: cần số chỗ cabin. Lăng PL8/32 catalogue trang này ghi nước trên 50 m, trang khác từ 60 m.
+- Cần ảnh xe thật: chữa cháy Isuzu 2,8 khối, Dongfeng 8000 lít (đang không có ảnh), Hino 5,5 khối (đang dùng ảnh minh họa).
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
