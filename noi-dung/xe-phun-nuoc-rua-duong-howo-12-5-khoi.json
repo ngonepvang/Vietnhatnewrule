@@ -1,0 +1,429 @@
+{
+ "url": "/products/xe-phun-nuoc-rua-duong-howo-12-5-khoi",
+ "type": "product",
+ "id": "1078634187",
+ "breadcrumb": [
+  [
+   "/collections/xe-mt",
+   "Xe môi trường"
+  ],
+  [
+   "/collections/xe-phun-nuoc-rua-duong",
+   "Xe phun nước rửa đường"
+  ],
+  "Howo 12,5 khối 3 chân CSC5250GSS5"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Khóa mở từng cụm vòi ngay trên ghế lái bằng van hơi",
+   "so": [
+    [
+     "12.500",
+     "lít",
+     "Nước được chở"
+    ],
+    [
+     "340",
+     "HP",
+     "Máy 9,7 lít, 245 kW"
+    ],
+    [
+     "9",
+     "đầu phun",
+     "8 vòi và 1 súng sau"
+    ],
+    [
+     "2",
+     "cầu sau",
+     "Cùng kéo, 6×4"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe phun nước rửa đường Howo 12,5 khối 3 chân</strong> mang mã CSC5250GSS5, hai cầu sau chủ động, tổng tải 24 tấn. Lái ngồi trên cabin TX gạt van hơi là đổi được vòi, không phải dừng xe trèo xuống.",
+    "Xét riêng lượng nước thì đây chưa phải lựa chọn lời nhất trong nhóm 24 tấn, Chenglong 14 khối chở nhiều hơn một khối. Tiền của Howo nằm ở máy, cầu và cabin có giường. Tuyến toàn đường nhựa bằng thì anh chị khó dùng hết những thứ đó."
+   ],
+   "ten_hop": "Hợp công việc",
+   "ten_khong": "Không hợp công việc",
+   "hop": [
+    "Đường đất đang đắp, nhiều đoạn phải tắt mở vòi liên tục",
+    "Cao tốc, thủy điện xa khu dân cư, lái ngủ lại công trường",
+    "Đội đã có xe ben Howo và thợ quen máy"
+   ],
+   "khong": [
+    "Đường đô thị phẳng, đếm từng lít dầu",
+    "Phố có dây điện thấp hoặc cấm xe 24 tấn",
+    "Mỗi chuyến cần từ 16 khối nước"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Khóa vòi chậm nửa phút là mất nửa khối nước",
+   "doan": [
+    "Bơm đẩy 60 m³ mỗi giờ, tức gần 17 lít mỗi giây. Tới đoạn không cần tưới, ví dụ mặt đường vừa rải nhựa hay cổng nhà dân, vòi phải tắt ngay. So hai cách khóa:"
+   ],
+   "thanh": [
+    {
+     "so": 500,
+     "nhan": "khoảng 500 lít",
+     "chu": "dừng xe, xuống vặn van tay, mất chừng 30 giây"
+    },
+    {
+     "so": 33,
+     "nhan": "khoảng 33 lít",
+     "chu": "gạt van hơi trong cabin, chừng 2 giây"
+    }
+   ],
+   "sau": [
+    "Một ca tắt mở hai mươi lần thì khóa tay làm chảy phí khoảng 10 khối, bằng bốn phần năm bồn. Chưa kể chỗ xe đứng chờ sẽ thành vũng bùn, xe ben đi qua lại kéo bùn ra đường sạch.",
+    "Van hơi cũng có điểm yếu. Nó chạy bằng khí nén, bình hơi tụt áp thì vòi đóng mở chậm hoặc không ăn. Sáng ra nổ máy đợi hơi lên đủ rồi hãy đi tưới."
+   ],
+   "nguon": "Tính theo lưu lượng bơm 60 m³/h. Số giây là ước lượng thao tác, 20 lần × 467 lít chênh nhau là khoảng 9.300 lít."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Cụm nào mở, cụm nào khóa?",
+   "doan": "Bốn cụm đóng mở riêng. Bơm có hai chế độ, dải quạt để trải rộng và áp lực để đánh bùn.",
+   "ten": "Cách phối vòi trên CSC5250GSS5",
+   "cot": [
+    "Cụm vòi",
+    "Số lượng",
+    "Dùng cho"
+   ],
+   "hang": [
+    [
+     "Vòi rửa đường",
+     "4",
+     "Mặt nhựa, mặt bê tông dính đất"
+    ],
+    [
+     "Vòi chống bụi",
+     "2",
+     "Nền đang lu, đường xe ben chạy"
+    ],
+    [
+     "Vòi tưới hai bên",
+     "2",
+     "Cây ven đường, mái taluy trồng cỏ"
+    ],
+    [
+     "Súng sau",
+     "1",
+     "Tưới xa từ 20 m, rửa bánh xe, tường chắn"
+    ]
+   ],
+   "nguon": "Số lượng vòi theo thông số xe Howo CSC5250GSS5.",
+   "sau": "Nên dán tên từng cụm lên cần gạt trong cabin. Lái thay ca hay mở nhầm vòi rửa lên nền đất mới lu, nền bị xói thành rãnh."
+  },
+  {
+   "loai": "goi",
+   "cau": "Một ca của anh chị phải tắt vòi bao nhiêu lần? Đường nhựa chiếm mấy phần? Hai con số này quyết định có cần van hơi không.",
+   "zalo": "Tính nước thất thoát"
+  },
+  {
+   "loai": "anh",
+   "h2": "Cụm phun và sàn đứng phía sau",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-nuoc-rua-duong-howo-12-5-khoi-2_11a82d06d37a44cf97e30ff86e416f8b.jpg",
+     "alt": "Đuôi xe phun nước Howo 12,5 khối 3 chân với giàn phun, sàn đứng và đèn mũi tên",
+     "h3": "Ống phun thấp, đèn mũi tên cao",
+     "doan": "Ống trắng nằm ngang dưới cản sau là giàn bép trải nước. Hai đèn mũi tên gắn trên lưng bồn để báo xe sau chuyển làn. Phía trên có sàn đứng, lan can và thang trèo lên nóc. Lùi xe vào bờ đất phải canh ống trắng này, nó thấp nhất đuôi xe."
+    }
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Chỉ còn dư 20 kg khi đầy nước",
+   "doan": "Cộng theo hồ sơ với hai người trên cabin:",
+   "thanh": [
+    {
+     "so": 12500,
+     "nhan": "12.500 kg",
+     "chu": "nước"
+    },
+    {
+     "so": 11350,
+     "nhan": "11.350 kg",
+     "chu": "xe, bồn, bơm"
+    },
+    {
+     "so": 130,
+     "nhan": "130 kg",
+     "chu": "hai người"
+    }
+   ],
+   "sau": "Tổng 23.980 kg, trần là 24.000 kg. Xe nặng 11,35 tấn vì khung chữ U kép và hai cầu, đó là lý do nước ít hơn xe cùng hạng. Đồ nghề, vòi dự phòng, can dầu mang theo đều phải trừ vào nước.",
+   "nguon": "11.350 + 12.500 + 130 = 23.980 kg, mỗi người tính 65 kg."
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Howo CSC5250GSS5",
+   "ten": "Howo CSC5250GSS5, 6×4, bồn 12,5 m³",
+   "nhom": [
+    [
+     "MÁY VÀ KHUNG GẦM",
+     [
+      [
+       "Động cơ",
+       "Diesel 4 kỳ, 6 xi lanh thẳng hàng, tăng áp, Euro 5"
+      ],
+      [
+       "Mã máy trên hồ sơ",
+       "WP10.350E53 / D10.34-50, xem tem đúng xe"
+      ],
+      [
+       "Dung tích xi lanh",
+       "9.726 cm³"
+      ],
+      [
+       "Công suất",
+       "245 kW (340HP) tại 2.200 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "HW13709XSTC2, 9 số tiến, 1 số lùi"
+      ],
+      [
+       "Lái, phanh",
+       "Trợ lực thủy lực; khí nén 2 dòng, lốc kê, ABS"
+      ],
+      [
+       "Khung, treo",
+       "Khung thang chữ U gia cường tán rive, nhíp lá, giảm chấn"
+      ],
+      [
+       "Lốp",
+       "11.00R20, 10 lốp và 1 dự phòng"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "90 km/h"
+      ]
+     ]
+    ],
+    [
+     "CABIN TX",
+     [
+      [
+       "Chỗ ngồi",
+       "2 chỗ, 1 giường nằm"
+      ],
+      [
+       "Tiện nghi",
+       "Ghế hơi tự chỉnh, điều hòa, kính điện, khóa từ xa"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG, KÍCH THƯỚC",
+     [
+      [
+       "Khối lượng bản thân",
+       "11.350 kg"
+      ],
+      [
+       "Tải cho phép",
+       "12.500 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "24.000 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "9.280 × 2.500 × 3.250 mm"
+      ],
+      [
+       "Chiều dài cơ sở",
+       "4.325 + 1.350 mm"
+      ],
+      [
+       "Vết bánh trước / sau",
+       "2.041 / 1.830 mm"
+      ]
+     ]
+    ],
+    [
+     "BỒN, BƠM, VÒI",
+     [
+      [
+       "Bồn",
+       "12,5 m³, thép carbon Q235 dày từ 4 mm"
+      ],
+      [
+       "Bơm",
+       "80QZF-60/90, 22 kW, 60 m³/h, cột áp 90 m"
+      ],
+      [
+       "Hút sâu",
+       "4 m"
+      ],
+      [
+       "Điều khiển",
+       "Van hơi trên cabin, 2 chế độ dải quạt và áp lực"
+      ],
+      [
+       "Vòi",
+       "4 rửa đường, 2 chống bụi, 2 tưới hai bên"
+      ],
+      [
+       "Súng sau",
+       "1 súng cao áp, xa từ 20 m"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: thông số xe phun nước Howo CSC5250GSS5. Cột áp đọc theo mã bơm 80QZF-60/90, đối chiếu với tem bơm khi nhận xe.",
+   "sau": "Bơm chạy đủ 60 m³/h thì 12.500 lít đầy trong khoảng 12 đến 13 phút."
+  },
+  {
+   "loai": "chu",
+   "h2": "Cabin có giường đáng giá bao nhiêu?",
+   "doan": [
+    "Công trường cao tốc hay tưới từ 5 giờ sáng rồi nghỉ, 4 giờ chiều tưới lại. Lán trại xa thì lái nằm nghỉ ngay trên xe, đỡ một lượt đi về. Ghế hơi cũng đỡ đau lưng khi cả ngày chạy trên đường gồ ghề.",
+    "Khách chỉ rửa đường ban đêm trong phố thì giường này để không. Phần dài thêm của cabin lại lấy mất chỗ của bồn."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn nơi cần hai cầu kéo",
+   "the": [
+    [
+     "Nền đường đang đắp",
+     "Mở vòi chống bụi trước khi xe ben vào ca, tắt ngay ở đoạn chờ lu."
+    ],
+    [
+     "Đường vào thủy điện",
+     "Dốc dài, đá dăm. Đi số thấp, phun quãng ngắn để lốp còn bám."
+    ],
+    [
+     "Nhà máy thép, xi măng",
+     "Bụi nhiều cả ngày, vòi tắt mở theo từng xưởng. Van hơi đỡ công nhất ở đây."
+    ],
+    [
+     "Đại lộ rộng nhiều làn",
+     "Bốn vòi rửa với chế độ dải quạt phủ rộng. Đi hướng đẩy bẩn về mép phải."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Ngồi lên cabin thử bốn việc",
+   "cau": [
+    "Gạt từng van khi bơm đang chạy: vòi tắt sau mấy giây, có rỉ nước không?",
+    "Tắt máy một giờ rồi xem đồng hồ hơi: áp tụt bao nhiêu?",
+    "Tem máy ghi WP10 hay D10? Chép lại để sau này đặt đúng lọc và phụ tùng.",
+    "Cho xe lên nền đất mềm, đi chậm: hai cầu sau có cùng kéo không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lỗi hay gặp ở xe bồn hai cầu",
+   "muc": [
+    "Thấy hai cầu khỏe rồi cho xe đầy nước xuống ruộng lầy. Mười hai tấn rưỡi nước kéo xe lún nhanh hơn xe ben rỗng.",
+    "Quên xả nước bình hơi. Nước theo đường khí vào van phun, mùa lạnh van kẹt.",
+    "Rồ ga khi bánh đã quay trơn. Lốp đào sâu thêm, cầu nóng mà xe không nhích.",
+    "Tắt hết vòi mà vẫn để bơm chạy lâu. Nước quẩn trong bơm nóng lên, phớt chai cứng."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Trước khi xuống tiền, khách thường hỏi",
+   "cau": [
+    [
+     "Sao 24 tấn mà chỉ chở được 12,5 khối?",
+     "Vì xe nặng 11,35 tấn. Khung hai lớp, hai cầu chủ động và cabin có giường ăn vào phần nước. Bù lại đi đường xấu bền hơn."
+    ],
+    [
+     "Van hơi hỏng giữa đường thì làm sao?",
+     "Nhờ thợ chỉ trước vị trí van khóa cơ ở từng nhánh ống. Khóa tạm nhánh hỏng, các cụm còn lại vẫn tưới được tới hết ca."
+    ],
+    [
+     "Xe uống dầu nhiều không?",
+     "Nhiều hơn xe hai chân 160–200HP, nhất là khi chạy non tải trong khu nhỏ. Muốn có số thật thì đổ đầy bình, chạy một ca rồi đổ lại."
+    ],
+    [
+     "Vào phố được không?",
+     "Đường lớn thì được nếu không cấm giờ, cấm tải. Xe cao 3,25 m và dài 9,28 m nên tránh phố có dây điện võng, ngã tư hẹp."
+    ],
+    [
+     "Bằng C hay phải bằng cao hơn?",
+     "Bằng C là đủ, xe liền thân 24 tấn không kéo rơ moóc."
+    ],
+    [
+     "Có trả góp và giao tận công trường không?",
+     "Có hỗ trợ vay 70–80%, dài nhất 60 tháng tùy hồ sơ, giao xe toàn quốc. Đăng ký, đăng kiểm trọn gói thường 7–15 ngày. Giá đợt này hỏi 0918 666 480."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nhiều nước hơn hoặc xe nhẹ hơn",
+   "link": [
+    [
+     "/products/xe-phun-nuoc-rua-duong-howo-16-khoi",
+     "Bốn chân, đường mỏ",
+     "Xe phun nước Howo 16 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-chenglong-14-khoi",
+     "Cùng 24 tấn, thêm 1 khối nước",
+     "Xe phun nước Chenglong 14 khối H5"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-isuzu-13-4-khoi",
+     "Bơm Ý, xe nền Isuzu",
+     "Xe phun nước Isuzu 13,4 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-howo-9-2-khoi",
+     "Hai chân, gầm cao",
+     "Xe phun nước Howo 9,2 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-17-khoi-chenglong",
+     "Tuyến dài, đường tốt",
+     "Xe phun nước Chenglong 17 khối"
+    ],
+    [
+     "/blogs/news/cau-tao-bom-nuoc-bep-phun-sung-phun-xe-rua-duong",
+     "Van hơi, bơm 80QZF",
+     "Cấu tạo bơm nước, bép và súng phun"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-tuoi-nuoc-rua-duong-va-kinh-nghiem-chon",
+     "Chọn theo công trình",
+     "Kinh nghiệm chọn xe tưới nước"
+    ],
+    [
+     "/pages/xe-tuoi-nuoc-rua-duong",
+     "Xem tổng quan",
+     "Cẩm nang xe tưới nước rửa đường"
+    ],
+    [
+     "/collections/xe-phun-nuoc-rua-duong",
+     "Mọi cỡ bồn",
+     "Danh mục xe phun nước rửa đường"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Công trường của anh chị tưới mấy cây số mỗi ngày?",
+   "phu": "Kèm một đoạn video mặt đường. Chúng tôi tính số chuyến nước và cho biết nên lấy 12,5 hay 16 khối.",
+   "ly_do": [
+    "Chụp tem máy, tem bơm đúng chiếc xe gửi anh chị",
+    "CO/CQ, hồ sơ đăng kiểm đầy đủ",
+    "Giao xe toàn quốc, hướng dẫn van hơi tại công trường",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ"
+   ],
+   "tags": "xe phun nước rửa đường Howo 12,5 khối 3 chân | CSC5250GSS5 | bơm 80QZF-60/90 | xe tưới nước van hơi",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

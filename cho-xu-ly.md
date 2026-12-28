@@ -128,3 +128,19 @@ Lượt sau làm sớm:
 - /blogs/news/so-sanh-cau-soosan-scs1015ls-va-scs1215ls: ghi L315 là 3 chân 6×4 (đúng 4 chân 8×4), SCS1516S 45 tấn.m (đúng 47), tác giả "Hải" đổi thành Cao Hà.
 - Trang LZ1340: đoạn so tải trục JH6 theo 31 tấn, xem lại theo 30 tấn.
 - B180 gắn KS1056 ghi máy 2.300 vòng/phút, các trang B180 khác ghi 2.500.
+
+Cần chủ web xử lý, đợt hai chiều 28/12:
+- /products/cau-xich-cu-50-tan-sumitomo-sc500-doi-1995: ảnh cũ là máy SC500-2, hồ sơ là SC500. Máy đang bán mã nào?
+- /products/cau-lop-55-tan-zoomlion-qy55v-cu-2018: tổng khối lượng (đang ghi 42 tấn theo chữ trên cửa xe), động cơ, khí thải theo giấy đăng kiểm.
+- /products/cau-banh-xich-kobelco-7120-cu-2005: máy có Free Fall không, kèm mấy mét cần.
+- /products/xe-thu-gom-rac-dien-2-tan-lithium-2-khoi: thùng 2.000 lít hay 1.200 lít; có phải xe khác bản 1800L không; tải cho phép (kg).
+- /products/xe-phun-nuoc-rua-duong-dongfeng-5-3-khoi: hai ảnh cũ có logo, hotline DFVN và công ty khác nên bỏ, trang chưa có ảnh. Được dùng thì báo, hoặc gửi ảnh khác.
+- /products/xe-phun-nuoc-rua-duong-howo-12-5-khoi: mã máy WP10 hay D10, tải trục.
+- /products/dau-keo-dien-byd-2026: mã xe, giấy chứng nhận, ảnh thật, bảo hành pin.
+- /products/may-xuc-dao-dien-xcmg-xe215ev: bản bán ở Việt Nam có đúng catalogue 2025 không, chuẩn đầu sạc, bảo hành pin.
+- Nhóm rác điện Mingma: xác nhận bảo hành xe 12 tháng, pin lithium 24 tháng; giá pin theo bài pin 30/11/2026.
+- Nên gỡ khỏi thư viện: ảnh cho thuê cẩu có số điện thoại đơn vị khác (QY55V), ảnh MAX LOAD 2500KG (RK250-7), logo JCT (7120), logo Quocteviet Auto (Howo 12,5), ảnh có người mặc áo đơn vị khác (xe 6 thùng rác).
+
+Lượt sau làm sớm:
+- /blogs/news/tong-quan-cac-doi-cau-kobelco-rk250: RK250-7 rộng 2,49 m (không phải 2,07), RK250-6 cần thu 9,32 m, cao 43,6 m, leo dốc 57%, nặng 26.495 kg.
+- /blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong: thêm Thông báo 418/TB-VPCP ngày 10/8/2026, đổi tác giả sang Cao Hà.

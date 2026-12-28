@@ -1,0 +1,377 @@
+{
+ "url": "/products/may-quet-duong-mini-fulongma-flmsd22c",
+ "type": "product",
+ "id": "1074123614",
+ "breadcrumb": [
+  [
+   "/collections/xe-thu-gom-rac-dien",
+   "Xe thu gom rác điện"
+  ],
+  "Máy quét đường mini Fulongma FLMSD22C"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Thân rộng 1,645 mét, quét một vệt 2,2 mét, chạy pin tối đa 8 giờ",
+   "so": [
+    [
+     "2,2",
+     "m",
+     "Bề rộng làm sạch"
+    ],
+    [
+     "1.320",
+     "lít",
+     "Thùng rác, kèm 560 lít nước"
+    ],
+    [
+     "38,6",
+     "kWh",
+     "Pin LFP"
+    ],
+    [
+     "150",
+     "bar",
+     "Vòi rửa sâu"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Máy quét đường mini Fulongma FLMSD22C</strong> là xe quét hút chạy điện có cabin ngồi lái. Xe quét, phun, rồi hút nước bẩn ngược vào thùng trong cùng một lượt chạy.",
+    "Chữ mini nói về bề ngang, không phải khối lượng. Xe nặng tối đa 3.600 kg, nên vỉa hè lát gạch mỏng, nắp hố ga nhựa, sàn tầng hầm phải xem chịu tải trước khi cho xe lên."
+   ],
+   "ten_hop": "Hợp với",
+   "ten_khong": "Không dành cho",
+   "hop": [
+    "Khu công nghiệp có đường nội bộ dài, nhiều bụi và vết dầu",
+    "Khu đô thị, quảng trường, khu nghỉ dưỡng cần chạy lúc sáng sớm",
+    "Nơi xe quét lớn không quay đầu nổi"
+   ],
+   "khong": [
+    "Đại lộ, quốc lộ nhiều bùn đất, phải hốt hàng chục tấn",
+    "Gạch đá tảng, xà bần sau xây dựng",
+    "Sân nhỏ vài trăm mét vuông, một máy đẩy tay là đủ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Một giờ quét được bao nhiêu mét vuông?",
+   "doan": [
+    "Lấy bề rộng quét 2,2 m nhân với tốc độ làm việc 3–12 km/h, ra diện tích lý thuyết mỗi giờ:"
+   ],
+   "thanh": [
+    {
+     "so": 26400,
+     "nhan": "26.400 m²",
+     "chu": "chạy 12 km/h, đường khô, ít rác"
+    },
+    {
+     "so": 13200,
+     "nhan": "13.200 m²",
+     "chu": "chạy 6 km/h"
+    },
+    {
+     "so": 6600,
+     "nhan": "6.600 m²",
+     "chu": "chạy 3 km/h, rửa vết bẩn bám"
+    }
+   ],
+   "sau": [
+    "Ngoài thực địa phải trừ phần vệt quét chồng lên nhau, lúc quay đầu, lúc đi đổ rác và lấy nước. Đừng nhân 26.400 với 8 giờ để hứa năng suất. Muốn chắc thì lấy một đoạn đường của mình, bấm giờ khi chạy thử."
+   ],
+   "nguon": "Phép tính của VietNhatCorp từ bề rộng quét và tốc độ trong hồ sơ xe."
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn quanh xe một vòng",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/may-quet-duong-mini-fulongma-flmsd22c-1k__3__7ce2592fe2924b51bb4d3595207d6802.jpg",
+     "alt": "Máy quét đường mini Fulongma FLMSD22C nhìn ngang, chổi bên màu đỏ",
+     "h3": "Chổi bên nằm giữa hai trục",
+     "doan": "Chổi quét gom rác vào giữa, miệng hút ở gầm thu lên. Cảm biến giữ chổi tì mặt đường với lực đều, chổi mòn thì tự hạ xuống bù, khỏi phải chỉnh tay. Một bộ chổi dùng được tới 6 tháng, mặt đường nhám thì ngắn hơn.",
+     "chu_thich": "Ảnh minh họa"
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/may-quet-duong-mini-fulongma-flmsd22c-1k_c8b7b5364d954f83b30dd61b125316ae.jpg",
+     "alt": "Đầu xe quét đường mini Fulongma FLMSD22C với cabin kính và hai chổi bên",
+     "h3": "Cabin kính lớn, thấy được mép chổi",
+     "doan": "Người lái nhìn thẳng xuống bó vỉa. Trong cabin có hai bảng điều khiển, thêm một bảng ở đuôi xe để người đứng ngoài thao tác. Một nút khởi động cả cụm quét hút.",
+     "chu_thich": "Ảnh minh họa"
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/may-quet-duong-mini-fulongma-flmsd22c-1k__2__46301440417045a38128c068c09aba55.jpg",
+     "alt": "Đuôi máy quét đường Fulongma FLMSD22C có đèn mũi tên và bảng chữ",
+     "h3": "Đèn mũi tên và camera phía sau",
+     "doan": "Xe đi chậm nên dễ bị đâm từ sau. Đèn mũi tên báo xe khác tránh sang bên. Cảm biến và camera quanh xe hỗ trợ nhận vật cản, người lái vẫn phải tự nhìn.",
+     "chu_thich": "Ảnh minh họa"
+    }
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi sơ đồ khu và loại bẩn hay gặp. Chúng tôi ước số giờ quét mỗi ngày.",
+   "zalo": "Gửi sơ đồ khu"
+  },
+  {
+   "loai": "chu",
+   "h2": "560 lít nước thường hết trước pin",
+   "doan": [
+    "Pin cho làm việc tối đa 8 giờ, nhưng xe chỉ mang 560 lít nước sạch. Rửa sâu bằng vòi 150 bar thì bồn thường cạn sớm hơn pin. Vì vậy điểm lấy nước phải gần tuyến, tốt nhất cùng chỗ xả rác.",
+    "Hệ phun hình chữ V và miệng hút hai đầu vào thu lại trên 90% nước thải, đường chỉ còn ẩm chứ không đọng vũng. Phần nước bẩn ấy nằm chung trong thùng 1.320 lít với rác, nên quét ướt sẽ đầy thùng nhanh hơn quét khô."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số FLMSD22C",
+   "ten": "Fulongma FLMSD22C",
+   "nhom": [
+    [
+     "THÂN XE",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "4.200 × 1.645 × 2.400 mm"
+      ],
+      [
+       "Khối lượng tối đa",
+       "3.600 kg"
+      ],
+      [
+       "Bán kính quay tối thiểu",
+       "4.500 mm"
+      ]
+     ]
+    ],
+    [
+     "PIN VÀ NĂNG SUẤT",
+     [
+      [
+       "Loại pin",
+       "Lithium sắt photphat (LFP)"
+      ],
+      [
+       "Dung lượng",
+       "38,6 kWh"
+      ],
+      [
+       "Thời gian làm việc",
+       "Tối đa 8 giờ"
+      ],
+      [
+       "Bề rộng làm sạch",
+       "2.200 mm"
+      ],
+      [
+       "Tốc độ làm việc",
+       "3–12 km/h"
+      ],
+      [
+       "Độ ồn",
+       "Dưới 60 dB"
+      ]
+     ]
+    ],
+    [
+     "QUÉT, RỬA, HÚT",
+     [
+      [
+       "Thùng rác / bồn nước",
+       "1.320 / 560 lít"
+      ],
+      [
+       "Chổi",
+       "Chổi hai bên và chổi nổi thủy lực tự bù mòn"
+      ],
+      [
+       "Miệng hút",
+       "Miệng hẹp, hai đầu vào, phun chữ V"
+      ],
+      [
+       "Vòi rửa sâu phía sau",
+       "Tới 150 bar, đầu quay thủy lực"
+      ],
+      [
+       "Thu hồi nước thải",
+       "Trên 90%"
+      ],
+      [
+       "Điều khiển",
+       "CAN bus, hai bảng trong cabin, một bảng phía sau"
+      ],
+      [
+       "Bám mép đường",
+       "Cảm biến định vị cạnh"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Fulongma FLMSD22C tại VietNhatCorp."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Lọt được không, quay được không?",
+   "doan": "Ba bề ngang cần nhớ khi đi khảo sát đường:",
+   "thanh": [
+    {
+     "so": 1645,
+     "nhan": "1.645 mm",
+     "chu": "thân xe, để đo cổng"
+    },
+    {
+     "so": 2200,
+     "nhan": "2.200 mm",
+     "chu": "vệt quét, để đo lối đi"
+    },
+    {
+     "so": 4500,
+     "nhan": "4.500 mm",
+     "chu": "bán kính quay, để đo cuối ngõ cụt"
+    }
+   ],
+   "sau": [
+    "Quay đầu một lần cần khoảng trống chừng 9 m, cộng thêm phần thân xe quét ra ngoài. Hẹp hơn thì phải lùi, vừa mất giờ vừa bỏ sót góc. Chiều cao 2.400 mm cũng loại nhiều tầng hầm chung cư, đo cửa hầm trước."
+   ],
+   "nguon": "Kích thước theo hồ sơ xe."
+  },
+  {
+   "loai": "the",
+   "h2": "Việc cho xe theo từng khu",
+   "the": [
+    [
+     "Nhà máy, khu công nghiệp",
+     "Mạt vật liệu, bụi mịn, vết dầu trên đường nội bộ. Quét khô hằng ngày, rửa sâu theo tuần."
+    ],
+    [
+     "Khu đô thị, chung cư",
+     "Chạy lúc 4–5 giờ sáng, dưới 60 dB nên ít ai phàn nàn."
+    ],
+    [
+     "Công viên, quảng trường",
+     "Lá khô nhẹ mà chiếm chỗ, tính trước số lượt về đổ thùng."
+    ],
+    [
+     "Phố nhỏ, sát bó vỉa",
+     "Quét ôm mép nhờ cảm biến cạnh. Chạy ra phố công cộng phải lo xong giấy tờ trước."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Chuẩn bị gì trước khi rước xe về",
+   "cau": [
+    "Nhà xe có mái, ổ điện đủ công suất cho pin 38,6 kWh chưa?",
+    "Điểm lấy nước và điểm đổ 1.320 lít rác nằm cách tuyến bao xa?",
+    "Đường, nắp cống, mặt sàn có chịu được xe 3.600 kg không?",
+    "Ai lái, ai thay chổi, ai rửa miệng hút mỗi cuối ca?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Xe quét hay hỏng vì những việc này",
+   "muc": [
+    "Hút gạch đá, dây thép, dây đai nhựa. Dây quấn vào trục chổi là phải tháo.",
+    "Để rác ướt qua đêm trong thùng. Sáng ra đóng bánh, bốc mùi, gỉ miệng hút.",
+    "Chĩa vòi 150 bar vào người, vào tủ điện hay gạch lát mới.",
+    "Thò tay gỡ rác dưới chổi khi chưa tắt máy."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Máy quét khác và xe điện cùng nhà",
+   "link": [
+    [
+     "/products/robot-lam-sach-fulongma-flmsd15",
+     "Không cần người lái",
+     "Robot làm sạch Fulongma FLMSD15"
+    ],
+    [
+     "/products/xe-quet-duong-mini-yx-14c-14a-1360a",
+     "Nhỏ hơn, cho nhà xưởng",
+     "Xe quét đường mini YX-14C, 14A, 1360A"
+    ],
+    [
+     "/products/xe-quet-duong-cong-nghiep-2m2-2m5",
+     "Cùng cỡ vệt quét",
+     "Xe quét đường công nghiệp 2,2–2,5m"
+    ],
+    [
+     "/products/xe-van-dien-kim-long-gk48ev",
+     "Giao hàng nội đô",
+     "Xe van điện Kim Long GK48EV"
+    ],
+    [
+     "/products/may-xuc-dao-dien-xcmg-xe215ev",
+     "Máy công trình chạy điện",
+     "Máy xúc đào điện XCMG XE215EV"
+    ],
+    [
+     "/pages/xe-tai-dien",
+     "Đọc về pin, sạc",
+     "Xe tải điện là gì"
+    ],
+    [
+     "/collections/xe-tai-dien-viet-nam",
+     "Xe điện bốn bánh trở lên",
+     "Danh mục xe tải điện"
+    ],
+    [
+     "/pages/xe-dien-3-banh",
+     "Xe rác cỡ nhỏ",
+     "Tổng quan xe điện 3 bánh"
+    ],
+    [
+     "/collections/xe-thu-gom-rac-dien",
+     "Xe gom rác, xe quét",
+     "Danh mục xe thu gom rác điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người quản lý khu hay hỏi",
+   "cau": [
+    [
+     "Quét được 8 giờ liền thật không?",
+     "8 giờ là mức tối đa. Phun rửa áp cao và chạy dốc đều rút ngắn thời gian. Lập lịch theo 5–6 giờ sẽ dễ thở hơn."
+    ],
+    [
+     "Sạc đầy mất bao lâu?",
+     "Tùy công suất trụ sạc. Pin 38,6 kWh mà dùng sạc 7 kW thì tính ra khoảng 6 giờ. Loại sạc theo xe ghi rõ trong báo giá."
+    ],
+    [
+     "Có quét được khi trời mưa không?",
+     "Mưa nhỏ thì được, nhưng thùng mau đầy vì hút cả nước mưa. Ngập nước thì đừng đưa xe pin vào."
+    ],
+    [
+     "Khác gì xe quét thùng nhỏ YX?",
+     "YX là dòng nhỏ gọn cho ngõ, xưởng. FLMSD22C là xe có cabin, có vòi rửa 150 bar và thu hồi nước thải, hợp khu rộng và vết bẩn bám."
+    ],
+    [
+     "Chạy ngoài phố có cần đăng ký không?",
+     "Trong khu khép kín thì theo nội quy của khu. Muốn chạy đường công cộng, hãy yêu cầu hồ sơ và hỏi cơ quan đăng ký trước khi ký hợp đồng."
+    ],
+    [
+     "Chổi, phụ tùng mua ở đâu?",
+     "VietNhatCorp cung cấp chổi, phụ tùng và bảo hành. Nên mua sẵn một bộ chổi dự phòng ngay từ đầu."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Khu của anh chị mấy mét vuông đường?",
+   "phu": "Diện tích, loại bẩn, chỗ lấy nước và cửa nhà xe: bốn thứ đó đủ để nói máy này vừa hay thừa.",
+   "ly_do": [
+    "Máy Fulongma chính hãng, CO/CQ đầy đủ",
+    "Tư vấn chỗ sạc, chỗ xả rác, chỗ lấy nước",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Đào tạo lái và thay chổi tại nơi dùng",
+    "Bảo hành, bảo dưỡng, phụ tùng chính hãng"
+   ],
+   "tags": "máy quét đường mini fulongma flmsd22c | fulongma flmsd22c | máy quét đường chạy điện | xe quét hút rác mini | xe quét rác khu công nghiệp",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

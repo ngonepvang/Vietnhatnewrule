@@ -1,0 +1,473 @@
+{
+ "url": "/products/cau-banh-xich-kobelco-7120-cu-2005",
+ "type": "product",
+ "id": "1072136277",
+ "breadcrumb": [
+  [
+   "/collections/cau-cu",
+   "Xe cẩu cũ"
+  ],
+  [
+   "/collections/cau-xich-cu",
+   "Cẩu bánh xích cũ"
+  ],
+  "Kobelco 7120 đời 2005"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Máy đã qua sử dụng đời 2005, nhập Nhật, nâng 120 tấn ở tầm 5 mét",
+   "so": [
+    [
+     "120",
+     "tấn",
+     "Ở tầm 5 m, cần 15,2 m"
+    ],
+    [
+     "61",
+     "m",
+     "Cần chính dài nhất"
+    ],
+    [
+     "52,3",
+     "tấn",
+     "Đối trọng, 6 khối"
+    ],
+    [
+     "235",
+     "kW",
+     "Máy Mitsubishi 6D24"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/ban-cau-banh-xich-120-tan-cu-kobelco-7120-doi-2005-nhap-nhat-1k__2__2831b8d1f58844b49da5b0d4d14a0dd9.jpg",
+    "alt": "Cẩu bánh xích 120 tấn Kobelco 7120 đã qua sử dụng tại bãi máy"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh xích 120 tấn Kobelco 7120 đời 2005</strong> là máy đã qua sử dụng nhập từ Nhật, cần giàn, bốn bơm piston, tời thủy lực. So với nhóm 100 tấn đời 1995, máy trẻ hơn mười năm. Tời quay bằng mô-tơ thủy lực, phanh đĩa tự khóa, nên thường dễ lái hơn tời ly hợp đời trước.",
+    "Cẩu cỡ này mua về không dừng ở tiền máy. Tiền chở, tiền tháo lắp, tiền đốt cần thiếu có thể làm đổi cả bài tính. Trang này đi thẳng vào ba khoản đó."
+   ],
+   "ten_hop": "Mua khi",
+   "hop": [
+    "Có việc dài ngày: cầu, cảng, tường vây, nhà máy",
+    "Cần nâng 25–50 tấn ở tầm 10–16 m",
+    "Có bãi tháo lắp và cẩu phụ để ráp đối trọng"
+   ],
+   "ten_khong": "Thuê thì hơn khi",
+   "khong": [
+    "Việc dưới một hai tháng rồi để không",
+    "Đường vào không cho mooc chở khối 36,8 tấn",
+    "Chỉ cẩu hàng dưới 50 tấn đứng gần: máy 80 tấn thường đủ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Máy 120 tấn, món nặng nhất trên mooc chỉ 36,8 tấn",
+   "doan": [
+    "Kobelco 7120 nặng khoảng 120 tấn khi đứng làm. Muốn chở đi thì tháo ra từng khối, khối lượng theo hãng:"
+   ],
+   "thanh": [
+    {
+     "so": 52.3,
+     "nhan": "52,3 tấn",
+     "chu": "đối trọng, sáu khối, khối nặng nhất 10 tấn"
+    },
+    {
+     "so": 36.8,
+     "nhan": "36,8 tấn",
+     "chu": "thân máy kèm đốt gốc, rộng 3,2 m, dài 15,66 m"
+    },
+    {
+     "so": 29,
+     "nhan": "29 tấn",
+     "chu": "hai dải xích, mỗi bên 14,5 tấn"
+    }
+   ],
+   "sau": [
+    "Ba nhóm này đã hơn 118 tấn, chưa kể đốt cần và móc. Xếp xe theo từng khối thì ra số chuyến thật, thay vì hỏi giá chở trọn gói rồi phát sinh.",
+    "Lúc nhận máy cũng cân lại từng khối đối trọng. Khối thay thế không đúng cân thì máy báo tải sai mà không ai biết."
+   ],
+   "nguon": "Theo catalogue Kobelco 7120, phần kích thước và khối lượng khi vận chuyển."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Lắp cần dài thì mất bao nhiêu tấn?",
+   "doan": "Đọc theo hàng để thấy cùng một tầm với, cần càng dài càng nâng nhẹ. Gạch ngang là chiều dài đó không làm được ở tầm ấy hoặc hãng không cho số tròn.",
+   "ten": "Bảng tải cần chính Kobelco 7120 (tấn)",
+   "cot": [
+    "Tầm với",
+    "Cần 15,2 m",
+    "Cần 24,4 m",
+    "Cần 36,6 m",
+    "Cần 48,8 m",
+    "Cần 61,0 m"
+   ],
+   "hang": [
+    [
+     "6 m",
+     "100,0",
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "8 m",
+     "73,7",
+     "73,5",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "10 m",
+     "52,6",
+     "52,2",
+     "51,2",
+     "–",
+     "–"
+    ],
+    [
+     "12 m",
+     "40,6",
+     "40,2",
+     "39,7",
+     "34,7",
+     "–"
+    ],
+    [
+     "14 m",
+     "33,0",
+     "32,5",
+     "32,0",
+     "31,6",
+     "23,5"
+    ],
+    [
+     "16 m",
+     "–",
+     "27,2",
+     "26,6",
+     "26,1",
+     "22,8"
+    ],
+    [
+     "20 m",
+     "–",
+     "20,2",
+     "19,5",
+     "19,1",
+     "18,5"
+    ],
+    [
+     "24 m",
+     "–",
+     "–",
+     "15,2",
+     "14,7",
+     "14,1"
+    ],
+    [
+     "30 m",
+     "–",
+     "–",
+     "11,1",
+     "10,5",
+     "9,9"
+    ],
+    [
+     "40 m",
+     "–",
+     "–",
+     "–",
+     "6,6",
+     "5,9"
+    ]
+   ],
+   "nguon": "Trích catalogue Kobelco 7120, đối trọng đủ 52,3 tấn, nền phẳng cứng. Số lúc máy mới, trừ móc và cáp buộc. Khi làm phải theo bảng tải đúng máy và cấu hình đã kiểm định.",
+   "sau": "Ở tầm 20 m trở ra, cần 36,6 m hay 61 m chênh nhau chỉ hơn 1 tấn. Nên việc đứng xa thì lắp dài cũng không thiệt mấy. Việc nặng đứng gần thì tháo bớt đốt."
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi khối lượng hàng, tầm với và chiều cao cần đưa lên. Chúng tôi tra ra phải lắp mấy mét cần, có cần đủ đối trọng không.",
+   "zalo": "Nhờ tra tải 7120"
+  },
+  {
+   "loai": "chu",
+   "h2": "Rơi tự do là món tùy chọn, phải hỏi tận nơi",
+   "doan": [
+    "Máy trong hồ sơ của chúng tôi có rơi tự do (Positive Free Fall), dùng để thả gầu ngoạm hoặc búa. Theo catalogue Kobelco, đây là trang bị tùy chọn, bản tiêu chuẩn chỉ có phanh đĩa tự khóa. Nghĩa là gặp một chiếc 7120 khác, đừng mặc định là có.",
+    "Thử thế này: treo tải nhẹ ở thấp, bật chế độ rơi, nhả rồi đạp phanh giữ. Tải phải dừng êm, không khựng, không trôi. Làm xong vài chục lần, mở nắp xem dầu làm mát phanh có đen, có mùi khét không. Đĩa phanh cho bộ này đắt, hỏi giá trước khi chốt.",
+    "Không có việc gầu, việc búa thì chiếc không có rơi tự do vẫn ổn, và bớt được một bộ phận phải chăm."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn từ xa và nhìn từ sau",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ban-cau-banh-xich-120-tan-cu-kobelco-7120-doi-2005-nhap-nhat-1k__3__c5143f6971de468fb10b4245a078259f.jpg",
+     "alt": "Cẩu bánh xích Kobelco 7120 lắp cần giàn",
+     "h3": "Dàn cần khi đã ráp",
+     "doan": "Đi dọc cần, nhìn từng thanh giằng. Thanh nào cong, móp hoặc có mối hàn lạ thì đốt đó phải kiểm tra vết nứt trước khi dùng.",
+     "chu_thich": "Ảnh minh họa"
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ban-cau-banh-xich-120-tan-cu-kobelco-7120-doi-2005-nhap-nhat-1k__5__7470bbc041384b92a461ddc532292ca5.jpg",
+     "alt": "Đối trọng xếp tầng phía sau cẩu Kobelco 7120",
+     "h3": "Tầng đối trọng phía sau",
+     "doan": "Hãng chia sáu khối: 9,9 tấn, ba khối 10 tấn, 6,3 tấn và 6,1 tấn. Chụp tem từng khối, cộng lại phải ra 52,3 tấn.",
+     "chu_thich": "Ảnh minh họa"
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Kobelco 7120",
+   "ten": "Kobelco 7120 đời 2005, đã qua sử dụng",
+   "nhom": [
+    [
+     "BỐN KIỂU LẮP CẦN",
+     [
+      [
+       "Cần chính 15,2 – 61,0 m",
+       "120 tấn ở tầm 5 m"
+      ],
+      [
+       "Cần dài tới 79,2 m",
+       "24 tấn ở tầm 16 m"
+      ],
+      [
+       "Cần 61,0 m + cần phụ 30,5 m",
+       "12 tấn ở tầm 30 m"
+      ],
+      [
+       "Cần tháp 51,7 m + 44,2 m",
+       "20 tấn ở tầm 15 m"
+      ]
+     ]
+    ],
+    [
+     "TỜI, THỦY LỰC",
+     [
+      [
+       "Bơm",
+       "4 bơm piston thay đổi lưu lượng"
+      ],
+      [
+       "Áp lớn nhất / dầu thủy lực",
+       "30,9 MPa / 520 lít"
+      ],
+      [
+       "Tời chính, tời phụ",
+       "120 m/phút, lực kéo một dây 12 tấn, cáp 26 mm"
+      ],
+      [
+       "Rơi tự do",
+       "Có, theo hồ sơ máy (hãng ghi là tùy chọn)"
+      ],
+      [
+       "Quay toa",
+       "2,1 vòng/phút"
+      ]
+     ]
+    ],
+    [
+     "MÁY VÀ GẦM",
+     [
+      [
+       "Động cơ",
+       "Mitsubishi 6D24-TLE2A, 11,945 lít"
+      ],
+      [
+       "Công suất",
+       "235 kW (315 HP) ở 2.000 vòng/phút"
+      ],
+      [
+       "Khối lượng làm việc",
+       "Khoảng 120 tấn"
+      ],
+      [
+       "Áp lực lên đất",
+       "94 kPa (0,96 kg/cm²)"
+      ],
+      [
+       "Guốc xích / bề ngang hai xích",
+       "910 mm / 6.310 mm"
+      ],
+      [
+       "Tốc độ / leo dốc",
+       "1,3 và 0,9 km/h / 30%"
+      ],
+      [
+       "Bình nhiên liệu",
+       "400 lít"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: catalogue Kobelco 7120 và hồ sơ nhập Nhật tại VietNhatCorp. Số đốt cần, cần phụ theo máy xác nhận trong hợp đồng, không mặc định đủ như bảng."
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu hỏi cho người bán",
+   "cau": [
+    "Máy đi kèm bao nhiêu mét cần, gồm những đốt 3 m, 6,1 m, 9,1 m nào? Có cần phụ không?",
+    "Đo áp cả bốn bơm khi dầu đã nóng 30–45 phút được không?",
+    "Tem máy ghi 7120 hay 7120-1F? Bản 1F dùng máy Hino P11C, phụ tùng và bảng tải khác.",
+    "Lần thay cáp chính, cáp nâng cần gần nhất là khi nào, có phiếu không?"
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Việc nào dùng hết sức máy 120 tấn?",
+   "the": [
+    [
+     "Lao dầm cầu",
+     "Dầm 25 tấn ở tầm 14 m vẫn trong bảng với cần tới 48,8 m, sau khi cộng móc và đòn gánh. Dầm nặng hơn thì phải đứng gần lại."
+    ],
+    [
+     "Cọc nhồi, tường vây",
+     "Treo gầu, hạ lồng thép, rút ống vách. Bình dầu thủy lực 520 lít giúp đỡ nóng khi chạy dài ca."
+    ],
+    [
+     "Cảng, công trình thủy",
+     "Cần dài với ra xa bờ. Nền phải chịu được 0,96 kg/cm², mép bờ tính thêm hệ số."
+    ],
+    [
+     "Nhà máy, lò hơi",
+     "Lắp kiểu cần tháp để luồn hàng vào trong khung. Phải có đủ bộ tháp theo máy, không phải chiếc nào cũng có."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Mua cẩu 120 tấn, sai chỗ nào đắt nhất?",
+   "muc": [
+    "Trả tiền cho 61 m cần mà lúc giao chỉ có 45 m. Đo và đánh số từng đốt trước khi cọc.",
+    "Trộn đốt cần của mẫu khác. Nhìn giống nhau nhưng thanh chính dày mỏng khác nhau.",
+    "Tính tiền chở theo khối lượng 120 tấn mà không tính khổ rộng 3,2 m phải xin phép.",
+    "Đưa máy vào làm khi giấy kiểm định của đơn vị cũ đã hết hạn."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Hồ sơ và cách làm việc với chúng tôi",
+   "doan": [
+    "Chúng tôi gửi trước ảnh số khung, đồng hồ giờ máy, danh sách đốt cần, kết quả đo áp và chứng từ hải quan. Máy còn ở bãi thì hẹn thử tải, đã bán thì nhận tìm chiếc cùng đời, cùng cỡ tải.",
+    "Phần giấy phép và <a href=\"/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung\" style=\"color:#1a3c6e;font-weight:bold;\">kiểm định thiết bị nâng</a> chúng tôi hỗ trợ làm. Kỹ sư cần bảng tải để lập biện pháp thi công thì báo cấu hình cần, chúng tôi gửi đúng bản.",
+    "Giá báo theo bộ đi kèm. Xem mặt bằng ở <a href=\"/pages/bang-gia-xe-cau-cu-cap-nhat\" style=\"color:#1a3c6e;font-weight:bold;\">bảng giá xe cẩu cũ</a> và bài <a href=\"/blogs/news/tong-hop-gia-ban-gia-thue-cau-xich-tham-khao\" style=\"color:#1a3c6e;font-weight:bold;\">giá cẩu bánh xích cũ</a>. Nhận máy rồi thì bảo dưỡng theo mốc 250–500 giờ."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nhỏ hơn, lớn hơn hoặc trẻ hơn",
+   "link": [
+    [
+     "/products/ban-cau-xich-100-tan-kobelco-7100-doi-1995",
+     "Cùng hãng, già hơn 10 năm",
+     "Kobelco 7100 đời 1995"
+    ],
+    [
+     "/products/xe-cau-banh-xich-100-tan-sumitomo-sc1000-1995",
+     "100 tấn, chạy gầu ngoạm",
+     "Sumitomo SC1000 đời 1995"
+    ],
+    [
+     "/products/cau-xich-130-tan-xcmg-xgc130-i-2016",
+     "130 tấn, đời 2016",
+     "XCMG XGC130-I"
+    ],
+    [
+     "/products/cau-banh-xich-sumitomo-sc1500-2-150-tan-cu-doi-1997",
+     "Lên 150 tấn",
+     "Sumitomo SC1500-2 đời 1997"
+    ],
+    [
+     "/blogs/news/cach-chon-cau-xich-cu-theo-tai-trong-va-cong-trinh",
+     "Chưa chắc cỡ tải",
+     "Cách chọn cẩu xích cũ"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-kiem-tra-cau-cu-truoc-khi-mua",
+     "Danh sách kiểm tra",
+     "Kiểm tra cẩu cũ trước khi mua"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-cu-nhat-ban-va-trung-quoc",
+     "Nhật hay Trung Quốc",
+     "So sánh nguồn cẩu cũ"
+    ],
+    [
+     "/pages/cau-cu-nhat-ban",
+     "Nguồn máy Nhật",
+     "Cẩu cũ Nhật Bản"
+    ],
+    [
+     "/collections/cau-xich-cu",
+     "Danh sách máy",
+     "Cẩu bánh xích đã qua sử dụng"
+    ],
+    [
+     "/collections/cau-cu",
+     "Tất cả cẩu cũ",
+     "Danh mục xe cẩu cũ"
+    ],
+    [
+     "/collections/cau-xich",
+     "Cả máy mới",
+     "Danh mục cẩu bánh xích"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Giải đáp nhanh về Kobelco 7120",
+   "cau": [
+    [
+     "Giá cẩu bánh xích 120 tấn Kobelco 7120 bao nhiêu?",
+     "Liên hệ để nhận giá theo từng chiếc. Hai thứ kéo giá mạnh nhất là số mét cần và có rơi tự do hay không."
+    ],
+    [
+     "120 tấn nâng ở tầm mấy mét?",
+     "5 m, với cần 15,2 m và đủ đối trọng. Lùi ra 10 m còn 52,6 tấn, ra 14 m còn 33 tấn."
+    ],
+    [
+     "Máy 2005 này đã qua sử dụng bao nhiêu giờ?",
+     "Trang không ghi số giờ chung vì mỗi chiếc khác nhau. Nhắn Zalo để nhận ảnh đồng hồ của chiếc đang chào."
+    ],
+    [
+     "7120 có tự chạy đường dài được không?",
+     "Không. Tốc độ tối đa 1,3 km/h, chỉ để bò trong công trường. Chuyển chỗ phải tháo và chở mooc."
+    ],
+    [
+     "Đường và nền phải chuẩn bị thế nào?",
+     "Hai xích phủ bề ngang 6,31 m, chừa thêm chỗ quay đuôi. Nền đầm chặt, lót tôn dày khi nâng nặng."
+    ],
+    [
+     "Phụ tùng 6D24 và bơm có sẵn không?",
+     "Đồ máy 6D24 thường tìm được. Bơm thủy lực, đĩa phanh tời nên đặt trước, đừng đợi hỏng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Hẹn thử tải Kobelco 7120 đời 2005 đã qua sử dụng",
+   "phu": "Cho biết công trình và ngày cần máy. Chúng tôi kê bộ cần, số chuyến mooc và hồ sơ đi kèm.",
+   "ly_do": [
+    "Hồ sơ nhập Nhật, CO/CQ xem trước khi cọc",
+    "Ghi rõ số mét cần, đối trọng, cần phụ trong hợp đồng",
+    "Đo bốn bơm khi dầu nóng, quay video thử tời",
+    "Hỗ trợ vay 70–80% tới 60 tháng nếu đủ điều kiện",
+    "Đăng ký, kiểm định 7–15 ngày",
+    "Hướng dẫn ráp cần, vận hành khi bàn giao",
+    "Lo mooc lùn, kỹ thuật và phụ tùng toàn quốc"
+   ],
+   "tags": "cẩu bánh xích 120 tấn Kobelco 7120 đời 2005 | giá cẩu bánh xích 120 tấn | Kobelco 7120 cũ | cẩu xích Nhật đã qua sử dụng",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

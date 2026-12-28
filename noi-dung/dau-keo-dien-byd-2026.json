@@ -1,0 +1,461 @@
+{
+ "url": "/products/dau-keo-dien-byd-2026",
+ "type": "product",
+ "id": "1074074551",
+ "breadcrumb": [
+  [
+   "/collections/xe-tai-dien-viet-nam",
+   "Xe tải điện"
+  ],
+  "Đầu kéo điện BYD 6×4"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "160 km mỗi lần sạc: hợp tuyến cảng về kho, không hợp đường dài",
+   "so": [
+    [
+     "355",
+     "kWh",
+     "Pin LFP"
+    ],
+    [
+     "160",
+     "km",
+     "Theo chuẩn NEDC"
+    ],
+    [
+     "2 × 140",
+     "kW",
+     "Hai mô-tơ điện"
+    ],
+    [
+     "3,3",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Đầu kéo điện BYD</strong> bản 6×4 trong bài này dùng pin 355 kWh, kéo theo được 37,5 tấn, chạy tối đa 89 km/h. Giá tham khảo khoảng 3,3 tỷ đồng, đổi theo đợt xe.",
+    "Mua xe này là mua cho một tuyến cố định. Cảng về kho 30 km, một ngày vài vòng, tối về cắm sạc thì xe làm tốt. Lên Lạng Sơn hay vào Vinh thì thôi, pin không đủ và trụ sạc dọc đường cho xe tải nặng còn hiếm."
+   ],
+   "ten_hop": "Tính tiếp nếu",
+   "ten_khong": "Dừng ở đây nếu",
+   "hop": [
+    "Tuyến khứ hồi dưới khoảng 120 km, về cùng một bãi",
+    "Bãi xe kéo được điện cho trụ DC",
+    "Chủ hàng yêu cầu giảm khí thải"
+   ],
+   "khong": [
+    "Chạy liên tỉnh, hàng đi đâu nhận đó",
+    "Vốn ít, cần xe rẻ nhất",
+    "Chưa có chỗ sạc riêng"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Từ bãi đi xa 64 km là phải nghĩ tới đường về",
+   "doan": [
+    "Số 160 km đo theo chuẩn NEDC, một bài chạy nhẹ hơn đời thật. Hồ sơ cũng không nói rõ xe kéo bao nhiêu tấn lúc đo. Muốn khỏi nằm đường thì tính lùi như sau:"
+   ],
+   "thanh": [
+    {
+     "so": 160,
+     "nhan": "160 km",
+     "chu": "số trên hồ sơ, chuẩn NEDC"
+    },
+    {
+     "so": 128,
+     "nhan": "128 km",
+     "chu": "chừa lại 20% pin"
+    },
+    {
+     "so": 64,
+     "nhan": "64 km",
+     "chu": "một chiều, để còn quay về bãi"
+    }
+   ],
+   "sau": [
+    "64 km là ranh giới trên giấy. Kéo đủ tải, trời nắng bật điều hòa, đường nhiều cầu dốc thì còn ngắn hơn. Chọn tuyến một chiều 30–40 km sẽ thoải mái, có kẹt xe cũng không phải nhìn đồng hồ pin.",
+    "Cách kiểm chắc nhất là mượn xe chạy đúng tuyến của mình, đúng cân hàng của mình, hai vòng liền. Xem pin tụt bao nhiêu phần trăm mỗi vòng."
+   ],
+   "nguon": "160 × 80% = 128 km; 128 ÷ 2 = 64 km. Mức chừa 20% là khuyến nghị để tính tuyến."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Mỗi vòng hết bao nhiêu điện, cắm lại mấy phút?",
+   "doan": "355 kWh chạy 160 km, vậy mỗi cây số hết chừng 2,2 kWh. Nhân với tuyến của anh chị:",
+   "ten": "Điện mỗi vòng khứ hồi",
+   "cot": [
+    "Một chiều",
+    "Điện một vòng",
+    "Vòng mỗi lần sạc",
+    "Bù lại, trụ 120 kW"
+   ],
+   "hang": [
+    [
+     "20 km",
+     "89 kWh",
+     "3",
+     "khoảng 45 phút"
+    ],
+    [
+     "30 km",
+     "133 kWh",
+     "2",
+     "khoảng 67 phút"
+    ],
+    [
+     "40 km",
+     "178 kWh",
+     "1",
+     "khoảng 90 phút"
+    ],
+    [
+     "60 km",
+     "266 kWh",
+     "1",
+     "khoảng 2,2 giờ"
+    ]
+   ],
+   "nguon": "Tính theo 355 kWh ÷ 160 km và quãng dùng được 128 km. Kéo nặng thì tốn hơn, nên cộng thêm phần dự phòng.",
+   "sau": "Tuyến 20–30 km lợi nhất: tranh thủ lúc chờ bốc container là bù đủ một vòng. Tuyến 40 km thì mỗi vòng về đều phải cắm, nên xếp lịch cho xe không về bãi cùng lúc."
+  },
+  {
+   "loai": "goi",
+   "cau": "Từ bãi tới cảng bao nhiêu cây số, mỗi ngày mấy vòng, hàng nặng mấy tấn? Nhắn ba số, chúng tôi lập thử lịch sạc.",
+   "zalo": "Lập lịch sạc"
+  },
+  {
+   "loai": "anh",
+   "h2": "Hình dáng và cabin",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/dau-keo-dien-byd_1024x1024.jpg",
+     "alt": "Hình minh họa đầu kéo điện BYD 6x4 cabin nóc thấp",
+     "h3": "Hai cầu sau, cabin nóc thấp một giường",
+     "doan": "Bản 6×4 dài 7,55 m, cao 3,25 m. Cabin nóc thấp, lật bằng điện hoặc bằng tay, treo lò xo bốn điểm. Một giường nằm đủ cho lái nghỉ giữa ca, không phải để đi đường nhiều ngày.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/dau-keo-dien-byd-1k__1__a1f6d6e371d24da78a8a9e2a5fe5fdf3.jpg",
+     "alt": "Hình minh họa vô lăng, đồng hồ và màn hình trong cabin xe tải điện BYD",
+     "h3": "Chỗ ngồi của lái",
+     "doan": "Ghế lái là ghế hơi bọc da, vô lăng có phím bấm, đồng hồ dạng LED, màn hình 8 inch, Bluetooth, USB và 2 loa. Điều hòa làm lạnh và sưởi đều lấy điện từ pin, bật cả ngày thì trừ vào quãng đường.",
+     "chu_thich": "Ảnh minh họa, trang bị theo bảng thông số bên dưới."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Cắm sạc: chuẩn CCS2, nhưng trụ mới quyết định",
+   "doan": [
+    "Xe nhận sạc nhanh DC qua cổng CCS2, hồ sơ ghi mức 100 kW × 2. Nạp từ 20% lên 100% là 284 kWh. Trụ 120 kW mất chừng 2 tới 2,5 giờ, tùy đoạn cuối sạc chậm bao nhiêu. Có trụ 200 kW dùng được cả hai đường thì về lý thuyết còn khoảng 1,5 giờ.",
+    "Đừng tính cắm bằng ổ điện 3 pha thường trong xưởng. Hai xe cùng sạc 120 kW đã cần khoảng 240 kW, bằng điện của cả một phân xưởng nhỏ. Việc đầu tiên là hỏi trạm biến áp còn dư bao nhiêu."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Đầu kéo nặng 11,3 tấn, còn chở được mấy tấn hàng?",
+   "doan": "Chiếc đầu kéo và phần kéo theo:",
+   "thanh": [
+    {
+     "so": 37.5,
+     "nhan": "37,5 tấn",
+     "chu": "được kéo theo, gồm cả rơ moóc và hàng"
+    },
+    {
+     "so": 11.3,
+     "nhan": "11,3 tấn",
+     "chu": "đầu kéo, đã có pin"
+    }
+   ],
+   "sau": [
+    "Rơ moóc xương chở container thường nặng khoảng 6–7 tấn, vỏ container 40 feet khoảng 4 tấn. Trừ hai thứ đó, phần hàng thực còn chừng 26–27 tấn.",
+    "Đó là giới hạn của xe. Luật đường bộ còn giới hạn tổng tải theo số trục của cả đoàn xe, lấy mức nào thấp hơn thì theo mức đó."
+   ],
+   "nguon": "37.500 kg và 11.300 kg theo hồ sơ xe. Cân nặng rơ moóc, vỏ container là mức thường gặp, cân thực tế để tính."
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng thông số đầu kéo điện BYD",
+   "ten": "Đầu kéo điện BYD, pin 355 kWh, mô-tơ 2 × 140 kW",
+   "nhom": [
+    [
+     "TRUYỀN ĐỘNG, PIN, SẠC",
+     [
+      [
+       "Động cơ",
+       "Điện, công suất lớn nhất 140 kW × 2"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "89 km/h"
+      ],
+      [
+       "Pin",
+       "LFP (lithium sắt phốt phát), 355 kWh"
+      ],
+      [
+       "Quãng đường",
+       "160 km, chuẩn NEDC"
+      ],
+      [
+       "Sạc nhanh",
+       "DC 100 kW × 2, cổng CCS2"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG, KÍCH THƯỚC",
+     [
+      [
+       "Khối lượng bản thân",
+       "11.300 kg"
+      ],
+      [
+       "Khối lượng toàn bộ đầu kéo",
+       "26.000 kg"
+      ],
+      [
+       "Khối lượng kéo theo cho phép",
+       "37.500 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "7.550 × 2.520 × 3.250 mm"
+      ],
+      [
+       "Chiều dài cơ sở",
+       "3.800 + 1.350 mm"
+      ],
+      [
+       "Khoảng sáng gầm",
+       "240 mm"
+      ]
+     ]
+    ],
+    [
+     "KHUNG GẦM",
+     [
+      [
+       "Cầu trước / cầu sau",
+       "7,5 tấn / 16 tấn × 2"
+      ],
+      [
+       "Treo trước / sau",
+       "Nhíp lá / bóng hơi"
+      ],
+      [
+       "Phanh",
+       "Tang trống, phanh hơi, phanh tay cơ khí"
+      ],
+      [
+       "Trợ lực lái",
+       "Điện – thủy lực (EHPS)"
+      ],
+      [
+       "Mâm kéo",
+       "Loại 50"
+      ],
+      [
+       "La zăng",
+       "22,5 inch, đúc"
+      ]
+     ]
+    ],
+    [
+     "CABIN",
+     [
+      [
+       "Kiểu",
+       "Nóc thấp, 1 giường, 2 chỗ"
+      ],
+      [
+       "Lật cabin",
+       "Bằng tay và bằng điện"
+      ],
+      [
+       "Treo cabin",
+       "Lò xo cuộn 4 điểm"
+      ],
+      [
+       "Ghế",
+       "Bọc da, ghế lái là ghế hơi"
+      ],
+      [
+       "Giải trí",
+       "Màn hình 8 inch, Bluetooth, USB, 2 loa"
+      ],
+      [
+       "Kính, gương",
+       "Kính cường lực chỉnh điện một chạm; gương góc rộng chỉnh cơ"
+      ],
+      [
+       "Đèn",
+       "Halogen: đèn pha, định vị ban ngày, đèn hậu"
+      ],
+      [
+       "Khác",
+       "Vô lăng đa chức năng, khóa từ xa, điều hòa điện hai chiều"
+      ]
+     ]
+    ],
+    [
+     "AN TOÀN",
+     [
+      [
+       "Phanh, ổn định",
+       "EBS, ESC, ưu tiên phanh BOS, giữ ngang dốc HHC"
+      ],
+      [
+       "Cảnh báo",
+       "Lệch làn LDWS, va chạm phía trước FCW, chưa đóng cửa"
+      ],
+      [
+       "Hỗ trợ lái",
+       "Kiểm soát hành trình, camera hành trình"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: bảng thông số đầu kéo điện BYD của VietNhatCorp. Cấu hình đổi theo đợt xe, xem giấy chứng nhận khi ký."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn tuyến đáng để thử xe",
+   "the": [
+    [
+     "Cảng về cảng cạn",
+     "Đường quen, cân hàng biết trước. Sạc bù trong lúc chờ nâng hạ container."
+    ],
+    [
+     "Nhà máy về kho ngoài thành phố",
+     "Đi đêm mát, ít kẹt. Mô-tơ không gầm nên vào khu dân cư ít bị phàn nàn."
+    ],
+    [
+     "Trong khu công nghiệp lớn",
+     "Quãng ngắn, dừng nhiều. Đứng chờ cổng không tốn dầu nổ máy."
+    ],
+    [
+     "Hợp đồng dài với một chủ hàng",
+     "Có chắc sản lượng thì mới tính được bao lâu lấy lại tiền trụ sạc."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn điều phải có câu trả lời bằng văn bản",
+   "cau": [
+    "Bảo hành pin bao nhiêu năm, bao nhiêu cây số, còn dưới mấy phần trăm thì được đổi?",
+    "160 km đo khi kéo bao nhiêu tấn, có số đo đầy tải không?",
+    "Xưởng nào sửa được phần điện áp cao, có xe cứu hộ kéo đầu kéo điện không?",
+    "Giá 3,3 tỷ đã có trụ sạc, công lắp và chi phí ra biển hay chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lái quen máy dầu hay mắc lỗi gì?",
+   "muc": [
+    "Đạp hết ga lúc đề-pa. Mô-tơ điện kéo mạnh ngay, chốt mâm và lốp sau chịu trận.",
+    "Chạy tới lúc còn dưới 10% mới tìm trụ. Trụ hỏng hoặc có người đang cắm là nằm lại.",
+    "Lội nước ngập ngang gầm. Gầm chỉ cao 240 mm, pin và dây cao áp nằm dưới đó.",
+    "Rút súng sạc khi trụ chưa ngắt, hoặc để đầu cắm nằm dưới đất ướt.",
+    "Tự tháo vỏ dây màu cam. Đó là dây điện áp cao."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cần chạy xa hơn thì xem đâu?",
+   "link": [
+    [
+     "/products/dau-keo-dien-sany-425",
+     "Pin 423 kWh, tổng 49 tấn",
+     "Đầu kéo điện Sany 425"
+    ],
+    [
+     "/products/dau-keo-dien-sany-mtb-588",
+     "Pin 588 kWh, đổi pin được",
+     "Đầu kéo điện Sany MTB 588"
+    ],
+    [
+     "/products/dau-keo-dien-xcmg-ex700s",
+     "Mô-tơ tới 520 kW",
+     "Đầu kéo điện XCMG EX700S"
+    ],
+    [
+     "/blogs/news/so-sanh-dau-keo-dien-sany-va-xcmg-ex700s",
+     "Đặt ba xe cạnh nhau",
+     "So sánh đầu kéo điện Sany và XCMG"
+    ],
+    [
+     "/blogs/news/ha-tang-tram-sac-dc-va-doi-pin-xe-tai-dien",
+     "Tính trạm sạc trước khi mua",
+     "Hạ tầng trạm sạc DC và đổi pin"
+    ],
+    [
+     "/blogs/news/so-sanh-chi-phi-van-hanh-xe-tai-dien-va-xe-dau-diesel",
+     "Bao lâu hoàn vốn",
+     "Chi phí vận hành xe tải điện và xe dầu"
+    ],
+    [
+     "/pages/xe-tai-dien",
+     "Hiểu pin và cách phân loại",
+     "Xe tải điện là gì"
+    ],
+    [
+     "/collections/xe-tai-dien-viet-nam",
+     "Toàn bộ xe đang giới thiệu",
+     "Danh mục xe tải điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi quanh đầu kéo điện BYD",
+   "cau": [
+    [
+     "Giá đầu kéo điện BYD bao nhiêu?",
+     "Khoảng 3,3 tỷ đồng, là giá tham khảo. Trụ sạc và chi phí ra biển hỏi riêng. Gọi 0918 666 480 để biết giá đợt này."
+    ],
+    [
+     "Sạc nhanh có làm hỏng pin không?",
+     "Pin LFP chịu sạc nhanh khá tốt. Cách giữ pin là đừng để cạn kiệt thường xuyên và đừng sạc ngay khi pin còn rất nóng."
+    ],
+    [
+     "So với đầu kéo dầu thì được gì, mất gì?",
+     "Được: ít tiền nhiên liệu, ít bảo dưỡng, không khói, chạy êm. Mất: giá mua cao hơn, quãng đường ngắn, phải lo chỗ sạc."
+    ],
+    [
+     "Hai mô-tơ 140 kW có đủ kéo nặng không?",
+     "Tổng 280 kW, đủ cho tuyến bằng và cầu vượt. Tuyến nhiều đèo hoặc hàng nặng liên tục thì nên xem loại mô-tơ lớn hơn."
+    ],
+    [
+     "Lái xe này cần bằng gì?",
+     "Bằng CE, giống đầu kéo dầu kéo sơ mi rơ moóc."
+    ],
+    [
+     "Có vay ngân hàng được không?",
+     "Có hỗ trợ hồ sơ vay, mức và lãi do ngân hàng quyết định sau khi xem phương án chạy xe. Đăng ký, đăng kiểm làm trọn gói."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Tuyến của anh chị khứ hồi bao nhiêu cây số?",
+   "phu": "Trên 120 km thì chúng tôi sẽ khuyên xem xe pin lớn hơn hoặc giữ xe dầu, không để anh chị mua rồi mới biết.",
+   "ly_do": [
+    "Tính thử điện mỗi vòng theo tuyến thật",
+    "Gửi giấy chứng nhận và cấu hình đợt xe trước khi ký",
+    "Hỗ trợ hồ sơ vay ngân hàng",
+    "Đăng ký, đăng kiểm trọn gói",
+    "Hướng dẫn lái và sạc an toàn khi giao xe"
+   ],
+   "tags": "đầu kéo điện BYD | xe đầu kéo điện 6x4 | đầu kéo điện 355 kWh | xe tải điện BYD",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
