@@ -57,6 +57,8 @@
 - Dongfeng N270 gắn KS2056T-S: tự trọng 15.070 hay 15.370 kg, tải 8.500 hay 8.800 kg. Chenglong 3 chân: giấy ghi 6×4 hay 6×2. Isuzu FVZ: giấy ghi 24 hay 25 tấn, chiều dài thùng.
 - Everdigm HLC-8016, HLC-5014, HLC-12015: độ mở chân chống; hộp số, khí thải của các xe nền.
 - Hino FC9JLTC gắn TM-ZE304: khối lượng toàn bộ, trục cơ sở. Hyundai EX8L gắn TM-ZE304: giấy xe (tổng tải, hàng, thùng, dung tích máy 2.891 cm³). JAC N750 gắn SPK8500B: kích thước thùng, hàng được chở. Isuzu FVZ gắn PK18500: bản C hay D, giấy ghi 24 hay 25 tấn.
+- Kanglim: Chenglong M3 gắn KS1256G-II cần tự trọng đúng (hồ sơ 11.305 kg cộng 4.800 kg vượt 16 tấn); Chenglong LZ1340 gắn KS5206 cần tự trọng, tải, thùng; Dongfeng B180 gắn KS1056 cần tải, thùng; UD CGE 350 cần ảnh đúng xe.
+- Giá HOWO TX350 (3,14 tỷ) và Dongfeng DFH1310A3 gắn KS3105 (3,11 tỷ) đang ghi đã gồm VAT 8%: rà lại mức thuế suất VAT áp dụng từ 01/01/2027.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
@@ -67,6 +69,8 @@
 - `/products/xe-phun-nuoc-rua-duong-howo-12-5-khoi`: áp suất bơm 8 MPa và 1.880 vòng/phút vô lý; ghi hai mã máy WP10.350E53 và D10.34-50; tự trọng + tải = 23.850 kg, tổng tải 24.000 kg.
 - Bài pháp lý và các trang xe chữa cháy khác: nhiều chỗ ghi kê khai lưu thông (Mẫu PC24) bắt buộc từ 15/9/2026. Khoản 2 Điều 41 Nghị định 347/2026 cho phần này hiệu lực theo mốc khác. Rà lại khi viết.
 - Các trang khác dùng PK18500: rà số 2.117 kg và 4 đốt (bản với 14,6 m nặng 2.490 kg, 5 đốt). Trang TM-ZE306MH ghi cần ngũ giác, hãng ghi thất giác.
+- `/blogs/news/cau-kanglim-ks2825-12-tan`: UD ghi chở 10.500 kg, thùng 8,0 m (đúng 9.400 kg, 7,1 m), số L315, Chenglong, 5 chân cũng lệch; lặp mục lục, lặp khối chốt; tác giả Hải.
+- `/blogs/news/cau-kanglim-15-tan-ks5206`: dòng Hyundai HD320 link nhầm sang Chenglong LZ1340; tác giả Vietnhat. `/blogs/news/kanglim-ks1256g-ii-6-tan`: tác giả Hải.
 - `/blogs/news/cau-hyundai-everdigm-5-tan-hlc-5014`: tác giả còn là Hải, lộ câu nháp DỰ ÁN THỰC TẾ, có đường dẫn trong dấu backtick, hai khối chốt.
 - `/blogs/news/cau-gap-sieu-trong-40-220-tan`: "120 tấn ở 9,9 m" là độ cao đẩy cần, dễ hiểu nhầm thành tầm với.
 - `/collections/cau-gap-sieu-trong`: kiểm link kiểu /products/sunhunk-h3480, mục H8280 trỏ nhầm H7280.

@@ -1,0 +1,468 @@
+{
+ "url": "/products/xe-cau-15-tan-chenglong-gan-kanglim-ks5206",
+ "type": "product",
+ "id": "1050602831",
+ "breadcrumb": [
+  [
+   "/collections/kanglim",
+   "Xe tải gắn cẩu Kanglim"
+  ],
+  "Chenglong LZ1340 gắn cẩu KS5206 15 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu 15 tấn đặt trên xe 5 chân, tổng tải thiết kế 34 tấn",
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/chenglong_lz1340_kanglim_ks5206_15_tan__1__f56b6415433f465b88837ad80bf50280.jpg",
+    "alt": "Xe Chenglong LZ1340 5 chân gắn cẩu Kanglim KS5206 15 tấn"
+   },
+   "so": [
+    [
+     "3,45",
+     "tỷ",
+     "Giá niêm yết"
+    ],
+    [
+     "34",
+     "tấn",
+     "Tổng tải thiết kế"
+    ],
+    [
+     "25,3",
+     "m",
+     "Tầm với xa nhất"
+    ],
+    [
+     "28,3",
+     "m",
+     "Chiều cao làm việc"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Chenglong LZ1340 gắn cẩu Kanglim KS5206 15 tấn</strong> là lựa chọn cho đội vừa cần cẩu lớn vừa không muốn hụt tải thùng. Giá niêm yết 3.450.000.000 đồng, xe 10×4, máy Yuchai 350 HP.",
+    "Cẩu 15 tấn rất nặng. Đặt lên xe 4 chân thì phần còn lại cho hàng ít đi trông thấy, nên chiếc này có thêm một trục."
+   ],
+   "ten_hop": "Hợp nếu anh chị",
+   "hop": [
+    "Nhấc kiện 8 tấn ở tầm 6 m",
+    "Đưa hàng trên 1 tấn ra xa hơn 20 m",
+    "Chạy đường lớn, bãi rộng"
+   ],
+   "ten_khong": "Xe này thừa hoặc vướng nếu",
+   "khong": [
+    "Làm trong phố, ngõ, sân nhỏ",
+    "Cả năm không gặp kiện quá 12 tấn",
+    "Mặt bằng hẹp hơn 6,3 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Ba xe kia dừng ở 30 tấn, LZ1340 được 34 tấn",
+   "doan": [
+    "Trong bốn xe chúng tôi lắp KS5206, đây là xe duy nhất có 5 trục. Tổng tải là trần cho cả xe, cẩu, thùng, người và hàng cộng lại:"
+   ],
+   "thanh": [
+    {
+     "so": 34,
+     "nhan": "34 tấn",
+     "chu": "Chenglong LZ1340, 5 chân"
+    },
+    {
+     "so": 30,
+     "nhan": "30 tấn",
+     "chu": "Dongfeng KL340, 4 chân"
+    },
+    {
+     "so": 30,
+     "nhan": "30 tấn",
+     "chu": "Dongfeng L315, 4 chân"
+    },
+    {
+     "so": 30,
+     "nhan": "30 tấn",
+     "chu": "UD Quester, 4 chân"
+    }
+   ],
+   "sau": [
+    "Để dễ hình dung: hai xe Dongfeng 4 chân mang KS5206 chỉ còn chở 8.750 kg và 9.550 kg. LZ1340 có thêm 4 tấn ở trần tổng tải.",
+    "Bốn tấn đó không vào hết thùng hàng, vì trục thứ năm và đoạn khung thêm cũng có trọng lượng. Trước khi đặt cọc, xin xem dòng “khối lượng hàng chuyên chở” trên giấy chứng nhận của đúng bản thùng mình lấy."
+   ],
+   "nguon": "Tổng tải và tải hàng theo hồ sơ các xe gắn KS5206 tại VietNhatCorp."
+  },
+  {
+   "loai": "luoi",
+   "h2": "KS5206 từ sát trụ ra tới 25 mét",
+   "doan": "Cột cuối nhân sức nâng với tầm với. Số này giảm dần khi ra xa, vì cẩu phải gánh thêm chính cái cần dài của nó.",
+   "ten": "Sức nâng Kanglim KS5206",
+   "cot": [
+    "Tầm với",
+    "Sức nâng",
+    "Tấn × mét"
+   ],
+   "hang": [
+    [
+     "3,2 m",
+     "15.000 kg",
+     "48,0"
+    ],
+    [
+     "6,0 m",
+     "8.000 kg",
+     "48,0"
+    ],
+    [
+     "10,0 m",
+     "3.700 kg",
+     "37,0"
+    ],
+    [
+     "13,0 m",
+     "2.600 kg",
+     "33,8"
+    ],
+    [
+     "16,5 m",
+     "1.900 kg",
+     "31,4"
+    ],
+    [
+     "20,9 m",
+     "1.400 kg",
+     "29,3"
+    ],
+    [
+     "25,3 m",
+     "1.100 kg",
+     "27,8"
+    ]
+   ],
+   "nguon": "Sức nâng theo biểu đồ tải KS5206. Cột tấn × mét là phép nhân của chúng tôi. Lắp lên xe, tải thật còn tùy nền đất, chân chống và hướng quay cần.",
+   "sau": [
+    "Từ 6 m ra 10 m, sức nâng rơi từ 8 tấn xuống 3,7 tấn. Đừng lấy số ở 6 m rồi chia đều để đoán cho 8 m, hãy đọc biểu đồ gắn trên máy."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Cùng đưa hàng ra khoảng 20 mét, ba cỡ cẩu Kanglim khác nhau thế nào?",
+   "doan": "Tầm 20 m là chỗ mái nhà xưởng, bờ kè, sân thượng. Hàng ở đó nặng bao nhiêu sẽ quyết định cỡ cẩu:",
+   "thanh": [
+    {
+     "so": 1400,
+     "nhan": "1.400 kg ở 20,9 m",
+     "chu": "KS5206, cẩu 15 tấn"
+    },
+    {
+     "so": 1000,
+     "nhan": "1.000 kg ở 20,3 m",
+     "chu": "KS2825, cẩu 12 tấn"
+    },
+    {
+     "so": 400,
+     "nhan": "400 kg ở 20,3 m",
+     "chu": "KS2056T-S, cẩu 8 tấn"
+    }
+   ],
+   "sau": [
+    "Hàng quanh mức 1 tấn thì KS2825 vừa đủ mà không còn dư. Muốn có khoảng an toàn, hoặc phải ra tới 25 m, mới cần KS5206."
+   ],
+   "nguon": "Biểu đồ tải và hồ sơ ba cẩu tại VietNhatCorp."
+  },
+  {
+   "loai": "goi",
+   "cau": "Hay cẩu gì nặng nhất và chở gì nặng nhất? Kể hai thứ, chúng tôi nói nên lấy 4 chân hay 5 chân.",
+   "zalo": "Hỏi 4 hay 5 chân"
+  },
+  {
+   "loai": "anh",
+   "h2": "Năm trục và cụm cẩu ngoài thực tế",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/chenglong_lz1340_kanglim_ks5206_15_tan__5__bf576269afd640a9a4eb1c474d115bf7_grande.jpg",
+     "alt": "Chenglong LZ1340 gắn cẩu KS5206 nhìn ngang, thấy đủ năm trục",
+     "h3": "Hai trục trước, ba trục sau",
+     "doan": "Hai trục đầu dẫn hướng, hai trục cuối kéo. Trục giữa nâng lên hạ xuống được, chở nặng thì phải hạ để chia tải."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/chenglong_lz1340_kanglim_ks5206_15_tan__4__327a2ce5fb6a4ab387fa0c5c955302bb_grande.jpg",
+     "alt": "Đuôi xe Chenglong LZ1340 gắn cẩu Kanglim, chân chống sau và thùng lửng",
+     "h3": "Chân sau đặt sau trục cuối",
+     "doan": "Khi quay cần về đuôi, cặp chân này gánh phần lớn lực. Đất đắp mới thì lót tấm thép hoặc gỗ dày trước khi hạ chân."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/chenglong_lz1340_kanglim_ks5206_15_tan__8__fb00c435a652453ebfa19295b4bccc33_grande.jpg",
+     "alt": "Cận cảnh tời cáp và hai xi-lanh nâng cần của cẩu Kanglim KS5206",
+     "h3": "Tời nằm giữa hai xi-lanh nâng cần",
+     "doan": "Đứng ở thùng là nhìn thấy tang cáp. Mỗi sáng xem cáp có xếp lớp đều không, ty xi-lanh có rỉ dầu không."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số xe LZ1340 và cẩu KS5206",
+   "ten": "Chenglong LZ1340 10×4 · Kanglim KS5206",
+   "nhom": [
+    [
+     "XE CHENGLONG 5 CHÂN",
+     [
+      [
+       "Công thức bánh xe",
+       "10×4"
+      ],
+      [
+       "Tổng tải thiết kế",
+       "34.000 kg"
+      ],
+      [
+       "Khung xe",
+       "Hình thang 2 lớp, thép chữ U 300 (8 + 4) mm"
+      ],
+      [
+       "Máy",
+       "Yuchai YC6L340-50, dầu, 6 xi-lanh thẳng hàng"
+      ],
+      [
+       "Công suất",
+       "257 kW (350 HP)"
+      ],
+      [
+       "Hộp số",
+       "FAST 9JS150T-B, 9 số tiến, 2 số lùi"
+      ],
+      [
+       "Phanh chính",
+       "Tang trống khí nén, có ABS"
+      ],
+      [
+       "Phanh hỗ trợ, phanh đỗ",
+       "Phanh khí xả, bầu tích năng ở bánh sau"
+      ],
+      [
+       "Cabin",
+       "Ghế lái và ghế phụ bóng hơi, điều hòa, radio, giường nằm"
+      ]
+     ]
+    ],
+    [
+     "CẨU KANGLIM KS5206, HÀN QUỐC",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "15.000 kg ở tầm 3,2 m"
+      ],
+      [
+       "Tầm với xa nhất",
+       "25,3 m, lắp cần phụ 29,8 m"
+      ],
+      [
+       "Chiều cao làm việc",
+       "28,3 m, lắp cần phụ 32,3 m"
+      ],
+      [
+       "Cần",
+       "Lục giác, 6 đốt"
+      ],
+      [
+       "Ra cần",
+       "19,2 m trong 49 giây"
+      ],
+      [
+       "Nâng cần",
+       "0° – 82° trong 19 giây"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 2,0 vòng/phút"
+      ],
+      [
+       "Bơm, áp suất",
+       "Bơm đôi 82 + 82 lít/phút, 240 kg/cm²"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "200 lít"
+      ],
+      [
+       "Cáp tời",
+       "Ø14 mm × 100 m, tời 2 tốc độ, phanh cơ khí"
+      ],
+      [
+       "Chân chống",
+       "Mở 6,3 m, thủy lực"
+      ],
+      [
+       "An toàn",
+       "Kim chỉ tải, còi quá tải, báo chạm mỏ, van an toàn, chốt khóa toa"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Chenglong LZ1340 gắn KS5206 tại VietNhatCorp và catalogue Kanglim KS5206."
+  },
+  {
+   "loai": "the",
+   "h2": "Việc xứng với cẩu 15 tấn",
+   "the": [
+    [
+     "Lắp dầm, kèo nhà xưởng lớn",
+     "Dầm 2,5 tấn đặt được trong vòng 13 m. Lên cao tới 28,3 m nên vẫn còn chỗ cho dây buộc."
+    ],
+    [
+     "Điện gió, điện mặt trời, trạm điện",
+     "Thiết bị phụ trợ thường nằm xa đường xe. Tầm 16,5 m còn 1,9 tấn, đủ cho nhiều loại tủ và giá đỡ."
+    ],
+    [
+     "Bồn, tổ máy phát, nhà container",
+     "Kiện 8 tấn phải nằm trong 6 m. Lập phương án thì tính cả khung cẩu và dây."
+    ],
+    [
+     "Hỗ trợ cứu hộ",
+     "Nhấc cấu kiện, hàng đổ ra đường. Xe gặp nạn thì phải ước đúng trọng lượng rồi mới móc."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Hai số lùi để làm gì?",
+   "doan": [
+    "Hộp số 9JS150T-B có 9 số tiến và 2 số lùi. Lùi xe 5 chân vào chỗ đứng cẩu là việc nhích từng gang, số lùi thấp cho xe bò chậm mà không phải rà côn liên tục.",
+    "Xe 5 trục nặng đuôi và quay rộng hơn xe 4 chân. Vào công trường lạ, để phụ xe xuống đi trước, xem mép rãnh và nắp cống. Trục giữa nâng lên khi xe chạy không tải giúp đỡ mòn lốp và vào cua nhẹ hơn, nhưng có hàng là phải hạ xuống.",
+    "Xuống đèo thì dùng phanh khí xả kèm số thấp, để dành phanh tang trống cho lúc cần dừng. ABS giúp bánh không khóa trên đường ướt, còn quãng dừng của xe hơn 30 tấn vẫn rất dài."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Có nên trả thêm tiền cho cần phụ?",
+   "doan": [
+    "Cần phụ đưa tầm với từ 25,3 lên 29,8 m và chiều cao từ 28,3 lên 32,3 m. Nghe hấp dẫn, nhưng đầu cần phụ chỉ nâng được hàng rất nhẹ, hợp với lắp đèn, camera, tấm lợp, bảng hiệu.",
+    "Nếu mỗi năm chỉ vài lần cần cao quá 28 m thì thuê xe nâng người hoặc cẩu bánh lốp cho buổi đó sẽ gọn hơn. Lắp cần phụ rồi vẫn phải mang theo cả ngày thường, thêm trọng lượng và thêm thứ phải bảo dưỡng."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu để biết đã cần xe 5 chân chưa",
+   "cau": [
+    "Trên thùng thường nặng quá 9 tấn hay chỉ vài tấn?",
+    "Đường vào bãi có cho xe 5 trục quay đầu không?",
+    "Kiện 8 tấn có đưa được vào trong vòng 6 m quanh trụ cẩu không?",
+    "Mặt đứng cẩu có rộng 6,3 m và đủ cứng không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Sai một lần là hỏng xe, lật xe",
+   "muc": [
+    "Chạy đủ tải mà vẫn treo trục giữa cho đỡ mòn lốp. Các trục còn lại sẽ quá tải.",
+    "Tin rằng xe 5 chân nặng thì không lật. Cần ra xa mà chân chưa mở đủ thì vẫn lật.",
+    "Lấy 15 tấn làm mức nâng chung. Qua 10 m chỉ còn 3,7 tấn.",
+    "Đặt chân chống lên nắp cống, mép mương, đất vừa san."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xe khác cùng cẩu hoặc cùng cỡ",
+   "link": [
+    [
+     "/products/xe-cau-15-tan-kl340-gan-ks5206",
+     "4 chân, cabin mới",
+     "Dongfeng KL340 gắn KS5206"
+    ],
+    [
+     "/products/xe-tai-dongfeng-gan-cau-kanglim-ks5206",
+     "4 chân, chở 9.550 kg",
+     "Dongfeng L315 gắn KS5206"
+    ],
+    [
+     "/products/xe-ud-quester-gan-kanglim-ks5206-15-tan",
+     "Xe nền thương hiệu Nhật",
+     "UD Quester gắn KS5206"
+    ],
+    [
+     "/products/chenglong-lz1340-gan-cau-scs1516s-15-tan",
+     "Cùng xe, cẩu Soosan",
+     "Chenglong LZ1340 gắn SCS1516S"
+    ],
+    [
+     "/products/xe-tai-gan-cau-chenglong-kanglim-12-tan-ks2825",
+     "Xuống cẩu 12 tấn",
+     "Chenglong LZ1310M5 gắn KS2825"
+    ],
+    [
+     "/blogs/news/cau-kanglim-15-tan-ks5206",
+     "Riêng cây cẩu",
+     "Cẩu Kanglim KS5206 15 tấn"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-kanglim-ks2825-va-ks5206",
+     "Phân vân cỡ cẩu",
+     "KS2825 và KS5206 khác gì"
+    ],
+    [
+     "/pages/xe-tai-gan-cau-15-22-tan",
+     "Cẩu lớn hơn nữa",
+     "Xe tải gắn cẩu 15–22 tấn"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-15-tan",
+     "Danh mục",
+     "Xe tải gắn cẩu 15 tấn"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-tai-gan-cau-kanglim",
+     "So giá",
+     "Bảng giá xe gắn cẩu Kanglim"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Trước khi lăn bánh",
+     "Đăng kiểm xe tải gắn cẩu"
+    ],
+    [
+     "/pages/cau-kanglim",
+     "Tìm hiểu hãng",
+     "Tổng quan cẩu Kanglim"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách mua cẩu 15 tấn hay thắc mắc",
+   "cau": [
+    [
+     "Xe này chở được bao nhiêu tấn hàng?",
+     "Tùy bản thùng và phụ kiện, số đúng nằm trên giấy chứng nhận của xe giao. Trần tổng tải là 34 tấn, cao hơn 4 tấn so với xe 4 chân gắn cùng cẩu."
+    ],
+    [
+     "Sao có chỗ ghi 15 tấn ở 3,0 m, chỗ ghi 3,2 m?",
+     "Catalogue Kanglim ghi 3,2 m, vài bảng cấu hình ghi tròn 3,0 m. Hai cách không làm đổi các mốc xa hơn. Tem trên máy là căn cứ cuối cùng."
+    ],
+    [
+     "Xe 5 chân tốn dầu hơn xe 4 chân không?",
+     "Thường có, vì nặng hơn và nhiều lốp hơn. Nâng trục giữa khi chạy rỗng giúp giảm bớt. Tính theo mỗi tấn hàng thì chở đầy mới thấy lợi."
+    ],
+    [
+     "Cẩu KS5206-I có khác KS5206 không?",
+     "Một số bảng cấu hình ghi thêm chữ I nhưng nêu cùng mức 15 tấn và 25,3 m. Khi nhận xe, đối chiếu tem cẩu với giấy CO/CQ."
+    ],
+    [
+     "Trả góp 3,45 tỷ thì cần sẵn bao nhiêu?",
+     "Vay thường được 70–80%, tối đa 60 tháng. Phần tự có vào khoảng 690 triệu tới 1,035 tỷ đồng, thêm tiền ra biển."
+    ],
+    [
+     "Bao lâu làm xong giấy tờ?",
+     "Hồ sơ thiết kế, kiểm định cẩu, đăng ký, đăng kiểm trọn gói khoảng 7–15 ngày. Lúc bàn giao có người dạy vận hành tại nơi nhận xe."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cần cẩu 15 tấn mà còn muốn chở nhiều hàng?",
+   "phu": "Gửi danh sách kiện hàng, chúng tôi đối chiếu tải thùng của xe 4 chân và 5 chân trước khi báo giá.",
+   "tags": "Chenglong LZ1340 gắn cẩu Kanglim KS5206 | Chenglong 5 chân gắn cẩu 15 tấn | xe cẩu 15 tấn 10x4 | Kanglim KS5206",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

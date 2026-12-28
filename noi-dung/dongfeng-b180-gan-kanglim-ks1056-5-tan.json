@@ -1,0 +1,512 @@
+{
+ "url": "/products/dongfeng-b180-gan-kanglim-ks1056-5-tan",
+ "type": "product",
+ "id": "1041199545",
+ "breadcrumb": [
+  [
+   "/collections/kanglim",
+   "Xe tải gắn cẩu Kanglim"
+  ],
+  "Dongfeng B180 gắn cẩu KS1056 5 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu 5 tấn mà có tới 6 đốt cần, với ngang 15,5 mét trên xe 2 chân",
+   "anh": {
+    "src": "https://file.hstatic.net/200000335365/file/xe_cau_tu_hanh_5_tan_dongfeng_b180_gan_ks1056__10__285a231dd4a64b49b5fd4101fc06bd5e_grande.jpg",
+    "alt": "Xe Dongfeng B180 màu trắng gắn cẩu Kanglim KS1056 5 tấn"
+   },
+   "so": [
+    [
+     "15,5",
+     "m",
+     "Tầm với xa nhất"
+    ],
+    [
+     "17,6",
+     "m",
+     "Chiều cao làm việc"
+    ],
+    [
+     "5",
+     "tấn",
+     "Nâng ở tầm 2,4 m"
+    ],
+    [
+     "180",
+     "PS",
+     "Máy ISB, Euro 5"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Dongfeng B180 gắn cẩu Kanglim KS1056 5 tấn</strong> sinh ra để đưa đồ nhẹ đi xa: tấm lợp, xà gồ lẻ, cần đèn, biển báo. Xe nền 2 chân, máy 180 PS, cẩu lục giác 6 đốt của Hàn Quốc.",
+    "Nếu việc chính là bốc máy 2–3 tấn thì cây cẩu này sẽ làm anh chị bực mình. Nó mạnh ở chỗ với, không mạnh ở chỗ nhấc."
+   ],
+   "ten_hop": "Đúng việc của KS1056",
+   "hop": [
+    "Lắp mái, đèn, biển ở độ cao 10–17 m",
+    "Hàng dưới 900 kg, đặt trong vòng 8 m",
+    "Xe phải đứng ngoài rào, ngoài rãnh nước"
+   ],
+   "ten_khong": "Sai việc của KS1056",
+   "khong": [
+    "Kiện trên 1 tấn ở ngoài 8 m",
+    "Bốc máy nặng nhiều lần trong ngày",
+    "Chở mỗi chuyến trên 10 tấn"
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Xe hoàn thiện nhìn từ bên hông",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/xe_cau_tu_hanh_5_tan_dongfeng_b180_gan_ks1056__3__0195210834f842898ddc8c8708aab2e6_grande.jpg",
+     "alt": "Hông xe Dongfeng B180 gắn cẩu KS1056, cần gác dọc trên thùng lửng",
+     "h3": "Cần xếp gọn phía trước thùng",
+     "doan": "Sáu đốt lồng vào nhau nên khi thu lại, cần chỉ che đoạn đầu thùng. Hàng cao xếp lùi về sau, chừa lối cho móc hạ xuống."
+    }
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Nhích ra 1,6 mét, cẩu nhẹ đi 2,7 tấn",
+   "doan": [
+    "Nhiều chủ xe mới nghe “5 tấn” là nghĩ kiện 4 tấn chỗ nào cũng nhấc được. Bốn mốc của KS1056 cho thấy ngược lại:"
+   ],
+   "thanh": [
+    {
+     "so": 5000,
+     "nhan": "5.000 kg",
+     "chu": "ở tầm 2,4 m"
+    },
+    {
+     "so": 2300,
+     "nhan": "2.300 kg",
+     "chu": "ở tầm 4,0 m"
+    },
+    {
+     "so": 900,
+     "nhan": "900 kg",
+     "chu": "ở tầm 8,0 m"
+    },
+    {
+     "so": 250,
+     "nhan": "250 kg",
+     "chu": "ở tầm 15,5 m"
+    }
+   ],
+   "sau": [
+    "Tầm với đo từ tâm trụ cẩu, không phải từ thành xe. Xe rộng khoảng 2,5 m thì tâm trụ đã cách mép thùng chừng 1,25 m, nên kiện đặt cách thành xe hơn 1 m là hết mức 5 tấn.",
+    "Đổi lại, ở 8 m nó còn 900 kg và vẫn đi tiếp được tới 15,5 m. Bó tôn, thùng đèn, tủ điện nhỏ nằm gọn trong khoảng này."
+   ],
+   "nguon": "Bảng nâng của cẩu KS1056. Lắp lên xe rồi thì tải thật thấp hơn hoặc bằng số này, tùy đất cứng hay mềm, chân mở hết chưa và cần quay về phía nào."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Món nào nhấc được, đặt được xa tới đâu?",
+   "doan": "Lấy khối lượng món hàng, cộng móc và dây, rồi tìm dòng vừa đủ.",
+   "ten": "Tra nhanh cho KS1056",
+   "cot": [
+    "Hàng cả dây móc",
+    "Giữ trong tầm",
+    "Ví dụ"
+   ],
+   "hang": [
+    [
+     "Tới 5.000 kg",
+     "2,4 m",
+     "Kiện máy sát hông xe"
+    ],
+    [
+     "Tới 2.300 kg",
+     "4,0 m",
+     "Máy phát, pallet nặng"
+    ],
+    [
+     "Tới 900 kg",
+     "8,0 m",
+     "Bó xà gồ, tủ điện"
+    ],
+    [
+     "Tới 250 kg",
+     "15,5 m",
+     "Cần đèn, tấm lợp lẻ"
+    ]
+   ],
+   "nguon": "Theo bốn mốc sức nâng của KS1056. Ví dụ để hình dung, luôn cân hàng thật.",
+   "sau": [
+    "Món 500 kg nằm giữa hai dòng cuối, bảng này không cho biết đặt xa được bao nhiêu. Đừng đoán, đọc biểu đồ dán trên cẩu hoặc gọi chúng tôi tra."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Hàng nhẹ nhưng phải đưa qua tường, qua mương? Nhắn trọng lượng và khoảng cách để biết KS1056 làm được không.",
+   "zalo": "Hỏi tầm với"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Dongfeng B180 và KS1056",
+   "ten": "Dongfeng B180 4×2 · Kanglim KS1056",
+   "nhom": [
+    [
+     "XE DONGFENG B180",
+     [
+      [
+       "Công thức bánh xe",
+       "4×2, 2 chân"
+      ],
+      [
+       "Cabin",
+       "D530, lật được, 3 chỗ, điều hòa, kính điện, khóa trung tâm"
+      ],
+      [
+       "Máy",
+       "ISB180-50, Euro 5, phun dầu điện tử"
+      ],
+      [
+       "Dung tích",
+       "5.900 cm³, xi-lanh 102 × 130 mm"
+      ],
+      [
+       "Công suất",
+       "180 PS tại 2.300 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "700 N.m tại 1.500 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "8JS85TE-C, 8 số tiến, 2 số lùi, đồng tốc"
+      ],
+      [
+       "Ly hợp",
+       "Đĩa đơn ma sát khô, dẫn động thủy lực"
+      ],
+      [
+       "Cầu trước / cầu sau",
+       "Chịu tải 7 tấn / 13 tấn, tỷ số cầu sau 5,29"
+      ],
+      [
+       "Treo",
+       "Nhíp lá, giảm chấn thủy lực"
+      ],
+      [
+       "Lốp",
+       "10.00R20 bố thép, 7 quả kể cả dự phòng"
+      ],
+      [
+       "Phanh, lái",
+       "Tang trống khí nén. Trục vít – ê cu bi, trợ lực thủy lực"
+      ],
+      [
+       "Thùng nhiên liệu",
+       "200 lít"
+      ],
+      [
+       "Tốc độ lớn nhất / leo dốc",
+       "85,27 km/h / 42,9%"
+      ]
+     ]
+    ],
+    [
+     "CẨU KANGLIM KS1056, HÀN QUỐC",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "5.000 kg ở tầm 2,4 m"
+      ],
+      [
+       "Tầm với / chiều cao làm việc",
+       "15,5 m / 17,6 m"
+      ],
+      [
+       "Cần",
+       "Lục giác, 6 đốt"
+      ],
+      [
+       "Ra cần",
+       "11,73 m trong 30 giây"
+      ],
+      [
+       "Nâng cần",
+       "1° – 76° trong 13 giây"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 2,5 vòng/phút, hộp trục vít"
+      ],
+      [
+       "Cáp tời",
+       "Ø10 mm × 160 m, nâng 14 m/phút"
+      ],
+      [
+       "Bơm, áp suất",
+       "60 lít/phút, 200 kg/cm²"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "90 lít"
+      ],
+      [
+       "Chân chống trước",
+       "Kiểu chéo, mở 5,0 m"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Dongfeng B180 gắn KS1056 tại VietNhatCorp, chân chống theo catalogue Kanglim.",
+   "sau": [
+    "Khối lượng hàng được chở và kích thước lòng thùng thay đổi theo bản thùng đặt đóng, đọc trên giấy chứng nhận của đúng xe. Để có mốc, xe B180 gắn cẩu KS1256G-II lớn hơn chở 4.500 kg."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Thêm tiền lên KS1256G-II thì được gì?",
+   "doan": "Cùng xe B180, chúng tôi có bản lắp cẩu nhóm 7 tấn. So hai cây cẩu 6 đốt của Kanglim:",
+   "ten": "KS1056 và KS1256G-II",
+   "cot": [
+    "Mục so",
+    "KS1056",
+    "KS1256G-II"
+   ],
+   "hang": [
+    [
+     "Sức nâng lớn nhất",
+     "5.000 kg",
+     "6.600 kg"
+    ],
+    [
+     "Tầm với",
+     "15,5 m",
+     "18,7 m"
+    ],
+    [
+     "Chiều cao làm việc",
+     "17,6 m",
+     "21,7 m"
+    ],
+    [
+     "Áp suất dầu",
+     "200 kg/cm²",
+     "230 kg/cm²"
+    ],
+    [
+     "Thùng dầu",
+     "90 lít",
+     "120 lít"
+    ],
+    [
+     "Chân trước mở",
+     "5,0 m",
+     "5,7 m"
+    ]
+   ],
+   "nguon": "Catalogue Kanglim và hồ sơ hai cẩu tại VietNhatCorp.",
+   "sau": [
+    "Việc của anh chị nằm trong khoảng 15 m và dưới 5 tầng nhà thì KS1056 đủ, lại đứng vừa chỗ hẹp hơn 70 cm. Hay gặp mái cao gần 20 m thì nên lên luôn cây lớn, đổi cẩu sau này tốn hơn nhiều."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Người ta dùng xe này làm gì",
+   "the": [
+    [
+     "Thợ mái, thợ khung thép nhẹ",
+     "Đưa từng bó tôn, xà gồ lên mái nhà 3–4 tầng. Bó nhỏ dưới 900 kg để đặt sâu tới 8 m."
+    ],
+    [
+     "Đội chiếu sáng, biển báo",
+     "Đứng một làn, với qua dải phân cách. Nhớ đặt cọc tiêu vì chân chống lấn ra ngoài thân xe."
+    ],
+    [
+     "Cửa hàng vật liệu",
+     "Hạ gạch, xi măng xuống sát xe. Pallet trên 2,3 tấn thì phải hạ trong vòng chưa tới 4 m."
+    ],
+    [
+     "Xưởng cơ khí nhỏ",
+     "Chở tủ điện, máy phát nhỏ rồi tự bốc xuống. Máy 5 tấn chỉ nhấc sát hông xe, không với thêm được."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Xe 2 chân ra chân chống thế nào cho khỏi chao?",
+   "doan": [
+    "Xe 2 chân nhẹ hơn xe 3, 4 chân, nên cần vươn xa là thấy xe nghiêng ngay. KS1056 có chân trước kiểu chéo mở 5,0 m. Khi đỗ, chừa bề ngang khoảng 5,5 m để người còn đi lại được.",
+    "Trình tự nên giữ: kéo phanh tay, chèn bánh sau, mở chân hết cỡ, kê gỗ dưới đế, rồi mới gạt bơm cẩu. Nhựa đường mới rải hoặc đất vừa mưa thì đế dễ lún, đứng cẩu một lúc phải xuống xem lại.",
+    "Bơm cẩu cần 60 lít/phút, thùng dầu chỉ 90 lít. Làm liên tục giữa trưa hè nên có quãng nghỉ cho dầu nguội."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Đồ an toàn nào có sẵn, món nào phải đặt thêm?",
+   "ten": "Trang bị trên cẩu KS1056",
+   "nhom": [
+    [
+     "CÓ SẴN",
+     [
+      [
+       "Kim báo góc cần",
+       "Nhìn góc 1° – 76° để tra sức nâng"
+      ],
+      [
+       "Van an toàn thủy lực",
+       "Xả dầu khi áp suất vượt mức 200 kg/cm²"
+      ],
+      [
+       "Van cân bằng",
+       "Giữ xi-lanh, cần không tụt nhanh khi đang treo hàng"
+      ],
+      [
+       "Phanh tời, phanh toa tự động",
+       "Thả tay là tời và toa dừng"
+      ],
+      [
+       "Chốt khóa toa",
+       "Gài khi chạy đường, tránh cần tự quay"
+      ],
+      [
+       "Lưỡi gà ở móc",
+       "Chặn dây cáp tuột khỏi móc"
+      ],
+      [
+       "Ghế trên cao",
+       "Người lái cẩu nhìn được cả hai bên thùng"
+      ]
+     ]
+    ],
+    [
+     "CHỌN THÊM",
+     [
+      [
+       "Còi cảnh báo quá tải",
+       "Kêu khi hàng vượt giới hạn, nên có nếu hay làm ở tầm xa"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Danh mục theo hồ sơ cẩu KS1056 trên xe Dongfeng B180.",
+   "sau": [
+    "Van an toàn không thay được việc tra bảng. Ở tầm xa, xe 2 chân có thể nghiêng trước khi áp suất dầu lên tới mức van xả."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Tự hỏi bốn câu trước khi gọi",
+   "cau": [
+    "Món nặng nhất phải đặt ở 8 m có quá 900 kg không?",
+    "Mái hoặc cột cao nhất có quá 17,6 m không, đã trừ dây buộc chưa?",
+    "Lề đường, sân có đủ 5 m để mở chân không?",
+    "Một tuần có mấy lần phải nhấc trên 2 tấn?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng làm thế này",
+   "muc": [
+    "Ra đủ 6 đốt để lấy kiện 300 kg ở cuối tầm. Giới hạn là 250 kg.",
+    "Đứng dưới cần hoặc dưới hàng lúc đang quay toa.",
+    "Đưa cần lại gần đường dây điện khi chưa hỏi điện lực phải cách bao xa.",
+    "Cho xe chạy khi chưa gài chốt toa và chưa ngắt bơm cẩu."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Mẫu gần nhất với xe này",
+   "link": [
+    [
+     "/products/dongfeng-b180-gan-cau-kanglim-ks1256g-ii-7-tan",
+     "Cùng xe, cẩu lớn hơn",
+     "Dongfeng B180 gắn KS1256G-II"
+    ],
+    [
+     "/products/b180-gan-cau-scs524-5-tan",
+     "Cùng xe, cẩu 4 đốt",
+     "Dongfeng B180 gắn Soosan SCS524"
+    ],
+    [
+     "/products/xe-tai-chenglong-m3-gan-cau-kanglim-7-tan-ks1256g",
+     "Máy 200 mã lực",
+     "Chenglong M3 gắn KS1256G-II"
+    ],
+    [
+     "/products/chenglong-gan-kanglim-ks2056t-s",
+     "Lên xe 3 chân",
+     "Chenglong gắn KS2056T-S 8 tấn"
+    ],
+    [
+     "/blogs/news/chon-cau-kanglim-theo-tai-trong",
+     "Chọn cỡ cẩu",
+     "Chọn cẩu Kanglim theo tải trọng"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-5-tan",
+     "Các xe cùng cỡ",
+     "Xe tải gắn cẩu 5 tấn"
+    ],
+    [
+     "/collections/kanglim",
+     "Mọi cỡ Kanglim",
+     "Xe tải gắn cẩu Kanglim"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-tai-gan-cau-kanglim",
+     "Tham khảo ngân sách",
+     "Bảng giá xe gắn cẩu Kanglim"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Giấy phép, kiểm định",
+     "Đăng kiểm xe tải gắn cẩu"
+    ],
+    [
+     "/pages/cau-kanglim",
+     "Đọc tem cẩu",
+     "Tổng quan cẩu Kanglim"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Thắc mắc quanh B180 gắn KS1056",
+   "cau": [
+    [
+     "Cẩu 5 tấn 6 đốt khác gì cẩu 5 tấn 4 đốt?",
+     "Sáu đốt với xa hơn nhiều, KS1056 tới 15,5 m. Bù lại cẩu nặng hơn, nhiều khớp trượt phải bôi mỡ hơn. Chỉ bốc xếp sát xe thì 4 đốt là đủ."
+    ],
+    [
+     "Có dùng xe này nâng người lên lắp đèn được không?",
+     "Không được đứng trên móc hay trên hàng. Muốn đưa người lên cao phải dùng thiết bị có hồ sơ nâng người, chúng tôi có dòng xe nâng người riêng."
+    ],
+    [
+     "Máy 180 PS chở nặng lên dốc nổi không?",
+     "Hồ sơ xe ghi khả năng leo dốc 42,9%, mô-men 700 N.m. Đủ tải trên dốc dài thì chạy số thấp, đừng ép số cao cho máy ì."
+    ],
+    [
+     "Còi báo quá tải có sẵn không?",
+     "Trên KS1056 đây là món chọn thêm. Có sẵn kim báo góc cần, van an toàn, van cân bằng, phanh tời và phanh toa tự động, chốt khóa toa, lưỡi gà ở móc. Nên đặt thêm còi ngay khi mua."
+    ],
+    [
+     "Giá bao nhiêu?",
+     "Tùy thùng và đồ lắp thêm nên chúng tôi báo theo cấu hình. Vay được 70–80% trong tối đa 60 tháng, giấy tờ trọn gói khoảng 7–15 ngày."
+    ],
+    [
+     "Mua rồi hỏng ở tỉnh thì gọi ai?",
+     "Xe nền vào trạm Dongfeng, phần cẩu gọi số của chúng tôi. Xe bán kèm CO/CQ, lúc giao có kỹ thuật hướng dẫn đọc biểu đồ tải và bảo dưỡng dầu."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cần với xa hay cần nhấc nặng?",
+   "phu": "Nói một việc anh chị làm nhiều nhất trong tuần, chúng tôi trả lời KS1056 đủ hay chưa.",
+   "tags": "Dongfeng B180 gắn cẩu Kanglim KS1056 | xe cẩu 5 tấn 6 đốt | Kanglim KS1056 | Dongfeng B180 gắn cẩu 5 tấn",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
