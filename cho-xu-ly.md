@@ -82,6 +82,8 @@
 - UD Croner gắn Tadano: đọc tem cẩu (ZE304, 305 hay 306), lòng thùng, tải, khí thải. Hyundai W11SL gắn UR-V344: tự trọng trên giấy. JAC N900 gắn SCS334: hồ sơ ghi 7.580 kg, cộng ra 7.480 kg.
 - JAC N900 gắn SCS334 có phép chia giá theo tấn (1,2 / 1,6 / 1,6 tỷ của N900, M3, B180): đổi giá thì sửa.
 - N270 gắn SCS746L giá 2,4 tỷ, cao hơn KL270 cabin mới (2,265 đến 2,315 tỷ): xem lại giá. Cần ảnh thật cabin cũ.
+- Xe phun nước Howo: máy WP4.1NQ190E61 mô-men 950 hay 680 Nm (bài không ghi); áp suất hai bơm QZF trong hồ sơ vô lý (1,5 và 4,5 MPa, đã bỏ); hộp số HW08C 6 hay 8 số; máy WP25Q151E62 ghi 2.289 cm³. Foton 8,8 khối: mã bơm, lưu lượng, tầm súng, hộp số, khí thải. Chenglong 6 và 8 khối: số chỗ ngồi.
+- Ảnh sạch (không lộ số tạm, giấy trên kính) cho xe phun nước Chenglong 8 khối, Howo 9,2 khối, Foton 8,8 khối. Ảnh lộ số T12-687.33, T12-920.23 nên gỡ khỏi thư viện.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)

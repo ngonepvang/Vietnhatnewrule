@@ -1,0 +1,419 @@
+{
+ "url": "/products/xe-phun-nuoc-rua-duong-chenglong-8-khoi",
+ "type": "product",
+ "id": "1078634220",
+ "breadcrumb": [
+  [
+   "/collections/xe-mt",
+   "Xe môi trường"
+  ],
+  [
+   "/collections/xe-phun-nuoc-rua-duong",
+   "Xe phun nước rửa đường"
+  ],
+  "Chenglong 8 khối L3 WLW5140GSSLZ"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Xe rỗng nặng 5,6 tấn, chở được 8 tấn nước",
+   "so": [
+    [
+     "8.000",
+     "lít",
+     "Nước được chở"
+    ],
+    [
+     "13,8",
+     "tấn",
+     "Khối lượng toàn bộ"
+    ],
+    [
+     "160",
+     "HP",
+     "Yuchai 4 xi lanh, Euro 5"
+    ],
+    [
+     "8,95",
+     "m",
+     "Dài toàn xe"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe phun nước rửa đường Chenglong 8 khối L3</strong> mang mã WLW5140GSSLZ, 2 chân, cabin L3, máy Yuchai 160HP. Xe dành cho người cần gần 9 khối nước mỗi chuyến nhưng đường bằng, không muốn trả tiền cho máy 6 xi lanh.",
+    "Đổi lại có một chỗ nhiều người không để ý: xe này dài hơn cả bản Chenglong 9 khối. Bãi đỗ hoặc ngã rẽ chật thì đọc kỹ phần chiều dài bên dưới rồi hãy đặt cọc."
+   ],
+   "ten_hop": "Chọn bản 8 khối khi",
+   "ten_khong": "Bỏ qua khi",
+   "hop": [
+    "Đường nhựa, đường khu công nghiệp ít dốc",
+    "Đang chạy xe 6 khối và phải quay về lấy nước nhiều",
+    "Muốn xe nhẹ, máy 4 xi lanh dễ chăm"
+   ],
+   "khong": [
+    "Đèo dốc dài, công trường dốc phải chở đầy",
+    "Ngã rẽ hẹp, sân quay đầu ngắn",
+    "Gói thầu ghi từ 9 m³ trở lên"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Mỗi ký xe chở được 1,43 ký nước",
+   "doan": [
+    "Lấy lượng nước chia cho cân nặng xe rỗng, ta biết bao nhiêu phần dầu đang dùng để chở nước, bao nhiêu phần để chở sắt. Ba bản Chenglong 2 chân ra như sau:"
+   ],
+   "thanh": [
+    {
+     "so": 1.43,
+     "nhan": "1,43 kg nước",
+     "chu": "bản 8 khối L3, xe rỗng 5.605 kg"
+    },
+    {
+     "so": 1.27,
+     "nhan": "1,27 kg nước",
+     "chu": "bản 6 khối L3, xe rỗng 4.810 kg"
+    },
+    {
+     "so": 1.26,
+     "nhan": "1,26 kg nước",
+     "chu": "bản 9 khối M3, xe rỗng 7.005 kg"
+    }
+   ],
+   "sau": [
+    "So với bản 9 khối, xe nhẹ hơn 1,4 tấn mà chỉ chở ít hơn 800 lít. Lúc quay về lấy nước, xe kéo theo ít sắt hơn hẳn. Tuyến lấy nước càng xa, phần chạy rỗng càng nhiều thì điểm này càng có giá.",
+    "Xe nhẹ cũng có mặt trái: mức tổng tải dừng ở 13,8 tấn, không còn phần dư. Cần chở thêm nước hoặc đồ thì phải lên bản M3, tổng tải 16 tấn, lốp 10.00R20."
+   ],
+   "nguon": "Phép chia: 8.000 ÷ 5.605; 6.100 ÷ 4.810; 8.800 ÷ 7.005. Khối lượng theo thông số từng xe trên vietnhatcorp.net."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Ít nước hơn bản 9 khối, sao lại dài hơn?",
+   "doan": "Bồn bản 8 khối thấp và thon, cao 1,12 m, nên phải kéo dài 5 m mới đủ nước. Thân xe dài theo:",
+   "thanh": [
+    {
+     "so": 8.95,
+     "nhan": "8,95 m",
+     "chu": "Chenglong 8 khối L3"
+    },
+    {
+     "so": 7.975,
+     "nhan": "7,98 m",
+     "chu": "Chenglong 9 khối M3"
+    },
+    {
+     "so": 7.18,
+     "nhan": "7,18 m",
+     "chu": "Chenglong 6 khối L3"
+    }
+   ],
+   "sau": [
+    "Bồn thấp có cái lợi: xe chỉ cao 2,79 m, nước nằm sát khung. Cái dở là cua chữ T trong nội khu cần thêm gần 1 m so với bản 9 khối. Cách thử rẻ nhất là đặt hai cọc tiêu cách nhau 9 m ngay chỗ quay đầu, rồi nhìn xem còn bao nhiêu sân."
+   ],
+   "nguon": "Chiều dài toàn xe theo thông số từng mẫu."
+  },
+  {
+   "loai": "goi",
+   "cau": "Chỗ quay đầu của anh chị rộng dài mấy mét? Nhắn số đo, chúng tôi xem 8,95 m có lọt không.",
+   "zalo": "Gửi số đo bãi"
+  },
+  {
+   "loai": "luoi",
+   "h2": "6, 8 hay 9 khối: đọc bảng này trước",
+   "ten": "Ba xe phun nước Chenglong 2 chân",
+   "cot": [
+    "Mục",
+    "6 khối L3",
+    "8 khối L3",
+    "9 khối M3"
+   ],
+   "hang": [
+    [
+     "Nước được chở",
+     "6.100 lít",
+     "8.000 lít",
+     "8.800 lít"
+    ],
+    [
+     "Máy",
+     "4 xi lanh, 160HP",
+     "4 xi lanh, 160HP",
+     "6 xi lanh, 200HP"
+    ],
+    [
+     "Tổng tải",
+     "11.200 kg",
+     "13.800 kg",
+     "16.000 kg"
+    ],
+    [
+     "Mã lực mỗi tấn",
+     "14,3",
+     "11,6",
+     "12,5"
+    ],
+    [
+     "Lốp",
+     "8.25R16",
+     "8.25R20",
+     "10.00R20"
+    ],
+    [
+     "Bề ngang",
+     "2.300 mm",
+     "2.500 mm",
+     "2.500 mm"
+    ]
+   ],
+   "nguon": "Số liệu theo thông số từng xe. Mã lực mỗi tấn = công suất chia tổng tải.",
+   "sau": [
+    "Cột giữa có số mã lực mỗi tấn thấp nhất, đó là chỗ phải trả giá. Đường bằng không thấy khác. Gặp dốc cầu vượt lúc đầy bồn thì về số sớm, đừng chờ máy ì mới sang."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đổ đủ 8.000 lít có quá tải không?",
+   "doan": [
+    "Không, nhưng vừa khít. Xe 5.605 kg, nước 8.000 kg, ba người 195 kg, cộng lại đúng 13.800 kg ghi trên hồ sơ. Đi hai người thì còn dư 65 kg cho vòi và đồ nghề.",
+    "Vì vậy đừng đóng thêm thùng sắt sau cabin. Muốn mang bộ dụng cụ nặng 100 kg thì bớt nước tương ứng, mỗi ký đồ là một lít nước."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Chenglong L3 bồn 8 m³",
+   "ten": "Chenglong WLW5140GSSLZ, 4×2",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Mã xe, cabin",
+       "WLW5140GSSLZ, cabin L3"
+      ],
+      [
+       "Động cơ",
+       "Yuchai YC4S160-50, 4 kỳ, 4 xi lanh thẳng hàng, tăng áp, Euro 5"
+      ],
+      [
+       "Công suất",
+       "160HP (118 kW)"
+      ],
+      [
+       "Hộp số",
+       "8 số tiến, 2 số lùi, 2 tầng"
+      ],
+      [
+       "Lốp",
+       "8.25R20, 6 lốp chính và 1 dự phòng"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "111 km/h"
+      ],
+      [
+       "Leo dốc lớn nhất",
+       "29%"
+      ],
+      [
+       "Khoảng sáng gầm",
+       "200 mm"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG, KÍCH THƯỚC",
+     [
+      [
+       "Khối lượng bản thân",
+       "5.605 kg"
+      ],
+      [
+       "Tải cho phép",
+       "8.000 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "13.800 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "8.950 × 2.500 × 2.790 mm"
+      ]
+     ]
+    ],
+    [
+     "BỒN VÀ BỘ PHUN",
+     [
+      [
+       "Dung tích",
+       "8 m³ (8.000 lít)"
+      ],
+      [
+       "Kích thước bồn",
+       "5.000/4.920 × 1.840 × 1.120 mm"
+      ],
+      [
+       "Vật liệu",
+       "Thép dày 5 mm, 1 khoang có vách ngăn hở"
+      ],
+      [
+       "Bơm",
+       "9,25 kW, 40 m³/h, 0,6 MPa, cột áp 50 m, 1.450 vòng/phút, hút và đẩy"
+      ],
+      [
+       "Phun trước",
+       "2 súng, chỉnh được góc và hướng"
+      ],
+      [
+       "Phun sau",
+       "4 bép nước, 1 súng tầm xa có bệ đứng"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: thông số Chenglong L3 WLW5140GSSLZ. Khi nhận xe, đối chiếu lại với giấy chứng nhận và nhãn trên bơm.",
+   "sau": [
+    "Cụm phun trước và sau chạy riêng hoặc cùng lúc được. Bơm 40 m³/h hút đầy bồn khoảng 12 phút, nguồn nước thấp thì lâu hơn."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Đường nào hợp với thân xe dài?",
+   "the": [
+    [
+     "Trục chính khu công nghiệp",
+     "Đường thẳng, ngã tư rộng. Chạy một chiều hết lô rồi mới vòng lại, đỡ phải quay đầu giữa đường."
+    ],
+    [
+     "Khu đô thị mới",
+     "Phun ẩm đường công vụ trước giờ xe tải vào. Tránh đưa xe vào ngõ cụt chưa làm chỗ quay."
+    ],
+    [
+     "Đường vành đai trồng cây",
+     "Súng sau tưới tán cao, bép thấp tưới bồn hoa. Xe thấp nên đi dưới cành cây dễ hơn."
+    ],
+    [
+     "Bãi kho, bãi phế liệu",
+     "Giữ sẵn bồn đầy để làm mát, dập đám cháy nhỏ. Cháy lớn vẫn phải gọi 114."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn việc nên làm khi xem xe",
+   "cau": [
+    "Kéo thước đo từ cản trước tới cản sau: có đúng quanh 8,95 m không?",
+    "Nhìn từ sau: phần đuôi thò ra sau bánh bao nhiêu, vào cua có quét vỉa không?",
+    "Gạt đủ hai tầng số khi xe chở đầy: vào số có nặng, có kêu không?",
+    "Mở nắp bồn soi đèn: vách ngăn hàn kín mép, sơn trong có chỗ nào phồng không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Thân dài, máy 160HP: tránh mấy lỗi này",
+   "muc": [
+    "Lấy đà lao lên dốc khi đầy nước. Hết đà giữa dốc là phải sang số lúc nặng nhất.",
+    "Đánh lái sát mép vỉa rồi quên phần đuôi. Sàn sau và cụm bép quẹt trước tiên.",
+    "Thay lốp khác cỡ 8.25R20 cho rẻ. Tải và tốc độ không còn đúng hồ sơ.",
+    "Để bơm quay khô trong lúc chờ nước về. Phớt nóng rồi rò."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người mua bản 8 khối thường hỏi",
+   "cau": [
+    [
+     "Khác bản 6 khối những gì ngoài cái bồn?",
+     "Dài hơn 1,77 m, rộng hơn 20 cm, lốp lên vành 20 inch, tổng tải từ 11,2 lên 13,8 tấn. Máy thì cùng một loại Yuchai 160HP."
+    ],
+    [
+     "Sao không lấy luôn bản 9 khối M3?",
+     "Nếu đường có dốc hoặc bãi ngắn thì nên lấy M3. Bản 8 khối hợp khi đường bằng, đủ rộng và anh chị muốn xe nhẹ."
+    ],
+    [
+     "Hộp số hai tầng dùng thế nào?",
+     "Tầng chậm để bò khi đang phun, tầng nhanh để chạy giữa các tuyến. Đổi tầng lúc xe chưa quá đà, lái mới nên tập vài vòng ở bãi trống."
+    ],
+    [
+     "Thép bồn dày bao nhiêu, mấy khoang?",
+     "Dày 5 mm, một khoang, bên trong có vách ngăn hở. Nước vẫn đi qua vách nên khi còn nửa bồn phải phanh từ từ."
+    ],
+    [
+     "Bằng lái hạng nào thì chạy được?",
+     "Hạng C. Tổng tải 13,8 tấn đã quá mức 7,5 tấn của C1."
+    ],
+    [
+     "Vay ngân hàng và làm biển ra sao?",
+     "Vay được 70–80%, dài nhất 60 tháng, tùy hồ sơ. Đăng ký, đăng kiểm trọn gói thường 7–15 ngày. Giá đổi theo đợt xe, hỏi qua 0918 666 480."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nếu 8 khối chưa đúng ý",
+   "link": [
+    [
+     "/products/xe-phun-nuoc-rua-duong-chenglong-6-khoi",
+     "Ngắn hơn 1,77 m, hẹp hơn",
+     "Xe phun nước Chenglong 6 khối L3"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-chenglong-9-khoi",
+     "Máy 6 xi lanh, lốp lớn",
+     "Xe phun nước Chenglong 9 khối M3"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-howo-9-2-khoi",
+     "Gầm cao, vào công trường",
+     "Xe phun nước Howo 9,2 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-foton-8-8-khoi",
+     "Máy 6 xi lanh 220HP",
+     "Xe phun nước Foton 8,8 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-dongfeng-9-khoi",
+     "Đường nhiều dốc",
+     "Xe phun nước Dongfeng 9 khối 260HP"
+    ],
+    [
+     "/blogs/news/so-sanh-xe-phun-nuoc-9-khoi-chenglong-howo-dongfeng-foton",
+     "Xem cả nhóm trên một bảng",
+     "So sánh các xe phun nước 9 khối"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-tuoi-nuoc-rua-duong-va-kinh-nghiem-chon",
+     "Chọn cỡ bồn theo tuyến",
+     "Kinh nghiệm chọn xe tưới nước"
+    ],
+    [
+     "/pages/xe-tuoi-nuoc-rua-duong",
+     "Bồn, bơm, bép là gì",
+     "Cẩm nang xe tưới nước rửa đường"
+    ],
+    [
+     "/collections/xe-phun-nuoc-rua-duong",
+     "Các cỡ khác",
+     "Danh mục xe phun nước rửa đường"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Bãi của anh chị có chứa nổi xe gần 9 mét?",
+   "phu": "Gửi ảnh cổng, chỗ quay đầu và độ dốc tuyến. Bản 6 hoặc 9 khối hợp hơn thì chúng tôi nói ngay.",
+   "ly_do": [
+    "Gửi giấy chứng nhận và bản vẽ trước khi ký",
+    "CO/CQ, hồ sơ đăng kiểm đầy đủ",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Hướng dẫn chạy bơm, PTO, van phun tận nơi"
+   ],
+   "tags": "xe phun nước rửa đường Chenglong 8 khối L3 | WLW5140GSSLZ | Yuchai YC4S160-50 | xe tưới nước 8 khối",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
