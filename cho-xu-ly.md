@@ -60,6 +60,9 @@
 - Kanglim: Chenglong M3 gắn KS1256G-II cần tự trọng đúng (hồ sơ 11.305 kg cộng 4.800 kg vượt 16 tấn); Chenglong LZ1340 gắn KS5206 cần tự trọng, tải, thùng; Dongfeng B180 gắn KS1056 cần tải, thùng; UD CGE 350 cần ảnh đúng xe.
 - Giá HOWO TX350 (3,14 tỷ) và Dongfeng DFH1310A3 gắn KS3105 (3,11 tỷ) đang ghi đã gồm VAT 8%: rà lại mức thuế suất VAT áp dụng từ 01/01/2027.
 - Soosan SCS1516S: chưa có bảng tải của hãng (đang lấy từ hai trang bán hàng). KL340, L315, LZ1340: giấy chứng nhận. Hino FL8JW: tự trọng. Giá 3 tỷ của Hino FL8JW, UD CGE350 cao hơn khung 2,25–2,85 tỷ trên /pages/cau-soosan: xác nhận.
+- Dongyang SS3506: Chenglong 5 chân cần giấy (tự trọng, tải, số số lùi); UD Quester 8x4 cần lòng thùng, tự trọng; N270 gắn SS2036 cần giấy; Hino FL8JT7A cần giấy còn hiệu lực (bản hiện có cấp 2020). Bơm SS3506: VIPEC 113,5, hãng 126 L/phút.
+- Trang N270 gắn SS2036: đã bỏ dự án 'Công ty Xây lắp Phúc Minh, 02 xe, 2023' vì chưa có gì chứng minh. Chủ web xác nhận thì thêm lại.
+- Đổi giá nhóm SS3506 (3,25 / 3,35 / 3,45 / 4,1 tỷ) thì sửa cả phép chia ở trang UD Quester 8x4.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)

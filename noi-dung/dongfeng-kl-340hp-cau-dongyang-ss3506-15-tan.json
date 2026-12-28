@@ -1,0 +1,504 @@
+{
+ "url": "/products/dongfeng-kl-340hp-cau-dongyang-ss3506-15-tan",
+ "type": "product",
+ "id": "1074784456",
+ "breadcrumb": [
+  [
+   "/collections/dongyang",
+   "Xe tải gắn cẩu Dongyang"
+  ],
+  "Dongfeng KL 340HP gắn cẩu SS3506"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cabin KL giường nằm, máy 340 PS, giấy chứng nhận ghi rõ tải từng trục",
+   "so": [
+    [
+     "340",
+     "PS",
+     "Cummins ISL9.5, Euro 5"
+    ],
+    [
+     "8.450",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "400",
+     "lít",
+     "Bình dầu nhôm"
+    ],
+    [
+     "3,35",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Xe đi từ Hà Nội vào Tây Nguyên cẩu ba ngày rồi quay ra thì người lái cần chỗ ngủ, máy cần đủ sức qua đèo. <strong>Dongfeng KL 340HP gắn cẩu Dongyang SS3506 15 tấn</strong> làm cho kiểu việc đó: cabin đời mới có giường, máy 251 kW, bình dầu 400 lít, thùng lửng dài 8,2 m.",
+    "Xe 4 chân 8×4, tổng tải 30 tấn, giá tham khảo khoảng 3,35 tỷ đồng. Hàng được chở 8.450 kg, không nhiều, nên cách xếp hàng trên thùng phải đúng. Ngay bên dưới chỉ rõ nên xếp ở đâu."
+   ],
+   "ten_hop": "Chọn KL 340HP nếu",
+   "hop": [
+    "Công trình rải khắp nhiều tỉnh, hay ngủ lại xe",
+    "Tuyến có đèo, chạy đầy tải",
+    "Cần xe mới, giấy theo QCVN 09:2024"
+   ],
+   "ten_khong": "Chọn xe khác nếu",
+   "khong": [
+    "Mỗi chuyến cần chở trên 8,5 tấn",
+    "Cổng, hầm chỉ cao đúng 4 m",
+    "Chỉ làm quanh thành phố, tối nào cũng về bãi"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Thùng chưa có gì, hai trục trước đã dùng gần 89% sức",
+   "doan": [
+    "Cẩu đứng ngay sau cabin, đè lên hai trục lái. Chia khối lượng lúc xe không hàng cho mức tối đa của từng trục trên giấy chứng nhận:"
+   ],
+   "thanh": [
+    {
+     "so": 88.8,
+     "nhan": "88,8%",
+     "chu": "mỗi trục trước: 6.190 trên 6.970 kg"
+    },
+    {
+     "so": 56.3,
+     "nhan": "56,3%",
+     "chu": "mỗi trục sau: 4.520 trên 8.030 kg"
+    }
+   ],
+   "sau": [
+    "Mỗi trục trước chỉ còn nhận thêm 780 kg, mỗi trục sau còn 3.510 kg. Kiện nặng mà đặt sát trụ cẩu cho tiện thì trục trước vượt mức, dù cân cả xe vẫn chưa tới 30 tấn.",
+    "Từ các số trên chúng tôi tính ngược ra: khi chở đủ 8.450 kg, trọng tâm hàng nên nằm trước điểm giữa hai cầu sau khoảng 1,1 m. Lấy sơn kẻ một vạch lên bửng ở chỗ đó, thợ bốc hàng nhìn vạch mà đặt."
+   ],
+   "nguon": "Tải trục theo giấy chứng nhận 11666/NVICC09-01/26-00. Vị trí 1,1 m là ước lượng từ khoảng cách trục, dùng để xếp hàng, không thay cho cân trục."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Từng trục gánh bao nhiêu, còn dư bao nhiêu",
+   "ten": "Phân bố khối lượng Dongfeng KL 340HP gắn SS3506",
+   "cot": [
+    "Trục",
+    "Không hàng",
+    "Tối đa",
+    "Còn nhận thêm"
+   ],
+   "hang": [
+    [
+     "Trục 1",
+     "6.190 kg",
+     "6.970 kg",
+     "780 kg"
+    ],
+    [
+     "Trục 2",
+     "6.190 kg",
+     "6.970 kg",
+     "780 kg"
+    ],
+    [
+     "Trục 3",
+     "4.520 kg",
+     "8.030 kg",
+     "3.510 kg"
+    ],
+    [
+     "Trục 4",
+     "4.520 kg",
+     "8.030 kg",
+     "3.510 kg"
+    ],
+    [
+     "Cả xe",
+     "21.420 kg",
+     "30.000 kg",
+     "8.580 kg"
+    ]
+   ],
+   "nguon": "Giấy chứng nhận kiểu loại 11666/NVICC09-01/26-00. Phần 8.580 kg gồm 8.450 kg hàng và 130 kg của hai người trên cabin.",
+   "sau": [
+    "Lốp trước là lốp đơn, trục lái luôn nặng nên áp suất phải xem mỗi sáng. Lắp thêm cần phụ, tời phụ hay thùng đồ sau cabin đều ăn vào khoảng 780 kg hiếm hoi này."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Kiện hàng nặng bao nhiêu, dài bao nhiêu? Chúng tôi vẽ chỗ đặt trên thùng 8,2 m để không trục nào quá tải.",
+   "zalo": "Nhờ vẽ cách xếp"
+  },
+  {
+   "loai": "chu",
+   "h2": "Hai ngày đường: cabin, hộp số, bình dầu",
+   "doan": [
+    "Cabin KL có giường nằm và lật nghiêng được 55°. Con số sau quan trọng với thợ: lật càng rộng thì thay lọc, xem bơm, siết đai càng ít phải chui. Trước khi lật, cần cẩu phải gác đúng giá và cabin không để đồ rơi.",
+    "Hộp số 9JSD150T-B, 9 số tiến chia hai cấp, ly hợp một đĩa khô trợ lực khí nén. Xe 30 tấn xuống đèo thì về số thấp từ trên đỉnh, để máy ghì cùng phanh khí nén. Đợi nóng phanh mới về số là muộn.",
+    "Bình 400 lít nuôi cả hai việc, chạy đường và nổ máy cẩu. Nên ghi riêng số giờ đứng cẩu mỗi ngày, vài tuần là biết đầy một bình đi được chuyến nào khỏi ghé cây xăng."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Cao đúng 4,0 mét, so với các cổng hay gặp",
+   "doan": "Chiều cao bao trên giấy là 4.000 mm. Khoảng hở phía trên khi chui qua cổng, hầm có biển ghi:",
+   "thanh": [
+    {
+     "so": 0.5,
+     "nhan": "50 cm",
+     "chu": "biển ghi 4,5 m: đi được, vẫn nên nhìn dây điện"
+    },
+    {
+     "so": 0.2,
+     "nhan": "20 cm",
+     "chu": "biển ghi 4,2 m: đi chậm, có người đứng ngoài nhìn"
+    },
+    {
+     "so": 0.001,
+     "nhan": "0 cm",
+     "chu": "biển ghi 4,0 m: không đi",
+     "mau": "#b3261e"
+    }
+   ],
+   "sau": [
+    "Bản Dongfeng 315HP cùng cẩu cao 3.980 mm, cũng chẳng hơn. Lốp non hơi hay chở nặng làm xe thấp đi vài phân, đừng tính vào khoảng đó. Cần gác lệch giá thì xe còn cao hơn số trên giấy."
+   ],
+   "nguon": "Phép trừ từ chiều cao bao 4.000 mm trong giấy chứng nhận."
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Dongfeng KL 340HP và cẩu SS3506",
+   "ten": "Dongfeng DFH1310A3 cabin KL · Dongyang SS3506",
+   "nhom": [
+    [
+     "GIẤY TỜ, KÍCH THƯỚC",
+     [
+      [
+       "Tên thương mại",
+       "Dongfeng DFH1310A3"
+      ],
+      [
+       "Mã kiểu loại",
+       "DFH1310A3/VHC-TLGC26-DY15T"
+      ],
+      [
+       "Số chứng nhận",
+       "11666/NVICC09-01/26-00, QCVN 09:2024/BGTVT"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "12.200 × 2.500 × 4.000 mm"
+      ],
+      [
+       "Lòng thùng",
+       "8.200 × 2.360 × 650 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "1.850 + 5.150 + 1.350 mm"
+      ],
+      [
+       "Vệt bánh theo trục",
+       "2.040 / 2.040 / 1.860 / 1.860 mm"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG",
+     [
+      [
+       "Khối lượng bản thân",
+       "21.420 kg"
+      ],
+      [
+       "Hàng được chở",
+       "8.450 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "30.000 kg"
+      ],
+      [
+       "Số người",
+       "2, kể cả lái xe"
+      ]
+     ]
+    ],
+    [
+     "MÁY VÀ GẦM",
+     [
+      [
+       "Công thức bánh",
+       "8×4, 4 trục"
+      ],
+      [
+       "Động cơ",
+       "Cummins ISL9.5-340E51A, 4 kỳ, 6 xi-lanh thẳng hàng, tăng áp, Euro 5"
+      ],
+      [
+       "Dung tích",
+       "9.460 cm³"
+      ],
+      [
+       "Công suất",
+       "251 kW (340 PS) tại 1.900 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "9JSD150T-B, 9 tiến 1 lùi, 2 cấp"
+      ],
+      [
+       "Ly hợp",
+       "1 đĩa khô, trợ lực khí nén"
+      ],
+      [
+       "Lốp",
+       "11.00R20, 12 lốp chạy, theo trục 2/2/4/4"
+      ],
+      [
+       "Lái",
+       "Trục vít ê-cu bi, trợ lực thủy lực"
+      ],
+      [
+       "Phanh chính",
+       "Tang trống cả 4 trục, khí nén"
+      ],
+      [
+       "Phanh đỗ",
+       "Trục 3 và 4, khí nén, lò xo tích năng"
+      ],
+      [
+       "Bình nhiên liệu",
+       "Hợp kim nhôm, 400 L"
+      ]
+     ]
+    ],
+    [
+     "CẨU DONGYANG SS3506",
+     [
+      [
+       "Nâng lớn nhất",
+       "15.000 kg ở 3,0 m, mắc 6 đường cáp"
+      ],
+      [
+       "Nâng ở 6,0 / 9,9 / 13,7 m",
+       "7.500 / 4.000 / 2.500 kg"
+      ],
+      [
+       "Nâng ở 17,6 / 21,4 / 25,3 m",
+       "1.750 / 1.300 / 1.000 kg"
+      ],
+      [
+       "Mô-men nâng",
+       "45.000 kg.m (45 tấn.m)"
+      ],
+      [
+       "Tầm với, chiều cao làm việc",
+       "25,2 m, 28,7 m"
+      ],
+      [
+       "Cần",
+       "Hộp lục giác 6 đốt, 2 xi-lanh nâng"
+      ],
+      [
+       "Ra cần / nâng cần",
+       "19,2 m trong 48 giây / 80° trong 23 giây"
+      ],
+      [
+       "Cáp, tốc độ tời",
+       "Φ14 mm × 100 m, 7,5 m/phút khi mắc 4 đường"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 2,0 vòng/phút"
+      ],
+      [
+       "Bơm kép, áp suất",
+       "113,5 × 113,5 L/phút, 210 kgf/cm²"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "250 L"
+      ],
+      [
+       "Chân chống trước / sau",
+       "7,0 m / 5,36 m, thủy lực"
+      ],
+      [
+       "An toàn",
+       "Van giảm áp, van đối trọng, van một chiều ở chân chống, phanh tời tự động, khóa quay toa, bảng chỉ góc cần và tải"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: <a href=\"https://drive.google.com/file/d/1TNDrZOiCE9efHWACawpvt2juLryVFG_N/view?usp=sharing\" style=\"color:#1a3c6e;\">giấy chứng nhận 11666/NVICC09-01/26-00</a> và catalogue VIPEC – DY. Giấy cũng ghi cẩu 15.000 kg ở 3,0 m và 1.000 kg ở 25,3 m. Khi làm việc, sức nâng còn tùy chân chống, nền đất và phía quay cần."
+  },
+  {
+   "loai": "the",
+   "h2": "Chuyến đi điển hình của xe này",
+   "the": [
+    [
+     "Hà Nội vào miền Trung, dựng trạm",
+     "Chở biến áp dưới 8 tấn, tới nơi tự hạ. Đặt máy đúng vạch trọng tâm, đừng kê sát bệ cẩu."
+    ],
+    [
+     "Nhà xưởng ở huyện xa",
+     "Xà gồ, máy lạnh trung tâm lên mái cao tới 28,7 m. Mang theo tấm kê vì sân thường chưa đổ bê tông."
+    ],
+    [
+     "Tổng thầu yêu cầu khí thải",
+     "Máy Euro 5, có giấy theo quy chuẩn 2024. Nộp bản chụp cùng hồ sơ thiết bị trước ngày vào công trường."
+    ],
+    [
+     "Hạ máy trong khu công nghiệp",
+     "Máy 7,5 tấn đặt được cách trụ cẩu 6 m. Xe dài 12,2 m, xin sơ đồ đường nội bộ từ hôm trước."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Tự kiểm trước khi đặt KL 340HP",
+   "cau": [
+    "Trong mười chuyến gần nhất, mấy chuyến phải ngủ lại dọc đường?",
+    "Có chuyến nào chở quá 8.450 kg không, nếu có thì tách được không?",
+    "Hầm chui, cổng nhà máy thấp nhất trên tuyến ghi mấy mét?",
+    "Kiện nặng nhất có đặt được vào giữa thùng, hay buộc phải nằm sát đầu thùng?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Mấy lỗi làm khổ trục trước",
+   "muc": [
+    "Chất cả lô hàng lên nửa thùng phía đầu cho đỡ phải vươn cần.",
+    "Lắp thêm giá, thùng đồ nghề, bình nước sau cabin sau khi đã đăng kiểm.",
+    "Chạy đường xa với lốp trước đã mòn vai vì xe lúc nào cũng nặng đầu.",
+    "Lật cabin khi xe đỗ dốc hoặc cần cẩu chưa gác."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người mua KL 340HP hay hỏi",
+   "cau": [
+    [
+     "340 PS là bao nhiêu kW?",
+     "251 kW, đạt ở 1.900 vòng/phút. Bản L315 là 232 kW cùng vòng máy, vậy KL hơn 19 kW."
+    ],
+    [
+     "Giấy chứng nhận còn hạn tới khi nào?",
+     "Giấy cấp ngày 26/06/2026 và ghi hiệu lực tới hết 26/06/2029. Đó là giấy cho kiểu loại, từng xe vẫn có giấy tờ riêng khi xuất xưởng."
+    ],
+    [
+     "Xe này cẩu 15 tấn, sao chỉ chở 8,45 tấn?",
+     "Xe hoàn thiện nặng 21.420 kg vì mang cẩu lớn và khung gia cường. Cộng hai người 130 kg và hàng 8.450 kg là vừa đủ 30.000 kg."
+    ],
+    [
+     "Thùng 8,2 m chở được cọc 8 m không?",
+     "Được, còn dư 20 cm. Lòng thùng rộng 2,36 m, thành cao 650 mm, cọc xếp nhiều lớp phải kê gỗ giữa các lớp."
+    ],
+    [
+     "Có cabin KL mà cẩu hãng khác không?",
+     "Có. Cùng nền KL340 chúng tôi còn lắp cẩu Kanglim KS5206 và Soosan SCS1516S cỡ 15 tấn, link ở mục dưới."
+    ],
+    [
+     "Tiền trả trước và thời gian làm giấy?",
+     "Vay 70–80% thì trả trước khoảng 670 triệu tới 1 tỷ, góp tối đa 60 tháng. Phần đăng ký, đăng kiểm trọn gói 7–15 ngày làm việc."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So thêm vài xe rồi hãy chốt",
+   "link": [
+    [
+     "/products/dongfeng-hoang-huy-315hp-cau-dongyang-ss3506-15-tan",
+     "Chở 9.000 kg, bớt 100 triệu",
+     "Dongfeng 315HP gắn SS3506"
+    ],
+    [
+     "/products/chenglong-5-chan-cau-dongyang-ss3506-15-tan",
+     "Nới tải bằng trục thứ năm",
+     "Chenglong 5 chân gắn SS3506"
+    ],
+    [
+     "/products/ud-quester-8x4-cau-dongyang-ss3506-15-tan",
+     "Xe nền UD, giữ lâu năm",
+     "UD Quester 8×4 gắn SS3506"
+    ],
+    [
+     "/products/xe-cau-15-tan-kl340-gan-ks5206",
+     "Cùng xe KL, cẩu Kanglim",
+     "Dongfeng KL340 gắn KS5206"
+    ],
+    [
+     "/products/dongfeng-kl340-gan-cau-scs1516s-15-tan",
+     "Cùng xe KL, cẩu Soosan",
+     "Dongfeng KL340 gắn SCS1516S"
+    ],
+    [
+     "/blogs/news/cau-dongyang-ss3506-15-tan",
+     "Riêng về cẩu",
+     "Cẩu Dongyang SS3506 15 tấn"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-15-tan",
+     "Xe cùng cỡ cẩu",
+     "Xe tải gắn cẩu 15 tấn"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-10-13-tan",
+     "Cẩu nhẹ hơn, chở nhiều hơn",
+     "Xe tải gắn cẩu 10–13 tấn"
+    ],
+    [
+     "/collections/dongyang",
+     "Cả nhóm Dongyang",
+     "Xe tải gắn cẩu Dongyang"
+    ],
+    [
+     "/pages/xe-tai-gan-cau-15-22-tan",
+     "Đọc trước khi chọn cỡ",
+     "Phân khúc xe cẩu 15–22 tấn"
+    ],
+    [
+     "/blogs/news/bieu-do-tai-cau-dongyang",
+     "Đọc bảng tải",
+     "Biểu đồ tải cẩu Dongyang"
+    ],
+    [
+     "/blogs/news/cau-dongyang-co-tot-khong",
+     "Nhận xét về hãng",
+     "Cẩu Dongyang có tốt không"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-cau-dongyang-2026",
+     "Giá từng cấu hình",
+     "Bảng giá xe cẩu Dongyang"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "Đối chiếu hãng cẩu",
+     "So sánh cẩu tự hành"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Thủ tục giấy tờ",
+     "Pháp lý, đăng kiểm xe cẩu"
+    ],
+    [
+     "/pages/xe-tai-gan-cau",
+     "Tìm hiểu từ đầu",
+     "Tổng quan xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Hàng của anh chị đặt ở đâu trên thùng?",
+   "phu": "Gửi cân nặng, kích thước và cung đường. Chúng tôi tính tải trục cho cả lúc đi lẫn lúc đã dỡ một nửa.",
+   "tags": "Dongfeng KL 340HP gắn cẩu Dongyang | Dongyang SS3506 | DFH1310A3 cabin KL | xe tải gắn cẩu 15 tấn",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
