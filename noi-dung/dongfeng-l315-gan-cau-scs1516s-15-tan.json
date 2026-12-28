@@ -34,7 +34,12 @@
      "tỷ",
      "Giá tham khảo"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/dongfeng_l315_gan_cau_soosan_15_tan_scs1615__1__d035715ea3e04f32a735526fe0a686ec.jpg",
+    "alt": "Dongfeng L315 cabin cũ gắn cẩu Soosan SCS1516S 15 tấn, cabin vàng, cẩu Soosan vàng"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "mo",
@@ -91,7 +96,12 @@
     "Hai máy cùng dung tích 9,46 lít và bơm chỉ cần một phần nhỏ. Vậy 25 mã lực chênh nhau có ích lúc kéo 30 tấn lên dốc, còn khi cẩu đang làm việc thì khó nhận ra.",
     "Cẩu chậm hay giật thường do dầu, lọc hoặc bơm. Kiểm ba thứ đó trước khi đổ cho máy."
    ],
-   "nguon": "Ước lượng của chúng tôi: 200 lít/phút × 220 kgf/cm² ≈ 72 kW, chưa tính hao hụt. Máy nổ ở vòng thấp không ra đủ công suất đỉnh, nên hình này để so tương đối."
+   "nguon": "Ước lượng của chúng tôi: 200 lít/phút × 220 kgf/cm² ≈ 72 kW, chưa tính hao hụt. Máy nổ ở vòng thấp không ra đủ công suất đỉnh, nên hình này để so tương đối.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/dongfeng_l315_scs1516ls__4__258ce1afbdf149d6810bb186b95f534a.jpg",
+    "alt": "Dongfeng L315 cabin cũ gắn cẩu Soosan SCS1516S 15 tấn, bản cabin trắng, nhìn chéo từ đầu xe"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "luoi",

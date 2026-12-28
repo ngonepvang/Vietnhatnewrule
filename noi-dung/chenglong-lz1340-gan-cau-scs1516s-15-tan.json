@@ -34,7 +34,12 @@
      "tấn.m",
      "Mô-men nâng"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/xe-cau-15-tan-soosan-scs1516s-ganlchenglong-10x4__6__1ca5df9bdc82418ca0bd73c186d77117.jpg",
+    "alt": "Chenglong LZ1340 5 chân 10×4 gắn cẩu Soosan SCS1516S 15 tấn, cabin bạc, nhìn ngang năm chân"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "mo",
@@ -85,7 +90,12 @@
     "Trục nhẹ hơn thì đỡ lo ở trạm cân và trên đường tỉnh yếu. Bốn tấn tổng tải tăng thêm không thành hàng hết, vì trục thứ năm và khung dài cũng có cân nặng.",
     "Thực tế không trục nào gánh đúng bằng nhau. Muốn biết chính xác, đọc dòng phân bố khối lượng lên trục trên giấy, rồi cân thử từng cụm khi chở đầy lần đầu."
    ],
-   "nguon": "Phép chia của chúng tôi từ khối lượng toàn bộ: LZ1340 theo thiết kế của dòng xe, KL340 theo Soosan Vina Motor, FAW JH6 theo hồ sơ tại VietNhatCorp."
+   "nguon": "Phép chia của chúng tôi từ khối lượng toàn bộ: LZ1340 theo thiết kế của dòng xe, KL340 theo Soosan Vina Motor, FAW JH6 theo hồ sơ tại VietNhatCorp.",
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/xe-cau-15-tan-soosan-scs1516s-ganlchenglong-10x4__1__749122faee6d4035853fa5052d364312.jpg",
+    "alt": "Chenglong LZ1340 5 chân 10×4 gắn cẩu Soosan SCS1516S 15 tấn, thùng lửng nhìn từ đuôi xe"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "chu",

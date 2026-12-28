@@ -100,3 +100,9 @@ Chủ web đã chốt ngày 28/12/2026: số trong bài cũ khác catalogue hãn
 - Không ghi "đã gồm VAT 8%" trong bài mới; để giá tham khảo.
 - Chenglong gắn cẩu là cabin H5 (cabin thấp).
 - Khách thật: Công ty Xây lắp Phúc Minh (2 xe cẩu Dongyang, 2023), Công ty Hà Quy (Lào Cai), Công ty Minh Vạn (Thạch Thất).
+
+## Ảnh: quy tắc mới của chủ web (28/12/2026, chiều)
+- Dùng lại ảnh của bài cũ và ảnh trong thư viện sản phẩm. Không để trang trống ảnh chỉ vì chưa có ảnh đẹp. Mỗi trang 2 đến 4 ảnh nếu bài cũ có.
+- Ảnh có số tạm vẫn dùng được, ưu tiên ảnh không thấy số nếu có lựa chọn.
+- Ảnh AI hoặc ghép nền: dùng được, ghi "Ảnh minh họa" trong ghi chú, không viết như ảnh xe thật.
+- Vẫn bỏ: ảnh in rõ tên, số điện thoại của công ty khác; ảnh sai loại xe hoặc sai mã cẩu; ảnh bảng số lệch với số trong bài; ảnh đọc được số khung hay giấy tờ. Ảnh bị bỏ thì ghi vào báo cáo: slug, link ảnh, lý do.

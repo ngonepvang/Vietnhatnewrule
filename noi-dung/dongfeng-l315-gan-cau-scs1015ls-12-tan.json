@@ -1,0 +1,422 @@
+{
+ "url": "/products/dongfeng-l315-gan-cau-scs1015ls-12-tan",
+ "type": "product",
+ "id": "1047957077",
+ "breadcrumb": [
+  [
+   "/collections/cau-soosan",
+   "Xe tải gắn cẩu Soosan"
+  ],
+  "Dongfeng L315 gắn SCS1015LS"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Móc chạy 23 mét mỗi phút, cẩu 12 tấn trên xe chở 11,5 tấn",
+   "anh": {
+    "src": "https://file.hstatic.net/200000335365/file/soosan_scs1015_l310_3_d7ad466c882b451089050a3f3d9cc02c_master.jpg",
+    "alt": "Cẩu Soosan SCS1015LS màu vàng lắp sau cabin Dongfeng L315, kèm thang tải của cẩu"
+   },
+   "so": [
+    [
+     "23",
+     "m/phút",
+     "Tốc độ móc nhanh"
+    ],
+    [
+     "11.500",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "20,7",
+     "m",
+     "Tầm với xa nhất"
+    ],
+    [
+     "2,9",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Một ca cẩu hai chục mã hàng thì phần lớn thời gian là chờ móc lên, móc xuống. <strong>Dongfeng L315 gắn cẩu Soosan SCS1015LS 12 tấn 8×4</strong> làm khâu này nhanh hơn hẳn hai cây cẩu khác chúng tôi lắp trên cùng nền xe, nên hợp với đội bốc nhiều mã nhỏ hơn là đội lâu lâu nhấc một kiện thật nặng.",
+    "Xe 4 chân mã DFH1310A3, máy Cummins 9,46 lít, hồ sơ ghi chở 11.500 kg. Giá tham khảo 2,9 tỷ đồng, thay đổi theo kiểu thùng và lúc đặt xe."
+   ],
+   "ten_hop": "Cẩu này sinh lời khi",
+   "hop": [
+    "Mỗi ngày hạ hàng ở nhiều điểm",
+    "Kiện thường 1–2,5 tấn, đặt trong vòng 9 m",
+    "Chở trên 11 tấn thép, gạch, cấu kiện"
+   ],
+   "ten_khong": "Cẩu này không đủ khi",
+   "khong": [
+    "Phải đặt hàng xa quá 20,7 m",
+    "Kiện trên 6 tấn mà không đỗ sát được",
+    "Chỗ đứng hẹp dưới 6,5 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Thả móc xuống 20 mét: 52 giây hay gần 3 phút?",
+   "doan": [
+    "Ba cây cẩu dưới đây cùng lắp được trên L315, cùng mắc 4 đường cáp. Lấy 20 m cáp chia cho tốc độ móc nhanh nhất của từng cây:"
+   ],
+   "thanh": [
+    {
+     "so": 52,
+     "nhan": "52 giây",
+     "chu": "Soosan SCS1015LS, 23 m/phút",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 100,
+     "nhan": "100 giây",
+     "chu": "Soosan SCS1516S, 12 m/phút",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 160,
+     "nhan": "160 giây",
+     "chu": "Dongyang SS2725LB, 7,5 m/phút",
+     "mau": "#b9a3dd"
+    }
+   ],
+   "sau": [
+    "Mỗi mã hàng có một lượt xuống và một lượt lên. Hai chục mã ở độ cao ấy, SCS1015LS rút ngắn chừng 32 phút so với cây 15 tấn, chừng 72 phút so với cây Dongyang.",
+    "Số nhanh để dành cho lúc móc trống hoặc hàng nhẹ. Đang treo nặng, đang căn vào bu lông thì về số chậm 13 m/phút. Ai chỉ cẩu một hai kiện mỗi ngày thì khoản này không đáng để chọn xe."
+   ],
+   "nguon": "Tốc độ móc theo Spec Sheet Soosan SCS1015LS TOP, SCS1516S TOP và catalogue SS2725LB. Thời gian do chúng tôi chia ra, chưa kể lúc móc, tháo và chỉnh hàng."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Lùi xe ra một mét, mất bao nhiêu ký sức nâng?",
+   "doan": "Sáu mốc này nằm trên thang tải của hãng. Cột cuối lấy hiệu hai mốc chia cho quãng đường ở giữa, để thấy đoạn nào phải tiếc từng mét.",
+   "ten": "Thang tải SCS1015LS, cần nằm ngang",
+   "cot": [
+    "Cách tâm trụ",
+    "Nâng được",
+    "Mất mỗi mét"
+   ],
+   "hang": [
+    [
+     "2,0 m",
+     "12.000 kg",
+     "–"
+    ],
+    [
+     "5,6 m",
+     "6.000 kg",
+     "khoảng 1.670 kg"
+    ],
+    [
+     "9,4 m",
+     "3.100 kg",
+     "khoảng 760 kg"
+    ],
+    [
+     "13,1 m",
+     "1.950 kg",
+     "khoảng 310 kg"
+    ],
+    [
+     "16,9 m",
+     "1.400 kg",
+     "khoảng 145 kg"
+    ],
+    [
+     "20,7 m",
+     "1.030 kg",
+     "khoảng 100 kg"
+    ]
+   ],
+   "nguon": "Thang tải SCS1015LS của Soosan. Cột cuối là trung bình do chúng tôi tính. Đây là sức của riêng cẩu; đứng trên xe còn tùy nền đất, chân chống mở tới đâu và hướng quay.",
+   "sau": [
+    "Trong vòng 5,6 m, mỗi mét nhích gần đáng giá hơn tấn rưỡi. Vì vậy với kiện 5–6 tấn, cứ xin dọn chỗ để đỗ sát thêm một thân người rồi hãy cẩu.",
+    "Ngoài 13 m thì khác: xê dịch một hai mét gần như không đổi gì. Hàng dưới một tấn, chọn chỗ đất cứng để đứng quan trọng hơn chọn chỗ gần."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Hai cách đóng xe trên cùng nền L315",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/soosan_scs1015_l310_a2c87e6c3b924b9394ded26ecbe3b5a9_master.jpg",
+     "alt": "Dongfeng L315 sơn vàng bốn chân gắn cẩu Soosan SCS1015LS, thùng lửng trắng, nhìn chéo từ đầu xe",
+     "h3": "Bản thùng lửng thông dụng",
+     "doan": [
+      "Đây là bản chở 11.500 kg: thùng lửng ba bửng mỗi bên, trụ cẩu nằm giữa cabin và thùng. Ghế thợ ngồi cao hơn nóc cabin nên nhìn được cả hai hông xe.",
+      "Chân chống trước thu gọn sát sau cabin. Muốn đứng cẩu thì hai bên phải thoáng để kéo ra tới 6,18 m."
+     ]
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/df_1015_nd_8ba81ad1ca184f6389b81c98a831447a_master.jpg",
+     "alt": "Dongfeng gắn cẩu Soosan SCS1015LS đóng sàn phẳng có hai cầu dẫn ở đuôi, đầu xe đang được chân chống nâng lên",
+     "h3": "Bản sàn phẳng có cầu dẫn",
+     "doan": [
+      "Chiếc này bỏ thùng lửng, thay bằng sàn phẳng. Chân chống trước đội đầu xe lên cho sàn dốc về sau, máy tự bò theo cầu dẫn lên xe.",
+      "Kiểu này hợp người vừa chở máy vừa cẩu hàng. Tự trọng khác bản thùng lửng nên số 11.500 kg không còn đúng, tải chở phải tính lại từ lúc làm hồ sơ."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "L315 và SCS1015LS TOP trên một bảng",
+   "ten": "Dongfeng DFH1310A3 8×4 · Soosan SCS1015LS TOP",
+   "nhom": [
+    [
+     "XE DONGFENG L315",
+     [
+      [
+       "Mã xe nền",
+       "DFH1310A3, 4 chân 8×4"
+      ],
+      [
+       "Hàng được chở",
+       "11.500 kg"
+      ],
+      [
+       "Máy",
+       "Cummins ISL9.5-315E51A, Euro 5"
+      ],
+      [
+       "Dung tích",
+       "9.460 cm³"
+      ],
+      [
+       "Công suất",
+       "232 kW tại 1.900 vòng/phút, khoảng 315 PS"
+      ],
+      [
+       "Giá tham khảo",
+       "2,9 tỷ đồng"
+      ]
+     ]
+    ],
+    [
+     "CẨU SOOSAN SCS1015LS TOP, HÀN QUỐC",
+     [
+      [
+       "Nâng nặng nhất",
+       "12.000 kg ở tầm 2,0 m"
+      ],
+      [
+       "Mô-men nâng",
+       "36 tấn.m"
+      ],
+      [
+       "Tầm với",
+       "2,0 – 20,7 m"
+      ],
+      [
+       "Đầu cần cao nhất",
+       "23 m"
+      ],
+      [
+       "Hạ móc dưới mặt đất",
+       "Tối đa 20,7 m theo Spec Sheet"
+      ],
+      [
+       "Cần",
+       "Lục giác 6 đốt, thu 5,6 m, ra hết 20,7 m"
+      ],
+      [
+       "Ra cần / nâng cần",
+       "15,1 m trong 40 giây / 0° – 81° trong 20 giây"
+      ],
+      [
+       "Tời",
+       "2 tốc độ, kéo đơn 2.500 kgf; móc 13 và 23 m/phút khi mắc 4 đường cáp"
+      ],
+      [
+       "Cáp",
+       "19×7 chống xoắn, Ø14 mm × 100 m, lực đứt 13.500 kgf"
+      ],
+      [
+       "Móc",
+       "12.000 kgf, 3 ròng rọc, có chốt khóa"
+      ],
+      [
+       "Chân chống trước",
+       "2,48 – 6,18 m, tự động 2 tầng"
+      ],
+      [
+       "Chân chống sau",
+       "2,34 – 5,0 m, đặt thêm"
+      ],
+      [
+       "Thủy lực",
+       "Bơm đôi 100 + 100 lít/phút, 210 kgf/cm², thùng dầu 250 lít"
+      ],
+      [
+       "Cẩu nặng",
+       "6.510 kg có chân sau, 5.140 kg chỉ có chân trước"
+      ]
+     ]
+    ],
+    [
+     "AN TOÀN VÀ ĐỒ ĐẶT THÊM",
+     [
+      [
+       "Có sẵn",
+       "Van giảm áp, van đối trọng ở xi-lanh nâng và ra cần, van một chiều ở chân đứng, phanh tời đa đĩa, khóa quay toa"
+      ],
+      [
+       "Đặt thêm",
+       "Cần phụ 4 m, tời phụ 2.000 kgf, điều khiển từ xa, bộ báo quá tải và chạm cần"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: Spec Sheet Soosan SCS1015LS TOP và hồ sơ xe Dongfeng DFH1310A3 tại VietNhatCorp. Kích thước thùng theo bản đóng, đọc trên giấy của xe được giao."
+  },
+  {
+   "loai": "goi",
+   "cau": "Một ngày anh chị hạ mấy mã, mã nặng nhất bao nhiêu? Nhắn hai số, chúng tôi tính thử thời gian cẩu cho L315.",
+   "zalo": "Nhờ tính ca cẩu"
+  },
+  {
+   "loai": "chu",
+   "h2": "Chân sau là món đặt thêm, có nên bớt?",
+   "doan": [
+    "Bản đủ chân sau nặng 6.510 kg, bản chỉ có chân trước nặng 5.140 kg. Bỏ chân sau thì xe nhẹ đi 1.370 kg, nghe rất hấp dẫn với người sống bằng tiền chở.",
+    "Nhưng hàng nằm trong thùng, tức phía sau trụ cẩu. Không có chân sau, mỗi lần nhấc hàng khỏi thùng là nhíp và lốp sau phải đỡ thay, xe nhún, hàng đung đưa. Chúng tôi khuyên lắp đủ. Chỉ nên bớt khi xe chủ yếu chở, cẩu vài mã nhẹ bên hông.",
+    "Hỏi rõ mức 11.500 kg trên báo giá đang tính cho bản có hay không có chân sau, rồi ghi vào hợp đồng."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Loại việc nhiều mã, ít kiện khổng lồ",
+   "the": [
+    [
+     "Rải ống cống dọc tuyến",
+     "Đốt cống 1–2 tấn, hạ mỗi chỗ một cái. Mười mấy lần mở chân một ngày, móc nhanh là đỡ được cả giờ."
+    ],
+    [
+     "Giao thép cho công trình",
+     "Bó thép 2,5 tấn đặt được cách trụ 9 m. Bó dài thì buộc hai điểm, có dây lái để khỏi xoay."
+    ],
+    [
+     "Đưa vật tư xuống hố móng",
+     "Cẩu hạ được móc xuống dưới mặt đất, sâu tới đâu tùy số đường cáp đang mắc, nên báo trước độ sâu hố. Phải có người ở đáy hố ra hiệu bằng bộ đàm."
+    ],
+    [
+     "Dời máy phát, biến áp",
+     "Máy 5,5 tấn phải nằm cách tâm trụ trong 5,6 m. Đo cả chỗ mở chân trước 6,18 m."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn số nên có sẵn khi gọi hỏi L315",
+   "cau": [
+    "Bình quân một ca bốc bao nhiêu mã, mỗi mã cao thấp mấy mét?",
+    "Kiện nặng nhất đặt cách chỗ đỗ bao xa?",
+    "Có bao nhiêu chuyến mỗi tháng chở sát 11,5 tấn?",
+    "Đường vào có chỗ nào hẹp dưới 6,5 m mà vẫn phải đứng cẩu?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Móc nhanh cũng dễ gây chuyện",
+   "muc": [
+    "Để số nhanh khi hàng còn cách đất dưới 2 m. Chạm mạnh là đứt đai, vỡ pallet.",
+    "Kéo móc lên hết cỡ cho nhanh rồi va vào đầu cần. Nên đặt bộ báo chạm cần.",
+    "Thả móc trống cho cáp chùng, vòng cáp trên tang lỏng ra rồi dẫm lên nhau.",
+    "Quay cần về đuôi xe khi chưa hạ chân sau."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cùng cỡ cẩu, hoặc cùng chiếc L315",
+   "link": [
+    [
+     "/products/chenglong-lz1310-gan-cau-scs1215ls-13-tan",
+     "Máy 257 kW, cẩu 13 tấn",
+     "Chenglong LZ1310 gắn SCS1215LS"
+    ],
+    [
+     "/products/dongfeng-l315-gan-cau-scs1516s-15-tan",
+     "Vẫn L315, với xa 25 m",
+     "Dongfeng L315 gắn SCS1516S"
+    ],
+    [
+     "/products/dongfeng-l315-cau-dongyang-ss2725lb-12-tan",
+     "Vẫn 2,9 tỷ, cẩu Dongyang",
+     "Dongfeng L315 gắn SS2725LB"
+    ],
+    [
+     "/products/xe-cau-tu-hanh-12-tan-l315-lap-ks2825",
+     "Cẩu Kanglim 5 đốt, thùng 8,3 m",
+     "Dongfeng L315 gắn KS2825"
+    ],
+    [
+     "/products/dongfeng-kl340-gan-cau-scs1516s-15-tan",
+     "Cabin KL đời mới",
+     "Dongfeng KL340 gắn SCS1516S"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-soosan-scs1015ls-va-scs1215ls",
+     "12 hay 13 tấn",
+     "SCS1015LS và SCS1215LS khác nhau gì"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Trước ngày ra biển",
+     "Đăng kiểm xe tải gắn cẩu"
+    ],
+    [
+     "/pages/cau-soosan",
+     "Đọc mã SCS",
+     "Tìm hiểu cẩu Soosan"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-10-13-tan",
+     "Các hãng khác",
+     "Xe tải gắn cẩu 10–13 tấn"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "L315 lắp SCS1015LS: hỏi và đáp",
+   "cau": [
+    [
+     "Mã 1015 sao lại gọi là cẩu 12 tấn?",
+     "Tài liệu Soosan đời trước lấy mốc 10.000 kg ở tầm 3,0 m. Tài liệu hiện nay lấy mốc 12.000 kg ở 2,0 m. Mô-men vẫn 36 tấn.m."
+    ],
+    [
+     "Lắp cần phụ thì với thêm được bao nhiêu?",
+     "Cần phụ dài 4 m đưa tầm với lên 24,9 m. Phần nối thêm chỉ dành cho hàng nhẹ, mức nâng đọc trên bảng riêng của cần phụ."
+    ],
+    [
+     "Cẩu này lắp lên xe 3 chân được không?",
+     "Hãng yêu cầu xe nền chở từ 11 tấn. Riêng cẩu đã nặng 6,5 tấn, đặt lên xe 3 chân thì phần hàng còn lại quá ít, nên chúng tôi lắp trên xe 4 chân."
+    ],
+    [
+     "2,9 tỷ thì phải có sẵn bao nhiêu tiền?",
+     "Ngân hàng cho vay 70–80%, phần tự lo khoảng 580–870 triệu đồng, chưa kể chi phí ra biển. Trả trong tối đa 60 tháng."
+    ],
+    [
+     "Máy Cummins ISL9.5 có khó sửa không?",
+     "Đây là máy gặp nhiều trên xe tải nặng Dongfeng, thợ và phụ tùng ở các tỉnh đều có. Giữ lọc dầu, lọc gió đúng kỳ là phần quan trọng nhất."
+    ],
+    [
+     "Từ lúc đủ hồ sơ tới lúc xe lăn bánh mất mấy ngày?",
+     "Đăng ký, đăng kiểm trọn gói khoảng 7–15 ngày làm việc. Xe giao kèm CO/CQ và buổi hướng dẫn dùng tời hai tốc độ."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Ca của anh chị tốn giờ ở khâu nào?",
+   "phu": "Kể số mã, độ cao và khoảng cách đặt hàng, chúng tôi so thời gian cẩu của ba cây trên L315.",
+   "tags": "Dongfeng L315 gắn cẩu Soosan SCS1015LS | xe cẩu 12 tấn 4 chân | Soosan SCS1015LS | xe tải gắn cẩu Soosan",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

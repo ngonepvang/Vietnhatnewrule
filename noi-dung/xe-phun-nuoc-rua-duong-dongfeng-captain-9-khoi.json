@@ -38,7 +38,11 @@
      "",
      "Năm sản xuất"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-nuoc-rua-duong-dongfeng-captain-9-khoi_c14f27f017954196bb0b1da81466712d.jpg",
+    "alt": "Xe phun nước rửa đường Dongfeng Captain 9 khối, cabin trắng, bồn trắng xanh"
+   }
   },
   {
    "loai": "mo",
@@ -132,7 +136,11 @@
     "Máy to lấy ít mã lực thì yếu hơn khi leo dốc, đổi lại mỗi xi lanh chịu tải nhẹ hơn. Việc rửa đường là chạy chậm nhiều giờ, không phải đua công suất, nên số nhỏ ở đây lại là điểm cộng.",
     "Đổi sang tuyến dốc thì phép tính quay ngược. Đầy bồn, Captain có 11,3 HP cho mỗi tấn, bản kia có 16,3 HP."
    ],
-   "nguon": "Phép chia: 180 ÷ 5,9; 260 ÷ 4,75; 180 ÷ 15,995; 260 ÷ 16. Dùng để so hai xe, không phải số đo tuổi thọ máy."
+   "nguon": "Phép chia: 180 ÷ 5,9; 260 ÷ 4,75; 180 ÷ 15,995; 260 ÷ 16. Dùng để so hai xe, không phải số đo tuổi thọ máy.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-nuoc-rua-duong-dongfeng-captain-9-khoi-2_79c2a4ffd6024cebb6326a96f8f1d9a0.jpg",
+    "alt": "Xe phun nước rửa đường Dongfeng Captain 9 khối, giàn phun và bục thao tác ở đuôi xe"
+   }
   },
   {
    "loai": "goi",

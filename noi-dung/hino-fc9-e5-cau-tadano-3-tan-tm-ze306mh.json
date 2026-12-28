@@ -34,7 +34,12 @@
      "kg",
      "Hàng được chở"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/hino-fc9-e5-gan-cau-tadano-3-tan_7d8e227484484efb83947d3cdca0dd42.jpg",
+    "alt": "Hino FC9 E5 gắn cẩu Tadano 3 tấn 6 đốt, cabin trắng, cẩu Tadano xanh"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "mo",
@@ -90,7 +95,12 @@
     "Hai bản ngắn không yếu, chúng hết cần trước khi hết sức. Ra tới 14,4 m thì bản 6 đốt còn 180 kg tính cả móc, tức khoảng 150 kg hàng.",
     "Nếu chỗ đặt xa nhất của anh chị là 10 – 12 m thì bản 5 đốt đủ, nhẹ hơn khoảng 70 kg và không bị buộc lắp chân sau."
    ],
-   "nguon": "Catalogue Tadano TM-ZE300MH, bảng C cho xe từ 11 tới dưới 14,5 tấn, khoảng cách trục từ 4,2 m, thùng trống, chân mở hết."
+   "nguon": "Catalogue Tadano TM-ZE300MH, bảng C cho xe từ 11 tới dưới 14,5 tấn, khoảng cách trục từ 4,2 m, thùng trống, chân mở hết.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/hino-fc9-e5-gan-cau-tadano-3-tan-tm-ze306mh__4__315be283a1f24a5a9a2d393644f530d3.jpg",
+    "alt": "Hino FC9 E5 gắn cẩu Tadano 3 tấn 6 đốt, thùng lửng nhìn từ đuôi xe"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "goi",

@@ -34,7 +34,11 @@
      "tỷ",
      "Giá tham khảo"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/dongfeng-gan-cau-dongyang-15-tan-ss3506__3__48183b6b606e48f6b7c08feeb6013294.jpg",
+    "alt": "Dongfeng KL 340HP gắn cẩu Dongyang SS3506 15 tấn, cần đang vươn, chân chống hạ"
+   }
   },
   {
    "loai": "mo",
@@ -77,7 +81,11 @@
     "Mỗi trục trước chỉ còn nhận thêm 780 kg, mỗi trục sau còn 3.510 kg. Kiện nặng mà đặt sát trụ cẩu cho tiện thì trục trước vượt mức, dù cân cả xe vẫn chưa tới 30 tấn.",
     "Từ các số trên chúng tôi tính ngược ra: khi chở đủ 8.450 kg, trọng tâm hàng nên nằm trước điểm giữa hai cầu sau khoảng 1,1 m. Lấy sơn kẻ một vạch lên bửng ở chỗ đó, thợ bốc hàng nhìn vạch mà đặt."
    ],
-   "nguon": "Tải trục theo giấy chứng nhận 11666/NVICC09-01/26-00. Vị trí 1,1 m là ước lượng từ khoảng cách trục, dùng để xếp hàng, không thay cho cân trục."
+   "nguon": "Tải trục theo giấy chứng nhận 11666/NVICC09-01/26-00. Vị trí 1,1 m là ước lượng từ khoảng cách trục, dùng để xếp hàng, không thay cho cân trục.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/dongfeng-gan-cau-dongyang-15-tan-ss3506__2__a54db4185513453ca0fb7d2a5bc63ba6.jpg",
+    "alt": "Dongfeng KL 340HP gắn cẩu Dongyang SS3506 15 tấn, nhìn chéo từ đầu xe, cần gập gọn"
+   }
   },
   {
    "loai": "luoi",

@@ -34,7 +34,12 @@
      "tấn",
      "Sức nâng lớn nhất, dùng móc chuyên dụng"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-hyundai-hd320-g_n-c_u-g_p-palfinger-pk23500__2__2d105f91eb9943a1bb27e59860edcb4b.jpg",
+    "alt": "Hyundai HD320 gắn cẩu gập Palfinger PK23500, cần gập đang vươn, chân chống hạ"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "mo",
@@ -87,7 +92,12 @@
     "Vì vậy kiện nặng xếp phía trước, kiện nhẹ xếp ra sau. Kiện trên 2 tấn nằm sát bửng sau thì tự cẩu không nhấc lên được, phải lùi vào hoặc nhờ xe nâng.",
     "Nhưng dồn hết hàng nặng lên đầu thùng thì hai trục trước dễ quá tải. Hàng nặng nhất nên nằm quanh mét thứ 3 tới thứ 5."
    ],
-   "nguon": "Biểu đồ PK23500 C trong catalogue xe. Khoảng 0,8 m từ tâm cẩu tới vách thùng là ước lượng của chúng tôi, đo lại trên xe thật."
+   "nguon": "Biểu đồ PK23500 C trong catalogue xe. Khoảng 0,8 m từ tâm cẩu tới vách thùng là ước lượng của chúng tôi, đo lại trên xe thật.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-hyundai-hd320-g_n-c_u-g_p-palfinger-pk23500__7__5532840a903e4a0eb29d8bacd131665d.jpg",
+    "alt": "Hyundai HD320 gắn cẩu gập Palfinger PK23500, bản cabin trắng thùng lửng"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "luoi",

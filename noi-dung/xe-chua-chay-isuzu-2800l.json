@@ -34,7 +34,12 @@
      "kW",
      "Máy Isuzu 4KH1"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-chua-chay-cabvin-kep-isuzu-2800l__1__63ff0cd105c045849a51e2aa1895a2df.jpg",
+    "alt": "Xe chữa cháy Isuzu KV100 2,8 khối cabin đôi, cabin kép sơn đỏ, nhìn chéo từ đầu xe"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "mo",
@@ -87,7 +92,12 @@
     "Muốn có lăng 60 m ở nhóm Dongfeng thì phải lên bản 6,5 khối, dài 8,32 m. Đó là lý do chính để trả thêm tiền cho chiếc Isuzu này.",
     "Tầm phun đo lúc lặng gió, lăng ngẩng góc đẹp, bơm đủ áp. Gió ngược hoặc phải hắt lên mái cao thì mất đi một đoạn đáng kể. Cứ lấy 60 m để bố trí chỗ đỗ, đừng lấy 70 m, rồi phun thử tại sân mình cho chắc."
    ],
-   "nguon": "Tầm phun theo hồ sơ từng xe. Thanh của Isuzu 2,8 khối vẽ theo mức thấp 60 m."
+   "nguon": "Tầm phun theo hồ sơ từng xe. Thanh của Isuzu 2,8 khối vẽ theo mức thấp 60 m.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-chua-chay-cabvin-kep-isuzu-2800l__2__180e99136179410cb077f30f30fc3bba.jpg",
+    "alt": "Xe chữa cháy Isuzu KV100 2,8 khối cabin đôi, nhìn từ phía bên phụ, khoang cửa cuốn"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "chu",

@@ -38,7 +38,11 @@
      "m",
      "Dài toàn xe"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-nuoc-rua-duong-chenglong-8-khoi_2c41e3bde1fa4f15b8bf59ffe4cef059.jpg",
+    "alt": "Xe phun nước rửa đường Chenglong 8 khối L3, cabin trắng, nhìn chéo từ đầu xe"
+   }
   },
   {
    "loai": "mo",
@@ -86,7 +90,11 @@
     "So với bản 9 khối, xe nhẹ hơn 1,4 tấn mà chỉ chở ít hơn 800 lít. Lúc quay về lấy nước, xe kéo theo ít sắt hơn hẳn. Tuyến lấy nước càng xa, phần chạy rỗng càng nhiều thì điểm này càng có giá.",
     "Xe nhẹ cũng có mặt trái: mức tổng tải dừng ở 13,8 tấn, không còn phần dư. Cần chở thêm nước hoặc đồ thì phải lên bản M3, tổng tải 16 tấn, lốp 10.00R20."
    ],
-   "nguon": "Phép chia: 8.000 ÷ 5.605; 6.100 ÷ 4.810; 8.800 ÷ 7.005. Khối lượng theo thông số từng xe trên vietnhatcorp.net."
+   "nguon": "Phép chia: 8.000 ÷ 5.605; 6.100 ÷ 4.810; 8.800 ÷ 7.005. Khối lượng theo thông số từng xe trên vietnhatcorp.net.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-nuoc-rua-duong-chenglong-8-khoi-2_c0b657a181db469eae085e83d6f06af3.jpg",
+    "alt": "Xe phun nước rửa đường Chenglong 8 khối L3, bục phun và máy bơm ở đuôi xe"
+   }
   },
   {
    "loai": "thanh",

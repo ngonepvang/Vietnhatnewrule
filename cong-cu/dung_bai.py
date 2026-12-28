@@ -28,6 +28,7 @@ def thanh(ds, mau=BAR):
 def k_hero(b):
     so = "\n".join(f'<div style="flex:1 1 120px;min-width:120px;box-sizing:border-box;padding:4px 0 4px 14px;border-left:3px solid {Y};"><p style="margin:0;color:#fff;font-size:28px;line-height:1.1;font-weight:bold;">{v}<span style="font-size:15px;font-weight:bold;color:{Y};"> {u}</span></p><p style="margin:6px 0 0;color:#d5dfec;font-size:14px;line-height:1.4;">{l}</p></div>' for v, u, l in b["so"])
     anh = (img(b["anh"], "aspect-ratio:16/10;") + f'\n<div style="height:6px;background:{Y};"></div>') if b.get("anh") else f'<div style="height:6px;background:{Y};"></div>'
+    if b.get("chu_thich"): anh += f'\n<p style="font-size:13px;line-height:1.5;color:#d5dfec;margin:10px 22px 0;">{b["chu_thich"]}</p>'
     return f'<div style="background:{N};border-radius:16px;overflow:hidden;margin-bottom:28px;">\n{anh}\n<div style="padding:24px 22px 26px;">\n<p style="margin:0 0 20px;color:#fff;font-size:22px;line-height:1.4;font-weight:bold;">{b["cau"]}</p>\n<div style="display:flex;flex-wrap:wrap;gap:20px 16px;">\n{so}\n</div>\n</div>\n</div>'
 def k_mo(b):
     def o(t, x, n, c): return f'<div style="{HALF}background:{n};border-radius:12px;padding:18px 20px;">\n<p style="margin:0 0 8px;font-weight:bold;font-size:17px;color:{c};">{t}</p>\n{ul(x)}\n</div>'
