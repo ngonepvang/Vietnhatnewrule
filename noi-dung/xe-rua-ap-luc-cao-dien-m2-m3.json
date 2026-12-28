@@ -262,6 +262,14 @@
    ]
   },
   {
+   "loai": "chu",
+   "h2": "Tính trước số lần đi lấy nước",
+   "doan": [
+    "Khu rộng mà chỉ có một vòi nước thì thời gian chờ đầy bồn dài hơn thời gian phun. Lấy một cái xô 20 lít hứng dưới vòi rồi bấm giờ: 20 giây đầy xô thì bồn 500 lít mất khoảng 8 phút, bồn 800 lít khoảng 13 phút.",
+    "Có trụ DN65 thì nhanh hơn nhiều, nhưng phải xin phép nơi quản lý trụ. Chưa có trụ thì đặt một bể chứa ở giữa tuyến và cho bơm chìm chạy sẵn, xe về là lấy nước ngay."
+   ]
+  },
+  {
    "loai": "do",
    "h2": "Tia áp lực cao cắt được da",
    "muc": [
