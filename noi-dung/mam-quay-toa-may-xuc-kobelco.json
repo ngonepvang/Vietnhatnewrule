@@ -1,0 +1,462 @@
+{
+ "url": "/products/mam-quay-toa-may-xuc-kobelco",
+ "type": "product",
+ "id": "1075908721",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-may-cong-trinh",
+   "Phụ tùng máy công trình"
+  ],
+  "Mâm quay toa máy xúc Kobelco"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Vặn được ba vòng thì cứng: bẫy bước ren trên mâm Kobelco SK07",
+   "so": [
+    [
+     "14",
+     "dòng",
+     "Trong bảng tra"
+    ],
+    [
+     "810–1.613",
+     "mm",
+     "Đường kính ngoài"
+    ],
+    [
+     "75–110",
+     "răng",
+     "Tùy máy"
+    ],
+    [
+     "107–481",
+     "kg",
+     "Khối lượng"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/mam-quay-toa-may-xuc-kobelco_._6a397a64b5534706a41a9d1ac9f2b5ea.jpg",
+    "alt": "Mâm quay toa máy xúc Kobelco, hình máy xúc và vành răng"
+   },
+   "chu_thich": "Ảnh minh họa"
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa máy xúc Kobelco</strong> dòng SK, bảng tra từ SK60-3 tới SK350-8. Có cả nhóm mã SK07 mà nhiều người đọc nhầm thành máy 7 tấn.",
+    "SK07 là tên đời cũ của máy cỡ 20 tấn, cùng nhóm SK200. Trong nhóm này có những mâm giống nhau tới từng milimét, chỉ khác bước ren của lỗ bu lông. Mắt thường chịu."
+   ],
+   "ten_hop": "Dễ tra",
+   "hop": [
+    "SK100 và SK120 đời -1, -2, -3, -5: một mâm",
+    "SK230-6 và SK250-6: một mâm",
+    "SK200-8 và SK210-8: một mâm"
+   ],
+   "ten_khong": "Dễ nhầm",
+   "khong": [
+    "SK07-1 với SK07-1-N2: khác bước ren",
+    "SK200-6 với SK200-3/5: khác cỡ lỗ",
+    "SK235 với SK230: 110 răng và 82 răng",
+    "SK250-8 có thêm một lỗ lẻ: 32+1"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng cỡ 20 tấn, mâm nhẹ nhất 205 kg, nặng nhất 240 kg",
+   "doan": [
+    "Sáu dòng quanh SK200 đường kính ngoài chỉ chênh nhau 12 mm. Nhưng đặt lên cân thì chia hai nhóm rõ ràng:"
+   ],
+   "thanh": [
+    {
+     "so": 240,
+     "nhan": "SK200-3/5, SK200-6, SK200-8",
+     "chu": "240 kg"
+    },
+    {
+     "so": 238,
+     "nhan": "SK07-N2",
+     "chu": "238 kg"
+    },
+    {
+     "so": 205,
+     "nhan": "SK07-1, SK07-1-N2",
+     "chu": "205 kg"
+    }
+   ],
+   "sau": [
+    "Mâm SK07-1 mỏng hơn, nhẹ hơn 35 kg. Máy đời SK07-1 mà lắp mâm SK200-8 thì toa đội cao lên, pinion ăn lệch răng.",
+    "Có cân ở kho phế liệu gần nhà thì đem mâm cũ ra cân. Một con số ấy tách được hai nhóm, khỏi tranh cãi."
+   ],
+   "nguon": "Khối lượng theo bảng tra bên dưới."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tra mâm quay toa Kobelco SK60 tới SK350",
+   "ten": "Kích thước theo máy",
+   "cot": [
+    "Máy",
+    "Ngoài (mm)",
+    "Trong (mm)",
+    "Lỗ ngoài",
+    "Lỗ trong",
+    "Số răng",
+    "Nặng (kg)"
+   ],
+   "hang": [
+    [
+     "SK60-3/5, SK75-8",
+     "810",
+     "586,5",
+     "25-Ø17,5",
+     "30-Ø17,5",
+     "75",
+     "107"
+    ],
+    [
+     "SK100/SK120-1/-2/-3/-5",
+     "1.092",
+     "878",
+     "28-Ø17",
+     "36-M16",
+     "89",
+     "148"
+    ],
+    [
+     "SK200-6/SK210-6",
+     "1.311",
+     "1.083",
+     "33-Ø22",
+     "36-M20×1,5",
+     "110",
+     "240"
+    ],
+    [
+     "SK07-1 (mã nội bộ nhóm SK200)",
+     "1.300",
+     "1.085",
+     "32-Ø22",
+     "36-M20×1,5",
+     "110",
+     "205"
+    ],
+    [
+     "SK07-1-N2",
+     "1.300",
+     "1.083",
+     "32-Ø22",
+     "36-M20×2",
+     "110",
+     "205"
+    ],
+    [
+     "SK07-N2",
+     "1.310",
+     "1.084",
+     "32-Ø21",
+     "36-M20×1,5",
+     "110",
+     "238"
+    ],
+    [
+     "SK200-3/5",
+     "1.312",
+     "1.083",
+     "33-Ø21",
+     "36-M20×1,5",
+     "110",
+     "240"
+    ],
+    [
+     "SK200-8/SK210-8",
+     "1.310",
+     "1.082",
+     "33-Ø21,5",
+     "36-M20×1,5",
+     "110",
+     "240"
+    ],
+    [
+     "SK220",
+     "1.400",
+     "1.131",
+     "33-Ø21",
+     "36-M20×1,5",
+     "82",
+     "350"
+    ],
+    [
+     "SK230-6",
+     "1.409",
+     "1.131",
+     "33-Ø22,5",
+     "36-M20×1,5",
+     "82",
+     "344"
+    ],
+    [
+     "SK235",
+     "1.410",
+     "1.083",
+     "33-Ø22",
+     "36-M20×1,5",
+     "110",
+     "294"
+    ],
+    [
+     "SK250-6",
+     "1.409",
+     "1.131",
+     "33-Ø22,5",
+     "36-M20×1,5",
+     "82",
+     "344"
+    ],
+    [
+     "SK250-8/SK260-8",
+     "1.416",
+     "1.131",
+     "(32+1)-Ø21",
+     "36-M20×1,5",
+     "82",
+     "342"
+    ],
+    [
+     "SK350-8",
+     "1.613",
+     "1.272",
+     "35-Ø26,5",
+     "36-M24×2",
+     "92",
+     "481"
+    ]
+   ],
+   "nguon": "Ø là lỗ trơn, M là lỗ ren. Nguồn: tài liệu tra phụ tùng thay thế tại VietNhatCorp. Đo lại mâm cũ trước khi đặt.",
+   "sau": [
+    "M20×1,5 là bước ren mịn 1,5 mm, M20×2 là bước 2 mm. SK130, SK330, SK450, SK480 chưa có đủ số trong bảng: gửi số máy để tra riêng."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Tem ghi SK07 mà không biết thuộc loại nào? Gửi ảnh tem và một con bu lông cũ chụp cạnh thước.",
+   "zalo": "Gửi ảnh bu lông cũ"
+  },
+  {
+   "loai": "chu",
+   "h2": "Phân biệt ren 1,5 và ren 2 không cần dụng cụ đắt tiền",
+   "doan": [
+    "Lấy con bu lông cũ, áp thước lên phần ren, đếm số đỉnh ren trong 15 mm. Mười đỉnh là bước 1,5. Bảy tới tám đỉnh là bước 2. Dưỡng đo ren bán ngoài chợ cũng rẻ.",
+    "Vặn bu lông bước 2 vào lỗ bước 1,5 thì được vài vòng là kẹt. Người khỏe tay cố thêm là cháy ren, mà ren nằm trong mâm mới. Vặn tay thấy nặng từ vòng thứ ba thì dừng, rút ra xem."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "SK230 và SK235: hơn kém 5 đơn vị, khác cả bộ răng",
+   "doan": [
+    "SK230-6 có 82 răng, đường kính trong 1.131 mm. SK235 có 110 răng, trong 1.083 mm. Đường kính ngoài thì gần bằng nhau, 1.409 và 1.410 mm. Đo mỗi vòng ngoài rồi đặt là trúng bẫy.",
+    "SK235 là máy đuôi ngắn nên thiết kế toa khác. Gặp máy đuôi ngắn của bất kỳ hãng nào cũng nên đo lại từ đầu."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Lỗ “32+1” là gì?",
+   "doan": [
+    "SK250-8 và SK260-8 ghi (32+1) lỗ ngoài: 32 lỗ đều nhau và một lỗ lẻ. Lỗ lẻ giúp thợ đặt mâm đúng hướng, để chỗ tôi yếu của rãnh lăn nằm về phía ít chịu lực. Lắp xoay sai vị trí này, mâm vẫn quay, chỉ là mau hỏng."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Đặt mâm Kobelco",
+   "ten": "Mâm thay thế cho dòng SK",
+   "nhom": [
+    [
+     "HÀNG",
+     [
+      [
+       "Loại",
+       "Thay thế theo số đo gốc"
+      ],
+      [
+       "Răng",
+       "Tôi cao tần bề mặt"
+      ],
+      [
+       "Phớt",
+       "Hai lớp"
+      ],
+      [
+       "Chứng từ",
+       "CO/CQ theo lô"
+      ]
+     ]
+    ],
+    [
+     "THỜI GIAN",
+     [
+      [
+       "SK100 tới SK260",
+       "Thường có sẵn hoặc vài ngày"
+      ],
+      [
+       "SK330 trở lên",
+       "Có thể đặt nhập"
+      ],
+      [
+       "Nhóm SK07",
+       "Hàng hãng có thể đã ngừng, dùng hàng tương đương"
+      ]
+     ]
+    ],
+    [
+     "ĐI KÈM",
+     [
+      [
+       "Bu lông",
+       "Đúng bước ren, đặt cùng mâm"
+      ],
+      [
+       "Mỡ, phớt",
+       "Theo sách Kobelco"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Xác nhận hàng trước khi tháo máy."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn lần thử ở bãi, chưa cần tháo",
+   "the": [
+    [
+     "Ghì gầu nhấc máy",
+     "Người thứ hai nhìn khe giữa toa và gầm. Khe mở ra là rơ."
+    ],
+    [
+     "Quay chậm một vòng",
+     "Tắt nhạc, nghe. Đánh dấu góc nào kêu."
+    ],
+    [
+     "Bơm mỡ mới",
+     "Mỡ cũ trào ra: đen là bình thường, có vụn sáng thì không."
+    ],
+    [
+     "Đẩy tay vào lưng gầu",
+     "Toa lắc qua lắc lại nhiều: xem pinion và mô-tơ trước."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi đặt mâm SK",
+   "cau": [
+    "Đã đọc đủ đuôi: -3, -5, -6, -8, N2?",
+    "Bước ren bu lông trong là 1,5 hay 2?",
+    "Số răng 82, 92 hay 110?",
+    "Có lỗ lẻ định vị không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng bao giờ",
+   "muc": [
+    "Ta rô lại lỗ ren trên mâm mới cho vừa bu lông cũ.",
+    "Quy đổi SK07 thành máy 7 tấn khi đặt hàng.",
+    "Chạy tiếp cả tháng khi mỡ đã có mạt sắt."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Tra tiếp",
+   "link": [
+    [
+     "/products/mam-quay-toa-may-xuc-komatsu",
+     "Komatsu",
+     "Mâm quay toa máy xúc Komatsu"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-sumitomo",
+     "Sumitomo",
+     "Mâm quay toa máy xúc Sumitomo"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-kato",
+     "Kato",
+     "Mâm quay toa máy xúc Kato"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-hitachi",
+     "Hitachi",
+     "Mâm quay toa máy xúc Hitachi"
+    ],
+    [
+     "/products/mam-quay-toa-cau-banh-xich-kobelco-sumitomo-hitachi-ihi",
+     "Cẩu xích Kobelco",
+     "Mâm quay toa cẩu bánh xích Nhật"
+    ],
+    [
+     "/pages/cach-chon-mam-quay-toa-may-cong-trinh",
+     "Chưa biết tra",
+     "Cách chọn mâm quay toa máy công trình"
+    ],
+    [
+     "/blogs/news/chi-phi-thay-mam-quay-toa-may-xuc",
+     "Hỏi về giá",
+     "Giá mâm quay toa máy xúc"
+    ],
+    [
+     "/blogs/news/dau-hieu-mam-quay-toa-may-xuc-bi-hong",
+     "Máy bắt đầu kêu",
+     "Dấu hiệu mâm quay toa hỏng"
+    ],
+    [
+     "/blogs/news/cach-bao-duong-mam-quay-toa-may-xuc",
+     "Giữ mâm bền",
+     "Bảo dưỡng mâm quay toa máy xúc"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ máy xúc Kobelco hỏi",
+   "cau": [
+    [
+     "SK07 là máy mấy tấn?",
+     "Cỡ 20 tấn, cùng nhóm SK200. Số 07 là mã đời, không phải tải."
+    ],
+    [
+     "Giá mâm quay toa Kobelco SK200?",
+     "Mỗi đời một giá. Gọi 0918 666 480 kèm số máy, đọc thêm bài giá mâm quay toa máy xúc."
+    ],
+    [
+     "SK200-6 và SK200-8 chung mâm không?",
+     "Ngoài 1.311 và 1.310 mm, cùng 33 lỗ nhưng cỡ lỗ Ø22 và Ø21,5. Đo mâm cũ và hỏi lại trước khi thay lẫn."
+    ],
+    [
+     "Mâm quay toa máy đào cũ có bán không?",
+     "Chúng tôi bán mâm mới thay thế. Mâm bãi thỉnh thoảng có, phải xem tận nơi."
+    ],
+    [
+     "Mâm nặng thế thì chở sao?",
+     "Loại SK200 khoảng 240 kg, đóng pallet gửi xe tải hoặc chành xe."
+    ],
+    [
+     "Lắp mất bao lâu?",
+     "Thợ quen, đủ cẩu và đồ nghề thường gọn trong một hai ngày. Bu lông gỉ thì lâu hơn."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Tìm mâm cho máy SK nào?",
+   "phu": "Gửi tem máy và ảnh bu lông. Đúng bước ren rồi mới báo giá.",
+   "ly_do": [
+    "Phân biệt giúp nhóm SK07 và SK200",
+    "Bán kèm bu lông đúng bước ren",
+    "Báo hàng sẵn hay đặt trước khi tháo",
+    "CO/CQ theo lô, giao toàn quốc"
+   ],
+   "tags": "mâm quay toa máy xúc Kobelco | mâm quay toa SK200 | SK07 | mâm quay toa máy đào | Kobelco SK",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
