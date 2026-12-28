@@ -74,7 +74,7 @@
 - Cần ảnh thật: Chenglong gắn Atom1506, Dongfeng gắn Atom 1205, Hyundai 110XL gắn TM-ZE365MH, Hino FC9 gắn TM-ZE306MH.
 - Everdigm: Chenglong LZ1310 gắn HLC-12015 thiếu hộp số, khí thải, thùng dầu, độ mở chân; HLC-15026 cần giấy chứng nhận (tự trọng, tải) và ảnh xe thật; M3 và B180 gắn HLC-5014 thiếu hộp số.
 - Nên gỡ khỏi thư viện ảnh trong Haravan: ảnh AI ba người uống bia (B180 gắn HLC-7016), ba ảnh xe sai cabin hoặc lộ số (LZ1310 gắn HLC-15026), ảnh lộ số T16-198.89 và ảnh bảng tải đời cũ HKTC (B180 gắn HLC-5014).
-- Dongyang SS2037: ra cần đúng là 17,8 m trong 36 giây (hãng), không phải 8,9 m trong 28 giây; sửa ở mrtu-v6.5 và blog. Tải ở 22,6 m: VIPEC 280 kg, hãng 250 kg (bài ghi cả hai). Mô-men, bơm, thời gian nâng cần VIPEC và hãng lệch nhẹ, bài theo VIPEC.
+- Dongyang SS2037: ra cần đúng là 17,8 m trong 36 giây (hãng), đã sửa ở mrtu-v6.5 và blog. Tải ở 22,6 m: VIPEC 280 kg, hãng 250 kg (bài ghi cả hai). Mô-men, bơm, thời gian nâng cần VIPEC và hãng lệch nhẹ, bài theo VIPEC.
 - Cần giấy xe: Hino FM8JW7A và Isuzu FVM60WE5A gắn SS2037, UD Quester 3 chân gắn SS2036 (tự trọng, hàng được chở, lòng thùng). Isuzu FVM đang ghi 9.990 kg dự kiến.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
