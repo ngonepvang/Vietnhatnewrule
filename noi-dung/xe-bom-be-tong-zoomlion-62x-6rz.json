@@ -1,0 +1,400 @@
+{
+ "url": "/products/xe-bom-be-tong-zoomlion-62x-6rz",
+ "type": "product",
+ "id": "1078581026",
+ "breadcrumb": [
+  [
+   "/collections/xe-bom-be-tong-zoomlion",
+   "Xe bơm bê tông Zoomlion"
+  ],
+  "Zoomlion 62X-6RZ"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Muốn với 61,2 m, dưới đất phải có khoảng 13 × 12 m cho chân chống",
+   "so": [
+    [
+     "61,2",
+     "m",
+     "Chiều cao đổ"
+    ],
+    [
+     "56",
+     "m",
+     "Tầm với ngang"
+    ],
+    [
+     "44,3",
+     "m",
+     "Chiều sâu đổ"
+    ],
+    [
+     "12,96",
+     "m",
+     "Bề ngang chân chống sau"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/zoomlion-62x-6rz-1_6eb30ee5b1554b6e8f1cf5e28c923d7e.jpg",
+    "alt": "Xe bơm bê tông Zoomlion 62X-6RZ bốn trục trong nhà máy, nhìn bên lái"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe bơm bê tông Zoomlion 62X-6RZ (cần 62m)</strong> có cần 6 đốt, đổ cao 61,2 m, vươn ngang 56 m, thủy lực mạch kín và phễu 700 lít.",
+    "Đây là xe cho đại công trường: cao ốc khoảng 17–18 tầng, trụ cầu lớn, bệ móng khối lượng nghìn khối. Xe đặt cấu hình theo đơn, giao dự kiến khoảng 60 ngày từ ngày đặt cọc, tùy lịch tàu."
+   ],
+   "ten_hop": "Công trường dành cho 62 m",
+   "ten_khong": "Chưa nên đặt khi",
+   "hop": [
+    "Cao ốc phức hợp, chung cư cao",
+    "Trụ cầu dây văng, hầm, cảng",
+    "Bệ móng tuabin gió, nhà máy lọc dầu, thép",
+    "Vị trí đổ cách đường công vụ 45–55 m"
+   ],
+   "khong": [
+    "Công trường không đủ chỗ mở chân",
+    "Phía trên có dây điện, kết cấu thấp hơn 15,84 m",
+    "Cần xe ngay trong tuần",
+    "Việc lớn chỉ lẻ tẻ vài lần một năm"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Chỗ đứng: 12,96 m ngang, 11,84 m dọc",
+   "doan": [
+    "Người mua thường hỏi cần cao bao nhiêu. Người chỉ huy công trường phải hỏi ngược: dưới đất còn trống bao nhiêu. Chân chống mở hết gần thành một ô vuông mỗi cạnh trên dưới 12 m."
+   ],
+   "thanh": [
+    {
+     "so": 12.96,
+     "nhan": "Ngang phía sau",
+     "chu": "12.960 mm"
+    },
+    {
+     "so": 12.25,
+     "nhan": "Ngang phía trước",
+     "chu": "12.250 mm"
+    },
+    {
+     "so": 11.84,
+     "nhan": "Dọc trước sau",
+     "chu": "11.840 mm"
+    }
+   ],
+   "sau": [
+    "Chừa thêm lối người đi và đường cho xe bồn lùi vào phễu, thực tế nên dành nền cứng chừng 13 × 13 m trở lên. Ô đó không được nằm trên hố ga, rãnh mới lấp hay mép hố đào. Vẽ sẵn lên bản tổng mặt bằng từ lúc lập biện pháp."
+   ],
+   "nguon": "Khẩu độ chân chống theo tài liệu Zoomlion 62X-6RZ."
+  },
+  {
+   "loai": "goi",
+   "cau": "Đang lập biện pháp thi công? Gửi tổng mặt bằng, chúng tôi đặt thử ô chân chống và cung với của cần.",
+   "zalo": "Gửi tổng mặt bằng"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Móng 1.000 khối cần bao nhiêu giờ?",
+   "doan": "1.000 m³ tương đương khoảng 100 chuyến bồn 10 m³. Với khối lớn, câu hỏi là giữ được nhịp đều để không sinh mạch nguội.",
+   "thanh": [
+    {
+     "so": 16.7,
+     "nhan": "Cấp 60 m³/h",
+     "chu": "khoảng 17 giờ"
+    },
+    {
+     "so": 11.1,
+     "nhan": "Cấp 90 m³/h",
+     "chu": "khoảng 11 giờ"
+    },
+    {
+     "so": 5.6,
+     "nhan": "Đủ 180 m³/h",
+     "chu": "khoảng 5 giờ 30, rất khó đạt"
+    }
+   ],
+   "sau": [
+    "Xe chạy 180 m³/h ở tần số 26 lần một phút, dầu làm mát bằng gió. Tính ca đêm thì tính cả hai trạm cấp, xe bồn dự phòng và một bơm dự phòng."
+   ],
+   "nguon": "Khối lượng chia năng suất, không gồm thời gian dừng."
+  },
+  {
+   "loai": "anh",
+   "h2": "Thân xe và vùng làm việc",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/zoomlion-62x-6rz-2_04a55393d0094f4d9b338846b017efdb.jpg",
+     "alt": "Zoomlion 62X-6RZ nhìn từ bên phụ",
+     "h3": "Sáu đốt nằm trên xe 4 trục",
+     "doan": [
+      "Chiều dài từng đốt theo tài liệu: 12.815, 10.080, 9.540, 12.080, 6.185 và 6.500 mm. Góc gập lần lượt 90, 180, 180, 240, 195 và 90 độ, nên cần luồn được qua vật cản rồi mới hạ vòi. Cuối cần có ống mềm 3 m."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/zoomlion-62x-6rz-3_62cf3b0b2590479795ed9ef3e1f964ed.jpg",
+     "alt": "Biểu đồ vùng làm việc của cần bơm 62X-6RZ",
+     "h3": "Đọc biểu đồ trước khi hứa với chỉ huy",
+     "doan": [
+      "Đỉnh cao 61,2 m, xa nhất 56 m, sâu nhất 44,3 m, mâm quay ±270°. Đánh dấu điểm đổ xa nhất và cao nhất của công trình lên hình, điểm nào rơi ngoài vùng thì phải tính tuyến ống riêng."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "So với kéo tuyến bơm tĩnh",
+   "doan": [
+    "Lắp, neo và rửa một tuyến ống đứng cho tầng cao hay đài cọc xa bờ có thể mất vài giờ. Cần 62 m bung ra, đổ, thu lại trong cùng một ca, không để ống nằm lại công trình.",
+    "Đổi lại, tiền đầu tư lớn, chỗ đứng rộng và cao hơn tầm với thì vẫn phải bơm tĩnh. Công trình 30 tầng nên coi xe này là bơm cho phần móng, hầm và các tầng thấp.",
+    "Van S và phễu 700 L nhận được đá tới 40 mm, độ sụt 12–23 cm, miệng phễu cao 1.490 mm."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Lên 62 m được thêm gì so với ba cỡ dưới",
+   "ten": "Vùng làm việc bốn cỡ",
+   "cot": [
+    "Mẫu",
+    "Cao (m)",
+    "Ngang (m)",
+    "Sâu (m)",
+    "Mở cần (m)",
+    "Số trục"
+   ],
+   "hang": [
+    [
+     "40X-5RZ",
+     "39,5",
+     "35,2",
+     "23,2",
+     "8,1",
+     "3"
+    ],
+    [
+     "47X-5RZ",
+     "47,2",
+     "42,7",
+     "33,4",
+     "9,7",
+     "3"
+    ],
+    [
+     "56X-6RZ",
+     "56",
+     "51",
+     "40,2",
+     "15,8",
+     "4"
+    ],
+    [
+     "62X-6RZ",
+     "61,2",
+     "56",
+     "44,3",
+     "15,84",
+     "4"
+    ]
+   ],
+   "nguon": "Theo hồ sơ từng mẫu.",
+   "sau": "So với 56 m, bạn được thêm khoảng 5 m cao và 5 m ngang. Nếu công trình không chạm tới 5 m đó, xe 56 m là lựa chọn nhẹ đầu tư hơn."
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Zoomlion 62X-6RZ",
+   "ten": "Zoomlion 62X-6RZ",
+   "nhom": [
+    [
+     "CẦN VÀ CHÂN CHỐNG",
+     [
+      [
+       "Cao / ngang / sâu",
+       "61,2 / 56 / 44,3 m"
+      ],
+      [
+       "Mở cần tối thiểu",
+       "15.840 mm"
+      ],
+      [
+       "Góc quay",
+       "±270°"
+      ],
+      [
+       "Chân chống trước × sau × dọc",
+       "12.250 × 12.960 × 11.840 mm"
+      ]
+     ]
+    ],
+    [
+     "BƠM",
+     [
+      [
+       "Lưu lượng lý thuyết",
+       "180 m³/h, 26 lần/phút"
+      ],
+      [
+       "Áp bê tông / áp thủy lực",
+       "11 / 42 MPa"
+      ],
+      [
+       "Thủy lực, van",
+       "Mạch kín làm mát gió, Van S"
+      ],
+      [
+       "Xi-lanh",
+       "Φ260 × 2.100 mm"
+      ],
+      [
+       "Phễu / cỡ đá lớn nhất",
+       "700 L / 40 mm"
+      ]
+     ]
+    ],
+    [
+     "XE VÀ PHỤ TRỢ",
+     [
+      [
+       "Chassis",
+       "ZZ3316V486ME, cơ sở 1.950 + 4.800 + 1.400 mm"
+      ],
+      [
+       "Động cơ",
+       "324 kW tại 1.900 v/ph, 1.900 N·m, Euro V"
+      ],
+      [
+       "Thùng dầu",
+       "349 + 200 L"
+      ],
+      [
+       "Nước rửa",
+       "400 L, áp 7 MPa; chọn thêm rửa khô bằng khí"
+      ],
+      [
+       "Bôi trơn, điều khiển",
+       "Tự động; tay và từ xa"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Tài liệu kỹ thuật Zoomlion 62X-6RZ, giá trị lý thuyết lớn nhất."
+  },
+  {
+   "loai": "the",
+   "h2": "Trong 60 ngày chờ xe, làm bốn việc",
+   "the": [
+    [
+     "Chốt đường vào",
+     "Đo cầu, khúc cua và nền tạm cho xe 4 trục cỡ lớn. Xin giấy phép lưu hành nếu tuyến yêu cầu."
+    ],
+    [
+     "Gia cố chỗ đứng",
+     "Đánh dấu vị trí chân chống, lu nền, chuẩn bị tấm lót."
+    ],
+    [
+     "Đào tạo thợ",
+     "Người vận hành cần quen điều khiển từ xa, cần 6 đốt và chăm mạch kín."
+    ],
+    [
+     "Đặt phụ tùng mòn",
+     "Van S, phớt, piston, cút ống Ø125. Để sẵn ở kho rẻ hơn dừng một đêm đổ."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu hỏi trước khi ký đơn",
+   "cau": [
+    "Có bao nhiêu hạng mục thật sự cần cao trên 56 m hoặc xa trên 51 m?",
+    "Mặt bằng nào của dự án đủ ô chân chống 13 × 12 m?",
+    "Hợp đồng ghi ngày giao, cấu hình và phạt chậm ra sao?",
+    "Hai trạm trộn gần nhất cấp được bao nhiêu khối mỗi giờ?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Những việc cấm trên xe 62 m",
+   "muc": [
+    "Đổ khi một chân chống hẫng hoặc nền dưới chân đang lún.",
+    "Tháo lưới phễu cho đá quá cỡ lọt qua.",
+    "Với tay vào phễu khi trục trộn còn quay.",
+    "Tiếp tục bơm khi nhiệt độ dầu báo cao.",
+    "Xả nước rửa bê tông xuống cống đô thị."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi thêm về xe 62 m",
+   "cau": [
+    [
+     "Đổ cao và xa nhất bao nhiêu?",
+     "61,2 m theo chiều cao, 56 m theo phương ngang, xuống sâu 44,3 m. Ba số không đạt cùng lúc."
+    ],
+    [
+     "Mạch kín khác gì mạch hở của cỡ 40, 47 m?",
+     "Dầu tuần hoàn khép kín qua bơm piston, đảo chiều êm, hợp cần dài. Lọc dầu và bảo dưỡng phải kỹ hơn."
+    ],
+    [
+     "Có sẵn xe không?",
+     "Không sẵn, xe đặt theo đơn, dự kiến khoảng 60 ngày. Cần ngay thì xem chiếc 56X-6RZ."
+    ],
+    [
+     "Công trường cấm xả nước rửa thì sao?",
+     "Chọn thêm phương án làm sạch ống bằng khí. Ghi rõ trong đơn đặt."
+    ],
+    [
+     "Có làm được dầm chuyển bê tông mác cao không?",
+     "Xi-lanh và áp đẩy 11 MPa đủ cho nhiều cấp phối, nhưng phải bơm thử đúng cấp phối của dự án."
+    ],
+    [
+     "Giá và vay thế nào?",
+     "Giá liên hệ theo cấu hình đặt. Chúng tôi hỗ trợ hồ sơ vay ngân hàng và đăng ký, đăng kiểm."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nếu 62 m là quá cỡ",
+   "link": [
+    [
+     "/products/xe-bom-be-tong-zoomlion-56x-6rz",
+     "Xe đời 2026, ngang 51 m",
+     "Zoomlion 56X-6RZ"
+    ],
+    [
+     "/products/xe-bom-be-tong-zoomlion-47x-5rz",
+     "Xe 3 trục, cao 47,2 m",
+     "Zoomlion 47X-5RZ"
+    ],
+    [
+     "/blogs/news/so-sanh-xe-bom-be-tong-zoomlion-40m-47m-56m-62m",
+     "Nhìn cả dải",
+     "So sánh 40–62 m"
+    ],
+    [
+     "/blogs/news/cong-nghe-bom-be-tong-zoomlion-cifa-va-ky-luc-can-bom",
+     "Đọc về cần siêu dài",
+     "Công nghệ CIFA và kỷ lục cần bơm"
+    ],
+    [
+     "/collections/xe-bom-be-tong-zoomlion",
+     "Danh mục",
+     "Xe bơm bê tông Zoomlion"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Điểm đổ cao nhất và xa nhất của dự án là bao nhiêu mét?",
+   "phu": "Gửi hai số đó cùng tiến độ đổ móng. Chúng tôi đối chiếu biểu đồ rồi mới bàn chuyện đặt xe.",
+   "ly_do": [
+    "Đối chiếu điểm đổ với biểu đồ làm việc",
+    "Gửi tài liệu kỹ thuật để lập biện pháp",
+    "Ghi rõ cấu hình, tiến độ giao trong hợp đồng",
+    "Hỗ trợ đăng ký, đăng kiểm, hồ sơ vay"
+   ],
+   "tags": "Zoomlion 62X-6RZ | xe bơm bê tông 62m | xe bơm mạch kín | cần bơm 6 đốt",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

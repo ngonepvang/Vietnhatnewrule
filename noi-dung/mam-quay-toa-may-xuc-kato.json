@@ -1,0 +1,378 @@
+{
+ "url": "/products/mam-quay-toa-may-xuc-kato",
+ "type": "product",
+ "id": "1075908842",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-may-cong-trinh",
+   "Phụ tùng máy công trình"
+  ],
+  "Mâm quay toa máy xúc Kato"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Mâm quay toa Kato HD450 tới HD900: ba nhóm HD700 và hai kiểu lỗ bu lông",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/mam-quay-toa-may-xuc-kato_._887db69bde3d48d9a46005acc734a2de.jpg",
+    "alt": "Hình minh họa mâm quay toa và máy xúc Kato"
+   },
+   "so": [
+    [
+     "6",
+     "dòng",
+     "HD450 tới HD900"
+    ],
+    [
+     "1.111–1.402",
+     "mm",
+     "Đường kính ngoài"
+    ],
+    [
+     "89–98",
+     "răng",
+     "Răng phía trong"
+    ],
+    [
+     "154–270",
+     "kg",
+     "Cân nặng"
+    ]
+   ],
+   "chu_thich": "Ảnh minh họa."
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa máy xúc Kato</strong> dòng HD ở ta chủ yếu là cỡ vừa và lớn, làm đường, cầu, mỏ đá. Vành răng nằm trong lòng mâm, mô tơ quay toa ăn vào đó.",
+    "Kato ít máy hơn Komatsu, Hitachi nên mâm thường không nằm sẵn kho. Biết đúng mã sớm thì đỡ một vòng hỏi đi hỏi lại trong lúc máy đứng."
+   ],
+   "ten_hop": "Nên gọi ngay khi",
+   "hop": [
+    "Toa giật lúc đảo chiều",
+    "Nghe lạch cạch dưới bàn xoay",
+    "Phớt mâm rỉ dầu, mỡ đen"
+   ],
+   "ten_khong": "Chưa cần thay mâm khi",
+   "khong": [
+    "Toa yếu do bơm hoặc mô tơ",
+    "Phanh quay không giữ",
+    "Chỉ khô mỡ, bơm xong hết kêu"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng chữ HD700, ba mâm khác đường kính, khác lỗ",
+   "doan": [
+    "Đây là ba dòng hay bị đặt nhầm nhất bảng. Cân lên cũng chênh:"
+   ],
+   "thanh": [
+    {
+     "so": 240,
+     "nhan": "HD700-1/2: 240 kg",
+     "chu": "1.310 × 1.083 mm, 36 lỗ ren M20 ngoài, 36 trong"
+    },
+    {
+     "so": 238,
+     "nhan": "HD700-5: 238 kg",
+     "chu": "1.300 × 1.084 mm, 35 lỗ ren M20 ngoài, 36 trong"
+    },
+    {
+     "so": 220,
+     "nhan": "HD700-7, HD820: 220 kg",
+     "chu": "1.320 × 1.080 mm, 36 lỗ trơn Ø22 ngoài, 36 ren M20 trong"
+    }
+   ],
+   "sau": [
+    "Cả ba đều 92 răng, nên đếm răng không tách được. Nhìn vòng ngoài: lỗ có ren là đời -1/2 hoặc -5, lỗ trơn là đời -7. Rồi đếm 35 hay 36 và đo đường kính."
+   ],
+   "nguon": "Theo bảng tra mâm Kato của VietNhatCorp."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng số đo HD-Series",
+   "ten": "Kích thước mâm quay toa Kato",
+   "cot": [
+    "Máy",
+    "Ngoài (mm)",
+    "Trong (mm)",
+    "Lỗ ngoài",
+    "Lỗ trong",
+    "Số răng",
+    "Nặng (kg)"
+   ],
+   "hang": [
+    [
+     "HD450-5/7, HD400-7",
+     "1.111",
+     "873",
+     "38-Ø18",
+     "38-Ø18,5",
+     "89",
+     "154"
+    ],
+    [
+     "HD550",
+     "1.163",
+     "961",
+     "36-Ø18",
+     "36-M16×1,5",
+     "98",
+     "167"
+    ],
+    [
+     "HD700-1/2",
+     "1.310",
+     "1.083",
+     "36-M20",
+     "36-M20",
+     "92",
+     "240"
+    ],
+    [
+     "HD700-5",
+     "1.300",
+     "1.084",
+     "35-M20",
+     "36-M20",
+     "92",
+     "238"
+    ],
+    [
+     "HD820-13/7, HD700-7",
+     "1.320",
+     "1.080",
+     "36-Ø22",
+     "36-M20",
+     "92",
+     "220"
+    ],
+    [
+     "HD800-7, HD900-7",
+     "1.402",
+     "1.132",
+     "36-Ø22",
+     "36-M20",
+     "96",
+     "270"
+    ]
+   ],
+   "nguon": "Ø: lỗ trơn. M: lỗ ren. Nguồn: tài liệu tra phụ tùng thay thế của VietNhatCorp. Nhóm HD700 xác nhận thêm số khung, số máy.",
+   "sau": [
+    "Đời không có trên bảng thì kích thước xác nhận theo số đo của máy."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Phân biệt lỗ ren với lỗ trơn khi mâm còn trên máy",
+   "doan": [
+    "Lau sạch một đầu bu lông vòng ngoài. Bu lông xuyên qua mâm và có đai ốc hoặc bắt sang kết cấu bên kia thì lỗ trên mâm thường là lỗ trơn. Bu lông vặn thẳng vào thân mâm thì là lỗ ren.",
+    "Chắc nhất là tháo một con rồi soi đèn vào lỗ. Đừng tháo nhiều con một lúc khi toa còn đang chịu tải: hạ cần, gầu chạm đất trước đã.",
+    "Ren M20 ghi trên bảng là cỡ lỗ, bước ren thì thử bằng chính con bu lông vừa tháo."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Máy HD700: chụp một lỗ vòng ngoài và tem máy, gửi trước khi hỏi giá.",
+   "zalo": "Gửi ảnh mâm Kato"
+  },
+  {
+   "loai": "the",
+   "h2": "Đặt hàng mã ít gặp, hỏi cho đủ",
+   "the": [
+    [
+     "Ngày giao",
+     "Phần lớn mã Kato phải đặt nhập theo đơn. Lấy ngày giao cụ thể khi xác nhận."
+    ],
+    [
+     "Bản vẽ lỗ",
+     "So số lỗ, cỡ lỗ trong báo giá với mâm cũ trước khi cọc."
+    ],
+    [
+     "Đi kèm gì",
+     "Bu lông, phớt, mỡ tính riêng hay gộp, chốt luôn một lần."
+    ],
+    [
+     "Bánh răng nhỏ",
+     "Gửi ảnh răng mô tơ quay. Đặt chung thì chỉ tháo máy một lần."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Đo xong, tự soát bốn câu",
+   "cau": [
+    "Đường kính trong chia cho số răng trừ 2 có ra gần 10 hoặc 12 không?",
+    "Lỗ ngoài là ren hay trơn, đếm được 35, 36 hay 38?",
+    "Đo đường kính theo hai hướng có khớp nhau không?",
+    "Model trên tem và số đo có cùng chỉ về một dòng bảng không?"
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Vì sao phép chia đó bắt được lỗi",
+   "doan": [
+    "HD450 và HD550 có răng mô-đun khoảng 10: 873 chia 87, 961 chia 96. Từ HD700 lên HD900 là khoảng 12: 1.083 chia 90, 1.132 chia 94.",
+    "Ra 11 hay 13 nghĩa là đếm sót răng hoặc đo lệch tâm. Đo lại rồi hãy gửi, đỡ cho cả hai bên."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Cung cấp gì",
+   "ten": "Mâm thay thế cho Kato HD",
+   "nhom": [
+    [
+     "CHẾ TẠO",
+     [
+      [
+       "Răng",
+       "Thép hợp kim, tôi cao tần"
+      ],
+      [
+       "Phớt",
+       "Hai lớp"
+      ],
+      [
+       "Lỗ",
+       "Khoan theo bản vẽ gốc Kato"
+      ],
+      [
+       "Giấy",
+       "CO/CQ theo lô nhập"
+      ]
+     ]
+    ],
+    [
+     "ĐI CÙNG",
+     [
+      [
+       "Bu lông",
+       "Theo từng đơn"
+      ],
+      [
+       "Mỡ",
+       "Chịu tải cao, chu kỳ theo khuyến cáo Kato"
+      ],
+      [
+       "Phớt rời",
+       "Đặt thêm nếu cần"
+      ]
+     ]
+    ],
+    [
+     "HỖ TRỢ",
+     [
+      [
+       "Lắp đặt",
+       "Điện thoại, gọi video; gần Hà Nội có thể hẹn"
+      ],
+      [
+       "Vận chuyển",
+       "Toàn quốc"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Không phải mã Kato nào cũng có tồn kho."
+  },
+  {
+   "loai": "do",
+   "h2": "Trong lúc chờ hàng",
+   "muc": [
+    "Độ rơ tăng nhanh thì ngừng đào, đừng cố thêm ca.",
+    "Bơm mỡ đều để rãnh lăn đỡ tróc thêm.",
+    "Che đậy chỗ phớt rách, tránh bùn lọt vào.",
+    "Hẹn sẵn thiết bị nâng theo cân nặng trên bảng, cộng cả bàn xoay."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Cỡ máy nào, cân nặng bao nhiêu",
+   "doan": [
+    "HD450 và HD550 thường làm đường, cầu, hạ tầng vừa, mâm 154 và 167 kg. HD700 trở lên hay ở mỏ đá, mâm 220 tới 270 kg, toa quay dày nên mòn nhanh hơn.",
+    "Máy nạo vét, thủy lợi ngâm nước thì phớt là chỗ hỏng trước. Máy bốc xếp cảng nhiều ca thì bơm mỡ theo giờ máy, đừng theo lịch tháng.",
+    "Thay cả cụm chỉ cần khi răng hỏng hoặc rãnh lăn tróc. Còn lại hỏi phương án bi và phớt trước."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem tiếp",
+   "link": [
+    [
+     "/products/mam-quay-toa-may-xuc-kobelco",
+     "Kobelco SK",
+     "Mâm quay toa máy xúc Kobelco"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-sumitomo",
+     "Sumitomo SH",
+     "Mâm quay toa máy xúc Sumitomo"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-komatsu",
+     "Komatsu PC",
+     "Mâm quay toa máy xúc Komatsu"
+    ],
+    [
+     "/blogs/news/dau-hieu-mam-quay-toa-may-xuc-bi-hong",
+     "Kiểm tra",
+     "Dấu hiệu mâm quay toa hỏng"
+    ],
+    [
+     "/pages/cach-chon-mam-quay-toa-may-cong-trinh",
+     "Đo và tra",
+     "Cách chọn mâm quay toa máy công trình"
+    ],
+    [
+     "/collections/phu-tung-may-cong-trinh",
+     "Danh mục",
+     "Phụ tùng máy công trình"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp mâm Kato",
+   "cau": [
+    [
+     "HD820 với HD700-7 chung mâm thật à?",
+     "Bảng ghi chung: HD820-13/7 và HD700-7, 1.320 × 1.080 mm, 92 răng, 220 kg."
+    ],
+    [
+     "HD800 và HD900 đời -7 thì sao?",
+     "Chung một dòng: 1.402 × 1.132 mm, 96 răng, 270 kg."
+    ],
+    [
+     "Có sẵn hàng không?",
+     "Đa số mã Kato đặt theo đơn. Hỏi ngày giao trước khi tháo máy."
+    ],
+    [
+     "HD400-7 tra dòng nào?",
+     "Chung với HD450-5/7: 1.111 mm, 38 lỗ mỗi vòng, 89 răng."
+    ],
+    [
+     "Hàng thay thế có lắp thẳng không?",
+     "Làm theo số đo gốc nên bắt thẳng nếu chọn đúng dòng. Vẫn so lỗ trước khi nhấc toa."
+    ],
+    [
+     "Máy cũ mất tem hẳn thì làm sao?",
+     "Đo hai đường kính, đếm lỗ từng vòng, ghi ren hay trơn, đếm răng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Kato HD700: nhìn lỗ trước, gọi tên sau",
+   "phu": "Gửi số đo và ảnh lỗ vòng ngoài. Chúng tôi báo dòng khớp và ngày giao.",
+   "ly_do": [
+    "6 dòng HD để đối chiếu",
+    "Tách ba nhóm HD700",
+    "Báo ngày giao khi xác nhận đơn",
+    "CO/CQ theo lô",
+    "Giao toàn quốc"
+   ],
+   "tags": "mâm quay toa máy xúc Kato | mâm quay HD700 | mâm quay HD820 | mâm quay HD450 | vòng răng Kato",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "url": "/products/gian-dong-coc-chan-buoc-starke-jb120b-jb160f",
+ "type": "product",
+ "id": "1078819629",
+ "breadcrumb": [
+  [
+   "/pages/bua-dong-coc-starke",
+   "Búa đóng cọc STARKE"
+  ],
+  [
+   "/collections/bua-rung-thuy-luc",
+   "Búa rung và máy ép cọc"
+  ],
+  "Giàn đóng cọc chân bước STARKE JB120B – JB160F"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Giàn đi bằng bàn trượt, mang búa nặng trên thân máy nhẹ",
+   "so": [
+    [
+     "58",
+     "tấn",
+     "JB120B"
+    ],
+    [
+     "38,5",
+     "m",
+     "Cột JB160F"
+    ],
+    [
+     "20",
+     "HHP",
+     "Búa lớn nhất (JB138B)"
+    ],
+    [
+     "3",
+     "mã",
+     "JB120B, JB138B, JB160F"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/starke-jb-doi-gian-chan-buoc_c955d4ccc2c345cf98c88a3d59fc5a26.jpg",
+    "alt": "Nhiều giàn đóng cọc chân bước STARKE xếp hàng trên bãi"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Giàn đóng cọc chân bước STARKE JB120B / JB138B / JB160F</strong> là giá búa thủy lực đi bằng bàn trượt, tháp 25 đến 38,5 m, lắp búa diesel HD80–HD125 hoặc búa thủy lực HHP14–HHP20.",
+    "Máy không có xích. Nó nâng thân, trượt bàn chân rồi hạ xuống, chậm nhưng tiếp đất rộng."
+   ],
+   "ten_hop": "Hợp khi",
+   "hop": [
+    "Khu công nghiệp, nhà xưởng, hàng trăm tim cọc gần nhau",
+    "Nền san lấp còn yếu, cần áp lực tiếp đất thấp",
+    "Muốn vốn đầu tư thấp hơn giàn bánh xích cùng cỡ búa"
+   ],
+   "ten_khong": "Không hợp khi",
+   "khong": [
+    "Bãi dốc, gồ ghề",
+    "Cọc rải thành nhiều cụm cách xa, chuyển liên tục",
+    "Lô hẹp không đủ chỗ cho bàn chân rộng 9 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "JB160F nặng thêm 97 tấn, búa lại nhỏ hơn JB138B",
+   "doan": [
+    "Đừng đọc số trong mã như thứ hạng sức mang búa. So tự trọng với búa thủy lực được phép:"
+   ],
+   "thanh": [
+    {
+     "so": 65,
+     "nhan": "JB138B: 65 tấn",
+     "chu": "búa tối đa HHP20, tháp 25 m"
+    },
+    {
+     "so": 162,
+     "nhan": "JB160F: 162 tấn",
+     "chu": "búa tối đa HHP14 kèm khoan ZKD100-3, cột 38,5 m"
+    }
+   ],
+   "sau": [
+    "97 tấn thêm vào mua chiều cao 13,5 m và đầu khoan dẫn, không mua thêm lực đóng. Cọc ngắn, đóng thẳng được thì JB120B hoặc JB138B là đủ và chở nhẹ hơn nhiều."
+   ],
+   "nguon": "Theo STARKE Product Manual / Catalog 2026."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Chọn giữa ba giàn",
+   "ten": "STARKE JB",
+   "cot": [
+    "Mã",
+    "Tháp (m)",
+    "Tời chính / phụ (kN)",
+    "Góc xoay",
+    "Tự trọng (t)",
+    "Búa diesel",
+    "Búa thủy lực"
+   ],
+   "hang": [
+    [
+     "JB120B",
+     "25, khung giàn",
+     "80 / 30 / 30",
+     "13°",
+     "58",
+     "≤ HD100",
+     "≤ HHP16"
+    ],
+    [
+     "JB138B",
+     "25, khung giàn",
+     "100 / 50 / 50",
+     "10°",
+     "65",
+     "≤ HD125",
+     "≤ HHP20"
+    ],
+    [
+     "JB160F",
+     "38,5, cột",
+     "91,5 × 2 / 50 / 50",
+     "10°",
+     "162",
+     "≤ HD80 + ZKD100-3",
+     "≤ HHP14 + ZKD100-3"
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Product Manual / Catalog 2026.",
+   "sau": [
+    "JB138B hơn JB120B 7 tấn, đổi lại tời chính 100 kN thay vì 80 kN và thêm một bậc búa."
+   ],
+   "doan": []
+  },
+  {
+   "loai": "anh",
+   "h2": "Bên công trình và giữa bãi cọc",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-jb-chan-buoc-do-thi_976b2ebe4b974d248885752de2982270.jpg",
+     "alt": "Giàn chân bước STARKE đứng sát công trình đang xây",
+     "h3": "Đứng sát khối nhà đang lên",
+     "doan": "Bàn chân rộng cho giàn thế đứng vững. Gần công trình đã đổ sàn thì phải xem lại rung và khoảng hở cho tháp."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-jb-toan-canh-tu-tren_1707950085454119a1785c7fafd74875.jpg",
+     "alt": "Giàn chân bước STARKE nhìn từ trên cao với công nhân quanh cọc",
+     "h3": "Tổ đội quanh tim cọc",
+     "doan": "Nhìn từ trên xuống thấy người làm việc sát đầu cọc để định tâm và nối mối. Khoanh vùng cấm đứng khi giàn bước và khi nâng búa."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Vì sao đội cọc nhà xưởng hay chọn kiểu này",
+   "doan": [
+    "Nhà xưởng, kho vận, khu công nghiệp thường có lưới cọc dày trên một mặt bằng đã san. Tim sau cách tim trước vài mét, nên đi chậm không mất nhiều giờ. Đổi lại, hai bàn trượt bản dài trải tải rộng, đỡ lún trên đất mới lấp và vùng đồng bằng đất yếu.",
+    "JB120B nặng 58 tấn vẫn nhận búa HHP16 hoặc HD100. JB138B 65 tấn nhận tới HHP20 hoặc HD125. Cơ cấu cơ khí của giàn bước cũng ít phần phải chăm hơn hệ xích: không có dải xích, bánh tì, mô tơ di chuyển kiểu xe xích."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đóng xong một lô thì chuyển thế nào",
+   "doan": [
+    "Trong cùng khu đất, cho giàn bước đi theo thứ tự đã vẽ sẵn. Sang lô xa hoặc sang công trường khác thì hạ tháp, tháo cụm, cẩu lên xe. Kích thước khi chở 12,4 m cho JB120B và 13,1 m cho JB138B, xem trước khúc cua và cổng.",
+    "Khi nhận giàn, chạy thử bốn việc: bước tiến, bước ngang, xoay sàn, dựng một đốt cọc dài nhất. Làm trên đúng nền công trường thì lỗi lún hay thiếu tời lộ ra trước khi đóng cọc đại trà."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Kích thước đặt máy và chở máy",
+   "ten": "Dòng JB",
+   "nhom": [
+    [
+     "TRÊN BÃI",
+     [
+      [
+       "Chiếm chỗ chân đế",
+       "13,4–14,8 × 9,1–9,5 m"
+      ],
+      [
+       "Tổng chiều cao JB160F",
+       "41 m"
+      ],
+      [
+       "Sàn công tác xoay",
+       "13° (JB120B), 10° (JB138B, JB160F)"
+      ]
+     ]
+    ],
+    [
+     "VẬN CHUYỂN",
+     [
+      [
+       "JB120B",
+       "12,4 × 3,58 × 2,8 m"
+      ],
+      [
+       "JB138B",
+       "13,1 × 3,9 × 2,6 m"
+      ],
+      [
+       "Bề ngang khi tháo gọn",
+       "2,6–3,9 m"
+      ]
+     ]
+    ],
+    [
+     "TỜI",
+     [
+      [
+       "Bố trí",
+       "1 cụm tời chính và 4 tời phụ (2 bộ phụ ① và 2 bộ phụ ②)"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Catalog 2026. Xe moóc chở được, nhưng kiện rộng hơn 2,5 m cần giấy phép quá khổ."
+  },
+  {
+   "loai": "chu",
+   "h2": "Một bước đi của giàn",
+   "doan": [
+    "Kích nâng thân khỏi bàn chân này, trượt, hạ xuống, rồi đổi bàn chân. Căn tim cọc nhỏ thì xoay sàn trong 10 đến 13 độ, không phải nhấc cả bàn trượt. Đổi hướng lớn phải bước nhiều nhịp.",
+    "Vì vậy thứ tự đóng cọc ảnh hưởng thẳng tới tiến độ. Đóng cuốn chiếu theo hàng, lùi dần ra cửa, tránh tự nhốt giàn giữa những đầu cọc còn nhô cao."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Công trình STARKE công bố",
+   "the": [
+    [
+     "Phật Sơn",
+     "JB120B ghép HHP14, dự án khu dân cư."
+    ],
+    [
+     "Thiên Tân",
+     "Giàn chân bước STARKE ghép HHP8, công trình cảng."
+    ],
+    [
+     "Hà Nam, Việt Nam",
+     "Giàn chân bước ghép búa diesel HD80, nhà máy công nghiệp."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu trước khi chọn JB",
+   "cau": [
+    "Bãi đã san phẳng và đầm chưa?",
+    "Búa dự kiến là diesel HD80–HD125 hay thủy lực HHP14–HHP20?",
+    "Cọc đóng thẳng được hay phải khoan dẫn?",
+    "Đốt cọc dựng lên dài nhất bao nhiêu mét?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lỗi vận hành nên tránh",
+   "muc": [
+    "Bước giàn khi búa đang ở đỉnh tháp.",
+    "Đặt một bàn chân lên mép hố hoặc nền lấp chưa đầm.",
+    "Dùng giàn kéo lê cọc từ xa bằng tời.",
+    "Lắp búa vượt mã cho phép vì thấy giàn còn đứng vững."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đối chiếu với máy khác",
+   "link": [
+    [
+     "/products/gian-dong-coc-banh-xich-starke-lh65-lh145",
+     "Cần chạy nhanh giữa các tim",
+     "Giàn bánh xích LH65 – LH145"
+    ],
+    [
+     "/products/bua-dong-coc-thuy-luc-starke-hhp16-hhp35",
+     "Búa cho JB120B, JB138B",
+     "Búa thủy lực HHP16 – HHP35"
+    ],
+    [
+     "/products/bua-dong-coc-diesel-starke-d80-d220",
+     "Họ búa diesel lớn",
+     "Búa diesel D80 – D220"
+    ],
+    [
+     "/products/may-ep-coc-thuy-luc-tinh-starke-ph180-ph1200b",
+     "Công trường cấm đóng",
+     "Máy ép tĩnh PH180 – PH1200B"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-chon-bua-dong-coc-starke-theo-duong-kinh-coc",
+     "Chọn búa",
+     "Cách chọn búa theo đường kính cọc"
+    ],
+    [
+     "/collections/bua-dong-coc-starke",
+     "Xem thêm",
+     "Danh mục thiết bị STARKE"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người làm cọc hay hỏi",
+   "cau": [
+    [
+     "Giàn chân bước có xoay 360 độ tại chỗ được không?",
+     "Sàn chỉ xoay góc nhỏ 10 đến 13 độ. Muốn quay hẳn hướng thì dùng cơ cấu bước, làm từng nhịp."
+    ],
+    [
+     "Đắt rẻ so với giàn LH thế nào?",
+     "Vốn đầu tư thấp hơn giàn bánh xích cùng sức mang búa và sửa cơ khí dễ hơn. Phần mất là tốc độ di chuyển. Báo giá tính theo mã và búa đi kèm."
+    ],
+    [
+     "Lắp búa rung SV lên JB được không?",
+     "Được khi đặt đúng bộ gá dẫn hướng. Nêu mã búa rung ngay từ đầu để hãng làm gá."
+    ],
+    [
+     "Khi nào cần JB160F?",
+     "Khi cọc dài muốn dựng ít đốt, hoặc có lớp cứng phải khoan mồi ZKD100-3 rồi mới đóng."
+    ],
+    [
+     "Chuyển sang công trường khác ra sao?",
+     "Tháo cụm, cẩu lên xe. Tính thêm thời gian hạ tháp và dựng lại vào tiến độ."
+    ],
+    [
+     "Mua ở đâu, giao bao lâu?",
+     "VietNhatCorp, 0918 666 480. Lịch giao theo cấu hình đặt, ghi trong hợp đồng cùng điều khoản bảo hành."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Bãi cọc của anh chị rộng bao nhiêu, nền đã đầm tới đâu?",
+   "phu": "Gửi mặt bằng cọc và báo cáo khoan. Chúng tôi đề xuất JB hay LH, kèm mã búa nên đưa vào thử.",
+   "ly_do": [
+    "STARKE, hồ sơ CO/CQ",
+    "Ghép giàn với búa HHP hoặc HD",
+    "Gá dẫn hướng theo cữ búa",
+    "Hỗ trợ lắp dựng, chạy thử"
+   ],
+   "tags": "giàn đóng cọc chân bước | STARKE JB120B | STARKE JB138B | STARKE JB160F | giá búa thủy lực",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

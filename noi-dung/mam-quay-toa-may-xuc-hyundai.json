@@ -1,0 +1,439 @@
+{
+ "url": "/products/mam-quay-toa-may-xuc-hyundai",
+ "type": "product",
+ "id": "1075906976",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-may-cong-trinh",
+   "Phụ tùng máy công trình"
+  ],
+  "Mâm quay toa máy xúc Hyundai"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Hyundai R55 tới R450: nhiều tên máy chung một mâm, vài tên gần nhau lại lệch ba lỗ",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/mam-quay-toa-may-xuc-hyundai_._1a6afa6f91ba4ee7afdf702adc15666c.jpg",
+    "alt": "Hình minh họa mâm quay toa và máy xúc Hyundai"
+   },
+   "so": [
+    [
+     "14",
+     "dòng",
+     "Tra theo đời R-Series"
+    ],
+    [
+     "800–1.675",
+     "mm",
+     "Đường kính ngoài"
+    ],
+    [
+     "80–114",
+     "răng",
+     "Răng phía trong"
+    ],
+    [
+     "93–526",
+     "kg",
+     "Cân nặng một mâm"
+    ]
+   ],
+   "chu_thich": "Ảnh minh họa."
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa máy xúc Hyundai</strong> đỡ cả bàn xoay, cabin, cần và gầu, đồng thời là vành răng để mô tơ quay toa bám vào. Tên máy Hyundai gồm chữ R, số cỡ máy và đuôi đời như -5, -7, -9.",
+    "Đổi đuôi đời chưa chắc đổi mâm, vì nhiều đời dùng chung cụm gầm. Bảng dưới gom sẵn các tên chung một bộ số đo."
+   ],
+   "ten_hop": "Triệu chứng nghi mâm",
+   "hop": [
+    "Toa lắc khi ghì gầu xuống đất rồi nhấc",
+    "Lạch cạch lặp lại ở một góc quay",
+    "Mỡ ra ở phớt kèm mạt kim loại"
+   ],
+   "ten_khong": "Nghi chỗ khác trước",
+   "khong": [
+    "Quay yếu cả hai chiều: bơm, mô tơ",
+    "Đỗ nghiêng bị trôi toa: phanh quay",
+    "Lỏng bu lông: siết đúng lực rồi thử lại"
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Một mâm, nhiều tên máy",
+   "doan": [
+    "R205-7, R215-7, R225-7, R220-7 cùng một dòng: 1.327 × 1.083 mm, 30 lỗ ngoài, 36 lỗ trong, 92 răng, 267 kg. Dòng R200-7, R225-9 cũng ra đúng những số đó.",
+    "Gặp máy trong nhóm này, thợ có thể tra chung. Máy đời -3, -5 như R210, R220-5 thì khác: ngoài 1.328 mm, 28 lỗ ngoài, 254 kg.",
+    "Chỉ hơn kém 1 mm đường kính mà thiếu hai lỗ, nên đếm lỗ là việc phải làm, không phải làm cho đủ."
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng vòng 1.526 mm, 35 lỗ với 38 lỗ không lắp lẫn",
+   "doan": [
+    "Cỡ 29 tới 33 tấn có hai kiểu khoan. Đường kính, 90 răng và 40 lỗ trong giống nhau, lỗ ngoài lệch ba cái:"
+   ],
+   "thanh": [
+    {
+     "so": 38,
+     "nhan": "38 lỗ Ø26",
+     "chu": "R290-7/9, R305LC-7, R320-7/9, R335-7: 390 kg"
+    },
+    {
+     "so": 35,
+     "nhan": "35 lỗ Ø26",
+     "chu": "R280, R290, R300: 385 kg"
+    }
+   ],
+   "sau": [
+    "Để ý chữ R290 đứng ở cả hai nhóm. R290-7 và R290-9 thuộc nhóm 38 lỗ, R290 ghi chung trong bảng thuộc nhóm 35 lỗ. Đếm lỗ trên mâm cũ trước khi chốt, mâm gần 400 kg chở nhầm rất tốn công."
+   ],
+   "nguon": "Theo bảng tra mâm Hyundai của VietNhatCorp."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng số đo R-Series",
+   "ten": "Kích thước mâm quay toa Hyundai",
+   "cot": [
+    "Máy",
+    "Ngoài (mm)",
+    "Trong (mm)",
+    "Lỗ ngoài",
+    "Lỗ trong",
+    "Số răng",
+    "Nặng (kg)"
+   ],
+   "hang": [
+    [
+     "R55-5",
+     "800",
+     "573",
+     "20-Ø17,5",
+     "20-Ø17,5",
+     "90",
+     "95"
+    ],
+    [
+     "R60-5/7, R55-7",
+     "800",
+     "573",
+     "20-Ø17,5",
+     "20-Ø17,5",
+     "90",
+     "93"
+    ],
+    [
+     "R70-7 / R80-7",
+     "900",
+     "665",
+     "30-Ø17,5",
+     "30-Ø17,5",
+     "85",
+     "131"
+    ],
+    [
+     "R110-7",
+     "1.095",
+     "863",
+     "36-Ø19",
+     "36-M16",
+     "88",
+     "162"
+    ],
+    [
+     "R130-5/7, R150-7",
+     "1.195",
+     "964",
+     "36-Ø20,5",
+     "36-M16×1,5",
+     "98",
+     "183"
+    ],
+    [
+     "R170-5",
+     "1.202",
+     "947",
+     "36-Ø22",
+     "36-M20",
+     "80",
+     "198"
+    ],
+    [
+     "R210-3/5, R220-5, R190, R200-5",
+     "1.328",
+     "1.083",
+     "28-Ø22",
+     "36-M20",
+     "92",
+     "254"
+    ],
+    [
+     "R205-7 / R215-7 / R225-7 / R220-7",
+     "1.327",
+     "1.083",
+     "30-Ø22",
+     "36-M20",
+     "92",
+     "267"
+    ],
+    [
+     "R200-7 / R225-9",
+     "1.327",
+     "1.083",
+     "30-Ø22",
+     "36-M20",
+     "92",
+     "267"
+    ],
+    [
+     "R260-7",
+     "1.410",
+     "1.131",
+     "34-Ø23",
+     "36-M20",
+     "82",
+     "341"
+    ],
+    [
+     "R290-7 / R290-9 / R305LC-7",
+     "1.526",
+     "1.235",
+     "38-Ø26",
+     "40-M24",
+     "90",
+     "390"
+    ],
+    [
+     "R335-7 / R320-7 / R320-9",
+     "1.526",
+     "1.235",
+     "38-Ø26",
+     "40-M24",
+     "90",
+     "390"
+    ],
+    [
+     "R280 / R290 / R300",
+     "1.526",
+     "1.235",
+     "35-Ø26",
+     "40-M24",
+     "90",
+     "385"
+    ],
+    [
+     "R450-7",
+     "1.675",
+     "1.346",
+     "46-Ø25",
+     "44-M24",
+     "114",
+     "526"
+    ]
+   ],
+   "nguon": "Ø: lỗ trơn. M: lỗ ren. Nguồn: tài liệu tra phụ tùng thay thế của VietNhatCorp.",
+   "sau": [
+    "R360-7, R375-7, R380 không nằm trong bảng: kích thước xác nhận theo số khung và số đo từng máy."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Máy R360, R375, R380 hoặc đời không có trên bảng: gửi ảnh đo, ghi rõ lỗ ren hay lỗ trơn.",
+   "zalo": "Gửi số đo mâm Hyundai"
+  },
+  {
+   "loai": "chu",
+   "h2": "Muốn đếm răng khi chưa tháo mâm",
+   "doan": [
+    "Răng nằm khuất trong lòng, đứng ngoài chỉ thấy vòng ngoài và đầu bu lông. Mở nắp dưới bụng bàn xoay, đánh dấu phấn một răng rồi quay toa từng đoạn, đếm cho hết một vòng."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu trước khi chuyển cọc",
+   "cau": [
+    "Model đầy đủ cả đuôi đời, số khung là gì?",
+    "Lỗ ngoài đếm được mấy, lỗ trơn cỡ bao nhiêu?",
+    "Đường kính ngoài, trong đo được, lệch bảng cột nào?",
+    "Thay cả mâm hay rãnh lăn còn tốt, chỉ cần bi và phớt?"
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Môi trường làm việc quyết định phải soi gì",
+   "the": [
+    [
+     "Mỏ đá",
+     "Máy từ R290 trở lên quay liên tục, soi đoạn răng phía bãi đổ."
+    ],
+    [
+     "Nạo vét, thủy lợi",
+     "Nước vào rãnh bi qua phớt rách. Nhìn phớt mỗi lần bơm mỡ."
+    ],
+    [
+     "Bãi cảng",
+     "Nhiều ca, hơi muối. Bơm mỡ tới khi mỡ cũ trào ra."
+    ],
+    [
+     "Công trình phố",
+     "R55 tới R170 hay với xa đào móng hẹp, kiểm độ rơ theo một phía."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Hàng cung cấp",
+   "ten": "Mâm thay thế cho Hyundai R-Series",
+   "nhom": [
+    [
+     "CHẾ TẠO",
+     [
+      [
+       "Răng",
+       "Thép hợp kim, mặt răng tôi cao tần"
+      ],
+      [
+       "Phớt",
+       "Hai lớp chặn bụi và nước"
+      ],
+      [
+       "Lỗ",
+       "Khoan theo bản vẽ gốc từng dòng"
+      ],
+      [
+       "Chứng từ",
+       "CO/CQ theo lô"
+      ]
+     ]
+    ],
+    [
+     "THỜI GIAN",
+     [
+      [
+       "R110 tới R260",
+       "Thường có sẵn hoặc giao trong vài ngày"
+      ],
+      [
+       "R290 trở lên",
+       "Có thể đặt nhập, báo ngày cụ thể"
+      ]
+     ]
+    ],
+    [
+     "KÈM THEO",
+     [
+      [
+       "Bu lông, phớt rời",
+       "Xác nhận theo đơn"
+      ],
+      [
+       "Mỡ",
+       "Loại chịu tải cao"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Một số đời cũ chỉ còn hàng thay thế."
+  },
+  {
+   "loai": "do",
+   "h2": "Lắp xong chưa phải là xong",
+   "muc": [
+    "Siết bu lông chéo nhau, chia nhiều lượt, theo lực của hãng máy.",
+    "Bơm đầy mỡ, vừa bơm vừa quay toa từng đoạn.",
+    "Chạy không tải vài vòng cả hai chiều, nghe tiếng ăn khớp rồi mới đào.",
+    "Kiểm lại lực siết sau mấy ca đầu."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Thay cụm hay chỉ thay bi, phớt",
+   "doan": [
+    "Răng còn tốt, rãnh lăn chưa rỗ thì có thể chỉ cần bi và phớt. Rãnh đã tróc mà thay bi mới thì vài ca sau lại kêu.",
+    "R55 tới R170 phần nhiều đào móng, san lấp trong đô thị. R290 trở lên đi mỏ đá, mâm gần 400 tới hơn 500 kg, phải tính sẵn thiết bị nâng và xe chở."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đọc thêm trước khi tháo",
+   "link": [
+    [
+     "/blogs/news/dau-hieu-mam-quay-toa-may-xuc-bi-hong",
+     "Chưa chắc hỏng",
+     "Dấu hiệu mâm quay toa máy xúc bị hỏng"
+    ],
+    [
+     "/blogs/news/chi-phi-thay-mam-quay-toa-may-xuc",
+     "Lo chi phí",
+     "Chi phí thay mâm quay toa máy xúc"
+    ],
+    [
+     "/pages/cach-chon-mam-quay-toa-may-cong-trinh",
+     "Cách tra mã",
+     "Chọn mâm quay toa máy công trình"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-doosan",
+     "Doosan",
+     "Mâm quay toa máy xúc Doosan"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-hitachi",
+     "Hitachi",
+     "Mâm quay toa máy xúc Hitachi"
+    ],
+    [
+     "/collections/phu-tung-may-cong-trinh",
+     "Phụ tùng",
+     "Phụ tùng máy công trình"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi về mâm Hyundai",
+   "cau": [
+    [
+     "Vì sao R200-7 và R220-7 ra cùng số đo?",
+     "Các máy đó dùng chung cụm gầm, nên chung mâm dù tên khác."
+    ],
+    [
+     "R55-5 và R55-7 có khác nhau không?",
+     "Cùng 800 × 573 mm, 20 lỗ, 90 răng. Cân nặng ghi 95 và 93 kg."
+    ],
+    [
+     "Mâm R130 lắp R150 được không?",
+     "Bảng ghi R130-5/7 và R150-7 chung một dòng. R150 đời khác thì đo lại."
+    ],
+    [
+     "R170-5 có giống R150-7?",
+     "Không. R170-5 rộng 1.202 mm, 80 răng; R150-7 rộng 1.195 mm, 98 răng."
+    ],
+    [
+     "Hàng thay thế khác hàng Hyundai thế nào?",
+     "Gia công theo số đo gốc, giá thấp hơn, hợp máy hết bảo hành hoặc đã qua nhiều chủ."
+    ],
+    [
+     "Máy phải kiểm định thì thay mâm có cần báo không?",
+     "Hỏi đơn vị kiểm định đang làm cho máy, vì quy định tùy loại thiết bị và công việc."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Hyundai: đếm lỗ ngoài trước, đọc tên máy sau",
+   "phu": "Gửi số khung, hai đường kính, số lỗ và số răng.",
+   "ly_do": [
+    "14 dòng R-Series để so",
+    "Chỉ ra nhóm tên chung mâm",
+    "CO/CQ theo lô",
+    "Giao toàn quốc",
+    "Chỉ lắp qua điện thoại, video"
+   ],
+   "tags": "mâm quay toa máy xúc Hyundai | mâm quay R210 | mâm quay R220-7 | mâm quay R290 | mâm quay R450",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
