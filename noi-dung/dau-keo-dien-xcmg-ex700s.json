@@ -1,0 +1,378 @@
+{
+ "url": "/products/dau-keo-dien-xcmg-ex700s",
+ "type": "product",
+ "id": "1074074417",
+ "breadcrumb": [
+  [
+   "/collections/xe-tai-dien-viet-nam",
+   "Xe tải điện"
+  ],
+  "Đầu kéo điện XCMG EX700S"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Năm cỡ pin cho một chiếc đầu kéo: chọn thừa thì chở thiếu, chọn thiếu thì đứng đường",
+   "so": [
+    [
+     "520",
+     "kW",
+     "Cực đại, khoảng 700 HP"
+    ],
+    [
+     "801,24",
+     "kWh",
+     "Cỡ pin lớn nhất"
+    ],
+    [
+     "48",
+     "tấn",
+     "Tổng trọng lượng tối đa"
+    ],
+    [
+     "3,2",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/dau-keo-dien-xcmg-ex700s-1k__5__6bef240d610d4190927d047f92cc2828.jpg",
+    "alt": "Đầu kéo điện XCMG EX700S nhìn chéo, khối pin sau cabin"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Đầu kéo điện XCMG EX700S</strong>, mã XGA4250BEVWC, là đầu kéo 6×4 dùng mô-tơ Lvkon 335 kW định mức, 520 kW cực đại, 2.600 N.m. Giá tham khảo khoảng 3,2 tỷ đồng, đổi theo gói pin và thời điểm đặt.",
+    "Xe cho khách chọn pin CATL từ 400,61 đến 801,24 kWh. Người mua vì thế phải trả lời một câu mà xe dầu không đặt ra: mang theo bao nhiêu pin là vừa cho tuyến của mình."
+   ],
+   "ten_hop": "Đáng cân nhắc khi",
+   "hop": [
+    "Tuyến nặng, nhiều dốc cần công suất lớn",
+    "Đội nhiều xe muốn tận dụng sạc chéo giữa hai xe",
+    "Biết rõ cự ly tuyến để chọn đúng cỡ pin"
+   ],
+   "ten_khong": "Nên tính lại khi",
+   "khong": [
+    "Chỉ đảo chuyển ngắn trong bãi mà lại chọn pin to nhất",
+    "Ngân sách dưới 3 tỷ",
+    "Dọc tuyến và ở bãi đều chưa có trụ DC"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Pin gấp đôi, hàng mất gần 3 tấn",
+   "doan": [
+    "Cỡ lớn nhất có dung lượng gấp đôi cỡ nhỏ nhất: 801,24 so với 400,61 kWh. Cái giá là trọng lượng. Tự trọng từ 11.060 lên 14.000 kg, nên trong cùng trần 48.000 kg phần còn lại cho rơ moóc và hàng co lại:"
+   ],
+   "thanh": [
+    {
+     "so": 36.94,
+     "nhan": "36.940 kg",
+     "chu": "pin 400,61 kWh, xe 11.060 kg"
+    },
+    {
+     "so": 34.0,
+     "nhan": "34.000 kg",
+     "chu": "pin 801,24 kWh, xe 14.000 kg"
+    }
+   ],
+   "sau": [
+    "Chênh 2.940 kg mỗi chuyến. Đổi lại thêm 400,63 kWh, tức quãng chạy mỗi lần sạc gần gấp đôi nếu tải và đường như nhau.",
+    "Đội chở hàng nặng, chặng ngắn, có trụ ở bãi nên nghiêng về pin nhỏ. Đội chạy chặng dài, ít điểm sạc, hàng cồng kềnh mà nhẹ thì pin lớn không làm mất chuyến nào."
+   ],
+   "nguon": "48.000 − tự trọng. Ghép tự trọng nhẹ nhất với pin nhỏ nhất, nặng nhất với pin lớn nhất; chưa trừ người trên xe."
+  },
+  {
+   "loai": "goi",
+   "cau": "Cự ly một chiều, tải hàng và chỗ sạc của bạn là gì? Gửi qua Zalo để chọn cỡ pin trước khi hỏi giá.",
+   "zalo": "Chọn cỡ pin"
+  },
+  {
+   "loai": "anh",
+   "h2": "Cabin, pin và trạm sạc",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/dau-keo-dien-xcmg-ex700s-1k__8__4ca92e7afab34ca9953df17a2184de17.jpg",
+     "alt": "Dãy đầu kéo điện XCMG đang cắm sạc",
+     "h3": "Cả đội cùng cắm",
+     "doan": "Sạc một súng nhận 300A, hai súng nhận 600A. Nhiều xe cắm cùng lúc đòi trạm biến áp đủ lớn, nên hỏi điện lực trước khi chốt số xe."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/dau-keo-dien-xcmg-ex700s-1k__6__b2b6f616afaf4566a4a82ab62b869cb3.jpg",
+     "alt": "Minh họa đầu kéo điện XCMG EX700S màu trắng nhìn chéo",
+     "h3": "Cabin XG2-E7LH",
+     "doan": "Khung lồng chịu va đập, camera 270 độ, cảnh báo va chạm và lệch làn, hỗ trợ khởi hành ngang dốc, chống đạp nhầm chân ga.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Năm cỡ pin, chọn cho việc nào?",
+   "ten": "Gợi ý chọn gói pin CATL",
+   "cot": [
+    "Dung lượng",
+    "So với cỡ nhỏ nhất",
+    "Kiểu tuyến nên xét"
+   ],
+   "hang": [
+    [
+     "400,61 kWh",
+     "1,00 lần",
+     "Cảng về khu công nghiệp, sạc giữa ca"
+    ],
+    [
+     "465,99 kWh",
+     "1,16 lần",
+     "Tuyến ngắn, ít dịp cắm"
+    ],
+    [
+     "528,13 kWh",
+     "1,32 lần",
+     "Trung chuyển nhiều vòng"
+    ],
+    [
+     "600,92 kWh",
+     "1,50 lần",
+     "Liên tỉnh cự ly vừa"
+    ],
+    [
+     "801,24 kWh",
+     "2,00 lần",
+     "Chặng dài, đèo dốc"
+    ]
+   ],
+   "nguon": "Dung lượng theo bảng thông số; cột cuối là gợi ý, cần chạy thử để chốt.",
+   "sau": "Quãng đường mỗi gói phụ thuộc tải và đường nên chúng tôi không ghi một con số chung. Xin số theo hãng cho đúng gói pin trong báo giá."
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số EX700S",
+   "ten": "XCMG EX700S (XGA4250BEVWC)",
+   "nhom": [
+    [
+     "TỔNG THỂ",
+     [
+      [
+       "Cabin",
+       "XG2-E7LH"
+      ],
+      [
+       "Dẫn động",
+       "6×4"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "7.450 × 2.500 × 3.490 / 3.850 mm"
+      ],
+      [
+       "Chiều dài cơ sở",
+       "3.800 + 1.350 mm"
+      ],
+      [
+       "Trọng lượng không tải",
+       "11.060 / 11.550 / 11.900 / 12.300 / 14.000 kg"
+      ],
+      [
+       "Tổng trọng lượng tối đa",
+       "48.000 kg"
+      ],
+      [
+       "Tốc độ tối đa",
+       "89 km/h"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ, PIN, SẠC",
+     [
+      [
+       "Mô-tơ",
+       "Lvkon"
+      ],
+      [
+       "Công suất định mức / cực đại",
+       "335 kW / 520 kW (khoảng 700 HP)"
+      ],
+      [
+       "Mô-men xoắn cực đại",
+       "2.600 N.m"
+      ],
+      [
+       "Leo dốc tối đa",
+       "20%"
+      ],
+      [
+       "Pin CATL",
+       "400,61 / 465,99 / 528,13 / 600,92 / 801,24 kWh"
+      ],
+      [
+       "Sạc",
+       "300A một súng, 600A hai súng"
+      ],
+      [
+       "Sạc giữa hai xe",
+       "Có (V2V)"
+      ]
+     ]
+    ],
+    [
+     "CẦU, LỐP",
+     [
+      [
+       "Cầu trước",
+       "6,5 (7,5) tấn"
+      ],
+      [
+       "Hai cầu sau",
+       "2 × 11,5 (13) tấn, cầu đúc liền khối"
+      ],
+      [
+       "Lốp",
+       "12R22.5"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: thông số kỹ thuật đầu kéo điện XCMG EX700S (XGA4250BEVWC)."
+  },
+  {
+   "loai": "chu",
+   "h2": "Sạc V2V: xe này tiếp điện cho xe kia",
+   "doan": [
+    "V2V là truyền điện thẳng từ một đầu kéo sang đầu kéo khác. Xe cạn pin giữa đường có thể được xe cùng đội nạp đủ để về trụ gần nhất, đỡ phải gọi xe kéo đầu kéo nặng.",
+    "Muốn dùng được thì cả hai xe phải hỗ trợ tính năng này và có cáp đi kèm. Hỏi rõ công suất truyền và cáp có nằm trong giá hay không.",
+    "Xe còn dùng khung thép cường độ cao và chi tiết hợp kim magie–nhôm, hãng nêu giảm 3–5% tự trọng và tiết kiệm 5–10% điện."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn kiểu tuyến, bốn cách dùng",
+   "the": [
+    [
+     "Đường dài giữa các trung tâm kho",
+     "Gói 600,92 hoặc 801,24 kWh, dừng sạc theo giờ nghỉ của lái."
+    ],
+    [
+     "Đồi dốc, Tây Nguyên",
+     "520 kW và khả năng leo 20% khi lên, phanh thu hồi điện khi đổ đèo."
+    ],
+    [
+     "Trung chuyển cảng",
+     "Gói 400,61 đến 528,13 kWh, xe nhẹ hơn nên kéo được thêm hàng."
+    ],
+    [
+     "Đội lớn tự cứu nhau",
+     "Điều xe đang dư pin tiếp cho xe cạn, giảm rủi ro trễ hàng."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Kiểm lại trước khi đặt cọc",
+   "cau": [
+    "48.000 kg trên giấy chứng nhận là cho riêng xe hay cả đầu kéo, rơ moóc và hàng?",
+    "Gói pin trong báo giá ứng với tự trọng nào trong năm mức?",
+    "Bãi đã có trụ DC hai súng chưa, công suất trạm biến áp còn dư bao nhiêu?",
+    "Bảo hành pin tính theo năm, theo km hay theo chu kỳ?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Chỗ cần thận trọng",
+   "muc": [
+    "Giá mua khoảng 3,2 tỷ, cao hơn đầu kéo dầu, và lên xuống theo gói pin.",
+    "Pin 801,24 kWh đưa tự trọng tới 14.000 kg, ăn vào tải hàng kéo.",
+    "Xe phụ thuộc trạm DC công suất cao 300–600A.",
+    "Khóa liên động cao áp và giám sát cách điện bảo vệ ba lớp, nhưng sửa phần cao áp vẫn phải do thợ được đào tạo."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So với xe điện khác",
+   "link": [
+    [
+     "/products/dau-keo-dien-sany-mtb-588",
+     "Có đổi pin 5 phút",
+     "Đầu kéo điện Sany MTB 588"
+    ],
+    [
+     "/products/dau-keo-dien-sany-425",
+     "Pin 423 kWh cho tuyến cảng",
+     "Đầu kéo điện Sany 425"
+    ],
+    [
+     "/products/xe-tai-tu-do-mo-chay-dien-xge136",
+     "Ben mỏ cùng hãng",
+     "Xe tải mỏ điện XGE136"
+    ],
+    [
+     "/blogs/news/so-sanh-dau-keo-dien-sany-va-xcmg-ex700s",
+     "Đối chiếu trực tiếp",
+     "So sánh đầu kéo điện Sany và XCMG"
+    ],
+    [
+     "/blogs/news/ha-tang-tram-sac-dc-va-doi-pin-xe-tai-dien",
+     "Bãi và điện",
+     "Trạm sạc DC và đổi pin"
+    ],
+    [
+     "/pages/xe-tai-dien",
+     "Kiến thức chung",
+     "Xe tải điện là gì"
+    ],
+    [
+     "/collections/xe-tai-dien-viet-nam",
+     "Toàn bộ",
+     "Danh mục xe tải điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi về đầu kéo EX700S",
+   "cau": [
+    [
+     "Giá XCMG EX700S khoảng bao nhiêu?",
+     "Giá tham khảo khoảng 3,2 tỷ đồng, thay đổi theo dung lượng pin và thời điểm đặt hàng. Gọi 0918 666 480 để có báo giá đúng cấu hình."
+    ],
+    [
+     "520 kW và 335 kW khác nhau thế nào?",
+     "335 kW là công suất duy trì lâu dài, 520 kW là mức bung ra trong thời gian ngắn khi đề-pa, vượt dốc."
+    ],
+    [
+     "Xe chạy nhanh nhất bao nhiêu?",
+     "Tốc độ tối đa 89 km/h."
+    ],
+    [
+     "Cắm một súng có được không?",
+     "Được, dòng 300A. Cắm đồng thời hai súng thì nhận tới 600A."
+    ],
+    [
+     "Lái xe cạn pin giữa đường thì làm sao?",
+     "Cách tốt nhất là đừng để tới mức đó: chừa lại ít nhất 20% pin khi lập tuyến. Nếu vẫn thiếu, xe cùng đội có V2V tiếp điện được."
+    ],
+    [
+     "Camera trên xe nhìn được những đâu?",
+     "Hệ camera 270 độ, đi kèm giám sát từ xa và cân bằng điện tử. Điểm mù còn lại lái vẫn phải xem gương."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Tuyến của đội xe cần bao nhiêu pin?",
+   "phu": "Gửi cự ly, tải và vị trí bãi, chúng tôi gợi ý gói pin và nhu cầu điện.",
+   "ly_do": [
+    "Đại lý phân phối chính hãng, CO/CQ đầy đủ",
+    "Tư vấn gói pin theo tuyến thật",
+    "Hỗ trợ vay 70–80% tới 60 tháng",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Đào tạo vận hành tận nơi",
+    "Bảo hành, bảo dưỡng chính hãng, hỗ trợ kỹ thuật toàn quốc"
+   ],
+   "tags": "đầu kéo điện xcmg ex700s | xcmg ex700s | đầu kéo điện 700hp | đầu kéo điện xcmg | đầu kéo điện",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

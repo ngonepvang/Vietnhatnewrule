@@ -1,0 +1,329 @@
+{
+ "url": "/products/hyundai-ex8-gan-xcmg-gsqs68tl-4",
+ "type": "product",
+ "id": "1057047020",
+ "breadcrumb": [
+  [
+   "/collections/xe-cuu-ho-giao-thong",
+   "Xe cứu hộ giao thông"
+  ],
+  "Hyundai EX8 GTL gắn cẩu XCMG GSQS68TL-4"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Xe con trượt xuống ruộng: tời không với tới thì nhấc nó lên bằng cẩu rồi mới đưa lên sàn",
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/hyundai-ex8l-cuu-ho-san-truot-co-gan-cau__10__65a88ae3bac146c8baf6496acdbd0d5e.jpg",
+    "alt": "Xe cứu hộ Hyundai EX8 GTL màu xanh có cẩu lắp sau cabin"
+   },
+   "so": [
+    [
+     "3",
+     "tấn",
+     "Cỡ cẩu XCMG"
+    ],
+    [
+     "4",
+     "đốt",
+     "Cần ống lồng"
+    ],
+    [
+     "68",
+     "kN·m",
+     "Mô-men nâng lớn nhất"
+    ],
+    [
+     "2 trong 1",
+     "",
+     "Sàn trượt và cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe cứu hộ Hyundai EX8 GTL sàn trượt gắn cẩu XCMG GSQS68TL-4</strong> ghép ba việc trên một nền xe: sàn trượt chở xe, càng kéo lốp và cẩu thủy lực 3 tấn bốn đốt đặt sau cabin.",
+    "Sàn trượt thường chỉ lấy được xe còn đứng trên mặt đường hoặc kéo lết được. Thêm cây cẩu, đội cứu hộ xử lý được ca bánh lọt rãnh, xe nằm lệch dưới lề, rồi vẫn chở về bằng chính chiếc xe đó."
+   ],
+   "ten_hop": "Đúng việc",
+   "hop": [
+    "Đội cứu hộ gặp nhiều ca xe con, SUV trượt lề",
+    "Gara lớn, đơn vị phối hợp bảo hiểm",
+    "Chở kèm xe nâng nhỏ, máy phát, máy xúc mini"
+   ],
+   "ten_khong": "Sai việc",
+   "khong": [
+    "Nhấc xe tải nặng hoặc hàng quá 3 tấn",
+    "Cẩu xa trụ mà vật vẫn nặng",
+    "Chỉ cần thùng lửng chở vật liệu dài trên 6 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Xe càng nặng, đứng càng phải gần",
+   "doan": [
+    "Cẩu cỡ này có mô-men nâng lớn nhất 68 kN·m. Lấy mô-men đó chia cho trọng lượng vật sẽ ra một vạch loại: xa hơn vạch thì chắc chắn không nhấc được. Gần hơn vạch vẫn phải tra biểu đồ tải, vì số thật thấp hơn."
+   ],
+   "thanh": [
+    {
+     "so": 5.8,
+     "nhan": "Xe chừng 1,2 tấn",
+     "chu": "không quá khoảng 5,8 m"
+    },
+    {
+     "so": 3.5,
+     "nhan": "Xe chừng 2 tấn",
+     "chu": "không quá khoảng 3,5 m"
+    },
+    {
+     "so": 2.8,
+     "nhan": "Xe chừng 2,5 tấn",
+     "chu": "không quá khoảng 2,8 m"
+    },
+    {
+     "so": 2.3,
+     "nhan": "Vật 3 tấn",
+     "chu": "không quá khoảng 2,3 m"
+    }
+   ],
+   "sau": [
+    "Con số tính từ tâm quay của cẩu, không phải từ mép sàn. Thân xe cứu hộ rộng hơn 2 m, nên ca xe nằm xa mép đường thường đã hết tầm với xe nặng.",
+    "Cân xe bị nạn gồm cả người, đồ còn trên xe, bùn nước và lực dính khi kéo khỏi rãnh. Ước dư, đừng ước thiếu."
+   ],
+   "nguon": "68 ÷ (khối lượng × 9,81). Đây là trần lý thuyết của riêng cây cẩu, không phải bảng tải; trọng lượng xe là ví dụ."
+  },
+  {
+   "loai": "goi",
+   "cau": "Ca khó nhất đội bạn từng gặp: xe gì, nằm cách mép đường mấy mét? Gửi để cùng xem cỡ cẩu này có đủ.",
+   "zalo": "Gửi bài toán cẩu"
+  },
+  {
+   "loai": "anh",
+   "h2": "Cẩu, sàn và đuôi xe",
+   "muc": [
+    {
+     "src": "https://product.hstatic.net/200000335365/product/hyundai-ex8l-cuu-ho-san-truot-co-gan-cau__3__b8d6b450519745c78a779085a517c3ae.jpg",
+     "alt": "Cẩu XCMG vươn cần trên sàn trượt xe cứu hộ Hyundai",
+     "h3": "Cần vươn qua sàn",
+     "doan": "Bốn đốt cần thu ngắn khi chạy đường, duỗi ra khi làm việc. Vị trí sau cabin để trọn chiều dài phía sau cho sàn."
+    },
+    {
+     "src": "https://product.hstatic.net/200000335365/product/hyundai-ex8l-cuu-ho-san-truot-co-gan-cau__6__11a8ea69373940419a9bf6c6297a2616.jpg",
+     "alt": "Xe cứu hộ sàn trượt Hyundai EX8 GTL nhìn ngang",
+     "h3": "Sàn trượt thủy lực",
+     "doan": "Sàn hạ góc thấp, phối hợp tời kéo để đưa xe gầm thấp lên. Hạ sàn chậm và nhìn mép cản trước của xe được kéo."
+    },
+    {
+     "src": "https://product.hstatic.net/200000335365/product/hyundai-ex8l-cuu-ho-san-truot-co-gan-cau__8__f608015028c74708b5edd5694fd5b3e8.jpg",
+     "alt": "Đuôi sàn trượt và càng kéo xe cứu hộ Hyundai",
+     "h3": "Đuôi xe",
+     "doan": "Càng kéo lốp giúp lấy thêm một xe phía sau khi sàn đã có xe. Tải càng cho phép phải đọc trên hồ sơ của xe."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Cấu hình xe",
+   "ten": "Hyundai EX8 GTL cứu hộ, cẩu XCMG GSQS68TL-4",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Dòng xe",
+       "Hyundai EX8 GTL, cabin thế hệ mới"
+      ],
+      [
+       "Công dụng",
+       "Cứu hộ giao thông, có cần cẩu"
+      ]
+     ]
+    ],
+    [
+     "CẦN CẨU",
+     [
+      [
+       "Hãng, mã",
+       "XCMG GSQS68TL-4"
+      ],
+      [
+       "Số đốt",
+       "4 đốt ống lồng"
+      ],
+      [
+       "Mô-men nâng lớn nhất",
+       "68 kN·m"
+      ],
+      [
+       "Sức nâng lớn nhất",
+       "3.200 kg tại bán kính 2,1 m (cỡ 3 tấn)"
+      ],
+      [
+       "Chân chống",
+       "Thủy lực"
+      ]
+     ]
+    ],
+    [
+     "PHẦN CỨU HỘ",
+     [
+      [
+       "Sàn",
+       "Trượt, hạ nghiêng bằng thủy lực"
+      ],
+      [
+       "Kéo xe",
+       "Tời thủy lực kèm cáp thép, càng kéo lốp"
+      ],
+      [
+       "Chằng buộc",
+       "Đai bánh xe, thanh chặn lốp"
+      ],
+      [
+       "Đèn",
+       "Đèn quay cảnh báo, đèn làm việc ban đêm"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ cấu hình tại VietNhatCorp; thông số cẩu theo mã GSQS68TL-4. Khối lượng, kích thước sàn, sức kéo: đọc trên giấy chứng nhận của từng xe.",
+   "sau": "Bảng tải đầy đủ theo tầm với là của cây cẩu. Lắp lên xe, mức cho phép còn phụ thuộc nền xe, chân chống và hướng quay."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn ca gọi điển hình",
+   "the": [
+    [
+     "Lọt rãnh thoát nước",
+     "Ra chân chống, luồn dây đai vào điểm chịu lực của khung, nhấc đặt lại lên mặt đường rồi mới kéo lên sàn."
+    ],
+    [
+     "Chết máy trên cao tốc",
+     "Không cần cẩu. Đặt cảnh báo, hạ sàn, tời lên, chằng bốn bánh."
+    ],
+    [
+     "Giao xe mới, xe bán tải",
+     "Sàn trượt chở nguyên chiếc từ kho về đại lý, bánh không lăn trên đường."
+    ],
+    [
+     "Máy công trình nhỏ",
+     "Máy phát, máy xúc mini lên sàn; món nào xếp được bằng cẩu thì xem cân trước."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lỗi dễ gây tai nạn khi cẩu xe",
+   "muc": [
+    "Chân chống chưa ra hết hoặc đặt trên lề đất mềm sát mép rãnh.",
+    "Móc vào cản, gương, tay đòn lái. Chỉ móc đúng điểm chịu lực.",
+    "Đứng dưới xe đang treo để gỡ vướng.",
+    "Cần vươn gần dây điện ven đường mà không quan sát phía trên.",
+    "Quên kiểm định thiết bị nâng vì đăng kiểm xe vẫn còn hạn."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu để chọn đúng cấu hình",
+   "cau": [
+    "Đội bạn kéo chủ yếu xe con, SUV hay xe tải nhẹ?",
+    "Mỗi tháng có mấy ca thật sự cần nhấc thay vì chỉ tời?",
+    "Tuyến hoạt động có giới hạn tải cầu đường hay giờ cấm tải không?",
+    "Sàn cần dài bao nhiêu để chở được chiếc dài nhất thường gặp?"
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giấy tờ của một chiếc cứu hộ có cẩu",
+   "doan": [
+    "Xe đóng theo hồ sơ thiết kế được Cục Đăng kiểm phê duyệt, phù hợp QCVN 09:2024. Khi nhận xe, đọc trên giấy: loại phương tiện, khối lượng toàn bộ, tải được chở và mã cẩu.",
+    "Cẩu là thiết bị nâng nên có kỳ kiểm định an toàn riêng, chạy song song với đăng kiểm xe. Đăng ký, đăng kiểm trọn gói thường mất 7–15 ngày; thời gian đóng xe hỏi theo đợt."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đọc thêm về cẩu và xe cứu hộ",
+   "link": [
+    [
+     "/products/xe-cuu-ho-3-chuc-nang-chenglong-m3",
+     "Cần cẩu lớn hơn",
+     "Cứu hộ 3 chức năng Chenglong M3, cẩu GSQS125TL-5"
+    ],
+    [
+     "/products/m3-200hp-gan-xcmg-5-tan",
+     "Thùng lửng, cẩu 5 tấn",
+     "Chenglong M3 gắn XCMG GSQS125-5"
+    ],
+    [
+     "/products/xe-cau-ollin-gan-xcmg-gsqs86tl-4",
+     "Cùng cỡ cẩu, chở hàng",
+     "Thaco Ollin S720 gắn cẩu XCMG"
+    ],
+    [
+     "/pages/cau-tu-hanh-xcmg",
+     "Cách đọc mã cẩu",
+     "Cẩu tự hành XCMG"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "Đối chiếu các hãng",
+     "So sánh cẩu tự hành"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "QCVN 09:2024",
+     "Đăng kiểm xe gắn cẩu"
+    ],
+    [
+     "/collections/xe-cuu-ho-giao-thong",
+     "Xem hết",
+     "Xe cứu hộ giao thông"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp xe cứu hộ Hyundai có cẩu",
+   "cau": [
+    [
+     "GSQS68TL-4 đọc thế nào?",
+     "Đây là cẩu XCMG cần thẳng bốn đốt, mô-men nâng 68 kN·m, thuộc cỡ 3 tấn."
+    ],
+    [
+     "Cẩu có nhấc được nguyên chiếc ô tô con không?",
+     "Được nếu cân của xe và bán kính nằm trong biểu đồ tải. Xe 1,2 tấn ở gần khác hẳn xe 2,5 tấn ở xa."
+    ],
+    [
+     "Sàn có đón được xe gầm thấp không?",
+     "Sàn hạ góc thấp kết hợp tời thủy lực. Xe độ cản sát đất nên thử trước hoặc kê thêm tấm dẫn."
+    ],
+    [
+     "Vừa cẩu vừa chở trên sàn được không?",
+     "Được theo thứ tự: nhấc đặt xe lên mặt đường, thu cẩu, thu chân chống rồi mới hạ sàn đón xe."
+    ],
+    [
+     "Lái xe và vận hành cẩu cần gì?",
+     "Người lái cần bằng xe tải đúng hạng theo tổng tải trên đăng kiểm; người điều khiển cẩu cần được huấn luyện an toàn thiết bị nâng."
+    ],
+    [
+     "Muốn xin biểu đồ tải thì làm sao?",
+     "Nhắn Zalo hoặc gọi 0918 666 480, nói rõ mã GSQS68TL-4 và ca cẩu định làm."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Có ca cẩu xe nào đang làm bạn phân vân?",
+   "phu": "Gửi ảnh hiện trường, loại xe và khoảng cách từ mép đường, chúng tôi cùng tra.",
+   "ly_do": [
+    "Giúp đối chiếu biểu đồ tải trước khi chọn cẩu",
+    "Giải thích hồ sơ, giấy đăng kiểm của xe có cẩu",
+    "Hướng dẫn vận hành khi giao xe",
+    "Hỗ trợ kỹ thuật sau bán"
+   ],
+   "tags": "hyundai ex8 gtl cứu hộ | xe cứu hộ gắn cẩu | xcmg gsqs68tl-4 | cứu hộ sàn trượt | cẩu tự hành xcmg",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
