@@ -72,6 +72,10 @@
 - Hino XZU730 gắn UR-V345 có giỏ: cần độ cao sàn giỏ, tầm với khi có người, kích thước thùng, tự trọng, tải, mã máy (N04C-WK hay WL). Hino XZU730L gắn UR-V344K: N04C-UV có thể là đời Euro 4, cần xác nhận đời đang bán.
 - Thaco Ollin gắn Palfinger 3,2 tấn: mã cẩu đúng là SPS8000B (không phải SPK8000B), rà các trang khác còn ghi SPK8000B. Cần giấy xe cho tự trọng, tổng tải, khí thải.
 - Thư viện ảnh ba trang Isuzu có rổ, Hino XZU730 UR-V345, Thaco Palfinger còn ảnh lộ biển số hoặc bảng hiệu đơn vị khác, nên gỡ trong Haravan. FRR URV343 và XZU730 UR-V345 cần ảnh thật.
+- UD Quester 8x4 CGE84R: tổng tải thiết kế, hồ sơ trang SS3506 và xe bồn 22 m³ ghi 39.400 kg, hồ sơ trang Taekang 15 tấn ghi 37.400 kg. Trang Taekang đang viết 'hơn 37 tấn'. Xem giấy xe rồi thống nhất. Trang này bài cũ ghi 4,5 tỷ, ô giá trên web 3,6 tỷ, cần giá đúng.
+- Cẩu Z-TON Atom1506, Atom 1205: thiếu catalogue hãng, bảng tải Atom1506; '28 m' là tầm với hay chiều cao. Xe Chenglong đang bán là H5 hay H7, chuẩn khí thải, tự trọng.
+- Hyundai 110XL gắn TM-ZE365MH: giấy ghi toàn bộ 10.600 kg nhưng cộng ra 10.500 kg. Hino FC9 gắn TM-ZE306MH: xe đang bán đã có chân chống sau chưa (Tadano bắt buộc), công suất J05E-UA.
+- Cần ảnh thật: Chenglong gắn Atom1506, Dongfeng gắn Atom 1205, Hyundai 110XL gắn TM-ZE365MH, Hino FC9 gắn TM-ZE306MH.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
