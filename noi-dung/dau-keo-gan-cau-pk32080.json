@@ -1,0 +1,415 @@
+{
+ "url": "/products/dau-keo-gan-cau-pk32080",
+ "type": "product",
+ "id": "1037672775",
+ "breadcrumb": [
+  [
+   "/collections/dau-keo-gan-cau",
+   "Đầu kéo gắn cẩu"
+  ],
+  "FAW JH6 430HP gắn cẩu 12 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "430 mã lực cho đoàn xe 38,42 tấn: hơn 11 mã lực cho mỗi tấn",
+   "so": [
+    [
+     "430",
+     "HP",
+     "Máy Weichai WP10.5H, 316 kW"
+    ],
+    [
+     "38.420",
+     "kg",
+     "Tổng tải lưu thông theo hồ sơ"
+    ],
+    [
+     "6.938",
+     "mm",
+     "Chiều dài bao xe nền"
+    ],
+    [
+     "9.450",
+     "kg",
+     "Tự trọng đầu kéo chưa gắn cẩu"
+    ]
+   ],
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/faw-gan-pk32080_2_6e8192f4ce384dec9eb8793eda15bac6.jpg",
+    "alt": "Đầu kéo FAW JH6 gắn cẩu gập Palfinger PK32080C nhìn từ đầu xe"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Đèo dài và hàng nặng là chỗ dùng của <strong>đầu kéo FAW JH6 430HP gắn cẩu Palfinger 12 tấn</strong>. Xe nền FAW CA4250P26K15T1E5A80 6×4 dùng máy Weichai WP10.5H430E50 dung tích 10.500 cm³; trên đó là cẩu gập PK 32080 C xuất xứ Áo, bơm Leduc và điều khiển từ xa.",
+    "Cỡ 12 tấn chỉ là tên gọi của dòng cẩu. Số dùng để làm việc là số trong catalogue Palfinger: cao nhất 8.500 kg, riêng bản C được 8.100 kg ở 3,6 m và 4.570 kg ở 6,2 m."
+   ],
+   "ten_hop": "Đúng việc khi",
+   "hop": [
+    "Chở thiết bị thủy điện, máy mỏ lên vùng cao",
+    "Kéo mooc lùn chở máy xúc kèm phụ kiện nặng",
+    "Cần tháo mooc, đưa đầu kéo vào ngõ công trường"
+   ],
+   "ten_khong": "Chưa cần tới khi",
+   "khong": [
+    "Tuyến toàn đường bằng, hàng nhẹ",
+    "Kiện cẩu không quá 8 tấn và muốn tiết kiệm vốn",
+    "Muốn thương hiệu đầu kéo Nhật hoặc Hàn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đoàn xe nặng như nhau, ai đẩy khỏe hơn?",
+   "doan": [
+    "Lấy công suất chia cho tổng tải cả đoàn. Đây là cách so thô nhưng đủ để biết xe nào ì khi lên dốc."
+   ],
+   "thanh": [
+    {
+     "so": 11.2,
+     "nhan": "11,2 mã lực/tấn",
+     "chu": "FAW JH6: 430 HP trên 38,42 tấn"
+    },
+    {
+     "so": 9.0,
+     "nhan": "9,0 mã lực/tấn",
+     "chu": "Daewoo CL4TF: 350 PS trên 38,85 tấn"
+    }
+   ],
+   "sau": [
+    "Cùng mang một cụm cẩu, nền FAW có thêm khoảng 2 mã lực cho mỗi tấn. Trên đèo, chênh lệch đó là số cấp số thấp hơn phải về và thời gian lên tới đỉnh.",
+    "Đổi lại, FAW nặng nhất khi chưa gắn cẩu: 9.450 kg, hơn Daewoo 950 kg."
+   ],
+   "nguon": "430 ÷ 38,42 = 11,2; 350 ÷ 38,85 = 9,0. HP và PS chênh khoảng 1,4% nên đây là phép so gần đúng.",
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/faw-gan-pk32080_1_90ed199772df4e47898ceeafdb5c89c0.jpg",
+    "alt": "Cabin FAW JH6 và cẩu gập Palfinger đặt phía sau"
+   }
+  },
+  {
+   "loai": "thanh",
+   "h2": "Gọn nhất trong nhóm đầu kéo cỡ 12 tấn",
+   "doan": "Máy lớn nhưng xe không dài. Chiều dài bao của bốn đầu kéo cùng nhận cẩu này:",
+   "thanh": [
+    {
+     "so": 6938,
+     "nhan": "6.938 mm",
+     "chu": "FAW JH6"
+    },
+    {
+     "so": 6985,
+     "nhan": "6.985 mm",
+     "chu": "Howo 420HP"
+    },
+    {
+     "so": 7010,
+     "nhan": "7.010 mm",
+     "chu": "Daewoo CL4TF"
+    },
+    {
+     "so": 7035,
+     "nhan": "7.035 mm",
+     "chu": "UD Quester, Isuzu Giga"
+    }
+   ],
+   "sau": [
+    "Chênh chưa tới 10 cm, nên đừng chọn xe chỉ vì số này. Cái giúp được thật là khoảng cách trục 3.300 mm và khả năng tháo mooc: đoàn mooc không lùi được vào thì đỗ ngoài đường lớn, đưa riêng đầu kéo tới điểm lắp."
+   ],
+   "nguon": "Kích thước theo hồ sơ từng xe."
+  },
+  {
+   "loai": "goi",
+   "cau": "Cho chúng tôi biết đèo nào xe hay đi và mooc chở gì. Chúng tôi xem 430 HP có đáng phần chênh so với máy 350.",
+   "zalo": "Tư vấn xe chạy đèo"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số FAW JH6 mang cẩu PK 32080 C",
+   "ten": "FAW JH6 CA4250P26K15T1E5A80 · PK 32080 C",
+   "nhom": [
+    [
+     "ĐẦU KÉO FAW (CHƯA LẮP CẨU)",
+     [
+      [
+       "Công thức bánh xe",
+       "6×4"
+      ],
+      [
+       "Cabin",
+       "2 chỗ ngồi, 1 giường nằm, điều hòa"
+      ],
+      [
+       "Kích thước bao",
+       "6.938 × 2.495 × 3.835 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "3.300 + 1.350 mm"
+      ],
+      [
+       "Khối lượng bản thân",
+       "9.450 kg"
+      ],
+      [
+       "Tổng tải lưu thông",
+       "38.420 kg"
+      ],
+      [
+       "Sức kéo tối đa theo hồ sơ",
+       "Khoảng 39.300 kg"
+      ],
+      [
+       "Động cơ",
+       "Weichai WP10.5H430E50, 10.500 cm³"
+      ],
+      [
+       "Công suất",
+       "316 kW (430 HP) tại 1.900 vòng/phút"
+      ],
+      [
+       "Lốp",
+       "12R22.5"
+      ]
+     ]
+    ],
+    [
+     "CẨU GẬP PALFINGER PK 32080 C",
+     [
+      [
+       "Hãng, xuất xứ",
+       "Palfinger, Áo"
+      ],
+      [
+       "Kiểu cần",
+       "Cần gập, 4 đốt vươn thủy lực"
+      ],
+      [
+       "Mô-men nâng lớn nhất",
+       "30,4 tấn.m"
+      ],
+      [
+       "Mức cao nhất của dòng PK 32080",
+       "8.500 kg, sát trụ"
+      ],
+      [
+       "Nâng ở 3,6 m",
+       "8.100 kg"
+      ],
+      [
+       "Nâng ở 4,4 m",
+       "6.600 kg"
+      ],
+      [
+       "Nâng ở 6,2 m",
+       "4.570 kg"
+      ],
+      [
+       "Nâng ở 8,0 m",
+       "3.430 kg"
+      ],
+      [
+       "Nâng ở 10,0 m",
+       "2.710 kg"
+      ],
+      [
+       "Nâng ở 11,9 m",
+       "2.260 kg"
+      ],
+      [
+       "Chiều cao làm việc",
+       "Khoảng 16 m"
+      ],
+      [
+       "Góc quay",
+       "400°"
+      ],
+      [
+       "Mô-men quay",
+       "3,8 tấn.m"
+      ],
+      [
+       "Bề ngang chân chống bản tiêu chuẩn",
+       "6,0 m"
+      ],
+      [
+       "Áp suất làm việc",
+       "300 bar"
+      ],
+      [
+       "Khoảng lắp trên sát-xi",
+       "0,97 m"
+      ],
+      [
+       "Bề rộng khi gập",
+       "2,5 m"
+      ],
+      [
+       "Khối lượng cẩu bản tiêu chuẩn",
+       "3.130 kg"
+      ]
+     ]
+    ],
+    [
+     "TRANG BỊ THEO CẤU HÌNH FAW",
+     [
+      [
+       "Bơm",
+       "Leduc (Pháp), 80 lít/phút"
+      ],
+      [
+       "Điều khiển",
+       "Từ xa, có nút dừng khẩn cấp"
+      ],
+      [
+       "Lắp đặt",
+       "Khung phụ gia cường sát-xi, sơn cẩu KTL"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Xe nền theo bảng thông số FAW JH6 tại VietNhatCorp. Cẩu: catalogue Palfinger PK 32080, biểu đồ bản C, đo ở góc cần 20°; chiều cao làm việc theo hồ sơ cẩu tại VietNhatCorp."
+  },
+  {
+   "loai": "anh",
+   "h2": "Phía sau chiếc FAW",
+   "muc": [
+    {
+     "src": "https://product.hstatic.net/200000335365/product/faw-gan-pk32080_d4b84103605a48b5868fe41e1d8609f6.jpg",
+     "alt": "Đuôi đầu kéo FAW JH6 gắn cẩu Palfinger",
+     "h3": "Khoảng giữa mâm kéo và lưng cẩu",
+     "doan": [
+      "Đây là chỗ phải đo kỹ. Khi đánh lái gắt, góc cổ mooc quét gần về phía cabin; khoảng cách từ tâm mâm tới cụm cẩu phải đủ cho đúng chiếc mooc đang dùng.",
+      "Mang mooc tới hoặc gửi bản vẽ cổ mooc trước khi xưởng định vị mâm và khung phụ."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Máy lớn kéo theo một việc: đứng cẩu cũng tốn dầu",
+   "doan": [
+    "Khi nâng, động cơ nổ tại chỗ để chạy bơm. Bơm Leduc 80 lít/phút không cần tới cả 430 HP, nên người vận hành giữ vòng tua vừa đủ theo hướng dẫn bàn giao, tránh đạp ga lớn cho nhanh.",
+    "Sau lắp cẩu, khối lượng bản thân tăng lên trên 9.450 kg và phần tải cho mooc giảm tương ứng. Số chốt theo giấy chứng nhận."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Những việc đường núi hợp với xe này",
+   "the": [
+    [
+     "Thiết bị trạm thủy điện",
+     "Kéo lên rồi tự hạ ở nơi không gọi được cẩu."
+    ],
+    [
+     "Phụ kiện máy khoan",
+     "Đi kèm mooc lùn, dùng cẩu gắp gầu, cần khoan xuống trước."
+    ],
+    [
+     "Cọc ống, dầm thép",
+     "Bốc từng cây ở bán kính bảng tải cho phép."
+    ],
+    [
+     "Cuộn cáp điện lực",
+     "Cuộn 4 tấn đặt được xa khoảng 6 m."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi quyết định máy 430",
+   "cau": [
+    "Một năm xe chạy đèo bao nhiêu chuyến?",
+    "Có lúc nào phải tháo mooc đi cẩu riêng không?",
+    "Mooc lùn chở máy nặng bao nhiêu khi đầy?",
+    "Ngân sách chênh so với nền 375 HP cẩu 8 tấn là bao nhiêu?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Rủi ro trên địa hình dốc",
+   "muc": [
+    "Hạ chân chống trên nền nghiêng mà không kê cân xe.",
+    "Quay cần mang tải về phía thấp của đường dốc.",
+    "Nâng khi xe mới tách mooc, chưa kéo phanh tay và chèn bánh.",
+    "Coi 12.000 kg trên tên gọi là mức được móc."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Máy nhỏ hơn hoặc thương hiệu khác",
+   "link": [
+    [
+     "/products/dau-keo-faw-j6p-375hp-cau-sany-palfinger-spk18500",
+     "Cùng FAW, 375 PS và cẩu 8 tấn",
+     "FAW J6P gắn SPK18500-C"
+    ],
+    [
+     "/products/dau-keo-howo-6x4-cau-gap-palfinger-pk32080c",
+     "Đối thủ 420 HP cùng cỡ cẩu",
+     "Howo 420HP gắn PK32080C"
+    ],
+    [
+     "/products/dau-keo-cau-palfinger-12-daewoo",
+     "Đầu kéo Hàn Quốc nhập khẩu",
+     "Daewoo CL4TF gắn PK32080C"
+    ],
+    [
+     "/collections/cau-gap",
+     "Danh mục cẩu gập",
+     "Các dòng cẩu gập đang giới thiệu"
+    ],
+    [
+     "/blogs/news/huong-dan-chon-xe-tai-gan-cau-palfinger-2026",
+     "Cách chọn",
+     "Chọn xe gắn cẩu Palfinger"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người chạy đèo hỏi về FAW JH6 mang cẩu",
+   "cau": [
+    [
+     "JH6 430HP khác J6P 375HP ở điểm nào khi đóng cẩu?",
+     "430 so với 375 mã lực, cabin đời JH6, và hợp để gánh cẩu cỡ 12 tấn. J6P ở đây đi với cẩu 8 tấn."
+    ],
+    [
+     "Tách mooc rồi đi cẩu riêng được không?",
+     "Được. Xe dài khoảng 6,94 m; cần đủ bề ngang để mở chân 6,0 m."
+    ],
+    [
+     "Đầu cần còn nhấc bao nhiêu?",
+     "2.260 kg ở 11,9 m theo biểu đồ bản C."
+    ],
+    [
+     "Cẩu quay được mấy độ?",
+     "400°, tức hơn một vòng một chút, không quay liên tục."
+    ],
+    [
+     "Đăng kiểm gọi là xe gì?",
+     "Ô tô đầu kéo có cần cẩu, làm sau khi hồ sơ thiết kế cải tạo được thẩm định."
+    ],
+    [
+     "Vay mua và thời gian làm giấy?",
+     "Vay 70–80%; đăng ký, đăng kiểm trọn gói 7–15 ngày."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đèo dốc nhất trên tuyến của anh chị là đâu?",
+   "phu": "Gửi tuyến đường và khối lượng đoàn xe, chúng tôi tính lại mã lực trên mỗi tấn cho đúng hàng của anh chị.",
+   "tags": "đầu kéo FAW JH6 gắn cẩu | FAW 430HP | đầu kéo gắn cẩu 12 tấn",
+   "ly_do": [
+    "Tư vấn đúng model và cấu hình, không tính phí",
+    "Hồ sơ CO/CQ đầy đủ theo xe và cẩu",
+    "Hỗ trợ vay 70–80%, trả trong tối đa 60 tháng",
+    "Lo đăng ký, đăng kiểm trọn gói 7–15 ngày",
+    "Hướng dẫn vận hành tận nơi",
+    "Bảo hành, bảo dưỡng và hỗ trợ kỹ thuật toàn quốc"
+   ],
+   "ngay": "28/12/2026"
+  }
+ ]
+}

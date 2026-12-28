@@ -1,0 +1,411 @@
+{
+ "url": "/products/xe-gan-cau-nang-dau-pk32080",
+ "type": "product",
+ "id": "1037365193",
+ "breadcrumb": [
+  [
+   "/collections/dau-keo-gan-cau",
+   "Đầu kéo gắn cẩu"
+  ],
+  "Thaco C340 nâng đầu gắn cẩu 12 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "34 tấn trừ sát-xi, cẩu và hai người: còn 18,84 tấn cho sàn, chân nâng và máy",
+   "so": [
+    [
+     "10×4",
+     "",
+     "Năm trục"
+    ],
+    [
+     "34.000",
+     "kg",
+     "Khối lượng toàn bộ khi lưu thông"
+    ],
+    [
+     "9,5",
+     "m",
+     "Đoạn sát-xi lắp chuyên dùng, khoảng"
+    ],
+    [
+     "330",
+     "PS",
+     "Máy Cummins ISGe4"
+    ]
+   ],
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/c300b_pk32080c_2_66bedf9b91f94e20a93ea04b8a503ba9.jpg",
+    "alt": "Xe nâng đầu nhiều trục Thaco Auman gắn cẩu gập Palfinger, cần đang vươn"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Máy xúc tự bò lên sàn, gầu và búa phá được cẩu xếp bên cạnh, rồi đi luôn một chuyến: đó là công việc của <strong>xe nâng đầu chở máy Thaco C340 gắn Palfinger 12T</strong>. Đây không phải đầu kéo. Nền là sát-xi 5 chân Foton Thaco Auman EST C340, trên đó có chân nâng đầu, sàn, cầu dẫn sau và cẩu gập PK 32080 C ngay lưng cabin.",
+    "“12T” là cỡ cẩu theo cách gọi. Catalogue Palfinger cho mức tối đa 8.500 kg, bản C 8.100 kg ở 3,6 m, còn ra tới 11,9 m thì 2.260 kg."
+   ],
+   "ten_hop": "Hợp với",
+   "hop": [
+    "Đội thi công cọc, nền móng chở máy kèm tôn lót",
+    "Cho thuê xe nâng người, xe nâng hàng",
+    "Đưa máy hỏng từ bãi về xưởng (lắp thêm tời)"
+   ],
+   "ten_khong": "Không hợp khi",
+   "khong": [
+    "Chở hàng rời, cần thùng có bửng",
+    "Đường vào công trường cấm xe 5 chân",
+    "Bãi quá chật để hạ cầu dẫn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Bài toán 34 tấn: còn lại bao nhiêu cho con máy?",
+   "doan": [
+    "Xe nâng đầu sống bằng khối lượng máy chở được. Lấy khối lượng toàn bộ, trừ dần những thứ lúc nào cũng nằm trên xe:"
+   ],
+   "thanh": [
+    {
+     "so": 11900,
+     "nhan": "11.900 kg",
+     "chu": "sát-xi Auman C340"
+    },
+    {
+     "so": 3130,
+     "nhan": "Từ 3.130 kg",
+     "chu": "cẩu gập, tính theo bản tiêu chuẩn"
+    },
+    {
+     "so": 130,
+     "nhan": "130 kg",
+     "chu": "hai người, mỗi người 65 kg"
+    },
+    {
+     "so": 18840,
+     "nhan": "18.840 kg",
+     "chu": "phần còn lại: chân nâng, sàn, cầu dẫn, tời và máy"
+    }
+   ],
+   "sau": [
+    "18.840 kg chưa phải tải máy. Sàn thép, chân thủy lực và cầu dẫn còn phải trừ tiếp, mà khối lượng của chúng tùy độ dày dầm sàn. Cẩu bản C cũng nặng hơn bản tiêu chuẩn.",
+    "Con số hợp pháp cuối cùng nằm trên giấy đăng kiểm. Hỏi số đó trước, rồi mới hỏi máy 20 tấn của mình có lên được không: với khung tính trên, máy 20 tấn đã quá."
+   ],
+   "nguon": "34.000 − 11.900 − 3.130 − 130 = 18.840 kg. Sát-xi và khối lượng toàn bộ theo hồ sơ xe; cẩu theo catalogue Palfinger.",
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/c300b_pk32080c_c2c4c6c7b22846c88ce6cfcd6bd625e5.jpg",
+    "alt": "Xe nâng đầu chở máy gắn cẩu gập nhìn ngang, cầu dẫn ở đuôi"
+   }
+  },
+  {
+   "loai": "bang",
+   "h2": "Sát-xi Auman C340 và cẩu lắp trên xe",
+   "ten": "Thaco Auman EST C340.EU4-CS · PK 32080 C",
+   "nhom": [
+    [
+     "SÁT-XI THACO AUMAN",
+     [
+      [
+       "Công thức bánh xe",
+       "10×4, năm trục"
+      ],
+      [
+       "Cabin",
+       "2 chỗ ngồi, 1 giường nằm"
+      ],
+      [
+       "Kích thước bao sát-xi",
+       "12.065 × 2.500 × 3.640 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "1.800 + 3.750 + 1.350 + 1.350 mm"
+      ],
+      [
+       "Vùng sát-xi lắp chuyên dùng",
+       "Khoảng 9,5 m"
+      ],
+      [
+       "Khối lượng sát-xi",
+       "11.900 kg"
+      ],
+      [
+       "Khối lượng toàn bộ khi lưu thông",
+       "34.000 kg"
+      ],
+      [
+       "Động cơ",
+       "Cummins ISGe4-330, 6 xi-lanh thẳng hàng tăng áp, 10.500 cm³"
+      ],
+      [
+       "Công suất",
+       "330 PS tại 1.900 vòng/phút"
+      ],
+      [
+       "Vùng mô-men tốt",
+       "1.000–1.300 vòng/phút"
+      ],
+      [
+       "Điện",
+       "2 ắc quy 12 V 150 Ah, máy phát 24 V 60 A"
+      ]
+     ]
+    ],
+    [
+     "CẨU GẬP PALFINGER PK 32080 C",
+     [
+      [
+       "Hãng, xuất xứ",
+       "Palfinger, Áo"
+      ],
+      [
+       "Kiểu cần",
+       "Cần gập, 4 đốt vươn thủy lực"
+      ],
+      [
+       "Mô-men nâng lớn nhất",
+       "30,4 tấn.m"
+      ],
+      [
+       "Mức cao nhất của dòng PK 32080",
+       "8.500 kg, sát trụ"
+      ],
+      [
+       "Nâng ở 3,6 m",
+       "8.100 kg"
+      ],
+      [
+       "Nâng ở 4,4 m",
+       "6.600 kg"
+      ],
+      [
+       "Nâng ở 6,2 m",
+       "4.570 kg"
+      ],
+      [
+       "Nâng ở 8,0 m",
+       "3.430 kg"
+      ],
+      [
+       "Nâng ở 10,0 m",
+       "2.710 kg"
+      ],
+      [
+       "Nâng ở 11,9 m",
+       "2.260 kg"
+      ],
+      [
+       "Chiều cao làm việc",
+       "Khoảng 16 m"
+      ],
+      [
+       "Góc quay",
+       "400°"
+      ],
+      [
+       "Mô-men quay",
+       "3,8 tấn.m"
+      ],
+      [
+       "Bề ngang chân chống bản tiêu chuẩn",
+       "6,0 m"
+      ],
+      [
+       "Áp suất làm việc",
+       "300 bar"
+      ],
+      [
+       "Khoảng lắp trên sát-xi",
+       "0,97 m"
+      ],
+      [
+       "Bề rộng khi gập",
+       "2,5 m"
+      ],
+      [
+       "Khối lượng cẩu bản tiêu chuẩn",
+       "3.130 kg"
+      ]
+     ]
+    ],
+    [
+     "PHẦN CHỞ MÁY",
+     [
+      [
+       "Nâng đầu",
+       "Chân chống thủy lực hành trình cao, có khóa cơ"
+      ],
+      [
+       "Sàn",
+       "Dầm thép gia cường, mặt tôn nhám"
+      ],
+      [
+       "Đuôi xe",
+       "Cặp cầu dẫn thủy lực"
+      ],
+      [
+       "Đặt thêm",
+       "Tời kéo sàn, điều khiển từ xa cho cẩu"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Xe nền theo bảng thông số Thaco Auman C340 tại VietNhatCorp. Cẩu: catalogue Palfinger PK 32080, biểu đồ bản C, đo ở góc cần 20°; chiều cao làm việc theo hồ sơ cẩu tại VietNhatCorp."
+  },
+  {
+   "loai": "chu",
+   "h2": "Vì sao xe chở máy hay chọn cẩu gập",
+   "doan": [
+    "Cẩu thẳng thu về thì cần nằm dọc phía trên sàn, đúng chỗ tay gầu máy xúc hay mái cabin xe lu muốn chiếm. Cẩu gập xếp chữ Z sau lưng cabin, để trống khoảng không trên mặt sàn.",
+    "Với đoạn sát-xi chừng 9,5 m, máy dài có thêm đường đỗ. Đo cả chiều cao máy khi đã đứng trên sàn, vì cộng thêm sàn là rất dễ chạm gầm cầu."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Góc cẩu và thùng dầu",
+   "muc": [
+    {
+     "src": "https://product.hstatic.net/200000335365/product/c300b_pk32080c_1_879106cf28784af98ebbacdc9ae507e2.jpg",
+     "alt": "Cẩu gập Palfinger và bình dầu thủy lực trên xe nâng đầu Thaco",
+     "h3": "Cụm cẩu nằm gọn giữa cabin và sàn",
+     "doan": [
+      "Từ vị trí này cẩu hạ tấm tôn chống lầy, gầu phụ, cần khoan xuống trước, máy mới bò xuống sau. Một người làm được trong một lần dừng xe.",
+      "Khi nâng phải hạ chân chống của cẩu; chân nâng đầu là cơ cấu khác, không dùng thay."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Cho chúng tôi model máy cần chở, khối lượng và chiều dài xích. Chúng tôi đối chiếu xem sàn 5 chân có nhận được không.",
+   "zalo": "Gửi model máy cần chở"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Năm trục hơn ba và bốn trục bao nhiêu",
+   "doan": "Khối lượng toàn bộ quyết định cỡ máy chở được. Ba mức thường gặp ở xe nâng đầu:",
+   "thanh": [
+    {
+     "so": 34000,
+     "nhan": "34.000 kg",
+     "chu": "5 chân, như chiếc C340 này"
+    },
+    {
+     "so": 30000,
+     "nhan": "30.000 kg",
+     "chu": "4 chân"
+    },
+    {
+     "so": 24000,
+     "nhan": "24.000 kg",
+     "chu": "3 chân"
+    }
+   ],
+   "sau": [
+    "Hơn xe 4 chân 4 tấn, hơn xe 3 chân 10 tấn ở khối lượng toàn bộ. Phần hơn về tải máy sẽ ít hơn thế vì xe 5 chân cũng nặng hơn."
+   ],
+   "nguon": "Mức phổ thông theo công thức bánh xe; số của từng xe lấy trên giấy chứng nhận."
+  },
+  {
+   "loai": "do",
+   "h2": "Khi đưa máy lên xuống",
+   "muc": [
+    "Để máy bò lên cầu dẫn khi chân nâng đầu chưa khóa chốt cơ.",
+    "Chạy đi mà chưa chằng xích tăng đơ.",
+    "Hạ cầu dẫn trên nền lún hoặc nghiêng ngang.",
+    "Đỗ sát mép đường rồi mở chân cẩu ra phía dòng xe."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu cần số trước khi đóng sàn",
+   "cau": [
+    "Máy nặng nhất và dài nhất phải chở là máy nào?",
+    "Phụ kiện đi cùng chuyến nặng nhất mấy tấn?",
+    "Có cần tời kéo máy chết máy lên sàn không?",
+    "Đường tới các công trường có cho xe dài hơn 12 m vào không?"
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Các xe chở máy và xe gắn cẩu khác",
+   "link": [
+    [
+     "/products/howo-6x4-gan-cau-xcmg-sqs200-6-nang-dau",
+     "Nâng đầu 3 chân, cẩu thẳng 8 tấn",
+     "HOWO 6×4 gắn XCMG SQS200-6"
+    ],
+    [
+     "/products/xe-nang-dau-cho-may-dongfeng-4-chan-l315",
+     "Nâng đầu 4 chân",
+     "Dongfeng 4 chân L315"
+    ],
+    [
+     "/products/xe-tai-gan-cau-gap-hino-fm8jn7a-e4-gan-pk32080",
+     "Cùng cẩu, thùng tải 3 chân",
+     "Hino FM gắn PK32080"
+    ],
+    [
+     "/collections/cau-gap",
+     "Danh mục cẩu gập",
+     "Các dòng cẩu gập đang giới thiệu"
+    ],
+    [
+     "/collections/nangdau",
+     "Danh mục",
+     "Xe nâng đầu chở máy"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+     "Giấy tờ",
+     "Kiểm định xe cẩu chuyên dùng"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp xe C340 nâng đầu",
+   "cau": [
+    [
+     "Xe này có kéo được mooc không?",
+     "Không, đây là xe thân liền chở máy trên sàn của chính nó, không có mâm kéo."
+    ],
+    [
+     "Đóng trên xe 4 chân hoặc hãng khác được không?",
+     "Được. Chúng tôi nhận thiết kế sàn nâng đầu kèm cẩu trên Thaco Auman, Chenglong, Dongfeng, Hyundai, Hino."
+    ],
+    [
+     "Đăng kiểm là loại xe gì?",
+     "Ô tô chở máy chuyên dùng có cần cẩu, sau khi hồ sơ thiết kế được thẩm định."
+    ],
+    [
+     "Máy Cummins 330 PS có đủ kéo lên dốc khi chở máy?",
+     "Mô-men có sớm từ 1.000 vòng/phút nên đề-pa nặng khá dễ chịu. Tuyến đèo dài thì nói trước để tính tỷ số truyền."
+    ],
+    [
+     "Cẩu nâng được gầu và búa phá nào?",
+     "Theo bảng tải: 3 tấn đặt được cách trụ cỡ 8 m, 6 tấn chỉ khoảng 4,4 m. Cân phụ kiện trước."
+    ],
+    [
+     "Chi phí đóng xe tính ra sao?",
+     "Phụ thuộc đời sát-xi, độ dày sàn, có tời hay không. Gửi yêu cầu để nhận báo giá; vay được 70–80% trong tối đa 60 tháng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Con máy anh chị cần chở nặng bao nhiêu tấn?",
+   "phu": "Gửi model máy và phụ kiện đi kèm, chúng tôi trả lời sàn 5 chân có đủ tải và đủ dài không.",
+   "tags": "xe nâng đầu chở máy gắn cẩu | Thaco C340 gắn PK32080 | xe 5 chân nâng đầu",
+   "ly_do": [
+    "Tư vấn đúng model và cấu hình, không tính phí",
+    "Hồ sơ CO/CQ đầy đủ theo xe và cẩu",
+    "Hỗ trợ vay 70–80%, trả trong tối đa 60 tháng",
+    "Lo đăng ký, đăng kiểm trọn gói 7–15 ngày",
+    "Hướng dẫn vận hành tận nơi",
+    "Bảo hành, bảo dưỡng và hỗ trợ kỹ thuật toàn quốc"
+   ],
+   "ngay": "28/12/2026"
+  }
+ ]
+}

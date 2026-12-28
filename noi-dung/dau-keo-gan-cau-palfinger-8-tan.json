@@ -1,0 +1,369 @@
+{
+ "url": "/products/dau-keo-gan-cau-palfinger-8-tan",
+ "type": "product",
+ "id": "1070580051",
+ "breadcrumb": [
+  [
+   "/collections/dau-keo-gan-cau",
+   "Đầu kéo gắn cẩu"
+  ],
+  "UD GWE 350 gắn cẩu 8 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "UD 350 mã lực, cẩu 8 tấn: nhẹ lưng hơn cấu hình 12 tấn ít nhất 640 kg",
+   "so": [
+    [
+     "350",
+     "HP",
+     "Máy UD GH8E, Euro 5"
+    ],
+    [
+     "8.000",
+     "kg",
+     "Nâng ở khoảng 2 m, móc chuyên dụng"
+    ],
+    [
+     "940",
+     "kg",
+     "Nâng ở 14,4 m"
+    ],
+    [
+     "2.490",
+     "kg",
+     "Khối lượng cẩu bản 5 đốt"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-dau-keo-ud-lap-cau-gap-palfinger-pk18500__10__b43d85b9ec9a45468350296aff41fb6b.jpg",
+    "alt": "Đầu kéo UD GWE 350 màu đỏ gắn cẩu gập Palfinger PK18500 trên nền trắng"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Phần lớn kiện hàng trên mooc nặng dưới vài tấn, và với loại việc đó <strong>đầu kéo UD GWE 350 gắn cẩu gập Palfinger 8 tấn</strong> là đủ dùng. Xe nền là UD Quester 6×4 nhập nguyên chiếc từ Thái Lan, máy GH8E-350; cẩu PK18500 nhập từ Áo đặt ngay sau cabin.",
+    "Hai mốc cần nhớ của cẩu: 8 tấn ở sát trụ, khoảng 940 kg khi vươn tới 14,4 m. Giữa hai mốc đó là 2.560 kg ở 6,1 m, tức đủ cho phần lớn pa-lét máy, bó thép nhỏ và tủ điện đặt giữa mooc."
+   ],
+   "ten_hop": "Hợp với",
+   "hop": [
+    "Vật tư công trình, ống cống, cốp pha",
+    "Depot, ICD và kho hàng đóng kiện",
+    "Doanh nghiệp cần đi xa, có giường nằm cho lái"
+   ],
+   "ten_khong": "Chọn cỡ lớn hơn nếu",
+   "khong": [
+    "Kiện 4–5 tấn nằm cách trụ trên 5 m",
+    "Thường dỡ máy 10 tấn",
+    "Hàng cuối mooc dài nặng 3–5 tấn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng 350 mã lực, chọn cẩu 8 tấn thì mâm kéo đỡ 640 kg sắt",
+   "doan": [
+    "Máy 350 mã lực đủ cho cả đầu kéo mang cẩu 12 tấn. Vậy đặt cẩu 8 tấn lên nền UD này được gì? Được phần khối lượng không phải cõng suốt đời xe:"
+   ],
+   "thanh": [
+    {
+     "so": 3130,
+     "nhan": "Từ 3.130 kg",
+     "chu": "cẩu cỡ 12 tấn PK 32080 bản tiêu chuẩn"
+    },
+    {
+     "so": 2490,
+     "nhan": "2.490 kg",
+     "chu": "cẩu PK18500 bản 5 đốt trên chiếc UD này"
+    }
+   ],
+   "sau": [
+    "Chênh ít nhất 640 kg. Đặt trên đầu kéo, mỗi tạ bớt đi ở cụm cẩu là thêm chỗ cho tải đè lên mâm, chuyến nào cũng có.",
+    "Cái phải trả: ở 6 m, PK18500 nhấc 2.560 kg trong khi cẩu cỡ 12 tấn nhấc hơn 4 tấn. Kiện của anh chị nằm khoảng nào thì chọn theo khoảng đó."
+   ],
+   "nguon": "3.130 − 2.490 = 640 kg. Khối lượng cẩu theo tài liệu Palfinger PK 18500 và PK 32080."
+  },
+  {
+   "loai": "luoi",
+   "h2": "PK18500 nhấc được bao nhiêu ở từng khoảng",
+   "ten": "Sức nâng PK18500 bản 5 đốt",
+   "cot": [
+    "Cách trụ",
+    "Tải lớn nhất",
+    "Ví dụ kiện đặt được"
+   ],
+   "hang": [
+    [
+     "Khoảng 2 m",
+     "8.000 kg (móc chuyên dụng)",
+     "Cụm máy đặc, khối thép"
+    ],
+    [
+     "2,9 m",
+     "5.750 kg",
+     "Máy phát cỡ vừa"
+    ],
+    [
+     "4,4 m",
+     "3.710 kg",
+     "Bó thép hình"
+    ],
+    [
+     "6,1 m",
+     "2.560 kg",
+     "Tủ trạm"
+    ],
+    [
+     "8,0 m",
+     "1.850 kg",
+     "Ống cống nhỏ"
+    ],
+    [
+     "10,2 m",
+     "1.400 kg",
+     "Cuộn cáp"
+    ],
+    [
+     "12,3 m",
+     "1.120 kg",
+     "Cốp pha bó"
+    ],
+    [
+     "14,4 m",
+     "940 kg",
+     "Vật tư lẻ"
+    ]
+   ],
+   "nguon": "Biểu đồ tải PK 18500 D của Palfinger. Cột ví dụ chỉ để hình dung, cân kiện thật trước khi nâng.",
+   "sau": [
+    "Bảng này tính cho cẩu. Trên xe còn phải xét chân chống mở tới đâu, nền đất và hướng quay."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Kiện nặng nhất của anh chị nặng mấy tạ, đặt cách xe bao xa? Hai số đó đủ để biết 8 tấn có vừa không.",
+   "zalo": "Hỏi cỡ cẩu cho hàng của tôi"
+  },
+  {
+   "loai": "anh",
+   "h2": "Cẩu trên lưng đầu kéo UD",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-dau-keo-ud-lap-cau-gap-palfinger-pk18500__9__01b8291ef0134396b3ecc28395d33e1a.jpg",
+     "alt": "Đầu kéo UD gắn PK18500 nhìn ngang, chân chống hạ",
+     "h3": "Hạ chân trước, nâng sau",
+     "doan": [
+      "Chân chống đưa lực xuống đất thay cho nhíp và lốp. Khung sườn đầu kéo được gia cường cùng lúc với lắp bộ trích công suất, chọn theo lưu lượng cẩu cần."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-dau-keo-ud-lap-cau-gap-palfinger-pk18500__5__65b5b4c54fbd4f0a9d85fb5f4d1d00df.jpg",
+     "alt": "Cần gập PK18500 vươn ra trên đầu kéo UD",
+     "h3": "Cần gập lách qua thành mooc",
+     "doan": [
+      "Cần gập cho phép đưa đầu móc qua thành mooc rồi hạ xuống phía bên kia. Đứng cạnh kiện mà điều khiển bằng bộ radio từ xa (đặt thêm) thì căn chỗ chính xác hơn đứng ở bệ cẩu."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-dau-keo-ud-lap-cau-gap-palfinger-pk18500__4__c9213b6820144c04afb6a421052c58ec.jpg",
+     "alt": "Đuôi đầu kéo UD với cẩu gập thu gọn",
+     "h3": "Thu cần, trả lại khoảng quay cho mooc",
+     "doan": [
+      "Cần gấp gọn sau cabin, phía trước mâm kéo. Đo bán kính quay cổ mooc thực tế trước khi chốt vị trí mâm."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số đầu kéo UD GWE 350 lắp PK18500",
+   "ten": "UD Quester GWE 350 · Palfinger PK18500",
+   "nhom": [
+    [
+     "XE NỀN UD",
+     [
+      [
+       "Dòng xe",
+       "UD Quester GWE 350, nhập Thái Lan"
+      ],
+      [
+       "Dẫn động",
+       "6×4, hai cầu sau chủ động"
+      ],
+      [
+       "Động cơ",
+       "GH8E-350, 350 HP, Euro 5"
+      ],
+      [
+       "Cabin",
+       "Có giường nằm"
+      ],
+      [
+       "Công nghệ trên xe",
+       "Fuel Coaching nhắc lái tiết kiệm dầu, Telematics định vị và theo dõi"
+      ]
+     ]
+    ],
+    [
+     "CẨU PALFINGER PK18500",
+     [
+      [
+       "Xuất xứ",
+       "Áo"
+      ],
+      [
+       "Sức nâng lớn nhất",
+       "8.000 kg ở sát trụ"
+      ],
+      [
+       "Tầm với thủy lực",
+       "Khoảng 14,4 m, bản 5 đốt"
+      ],
+      [
+       "Khối lượng",
+       "2.490 kg"
+      ],
+      [
+       "Bảo vệ quá tải",
+       "Paltronic 50"
+      ],
+      [
+       "Điều khiển từ xa",
+       "Đặt thêm"
+      ],
+      [
+       "Đi kèm",
+       "Khung phụ, bộ trích công suất, bơm thủy lực"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Xe nền và trang bị theo hồ sơ cấu hình tại VietNhatCorp; số cẩu theo tài liệu PK 18500 của Palfinger."
+  },
+  {
+   "loai": "chu",
+   "h2": "Paltronic 50 làm gì khi người vận hành quá tay",
+   "doan": [
+    "Bộ này theo dõi mô-men tải liên tục. Khi thao tác sắp vượt ngưỡng, nó ngắt chuyển động làm tăng tải, người đứng máy phải đưa hàng vào gần lại.",
+    "Trên xe có Telematics, quản lý đội còn xem được xe đang ở đâu và lái có hao dầu không nhờ Fuel Coaching. Xin vào nhà máy hay depot thì mang theo hồ sơ cẩu, trong đó có mô tả bộ giới hạn tải."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Một ngày chạy hàng của cấu hình 8 tấn",
+   "the": [
+    [
+     "Sáng: bốc ở kho",
+     "Gắp kiện đóng gỗ lên mooc, không xếp hàng chờ xe nâng."
+    ],
+    [
+     "Trưa: chạy đường dài",
+     "Cần nằm gọn sau cabin, lái có cabin giường để nghỉ."
+    ],
+    [
+     "Chiều: dỡ ở công trường",
+     "Hạ chân, đặt từng bó thép xuống đúng chỗ tập kết."
+    ],
+    [
+     "Cuối ngày: kéo mooc rỗng về",
+     "Cụm cẩu nhẹ hơn cỡ 12 tấn nên đỡ phải cõng thêm khi chạy không."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu nên trả lời trước khi ký",
+   "cau": [
+    "Kiện nặng nhất ở 2–3 m và ở 10–14 m là bao nhiêu kg?",
+    "Có cần một người vừa lái vừa bấm cẩu từ xa không?",
+    "Cổ mooc đang dùng quay có vướng cụm cẩu không?",
+    "Báo giá đã ghi số đốt cần và bộ điều khiển chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Dùng cẩu 8 tấn sai chỗ",
+   "muc": [
+    "Thấy ghi 8 tấn rồi móc kiện 5 tấn ở cách trụ 4,4 m, nơi bảng chỉ cho 3.710 kg.",
+    "Đưa hàng 3 tấn xuống cuối mooc dài. Ở 10 m cẩu còn 1.400 kg.",
+    "Nâng khi mới hạ chân một bên."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cần khỏe hơn, hoặc muốn nền xe khác",
+   "link": [
+    [
+     "/products/dau-keo-gan-pk32080",
+     "Cùng hãng UD, lên cẩu cỡ 12 tấn",
+     "Đầu kéo UD Quester gắn PK32080C"
+    ],
+    [
+     "/products/dau-keo-faw-j6p-375hp-cau-sany-palfinger-spk18500",
+     "Cẩu 8 tấn trên nền FAW",
+     "Đầu kéo FAW J6P gắn SPK18500-C"
+    ],
+    [
+     "/products/xe-isuzu-fvz-gan-cau-gap-palfinger-pk18500",
+     "Cùng PK18500, dạng xe tải thùng",
+     "Isuzu FVZ gắn PK18500"
+    ],
+    [
+     "/collections/cau-gap",
+     "Danh mục cẩu gập",
+     "Các dòng cẩu gập đang giới thiệu"
+    ],
+    [
+     "/pages/cau-gap-palfinger",
+     "Tìm hiểu dòng cẩu",
+     "Cẩu gập Palfinger"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người mua UD 8 tấn hay hỏi",
+   "cau": [
+    [
+     "Cẩu 8 tấn thì xe UD có kéo mooc đường đèo được không?",
+     "Máy 350 mã lực, 6×4. Tải kéo theo cụ thể lấy trên giấy chứng nhận của đúng chiếc xe giao, chúng tôi gửi trước khi ký."
+    ],
+    [
+     "14 mét còn nhấc được gì?",
+     "Gần một tấn: khoảng 940 kg ở 14,4 m. Đủ cho xà gồ, tủ điện nhỏ, không đủ cho máy."
+    ],
+    [
+     "Có phải mua điều khiển từ xa riêng?",
+     "Phải, đây là tùy chọn. Nếu cần một người vận hành đứng cạnh hàng thì ghi vào hợp đồng từ đầu."
+    ],
+    [
+     "Sửa chữa cẩu ở đâu?",
+     "Liên hệ VietNhatCorp qua 0918 666 480. Phụ tùng theo đúng model PK18500, đọc số trên tem cẩu khi báo lỗi."
+    ],
+    [
+     "Vay được bao nhiêu?",
+     "Thường 70–85% giá trị xe kèm cẩu, tùy hồ sơ tài chính và đơn vị cho vay."
+    ],
+    [
+     "Giấy đăng kiểm ghi gì?",
+     "Ô tô đầu kéo có cần cẩu. Sát-xi gia cường theo bản vẽ đã thẩm định."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Hàng của anh chị có kiện nào quá 2,5 tấn ở giữa mooc không?",
+   "phu": "Nếu không, cấu hình 8 tấn thường là đủ. Gửi danh sách kiện để chúng tôi tra giúp.",
+   "tags": "đầu kéo UD gắn cẩu 8 tấn | UD GWE 350 | Palfinger PK18500",
+   "ly_do": [
+    "Tư vấn đúng model và cấu hình, không tính phí",
+    "Hồ sơ CO/CQ đầy đủ theo xe và cẩu",
+    "Hỗ trợ vay 70–80%, trả trong tối đa 60 tháng",
+    "Lo đăng ký, đăng kiểm trọn gói 7–15 ngày",
+    "Hướng dẫn vận hành tận nơi",
+    "Bảo hành, bảo dưỡng và hỗ trợ kỹ thuật toàn quốc"
+   ],
+   "ngay": "28/12/2026"
+  }
+ ]
+}
