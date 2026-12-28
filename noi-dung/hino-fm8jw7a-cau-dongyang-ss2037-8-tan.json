@@ -1,0 +1,512 @@
+{
+ "url": "/products/hino-fm8jw7a-cau-dongyang-ss2037-8-tan",
+ "type": "product",
+ "id": "1071174309",
+ "breadcrumb": [
+  [
+   "/collections/dongyang",
+   "Xe tải gắn cẩu Dongyang"
+  ],
+  "Hino FM8JW7A gắn cẩu SS2037"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Đỗ ngoài tường rào, móc vẫn vào tới giữa mái xưởng",
+   "so": [
+    [
+     "25,6",
+     "m",
+     "Chiều cao làm việc"
+    ],
+    [
+     "22,6",
+     "m",
+     "Tầm với xa nhất"
+    ],
+    [
+     "8,1",
+     "m",
+     "Lòng thùng"
+    ],
+    [
+     "2,7",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Mái cao 20 m, giữa xe và nhà lại vướng bãi cỏ, mương nước. Kiểu mặt bằng đó hay làm cẩu 6 đốt chịu thua, và là lý do người ta tìm <strong>Hino FM8JW7A gắn cẩu Dongyang SS2037 8 tấn 7 khúc</strong>. Xe Nhật 3 trục, hai cầu sau cùng kéo, tổng tải 24 tấn, giá tham khảo khoảng 2,7 tỷ đồng tùy xe nền và quy cách thùng.",
+    "Đừng mua vì chữ 7 khúc nghe oai. Hàng của anh chị nặng trên 1 tấn mà phải đặt xa hơn 11 m thì cẩu này không kham nổi, dù cần còn ra được gấp đôi chỗ đó."
+   ],
+   "ten_hop": "Đáng lấy khi",
+   "hop": [
+    "Lắp tôn, xà gồ, quạt, bồn nhẹ trên mái cao",
+    "Làm điện, đèn, pano, xe phải đỗ dưới lòng đường",
+    "Vào công trường đất, cần hai cầu kéo"
+   ],
+   "ten_khong": "Nên bỏ qua khi",
+   "khong": [
+    "Mái dưới 10 m, xe vào sát được",
+    "Hàng 2 tấn trở lên phải đặt xa quá 7 m",
+    "Sống bằng cước chở: bản SS2036 chở được 10,2 tấn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Lên cao 20 mét, đốt thứ bảy cho thêm gần 5 mét chứ không phải 2,8",
+   "doan": [
+    "Trên giấy, SS2037 với xa hơn SS2036 đúng 2,8 m. Con số đó đo khi cần nằm gần ngang. Dựng cần lên để qua mép mái thì cẩu ngắn hơn phải dựng đứng hơn, nên hụt tầm nhanh hơn. Đầu cần ở độ cao 20 m, tính theo phương ngang từ trụ cẩu:"
+   ],
+   "thanh": [
+    {
+     "so": 15.3,
+     "nhan": "khoảng 15,3 m",
+     "chu": "SS2037, 7 đốt, cần nghiêng chừng 47°"
+    },
+    {
+     "so": 10.5,
+     "nhan": "khoảng 10,5 m",
+     "chu": "SS2036, 6 đốt, cần đã dựng chừng 58°"
+    }
+   ],
+   "sau": [
+    "Lấy ví dụ xe đỗ cách tường 6 m, mái cao 20 m. Cẩu 6 đốt vào quá mép mái được hơn 4 m, cẩu 7 đốt vào được khoảng 9 m. Tấm tôn, quạt hút đặt đúng chỗ, thợ khỏi phải khiêng bộ trên mái.",
+    "Vướng một điều: móc và dây treo thòng xuống dưới đầu cần, nên nhà cao 20 m thật ra cần đầu cần cao hơn 20 m vài mét. Cứ cộng phần đó vào rồi hãy tra bảng bên dưới."
+   ],
+   "nguon": "Phép tính hình học của chúng tôi từ tầm với và chiều cao làm việc trong catalogue, cần ra hết, chưa kể độ võng của cần. Dùng để chọn xe, không thay cho biểu đồ gắn trên máy."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Nhà cao bao nhiêu thì cẩu còn với vào được mấy mét?",
+   "ten": "Tầm ngang của đầu cần theo độ cao",
+   "cot": [
+    "Độ cao đầu cần",
+    "SS2037 trên xe này",
+    "SS2036",
+    "Hơn nhau"
+   ],
+   "hang": [
+    [
+     "10 m",
+     "21,6 m",
+     "18,6 m",
+     "3,0 m"
+    ],
+    [
+     "15 m",
+     "19,4 m",
+     "15,9 m",
+     "3,5 m"
+    ],
+    [
+     "20 m",
+     "15,3 m",
+     "10,5 m",
+     "4,8 m"
+    ],
+    [
+     "22 m",
+     "12,7 m",
+     "6,2 m",
+     "6,5 m"
+    ]
+   ],
+   "nguon": "Ước tính khi cần ra hết, làm tròn 0,1 m, đo từ tâm trụ cẩu.",
+   "sau": [
+    "Nhà một tầng, mái 10 m thì hai cẩu gần như nhau, khỏi tốn thêm tiền. Từ 15 m trở lên khoảng cách mới giãn ra rõ."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Mái cao mấy mét, xe đỗ được cách tường bao xa? Nhắn hai số đó, chúng tôi vẽ thử đường cần và nói có với tới không.",
+   "zalo": "Nhờ vẽ thử đường cần"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Cần dài thì móc được bao nhiêu cân?",
+   "ten": "Sức nâng Dongyang SS2037",
+   "cot": [
+    "Tầm với",
+    "Sức nâng",
+    "Thường hợp với"
+   ],
+   "hang": [
+    [
+     "2,0 m",
+     "8.000 kg",
+     "Máy, kiện nặng sát hông xe"
+    ],
+    [
+     "4,7 m",
+     "3.500 kg",
+     "Bó thép, pallet gạch"
+    ],
+    [
+     "7,8 m",
+     "1.800 kg",
+     "Cột thép, bồn nước rỗng cỡ lớn"
+    ],
+    [
+     "10,8 m",
+     "1.000 kg",
+     "Kiện xà gồ, cuộn tôn nhỏ"
+    ],
+    [
+     "13,8 m",
+     "750 kg",
+     "Dàn nóng điều hòa"
+    ],
+    [
+     "16,7 m",
+     "530 kg",
+     "Bó tôn chia nhỏ"
+    ],
+    [
+     "19,6 m",
+     "380 kg",
+     "Quạt mái, tủ điện nhẹ"
+    ],
+    [
+     "22,6 m",
+     "280 kg",
+     "Đèn, khung pano, dụng cụ"
+    ]
+   ],
+   "nguon": "Theo catalogue VIPEC – DY, mức 8.000 kg cần mắc 6 đường cáp, phía sau xe 8.100 kg. Catalogue Dongyang Mechatronics ghi 250 kg ở 22,6 m. Tên hàng chỉ để dễ hình dung, cân nặng phải xem trên phiếu.",
+   "sau": [
+    "Hai tài liệu lệch nhau 30 kg ở đốt cuối, vậy hãy tính theo 250 kg rồi trừ tiếp móc, dây, khung kẹp. Khi dựng cần lên cao mà cần vẫn ra hết thì cũng giữ mức này, đừng tự cộng thêm vì thấy hàng gần xe hơn. Bảng là sức của cây cẩu. Lắp trên xe, số dùng được còn tùy chân chống mở hết chưa, nền cứng hay mềm, cần quay về phía nào."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Hino FM8JW7A-U và cẩu SS2037",
+   "ten": "Hino FM8JW7A-U 6×4 · Dongyang SS2037",
+   "nhom": [
+    [
+     "HINO FM8JW7A-U",
+     [
+      [
+       "Xe nền",
+       "Hino FM8JW7A-U, 3 trục, 6×4, lắp ráp tại Việt Nam"
+      ],
+      [
+       "Động cơ",
+       "Hino J08E-WA, 6 xi-lanh tăng áp, 7.684 cm³, Euro 4"
+      ],
+      [
+       "Công suất",
+       "206 kW tại 2.500 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "883 Nm tại 1.400–1.600 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "Cơ khí, 9 số tiến, 1 số lùi"
+      ],
+      [
+       "Phanh",
+       "Tang trống, khí nén 2 dòng, có phanh khí xả"
+      ],
+      [
+       "Xe nền dài × rộng × cao",
+       "11.600 × 2.490 × 2.750 mm"
+      ],
+      [
+       "Khi đã lắp cẩu, thùng",
+       "11.650 × 2.500 × 3.580 mm"
+      ],
+      [
+       "Tự trọng xe nền",
+       "7.825 kg"
+      ],
+      [
+       "Sức chịu trục trước / cụm sau",
+       "6.500 kg / 20.000 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "24.000 kg"
+      ]
+     ]
+    ],
+    [
+     "THÙNG LỬNG, KHUNG PHỤ",
+     [
+      [
+       "Lòng thùng",
+       "8.100 × 2.330 × 625 mm"
+      ],
+      [
+       "Đà dọc",
+       "2 cây I150 × 75 × 5"
+      ],
+      [
+       "Đà ngang",
+       "23 cây U100 × 45 × 4"
+      ],
+      [
+       "Sàn",
+       "Thép gân 3 mm, lót cao su bố 20 mm"
+      ],
+      [
+       "Bửng, trụ",
+       "7 bửng thép 1,5 mm, trụ U120 dày 6 mm"
+      ],
+      [
+       "Gia cường sát-xi",
+       "Thép V dày 10 mm"
+      ],
+      [
+       "Bộ trích công suất",
+       "Hino, mới 100%"
+      ]
+     ]
+    ],
+    [
+     "DONGYANG SS2037",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "8.000 kg ở 2,0 m, phía sau xe 8.100 kg"
+      ],
+      [
+       "Mô-men nâng",
+       "19.000 kg.m (19 tấn.m)"
+      ],
+      [
+       "Tầm với xa nhất",
+       "22,6 m, còn 280 kg (catalogue hãng: 250 kg)"
+      ],
+      [
+       "Chiều cao làm việc",
+       "25,6 m"
+      ],
+      [
+       "Cần",
+       "Hộp lục giác 7 đốt"
+      ],
+      [
+       "Ra cần",
+       "17,8 m trong 36 giây"
+      ],
+      [
+       "Góc cần",
+       "-17° đến 80°, nâng trong 19 giây"
+      ],
+      [
+       "Cáp, tốc độ tời",
+       "Φ10 mm × 100 m, 15 m/phút khi mắc 4 đường"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 2,5 vòng/phút"
+      ],
+      [
+       "Bơm dầu",
+       "78 L/phút, 210 kgf/cm²"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "170 L, có két làm mát"
+      ],
+      [
+       "Chân chống trước / sau",
+       "6,1 m / 4,4 m, thủy lực"
+      ],
+      [
+       "An toàn",
+       "Van giảm áp, van đối trọng, van một chiều ở chân chống, phanh tời tự động, khóa quay toa, bảng chỉ góc cần và tải"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Hino tại VietNhatCorp, catalogue VIPEC – DY và <a href=\"https://drive.google.com/file/d/1btw_E_eYkU17EvwgOSsgwUuDKqCN7MKE/view?usp=sharing\" style=\"color:#1a3c6e;\">catalogue Dongyang Mechatronics</a> (thời gian ra cần lấy theo hãng). Hàng được chở đọc trên giấy của từng xe."
+  },
+  {
+   "loai": "anh",
+   "h2": "Chỗ người lái cẩu đứng khi không ngồi ghế trên",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/chassi-cau-8-tan-7-khuc-vuon-25m-dy-ss2037-gan-hino-fm_1024x1024.jpg",
+     "alt": "Dãy tay gạt điều khiển ở bệ cẩu Dongyang SS2037 lắp trên xe Hino FM",
+     "h3": "Dãy tay gạt ngay bệ cẩu",
+     "doan": [
+      "Lúc nhận xe, nhờ thợ gọi tên từng tay gạt rồi tự gạt thử khi chưa móc hàng. Gạt nhẹ, cần phải nhúc nhích từ từ và dừng ngay khi buông tay.",
+      "Nhìn thêm quanh các đầu ống dầu phía dưới. Vệt ướt mới, bám bụi là chỗ cần siết hoặc thay gioăng trước khi ký biên bản."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Trả giá gì để có thêm một đốt cần",
+   "doan": [
+    "Đốt thứ bảy làm cụm cần nặng hơn, thùng còn 8,1 m thay vì 8,68 m như <a href=\"/products/hino-fm8jw7a-cau-dongyang-ss2036-8-tan\">bản Hino gắn SS2036</a>. Hàng được chở cũng thấp hơn mức 10.200 kg của bản đó, số chính xác nằm trên giấy chứng nhận của xe. Giá tham khảo hơn khoảng 200 triệu đồng.",
+    "Đổi lại là khỏi thuê cẩu lớn cho những hôm phải với qua mái. Cứ đếm xem một năm có bao nhiêu hôm như vậy, nhân với tiền thuê ở địa phương mình. Chưa tới 200 triệu sau vài năm thì bản 6 đốt là đủ.",
+    "Phần khung cũng phải làm kỹ hơn. Xe này ốp thép V dày 10 mm dọc sát-xi, chân chống sau dùng loại của Dongyang, mở 4,4 m. Cụm trục sau chịu được 20 tấn nên khi cần quay về đuôi, xe vẫn đứng đầm."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn chỗ đốt thứ bảy có việc làm",
+   "the": [
+    [
+     "Mái nhà xưởng",
+     "Xe đứng mép nền, đưa từng bó tôn dưới 500 kg lên vì kèo. Chia nhỏ bó hàng để đi được xa hơn."
+    ],
+    [
+     "Đường dây, đèn cao áp",
+     "Đưa sứ, tủ điện, đèn pha lên cột. Giữ khoảng cách an toàn với dây đang có điện theo yêu cầu của đơn vị quản lý lưới."
+    ],
+    [
+     "Biệt thự, sân vườn",
+     "Đỗ ngoài cổng, cẩu chậu cây, tiểu cảnh qua tường bao. Cân cả bầu đất, đất ướt nặng hơn nhiều."
+    ],
+    [
+     "Cầu đường đang làm dở",
+     "Hai cầu sau giúp xe tự vào đoạn chưa trải nhựa. Kê chân trên tấm lót gỗ hoặc thép, tránh taluy mới đắp."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Cần càng dài, mấy điều này càng phải nhớ",
+   "muc": [
+    "Để gió đẩy tấm tôn khi cần đang ra hết. Hàng nhẹ mà diện tích lớn dễ kéo lệch cần.",
+    "Ra đủ 7 đốt rồi mới hạ cần xuống ngang. Tầm tăng dần trong khi sức nâng tụt.",
+    "Chỉ ra hết chân ở một bên cho nhanh, xong lại đưa hàng vòng qua bên kia.",
+    "Quên xe cao 3,58 m khi chui cổng, chui dây điện đường làng."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn số đo nên có trước khi đặt xe",
+   "cau": [
+    "Từ chỗ đỗ xe tới điểm đặt hàng là mấy mét, đo ngang?",
+    "Mép mái hoặc đầu cột cao bao nhiêu, cộng thêm dây treo?",
+    "Kiện nặng nhất phải đưa lên đó mấy ký, có chia nhỏ được không?",
+    "Cổng vào và dây điện băng đường có cao trên 3,58 m không?"
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách hỏi về Hino FM gắn SS2037",
+   "cau": [
+    [
+     "Cần 7 khúc hay 7 đốt, có khác nhau không?",
+     "Là một. Cần gồm 7 đoạn hộp lục giác lồng vào nhau, đoạn gốc cố định và 6 đoạn trượt ra bằng thủy lực."
+    ],
+    [
+     "Ra hết cần mất bao lâu?",
+     "Khoảng 36 giây cho 17,8 m theo catalogue của Dongyang. Làm thật nên chậm hơn, nhất là lúc đang treo hàng."
+    ],
+    [
+     "Lắp thêm cần phụ thì với tới đâu?",
+     "Catalogue hãng có ghi tầm 25,8 m và 27,6 m khi lắp cần phụ. Đây là đồ chọn thêm, phải đưa vào hồ sơ từ đầu, sức nâng ở đó rất nhỏ."
+    ],
+    [
+     "Lắp giỏ đưa người lên cao được không?",
+     "Cẩu dùng nâng hàng. Muốn đưa người lên thì giỏ và thiết bị an toàn phải có hồ sơ kiểm định riêng, nên báo nhu cầu này trước khi thiết kế xe."
+    ],
+    [
+     "Nên lấy Hino hay Isuzu cùng cây cẩu?",
+     "Hino có hai cầu kéo và rẻ hơn khoảng 400 triệu, máy Euro 4. Isuzu FVM là 6×2, Euro 5, thùng dài 8,2 m. Đi công trường đất thì nghiêng về Hino."
+    ],
+    [
+     "Mua trả góp và làm giấy thế nào?",
+     "Vay 70–80% giá xe, tối đa 60 tháng. Đăng ký, đăng kiểm trọn gói 7–15 ngày làm việc, có người hướng dẫn vận hành tận nơi."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Chưa cần cao tới vậy thì xem xe nào?",
+   "link": [
+    [
+     "/products/isuzu-fvm-cau-dongyang-ss2037-8-tan",
+     "Cùng cẩu, máy Euro 5",
+     "Isuzu FVM gắn SS2037"
+    ],
+    [
+     "/products/hino-fm8jw7a-cau-dongyang-ss2036-8-tan",
+     "Cùng xe, thùng 8,68 m",
+     "Hino FM8JW7A gắn SS2036"
+    ],
+    [
+     "/products/dongfeng-n270-cau-dongyang-ss2036-8-tan",
+     "Vốn khoảng 2 tỷ",
+     "Dongfeng N270 gắn SS2036"
+    ],
+    [
+     "/products/hino-fm8jw7a-gan-cau-hlc8016-8-tan",
+     "Cùng xe, cẩu Hyundai Everdigm",
+     "Hino FM8JW7A gắn HLC-8016"
+    ],
+    [
+     "/blogs/news/cau-dongyang-ss2036-va-ss2037-8-tan",
+     "Khác nhau của 6 và 7 đốt",
+     "Cẩu Dongyang SS2036 và SS2037"
+    ],
+    [
+     "/collections/dongyang",
+     "Các xe khác cùng hãng cẩu",
+     "Xe tải gắn cẩu Dongyang"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-7-8-tan",
+     "Lọc theo cỡ cẩu",
+     "Xe tải gắn cẩu 7–8 tấn"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-10-13-tan",
+     "Hàng nặng phải đặt xa",
+     "Xe tải gắn cẩu 10–13 tấn"
+    ],
+    [
+     "/blogs/news/bieu-do-tai-cau-dongyang",
+     "Tập đọc bảng tải",
+     "Biểu đồ tải cẩu Dongyang"
+    ],
+    [
+     "/blogs/news/cau-dongyang-co-tot-khong",
+     "Độ bền, phụ tùng",
+     "Cẩu Dongyang có tốt không"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-cau-dongyang-2026",
+     "Mặt bằng giá của nhóm",
+     "Bảng giá xe cẩu Dongyang"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "Hàn Quốc, Nhật hay Trung Quốc",
+     "So sánh cẩu tự hành"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Hồ sơ cải tạo, kiểm định",
+     "Pháp lý, đăng kiểm xe cẩu"
+    ],
+    [
+     "/pages/xe-tai-gan-cau",
+     "Người mới bắt đầu từ đây",
+     "Tổng quan xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Mái cao, xe không vào sát được?",
+   "phu": "Chụp mặt bằng, ghi khoảng cách và chiều cao gửi qua Zalo. Nếu cẩu 6 đốt đã đủ, anh chị sẽ được báo bản rẻ hơn.",
+   "tags": "Hino FM8JW7A gắn cẩu Dongyang | Dongyang SS2037 | cẩu 7 khúc | xe cẩu Hino 3 chân | xe tải gắn cẩu 8 tấn",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
