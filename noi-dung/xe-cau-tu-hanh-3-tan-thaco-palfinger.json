@@ -1,0 +1,407 @@
+{
+ "url": "/products/xe-cau-tu-hanh-3-tan-thaco-palfinger",
+ "type": "product",
+ "id": "1045702017",
+ "breadcrumb": [
+  [
+   "/collections/sany-palfinger",
+   "Cẩu Sany Palfinger"
+  ],
+  "Thaco Ollin S720 gắn SPS8000B"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Đèn vàng là đã tới 80% sức nâng, đèn đỏ là hết. Cẩu báo trước khi lái kịp đoán",
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/xe_ollin_gan_cau_spk8000b__1__59d8462fc9614394ae64a660f5f411bb.jpg",
+    "alt": "Thùng lửng xanh của xe Thaco Ollin S720 và cẩu Sany Palfinger SPS 8000 màu đỏ, nhìn từ đuôi xe"
+   },
+   "so": [
+    [
+     "3.200",
+     "kg",
+     "Nâng tối đa, tại 2,3 m"
+    ],
+    [
+     "10,2",
+     "m",
+     "Tầm với, còn 550 kg"
+    ],
+    [
+     "5.200",
+     "kg",
+     "Hàng được chở, mức cao nhất"
+    ],
+    [
+     "450",
+     "Nm",
+     "Mô-men xoắn máy Yuchai"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Người có chừng một tỷ thường đứng giữa hai ngả: xe Nhật gắn cẩu cũ đã chạy hơn chục năm, hay xe mới của hãng ít người khoe. <strong>Thaco Ollin S720 gắn cẩu Sany Palfinger 3,2 tấn</strong> là ngả thứ hai. Xe lắp trong nước, cẩu ống lồng 4 đốt SPS8000B, cả hai mới 100%.",
+    "Mua mới thì được bảo hành và dễ vay. Mua cũ thì được tên tuổi, đổi lại phải tự lo mâm quay rơ, bơm yếu. Ai rành máy và chọn được xe tốt thì cứ mua cũ, chúng tôi không can."
+   ],
+   "ten_hop": "Hợp ví, hợp việc",
+   "hop": [
+    "Mua xe cẩu mới với vốn quanh 1 tỷ đồng",
+    "Chở gạch, sắt, xi măng 4–5 tấn mỗi chuyến",
+    "Lái mới, cần cẩu có đèn báo tải"
+   ],
+   "ten_khong": "Không hợp",
+   "khong": [
+    "Luồn hàng vào dưới mái thấp, phải cẩu gập",
+    "Kiện nặng quá 3,2 tấn",
+    "Tuyến đèo dài, ngày nào cũng đầy tải"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Ba màu đèn, và 220 kg cuối cùng",
+   "doan": [
+    "SPS8000B có đồng hồ tải nối với ba đèn xanh, vàng, đỏ. Lấy tầm 5,6 m, nơi hãng cho nâng 1.100 kg, thì đèn đổi màu ở đâu?"
+   ],
+   "thanh": [
+    {
+     "so": 1100,
+     "nhan": "Đỏ, 1.100 kg",
+     "chu": "đủ 100%, dừng",
+     "mau": "#c62828"
+    },
+    {
+     "so": 880,
+     "nhan": "Vàng, 880 kg",
+     "chu": "đã tới 80%, làm chậm lại",
+     "mau": "#f9a825"
+    },
+    {
+     "so": 870,
+     "nhan": "Xanh, dưới 880 kg",
+     "chu": "vùng làm việc bình thường",
+     "mau": "#388e3c"
+    }
+   ],
+   "sau": [
+    "Từ vàng sang đỏ chỉ còn 220 kg, tức hơn bốn bao xi măng. Hoặc giữ nguyên hàng mà ngả cần ra thêm một chút cũng đủ nhảy đèn. Lái mới nhìn đèn sẽ biết dừng, đỡ phải học bằng một lần nghiêng xe.",
+    "Đèn chỉ biết cẩu nặng tới đâu. Nó không biết chân chống đang đứng trên đất mềm, nên vẫn phải kê chân cho tử tế."
+   ],
+   "nguon": "Mốc 80% và 100% theo tài liệu SPS 8000 của Sany Palfinger. Số ký tại 5,6 m tính từ biểu đồ tải cùng tài liệu."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Năm điểm trên biểu đồ của SPS8000B",
+   "doan": "Hãng in năm mốc theo từng đốt cần kéo ra. Cột phải là lúc đèn bắt đầu vàng:",
+   "ten": "Sany Palfinger SPS8000B, cần nằm ngang (kg)",
+   "cot": [
+    "Tầm với",
+    "Tối đa",
+    "Đèn vàng từ"
+   ],
+   "hang": [
+    [
+     "2,3 m",
+     "3.200",
+     "2.560"
+    ],
+    [
+     "3,2 m",
+     "2.090",
+     "1.670"
+    ],
+    [
+     "5,6 m",
+     "1.100",
+     "880"
+    ],
+    [
+     "7,9 m",
+     "740",
+     "590"
+    ],
+    [
+     "10,2 m",
+     "550",
+     "440"
+    ]
+   ],
+   "nguon": "Tài liệu SPS 8000 của Sany Palfinger, bản tiếng Việt. Cột đèn vàng bằng 80% cột giữa, làm tròn. Hãng ghi chú tải thay đổi theo phụ kiện gắn kèm.",
+   "sau": [
+    "Đứng ở giữa hai mốc thì lấy số của mốc xa hơn. Ví dụ cách 4,5 m, dùng 1.100 kg. Đây là sức của cẩu, khi thùng trống hoặc quay ngang hông thì chiếc Ollin có thể nghiêng trước, phải theo bảng dán trên xe."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Đang ngắm một chiếc cẩu Nhật cũ? Gửi ảnh và giá, chúng tôi đặt cạnh chiếc Ollin mới này cho anh chị xem.",
+   "zalo": "So xe mới với xe cũ"
+  },
+  {
+   "loai": "anh",
+   "h2": "Lúc xe còn trong xưởng",
+   "muc": [
+    {
+     "src": "https://product.hstatic.net/200000335365/product/xe_ollin_gan_cau_spk8000b__2__8c7f09d78e124c60b66dc544d1ea05f3.jpg",
+     "alt": "Cẩu Sany Palfinger SPS 8000 đang lắp trên xe Ollin, chân chống kéo ra, cabin lật",
+     "h3": "Lật cabin ra là thấy hết chỗ nối",
+     "doan": [
+      "Chân chống trước ra bằng xy-lanh thủy lực, mở hết là 4,4 m. Tấm quạt màu vàng ở khuỷu cần là thước góc, giúp ước tầm với khi đứng dưới đất.",
+      "Khi nhận xe, nhờ thợ lật cabin như trong ảnh rồi xem đường ống dầu đi có chạm cạnh sắc không, bệ cẩu bắt vào sát-xi bằng gì, mối hàn khung gia cường có liền không."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Bơm piston và lớp sơn KTL đáng giá ở chỗ nào?",
+   "doan": [
+    "Bơm trên SPS8000B là loại piston đổi được lưu lượng, đẩy dầu nhiều hay ít tùy tải. Nâng nhẹ thì bơm làm nhẹ, dầu đỡ nóng, máy đỡ gầm. Hãng nói tiết kiệm nhiên liệu 10–15%. Con số đó chỉ tính lúc đang cẩu, không phải lúc chạy đường.",
+    "Bơm loại này kỵ dầu bẩn. Thay dầu và lọc cao áp đúng kỳ, đừng đổ lẫn dầu trôi nổi vào thùng 100 lít.",
+    "KTL là nhúng cả chi tiết thép vào bể sơn có điện để sơn bám vào tận góc khuất, giống cách sơn lót vỏ ô tô. Xe hay chở vôi, xi măng, làm gần biển sẽ thấy khác sau vài mùa mưa. Chỗ nào bong vì va đập thì vẫn phải dặm lại."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Ollin S720 và SPS8000B",
+   "ten": "Thaco Ollin S720 · Sany Palfinger SPS8000B",
+   "nhom": [
+    [
+     "XE THACO OLLIN S720",
+     [
+      [
+       "Động cơ",
+       "Yuchai YC4D140-48, diesel 4 xi-lanh, tăng áp, phun điện tử"
+      ],
+      [
+       "Mô-men xoắn",
+       "450 Nm tại 1.400 – 1.800 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "6 số tiến, 1 số lùi"
+      ],
+      [
+       "Lòng thùng",
+       "Khoảng 5.200 × 2.220 × 500 mm"
+      ],
+      [
+       "Hàng được chở",
+       "Tới 5.200 kg, theo giấy của từng xe"
+      ],
+      [
+       "Cabin",
+       "Tay lái trợ lực gật gù, kính chỉnh điện, đồng hồ LED"
+      ],
+      [
+       "Màu",
+       "Xanh hoặc trắng"
+      ]
+     ]
+    ],
+    [
+     "CẨU SANY PALFINGER SPS8000B",
+     [
+      [
+       "Kiểu",
+       "Cần ống lồng, dùng cáp tời, 4 đốt"
+      ],
+      [
+       "Mô-men nâng",
+       "8 tấn.m"
+      ],
+      [
+       "Sức nâng lớn nhất",
+       "3.200 kg tại 2,3 m"
+      ],
+      [
+       "Tầm với xa nhất",
+       "10,2 m"
+      ],
+      [
+       "Chiều cao nâng",
+       "12,5 m"
+      ],
+      [
+       "Góc nâng, góc quay",
+       "0° – 75°, quay liên tục"
+      ],
+      [
+       "Lực kéo tời một cáp",
+       "1,3 tấn, 30 m/phút, tối đa 4 đường cáp"
+      ],
+      [
+       "Chân chống trước",
+       "4,4 m"
+      ],
+      [
+       "Áp suất, lưu lượng",
+       "23 MPa, 30 – 40 lít/phút"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "100 lít"
+      ],
+      [
+       "Khối lượng cẩu",
+       "1,4 tấn"
+      ]
+     ]
+    ],
+    [
+     "TRANG BỊ CỦA CẨU",
+     [
+      [
+       "An toàn",
+       "Đèn báo ba màu, đồng hồ tải, chống quá tải, nút dừng khẩn cấp, tự dừng hành trình móc"
+      ],
+      [
+       "Vận hành",
+       "Van điều khiển tỷ lệ, tăng ga từ chỗ đứng cẩu, đèn làm đêm, lọc cao áp"
+      ],
+      [
+       "Bảo vệ bề mặt",
+       "Sơn nhúng KTL"
+      ],
+      [
+       "Đặt thêm",
+       "Chân chống sau, rộng 3,5 m"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: phần xe và lớp sơn theo hồ sơ tại VietNhatCorp; phần cẩu theo tài liệu SPS 8000 của Sany Palfinger."
+  },
+  {
+   "loai": "the",
+   "h2": "Dùng 5,2 tấn tải hàng vào việc gì",
+   "the": [
+    [
+     "Đại lý vật liệu",
+     "Thùng chứa chừng 5,8 khối tới ngang thành. Gạch, xi măng hết tải trước khi đầy, nên cân theo số viên, số bao."
+    ],
+    [
+     "Công trường, mỏ đá",
+     "Máy bơm, đường ống, phụ tùng. Rửa xe sau ca, nhất là quanh mâm quay."
+    ],
+    [
+     "Cây xanh, đèn đường",
+     "Móc lên 12,5 m, dựng được cột đèn vừa. Cây bầu 700 kg thì đứng trong 7,9 m."
+    ],
+    [
+     "Xưởng cơ khí",
+     "Khuôn dập, tủ điện. Kiện trên hai tấn phải đặt sát xe, cách trụ khoảng 3 m trở lại."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Nếu còn lưỡng lự giữa mới và cũ",
+   "cau": [
+    "Xe cũ kia có cho thử nâng đúng tải ở tầm xa không, hay chỉ quay cho xem?",
+    "Nằm sửa một tuần thì mất bao nhiêu chuyến hàng?",
+    "Vay mua xe cũ được mấy phần trăm, so với 70–80% của xe mới?",
+    "Khách hàng của mình có đòi đời xe, giấy kiểm định cẩu không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng để đèn đỏ mới dừng",
+   "muc": [
+    "Dán băng dính che đèn cho đỡ chói mắt. Hỏng cẩu lúc đó khó đòi bảo hành.",
+    "Mua SPS8000B về để luồn hàng dưới mái như cẩu gập. Cần thẳng không gập khúc được.",
+    "Lấy 3.200 kg nhân với mọi khoảng cách. Ra 3,2 m đã còn 2.090 kg.",
+    "Chở đủ 5.200 kg rồi thêm người lên thùng."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Thaco Ollin gắn Sany Palfinger, khách hỏi gì?",
+   "cau": [
+    [
+     "Giá xe khoảng bao nhiêu?",
+     "Tham khảo quanh hoặc dưới 1 tỷ đồng cho xe nền, cẩu và thùng tiêu chuẩn. Chưa gồm VAT nếu có, trước bạ, biển số, đăng kiểm và kiểm định cẩu. Giá xe nền Thaco đổi theo thời điểm nên phải báo lại."
+    ],
+    [
+     "SPS với SPK khác nhau chỗ nào?",
+     "SPS là cẩu cần thẳng, nhiều đốt lồng nhau, treo hàng bằng cáp. SPK là cẩu gập khúc. Đọc báo giá phải nhìn chữ thứ ba là S hay K. Với SPS8000, chữ B ở đuôi là bản 4 đốt."
+    ],
+    [
+     "Bản SPS8000A có rẻ hơn không, nên lấy không?",
+     "Bản A có 3 đốt, với 7,8 m, nặng 1,3 tấn. Chỉ bốc quanh xe thì bản A đủ và ở 7,8 m còn nâng 840 kg, nhỉnh hơn bản B. Hỏi giá từng thời điểm."
+    ],
+    [
+     "Cẩu của Áo hay của Trung Quốc?",
+     "Sany Palfinger là liên doanh giữa Sany và hãng Palfinger của Áo. Cẩu làm theo tiêu chuẩn châu Âu, mang nhãn chung của hai hãng."
+    ],
+    [
+     "Bảo hành ai chịu?",
+     "Xe nền bảo hành tại hệ thống đại lý Thaco toàn quốc. Cẩu do VietNhatCorp bảo hành và cấp phụ tùng chính hãng."
+    ],
+    [
+     "Sơn trắng có phải đợi không?",
+     "Có hai màu xanh và trắng, tùy lô xe của Thaco. Cần màu trắng để dán tên công ty thì báo ngay lúc hỏi giá."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cùng tầm tiền, cùng nhãn cẩu",
+   "link": [
+    [
+     "/products/xe-cau-ollin-gan-xcmg-gsqs86tl-4",
+     "Cùng Ollin S720, cẩu XCMG",
+     "Thaco Ollin S720 gắn XCMG 3,2 tấn"
+    ],
+    [
+     "/products/xe-tai-gan-cau-duoi-1-ty-jmc-do-thanh-lap-sany-palfinger-sps8000",
+     "Cùng cẩu, xe nhỏ hơn",
+     "JMC IZ650 gắn Sany Palfinger"
+    ],
+    [
+     "/products/xe-tai-jac-n750-4x2-cau-gap-spk8500b-3-3-tan",
+     "Muốn cẩu gập",
+     "JAC N750 gắn SPK8500B"
+    ],
+    [
+     "/products/3-tan-hyundai-tadano-tm-ze304",
+     "Xe Hàn, cẩu Nhật",
+     "Hyundai EX8L gắn Tadano TM-ZE304"
+    ],
+    [
+     "/collections/sany-palfinger",
+     "Theo nhãn cẩu",
+     "Cẩu Sany Palfinger"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-3-tan",
+     "Theo cỡ cẩu",
+     "Xe tải gắn cẩu 3 tấn"
+    ],
+    [
+     "/pages/cau-gap-palfinger",
+     "Cẩu thẳng và cẩu gập của hãng",
+     "Palfinger tại Việt Nam"
+    ],
+    [
+     "/blogs/news/huong-dan-chon-xe-tai-gan-cau-palfinger-2026",
+     "Cách chọn",
+     "Chọn xe gắn cẩu Palfinger"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "So với cẩu Hàn",
+     "So sánh cẩu tự hành"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Có một tỷ, nên mua mới hay mua cũ?",
+   "phu": "Kể hàng nặng nhất, tầm xa nhất và số chuyến mỗi tháng. Chúng tôi trả lời thẳng, kể cả khi xe cũ hợp hơn.",
+   "tags": "Thaco Ollin S720 gắn cẩu Sany Palfinger 3,2 tấn | Sany Palfinger SPS8000B | xe cẩu dưới 1 tỷ | cẩu Ollin 3 tấn",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
