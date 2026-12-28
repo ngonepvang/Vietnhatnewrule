@@ -1,0 +1,332 @@
+{
+ "url": "/products/xe-thu-gom-la-3-banh-chay-dien",
+ "type": "product",
+ "id": "1078545652",
+ "breadcrumb": [
+  [
+   "/collections/xe-thu-gom-rac-dien",
+   "Xe thu gom rác điện"
+  ],
+  "Xe thu gom lá 3 bánh chạy điện"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Bốn chổi gom lá vào giữa, một đầu hút đưa lá lên thùng, một người lái",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-thu-gom-la-3-banh-chay-dien-mai-che_16e250085cb64a4cb8bbfe5e58edb8fc.jpg",
+    "alt": "Xe thu gom lá 3 bánh chạy điện Mingma cabin xanh lá, chổi quét phía trước, thùng trắng"
+   },
+   "so": [
+    [
+     "2.000",
+     "mm",
+     "Bề rộng quét"
+    ],
+    [
+     "1.500",
+     "W",
+     "Động cơ hút, ống 180 mm"
+    ],
+    [
+     "0,6",
+     "m³",
+     "Thùng chứa lá"
+    ],
+    [
+     "2–4",
+     "giờ",
+     "Làm việc mỗi lần sạc"
+    ]
+   ],
+   "chu_thich": "Ảnh minh họa."
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe thu gom lá 3 bánh chạy điện 4 chổi 1 đầu hút 0.6m³ Mingma</strong> dành cho đường nội bộ rộng, nhiều cây: công viên, khu đô thị, nhà máy, resort. Chổi quét dải rộng 2 m, lá được hút thẳng vào thùng, công nhân không phải hốt.",
+    "Nói trước để khỏi mua nhầm: đây là xe to. Phủ bì dài 4 m, rộng 2 m, cao 1,86 m."
+   ],
+   "ten_hop": "Nên lấy khi",
+   "hop": [
+    "Đường dạo, đường nội bộ rộng từ 2,2 m",
+    "Lá rụng, bụi, rác nhẹ nằm rải trên mặt cứng",
+    "Muốn quét sớm mà không ồn tiếng máy nổ"
+   ],
+   "ten_khong": "Đừng lấy khi",
+   "khong": [
+    "Lối đi dưới 2,2 m",
+    "Phải dọn gạch, sỏi, cành to",
+    "Rác ướt đóng thành tảng"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "20.000 m² một giờ nghĩa là xe phải chạy đều 10 km/h",
+   "doan": [
+    "Hồ sơ ghi 20.000–35.000 m² mỗi giờ. Lấy dải quét 2 m nhân ra thì biết xe phải đi nhanh cỡ nào mới đạt:"
+   ],
+   "thanh": [
+    {
+     "so": 10000,
+     "nhan": "khoảng 10.000 m²/h",
+     "chu": "lá dày, chạy chậm 5 km/h"
+    },
+    {
+     "so": 20000,
+     "nhan": "20.000 m²/h",
+     "chu": "chạy đều 10 km/h"
+    },
+    {
+     "so": 35000,
+     "nhan": "35.000 m²/h",
+     "chu": "chạy đều 17,5 km/h"
+    }
+   ],
+   "sau": [
+    "Đó là khi không dừng, không vòng lại, không đi đổ thùng. Mùa thay lá, anh chị cứ tính theo mức khoảng 10.000 m² một giờ rồi xếp tuyến. Dư ra thì mừng, khỏi phải hứa hụt với ban quản lý."
+   ],
+   "nguon": "Phép tính của chúng tôi: diện tích mỗi giờ = 2 m × quãng đường đi trong một giờ. Mức 5 km/h là giả định khi lá dày."
+  },
+  {
+   "loai": "anh",
+   "h2": "Xem xe từ đuôi vào ruột thùng",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-thu-gom-la-3-banh-chay-dien-thung-sau_dd9232f9d6e6440191e7dbab04830241.jpg",
+     "alt": "Đuôi xe thu gom lá có bàn nâng thùng rác 240 lít",
+     "h3": "Đuôi xe có bàn nâng thùng 240L",
+     "doan": "Chỗ này mang theo được thùng rác để bỏ túi rác, vỏ chai nhặt dọc đường. Rác to không phải nhét vào miệng hút."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/khoang-chua-tui-loc-xe-thu-gom-la-0-6m3_da0b6df5469e4343aa236a2acbceb8d2.jpg",
+     "alt": "Lòng thùng 0,6 mét khối có túi lọc lưới",
+     "h3": "Trong thùng là túi lọc lưới",
+     "doan": "Lá và bụi thô nằm lại trong túi, khí đi qua lưới. Đổ xong nên giũ túi. Túi bít bụi thì lực hút yếu thấy rõ."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-thu-gom-la-3-banh-chay-dien-khong-mai_8f33af66978148d1bf2ff83ee5538272.jpg",
+     "alt": "Bản xe thu gom lá không cabin, có chổi bên",
+     "h3": "Bản không cabin",
+     "doan": "Gọn đầu hơn, nhìn thoáng, chui tán cây thấp dễ hơn. Đổi lại người lái chịu nắng mưa. Chạy cả ca ngoài trời thì lấy bản có mái, có kính chắn gió."
+    }
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi chúng tôi chiều rộng lối hẹp nhất và tổng mét đường cần quét mỗi sáng.",
+   "zalo": "Gửi số đo tuyến quét"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số xe hút lá 0,6 khối",
+   "ten": "Mingma 4 chổi, 1 đầu hút",
+   "nhom": [
+    [
+     "QUÉT VÀ HÚT",
+     [
+      [
+       "Bề rộng quét",
+       "2.000 mm"
+      ],
+      [
+       "Đường kính ống hút",
+       "180 mm"
+      ],
+      [
+       "Động cơ hút",
+       "1.500 W"
+      ],
+      [
+       "Thùng chứa",
+       "0,6 m³, có túi lọc"
+      ],
+      [
+       "Bồn nước dập bụi",
+       "80 lít"
+      ],
+      [
+       "Hiệu suất công bố",
+       "20.000–35.000 m²/h"
+      ]
+     ]
+    ],
+    [
+     "XE",
+     [
+      [
+       "Kích thước (D × R × C)",
+       "4.000 × 2.000 × 1.860 mm"
+      ],
+      [
+       "Động cơ chạy",
+       "1.200 W"
+      ],
+      [
+       "Điện áp",
+       "48–60 V"
+      ],
+      [
+       "Tốc độ di chuyển",
+       "20–42 km/h"
+      ],
+      [
+       "Thời gian làm việc",
+       "2–4 giờ mỗi lần sạc"
+      ],
+      [
+       "Trang bị",
+       "Đèn xoay, đèn pha, xi nhan, gương hai bên, gạt mưa (bản có kính), biển cảnh báo sau, khoang đồ nghề"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Mingma tại VietNhatCorp. Tốc độ 20–42 km/h là lúc chuyển chỗ, khi quét phải chạy chậm hơn."
+  },
+  {
+   "loai": "chu",
+   "h2": "80 lít nước dùng để giữ bụi nằm xuống",
+   "doan": [
+    "Mùa hanh khô, bốn chổi quay sẽ hất bụi lên. Vòi phun làm ẩm chỗ chổi quét trước khi bụi kịp bay vào sân nhà dân. Trời vừa mưa thì khóa nước, lá đỡ bết vào túi.",
+    "Pin là chỗ cần tính kỹ. Một lần sạc làm được 2–4 giờ. Tổ quét hai ca phải có giờ sạc giữa ca, hoặc đặt cấu hình bình lớn ngay từ đầu."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn nơi hay cần xe này",
+   "the": [
+    [
+     "Công viên",
+     "Đường dạo rộng, lá rụng dày. Quét trước giờ người dân ra tập."
+    ],
+    [
+     "Khu đô thị",
+     "Đường nội khu và bãi đỗ. Chạy sớm vì không có tiếng máy xăng."
+    ],
+    [
+     "Nhà máy",
+     "Đường quanh xưởng, dải cây xanh. Mạt sắt, đá dăm thì để tổ khác."
+    ],
+    [
+     "Resort, sân golf",
+     "Lối xe điện đi, khu đậu xe. Không mùi khói."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn việc kiểm tại chỗ trước khi đặt",
+   "cau": [
+    "Cổng, khúc cua hẹp nhất có lọt chiều rộng 2 m và chiều dài 4 m không?",
+    "Cành cây, thanh chắn có chỗ nào thấp hơn 1,9 m không?",
+    "Đổ lá ở đâu, mỗi lần đi đổ mất mấy phút?",
+    "Bãi đỗ xe có ổ điện để sạc qua đêm và giữa ca không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Những việc làm hỏng quạt hút và gây va chạm",
+   "muc": [
+    "Đưa đầu hút vào sỏi, đá, lon, cành to.",
+    "Bật chổi khi đang chạy nhanh để chuyển khu.",
+    "Để túi lọc đầy rồi vẫn hút tiếp.",
+    "Quét giữa lối người đi mà không bật đèn xoay."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nếu chỗ của anh chị hẹp hơn 2 m",
+   "link": [
+    [
+     "/products/xe-quet-hut-nang-thung-rac-240l-480l",
+     "Quét hút vào thùng",
+     "Xe quét hút rác 4 bánh 240L và 480L"
+    ],
+    [
+     "/products/xe-dien-3-banh-ve-sinh-nhanh-56l",
+     "Chỉ cần nhặt rác lẻ",
+     "Xe vệ sinh nhanh 56L"
+    ],
+    [
+     "/blogs/news/cach-chon-xe-thu-gom-rac-dien-theo-be-rong-ngo-hem",
+     "Đo lối trước",
+     "Chọn xe theo bề rộng ngõ"
+    ],
+    [
+     "/blogs/news/cac-loai-pin-acquy-xe-gom-rac-dien-3-banh",
+     "Chạy lâu hơn",
+     "Pin và ắc quy xe điện 3 bánh"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-thu-gom-rac-dien-2026",
+     "Lập dự toán",
+     "Bảng giá xe thu gom rác điện"
+    ],
+    [
+     "/blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong",
+     "Giấy tờ",
+     "Xe điện thu gom rác có cần đăng ký không"
+    ],
+    [
+     "/blogs/news/lo-trinh-chuyen-doi-xe-rac-dien-ha-noi-tphcm-2026-2028",
+     "Kế hoạch đội xe",
+     "Lộ trình chuyển sang xe rác điện"
+    ],
+    [
+     "/pages/xe-dien-3-banh",
+     "Các nhóm xe",
+     "Xe điện 3 bánh Mingma"
+    ],
+    [
+     "/collections/xe-thu-gom-rac-dien",
+     "Xem cả nhóm",
+     "Danh mục xe thu gom rác điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi về xe hút lá",
+   "cau": [
+    [
+     "Lá ướt sau mưa có hút được không?",
+     "Lá ẩm nhẹ thì được, ống 180 mm khá rộng. Lá sũng nước dính bết xuống đường thì nên chờ ráo."
+    ],
+    [
+     "Một ca hết bao nhiêu thùng lá?",
+     "Tùy mật độ cây. Thùng 0,6 m³ bằng hai thùng rưỡi loại 240 lít. Chạy thử một buổi rồi đếm số lần đổ."
+    ],
+    [
+     "Qua gờ giảm tốc có vướng chổi không?",
+     "Cụm chổi có bánh dẫn hướng giữ khoảng cách với mặt đường. Gờ cao thì vẫn phải đi chậm."
+    ],
+    [
+     "Mang xe ra phố quét vỉa hè được không?",
+     "Trong khuôn viên kín thì không phải lo biển số. Muốn chạy trên đường chung, tuyến đó phải có trong phương án vệ sinh đã được chính quyền sở tại đồng ý. Hỏi phường, xã trước khi đặt cọc."
+    ],
+    [
+     "Leo dốc hầm được không?",
+     "Dốc nhẹ trong công viên, hầm nối thì được. Dốc hầm gắt nên chạy thử bằng xe thật."
+    ],
+    [
+     "Bảo hành ra sao, giá bao nhiêu?",
+     "Chính sách Mingma là 12 tháng cho xe và 24 tháng cho pin lithium. Giá theo cấu hình mái, bình điện, gọi 0918 666 480."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Lối hẹp nhất trong khu rộng mấy mét?",
+   "phu": "Trên 2,2 m thì bàn tiếp xe này. Hẹp hơn, chúng tôi sẽ chỉ sang xe nhỏ.",
+   "ly_do": [
+    "Có bản cabin mái che và bản tay lái hở",
+    "Đủ CO/CQ, hồ sơ kỹ thuật theo xe",
+    "Chọn cấu hình theo mặt bằng và lượng lá",
+    "Hướng dẫn giũ túi lọc, sạc bình khi giao",
+    "Có phụ tùng thay thế"
+   ],
+   "tags": "xe thu gom lá chạy điện | xe hút lá công viên | xe quét hút lá 0.6m3 | xe điện 3 bánh vệ sinh | mingma",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
