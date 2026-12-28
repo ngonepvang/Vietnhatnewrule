@@ -1,0 +1,444 @@
+{
+ "url": "/products/xe-cau-15-tan-kl340-gan-ks5206",
+ "type": "product",
+ "id": "1057123329",
+ "breadcrumb": [
+  [
+   "/collections/kanglim",
+   "Xe tải gắn cẩu Kanglim"
+  ],
+  "Dongfeng KL340 gắn cẩu KS5206 15 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Hơn 11 mã lực cho mỗi tấn, KL340 mang cẩu 15 tấn mà lên dốc vẫn còn sức",
+   "so": [
+    [
+     "340",
+     "HP",
+     "Máy Cummins ISL9.5"
+    ],
+    [
+     "8,2",
+     "m",
+     "Lòng thùng"
+    ],
+    [
+     "8.750",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "25,3",
+     "m",
+     "Cẩu với xa nhất"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Đầy tải, <strong>Dongfeng KL340 gắn cẩu Kanglim KS5206 15 tấn</strong> nặng đúng 30 tấn cả xe lẫn hàng. Kéo khối đó lên cầu vượt, qua đèo hay chen vào dòng xe trên quốc lộ thì vài chục mã lực là thấy khác. Đây là chiếc chúng tôi giới thiệu cho đội phải di chuyển nhiều giữa các công trình.",
+    "Cái giá phải trả nằm trên giấy: 8.750 kg hàng, kém bản L315 cùng cẩu 800 kg. Đường ngắn, hàng nặng thì L315 lợi hơn, chúng tôi sẽ nói thẳng như vậy."
+   ],
+   "ten_hop": "KL340 đúng việc khi",
+   "hop": [
+    "Mỗi tuần đổi công trình vài lần",
+    "Chở cấu kiện dài tròn 8 m",
+    "Muốn cabin đời mới cho tài xế đi xa"
+   ],
+   "ten_khong": "KL340 không đúng việc khi",
+   "khong": [
+    "Chuyến nào cũng gần 9–10 tấn hàng",
+    "Xe gần như đứng yên một bãi",
+    "Chỉ cần cẩu 8 hoặc 12 tấn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Chia mã lực cho số tấn phải kéo",
+   "doan": [
+    "Xe 5 chân máy 350 HP nghe khỏe hơn, nhưng nó được phép nặng tới 34 tấn. Muốn so cho công bằng thì lấy công suất máy chia cho tổng tải:"
+   ],
+   "thanh": [
+    {
+     "so": 11.3,
+     "nhan": "11,3 HP mỗi tấn",
+     "chu": "KL340: 340 HP, 30 tấn"
+    },
+    {
+     "so": 10.5,
+     "nhan": "10,5 HP mỗi tấn",
+     "chu": "L315: 315 HP, 30 tấn"
+    },
+    {
+     "so": 10.3,
+     "nhan": "10,3 HP mỗi tấn",
+     "chu": "Chenglong LZ1340: 350 HP, 34 tấn"
+    }
+   ],
+   "sau": [
+    "Hơn nhau khoảng một phần mười. Trên đường bằng, chạy 60 km/h thì tài xế khó nhận ra. Lên đèo dài, xe có nhiều sức hơn sẽ giữ được số cao lâu hơn và ít bị xe sau dồn.",
+    "Nếu anh chị chỉ chạy trong khu công nghiệp bằng phẳng thì đừng trả tiền cho con số này."
+   ],
+   "nguon": "Công suất và tổng tải theo hồ sơ ba xe gắn KS5206 tại VietNhatCorp, phép chia của chúng tôi."
+  },
+  {
+   "loai": "chu",
+   "h2": "Cùng dài 11,8 mét, sao thùng KL340 dài hơn L315 25 phân?",
+   "doan": [
+    "Hai xe có số đo ngoài y hệt nhau: 11.800 × 2.500 × 3.780 mm. KL340 bố trí cabin và bệ cẩu gọn hơn, nên lòng thùng đạt 8.200 mm thay vì 7.950 mm. Nghĩa là thùng dài thêm mà đầu xe, đuôi xe không thò ra thêm phân nào.",
+    "Với cây 8 m, khoảng dư là 20 cm: đủ kê gỗ hai đầu, đóng bửng và móc dây. Thùng 7,95 m thì cây đó phải gác chéo hoặc hạ bửng, đi đường rất dễ bị dừng xe hỏi.",
+    "Xe cao 3.780 mm khi cần đã gác đúng giá. Cổng ghi 4 m thì qua được, còn 22 cm. Dây điện võng thì vẫn phải có người đứng nhìn."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Trừ móc, trừ dây, hàng thật còn mấy cân?",
+   "doan": "Sức nâng trong bảng tính cho mọi thứ treo dưới đầu cần. Cột cuối giả sử khung cẩu, cáp và cùm nặng 300 kg, một mức hay gặp khi nhấc cấu kiện dài.",
+   "ten": "KS5206 và phần dành cho hàng",
+   "cot": [
+    "Tầm với",
+    "Cẩu nâng được",
+    "Hàng thật"
+   ],
+   "hang": [
+    [
+     "3,2 m",
+     "15.000 kg",
+     "14.700 kg"
+    ],
+    [
+     "6,0 m",
+     "8.000 kg",
+     "7.700 kg"
+    ],
+    [
+     "10,0 m",
+     "3.700 kg",
+     "3.400 kg"
+    ],
+    [
+     "13,0 m",
+     "2.600 kg",
+     "2.300 kg"
+    ],
+    [
+     "16,5 m",
+     "1.900 kg",
+     "1.600 kg"
+    ],
+    [
+     "20,9 m",
+     "1.400 kg",
+     "1.100 kg"
+    ],
+    [
+     "25,3 m",
+     "1.100 kg",
+     "800 kg"
+    ]
+   ],
+   "nguon": "Cột giữa theo biểu đồ tải KS5206. Mức 300 kg là giả định của chúng tôi, đội nào cũng nên cân bộ dây của mình. Tải thật còn tùy chân chống, nền đất, hướng quay.",
+   "sau": [
+    "Ở gần, 300 kg chẳng đáng gì. Ra tới đầu cần thì nó ăn mất hơn một phần tư sức nâng. Việc ở xa nên dùng dây vải thay xích, bỏ khung nếu không bắt buộc."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Tuần này xe phải đi những tỉnh nào, có đèo không? Kể lịch chạy, chúng tôi nói KL340 có đáng hơn L315 không.",
+   "zalo": "Kể lịch chạy xe"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số KL340 và cẩu đi kèm",
+   "ten": "Dongfeng KL340 8×4 · Kanglim KS5206",
+   "nhom": [
+    [
+     "XE DONGFENG KL340",
+     [
+      [
+       "Công thức bánh",
+       "8×4, 4 trục, 2 cầu chủ động"
+      ],
+      [
+       "Cabin",
+       "KL đời mới, dáng khí động học"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "11.800 × 2.500 × 3.780 mm"
+      ],
+      [
+       "Lòng thùng",
+       "8.200 × 2.350 × 600 mm"
+      ],
+      [
+       "Hàng được chở",
+       "8.750 kg"
+      ],
+      [
+       "Tổng tải",
+       "30.000 kg"
+      ],
+      [
+       "Máy",
+       "Cummins ISL9.5-340E51A, diesel 4 kỳ, 6 xi-lanh thẳng hàng, tăng áp"
+      ],
+      [
+       "Dung tích",
+       "9.460 cm³"
+      ],
+      [
+       "Công suất",
+       "340 HP tại 1.900 vòng/phút"
+      ],
+      [
+       "Thùng nhiên liệu",
+       "Hợp kim nhôm, 400 lít"
+      ]
+     ]
+    ],
+    [
+     "CẨU KANGLIM KS5206, HÀN QUỐC",
+     [
+      [
+       "Cần",
+       "Lục giác, 6 đốt"
+      ],
+      [
+       "Sức nâng lớn nhất",
+       "15.000 kg ở tầm 3,2 m"
+      ],
+      [
+       "Nâng ở 6 / 13 / 25,3 m",
+       "8.000 / 2.600 / 1.100 kg"
+      ],
+      [
+       "Tầm với",
+       "25,3 m, có cần phụ 29,8 m"
+      ],
+      [
+       "Chiều cao làm việc",
+       "28,3 m, có cần phụ 32,3 m"
+      ],
+      [
+       "Ra cần",
+       "19,2 m trong 49 giây"
+      ],
+      [
+       "Nâng cần",
+       "0° – 82° trong 19 giây"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 2,0 vòng/phút"
+      ],
+      [
+       "Bơm dầu",
+       "Bơm đôi 82 + 82 lít/phút ở 1.200 vòng/phút"
+      ],
+      [
+       "Áp suất, thùng dầu",
+       "240 kg/cm², 200 lít"
+      ],
+      [
+       "Cáp tời",
+       "Ø14 mm × 100 m, 2 tốc độ 75 / 30 m/phút, phanh cơ khí"
+      ],
+      [
+       "Chân chống",
+       "Thủy lực, mở 6,3 m"
+      ],
+      [
+       "An toàn",
+       "Kim chỉ tải, còi quá tải, van an toàn, van cân bằng, báo chạm mỏ, chốt khóa toa"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Dongfeng KL340 gắn KS5206 tại VietNhatCorp và catalogue Kanglim KS5206."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Một lần ra cần, quay, nâng mất bao lâu?",
+   "doan": "Đi nhiều nơi thì giờ đứng cẩu cũng là tiền. Đây là thời gian máy cần cho từng động tác khi chạy hết hành trình:",
+   "thanh": [
+    {
+     "so": 49,
+     "nhan": "49 giây",
+     "chu": "ra hết 19,2 m cần"
+    },
+    {
+     "so": 30,
+     "nhan": "30 giây",
+     "chu": "quay toa đủ một vòng, 2,0 vòng/phút"
+    },
+    {
+     "so": 19,
+     "nhan": "19 giây",
+     "chu": "nâng cần từ 0° lên 82°"
+    }
+   ],
+   "sau": [
+    "Cộng lại chưa tới hai phút. Phần lâu thật sự là kê chân, buộc dây, chờ người dưới đất ra hiệu. Muốn nhanh thì chuẩn bị sẵn tấm kê và dây trên thùng, đừng bắt thợ quay cần vội khi đang treo hàng."
+   ],
+   "nguon": "Tốc độ theo catalogue KS5206, đo khi không tải. Vòng quay đổi từ 2,0 vòng/phút."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn kiểu lịch chạy hợp với KL340",
+   "the": [
+    [
+     "Dựng nhà xưởng theo cụm tỉnh",
+     "Sáng chở cột kèo 8 m, trưa dựng, chiều sang xưởng khác. Kèo nặng 2 tấn thì đỗ xe sao cho điểm đặt trong vòng 13 m."
+    ],
+    [
+     "Đường dây, trạm điện",
+     "Vị trí cột rải dọc tuyến, xe phải di chuyển liên tục. Bình 400 lít giúp đỡ phải ra ngoài tìm cây xăng."
+    ],
+    [
+     "Thiết bị mỏ, trạm nghiền",
+     "Máy nghiền, bơm lớn tháo rời thành khối dưới 8,75 tấn để đi hợp tải. Khối nặng hơn thì cẩu nhấc được nhưng phải có xe khác chở."
+    ],
+    [
+     "Cho thuê có người lái",
+     "Khách thuê hay hỏi đời xe và cabin. Ghi rõ trong hợp đồng thuê mức nâng ở từng tầm, tránh cãi nhau tại chỗ."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giữ máy và cẩu bền khi xe đi liên tục",
+   "doan": [
+    "Xe đi hôm nay một tỉnh, mai một tỉnh thì hay bị bỏ qua khâu bơm mỡ. Đặt lịch theo giờ nổ máy, đừng theo số km, vì lúc cẩu đồng hồ km đứng yên còn máy vẫn chạy.",
+    "Trước chuyến dài, siết lại bu-lông bệ cẩu và quang nhíp, xem gác cần có mòn cao su không. Sau chuyến đường xấu thì làm lại một lượt. Những chỗ này lỏng dần, ngồi trong cabin không nghe thấy.",
+    "Chân chống phải thu hết và cài chốt trước khi ra đường. Một chân tự bò ra vài chục phân trên quốc lộ có thể quệt xe máy đi bên cạnh."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu cho người đang nghiêng về KL340",
+   "cau": [
+    "Một tháng xe chạy bao nhiêu km, bao nhiêu trong đó là đèo dốc?",
+    "Chuyến nặng nhất có vượt 8.750 kg không?",
+    "Hàng dài 8 m là chuyện hằng tuần hay lâu lâu mới có?",
+    "Đã cân thử bộ dây, khung cẩu của đội chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng làm vậy với xe này",
+   "muc": [
+    "Chở 9,5 tấn vì nghe nói L315 cùng cẩu chở được. Giấy của KL340 dừng ở 8.750 kg.",
+    "Đọc thẳng số trong bảng tải mà quên trừ khung và dây.",
+    "Đỗ cẩu trên dốc rồi kê gạch cho bằng.",
+    "Ra hết cần khi mới mở một bên chân."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xe cùng cẩu, xe cùng cabin",
+   "link": [
+    [
+     "/products/xe-tai-dongfeng-gan-cau-kanglim-ks5206",
+     "Chở thêm 800 kg",
+     "Dongfeng L315 gắn KS5206"
+    ],
+    [
+     "/products/xe-cau-15-tan-chenglong-gan-kanglim-ks5206",
+     "5 chân, máy 350 HP",
+     "Chenglong LZ1340 gắn KS5206"
+    ],
+    [
+     "/products/xe-ud-quester-gan-kanglim-ks5206-15-tan",
+     "Khung thép 590 N/mm²",
+     "UD Quester gắn KS5206"
+    ],
+    [
+     "/products/dongfeng-4-chan-cau-he-ks3105-13-tan",
+     "Máy 340 HP, cẩu 13 tấn",
+     "Dongfeng 4 chân gắn KS3105"
+    ],
+    [
+     "/products/dongfeng-kl340-gan-cau-scs1516s-15-tan",
+     "KL340, cẩu Soosan",
+     "KL340 gắn SCS1516S"
+    ],
+    [
+     "/blogs/news/cau-kanglim-15-tan-ks5206",
+     "Đọc sâu về cẩu",
+     "Cẩu Kanglim KS5206 15 tấn"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-15-tan-everdigm-kanglim-dy-soosan",
+     "Bốn hãng cẩu 15 tấn",
+     "So sánh cẩu 15 tấn Hàn Quốc"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-15-tan",
+     "Danh mục 15 tấn",
+     "Xe tải gắn cẩu 15 tấn"
+    ],
+    [
+     "/pages/xe-tai-gan-cau-15-22-tan",
+     "Từ 15 tấn trở lên",
+     "Xe tải gắn cẩu 15–22 tấn"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-tai-gan-cau-kanglim",
+     "Tham khảo giá",
+     "Bảng giá xe gắn cẩu Kanglim"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Thủ tục",
+     "Quy định đăng kiểm xe gắn cẩu"
+    ],
+    [
+     "/pages/cau-kanglim",
+     "Mã KS nghĩa là gì",
+     "Tổng quan cẩu Kanglim"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Trước khi chọn KL340, khách hỏi thêm",
+   "cau": [
+    [
+     "KL340 có phải là L315 thay vỏ không?",
+     "Không hẳn. Hai xe cùng họ máy Cummins 9,46 lít, nhưng KL340 có cabin mới, máy nâng lên 340 HP và lòng thùng dài hơn 25 cm. Tải chở thì thấp hơn 800 kg."
+    ],
+    [
+     "Giá xe KL340 lắp KS5206 tính thế nào?",
+     "Giá đổi theo đợt xe nền, theo thùng và đồ lắp thêm. Gọi số máy trên trang, chúng tôi báo riêng từng khoản xe, cẩu, thùng và phí ra biển."
+    ],
+    [
+     "Cẩu có ngắt tự động khi quá tải không?",
+     "Trang bị theo hồ sơ gồm kim chỉ tải, còi báo quá tải và van an toàn. Công trình đòi bộ ngắt tự động thì nêu ngay khi đặt để ghi vào cấu hình."
+    ],
+    [
+     "Mặt đất mềm thì mở chân 6,3 m đã đủ chưa?",
+     "Chưa đủ. Mở rộng giúp khó lật, còn lún là chuyện của diện tích đế. Lót tấm thép hoặc gỗ dày dưới từng chân, nhấc thử hàng lên vài phân rồi dừng lại quan sát."
+    ],
+    [
+     "Có dùng cẩu này đưa người lên cao được không?",
+     "Chỉ khi lắp giỏ đúng loại và giỏ đó có trong hồ sơ, đã kiểm định. Đứng lên móc hoặc lên hàng đang treo là cấm tuyệt đối."
+    ],
+    [
+     "Mua ở tỉnh xa thì nhận xe thế nào?",
+     "Nhận tại 40 Ngô Gia Tự, Long Biên, Hà Nội hoặc giao tận nơi. Hồ sơ trọn gói khoảng 7–15 ngày, có hỗ trợ vay 70–80% trong tối đa 60 tháng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Xe chạy nhiều hay đứng nhiều?",
+   "phu": "Cho biết số km mỗi tháng và chuyến hàng nặng nhất, chúng tôi đặt KL340 cạnh L315 để anh chị chọn.",
+   "tags": "Dongfeng KL340 gắn cẩu Kanglim KS5206 | xe cẩu 15 tấn KL340 | Dongfeng cabin KL gắn cẩu 15 tấn | Kanglim KS5206",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

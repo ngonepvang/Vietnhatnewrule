@@ -76,6 +76,9 @@
 - Nên gỡ khỏi thư viện ảnh trong Haravan: ảnh AI ba người uống bia (B180 gắn HLC-7016), ba ảnh xe sai cabin hoặc lộ số (LZ1310 gắn HLC-15026), ảnh lộ số T16-198.89 và ảnh bảng tải đời cũ HKTC (B180 gắn HLC-5014).
 - Dongyang SS2037: ra cần đúng là 17,8 m trong 36 giây (hãng), đã sửa ở mrtu-v6.5 và blog. Tải ở 22,6 m: VIPEC 280 kg, hãng 250 kg (bài ghi cả hai). Mô-men, bơm, thời gian nâng cần VIPEC và hãng lệch nhẹ, bài theo VIPEC.
 - Cần giấy xe: Hino FM8JW7A và Isuzu FVM60WE5A gắn SS2037, UD Quester 3 chân gắn SS2036 (tự trọng, hàng được chở, lòng thùng). Isuzu FVM đang ghi 9.990 kg dự kiến.
+- Trang N270 gắn SCS746L: bản đồ v6.2 (13/11/2026) ghi đã ẩn và 301 sang KL270 nhưng trang vẫn đang mở, không có 301. Chờ chủ web: gộp vào KL270 hay giữ (bài mới đã soạn ở noi-dung/, giá cabin cũ 2,4 tỷ cao hơn KL270 2,265 tỷ).
+- Kanglim KS2825: bơm hai hồ sơ lệch (Chenglong 68+68 lít/phút, 276 kgf/cm²; 5 chân 82+82, 240). L315 gắn KS5206 khoảng 3 tỷ lại rẻ hơn bản 12 tấn 3,1 tỷ, xem lại giá. UD gắn KS5206: CGE330 hay CGE350, cần giấy (tải, tự trọng, thùng).
+- Soosan: Isuzu FVM gắn SCS746L cần giấy (tải, thùng, tổng tải); Hino FM8JW8A cần tự trọng chính thức; Chenglong gắn SCS867LS thiếu lòng thùng, tự trọng. Ảnh thật: KL340 gắn KS5206, FVM, FM8JW8A, SCS867LS.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
