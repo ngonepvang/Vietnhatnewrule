@@ -1,0 +1,407 @@
+{
+ "url": "/products/xe-tai-isuzu-frr90ne5-gan-cau-unic-urv343",
+ "type": "product",
+ "id": "1071528181",
+ "breadcrumb": [
+  [
+   "/collections/unic",
+   "Xe tải gắn cẩu Unic"
+  ],
+  "Isuzu FRR90NE5 gắn cẩu URV343"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cùng thùng 6,08 m, bản cẩu 3 đốt chở hơn bản 5 đốt 250 kg",
+   "so": [
+    [
+     "4.550",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "6,08",
+     "m",
+     "Chiều dài lòng thùng"
+    ],
+    [
+     "7,51",
+     "m",
+     "Tầm với xa nhất"
+    ],
+    [
+     "150",
+     "kW",
+     "Công suất máy Isuzu"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Có một câu nên tự hỏi trước khi xem xe: cẩu của mình bốc hàng lên thùng, hay phải đưa hàng qua tường, lên lầu? <strong>Isuzu FRR90NE5 gắn cẩu Unic URV343 3 tấn</strong> dành cho vế thứ nhất. Cẩu 3 đốt, ngắn, còn thùng dài 6,08 m và tải hàng 4.550 kg mới là thứ kiếm tiền.",
+    "Cẩu ngắn thì có cái giá của nó. Móc lên cao nhất 9,2 m, với xa nhất 7,51 m. Quá mức đó xe này chịu, không có mẹo nào kéo thêm được."
+   ],
+   "ten_hop": "Đúng người mua",
+   "hop": [
+    "Đại lý sắt thép, ống, tôn cắt sẵn 6 m",
+    "Bốc dỡ quanh xe, trong vòng 7 m",
+    "Chạy tỉnh, chuyến nào cũng đầy"
+   ],
+   "ten_khong": "Nhầm xe rồi",
+   "khong": [
+    "Hay đưa vật tư lên tầng 3",
+    "Phải với qua mương, qua hàng rào rộng",
+    "Kiện đơn chiếc nặng trên 3 tấn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Xe nhẹ hơn mà chở lại nhiều hơn 250 kg",
+   "doan": [
+    "Chúng tôi có hai chiếc FRR cùng cỡ thùng 6,08 × 2,35 m. Một chiếc lắp URV375K 5 đốt, một chiếc lắp URV343 3 đốt. Tính xem mỗi 100 kg lăn bánh thì có bao nhiêu là hàng:"
+   ],
+   "thanh": [
+    {
+     "so": 42.9,
+     "nhan": "42,9 kg hàng",
+     "chu": "FRR gắn URV343: 4.550 trên 10.600 kg"
+    },
+    {
+     "so": 39.1,
+     "nhan": "39,1 kg hàng",
+     "chu": "FRR gắn URV375K: 4.300 trên 11.000 kg"
+    }
+   ],
+   "sau": [
+    "Xe rỗng của bản 3 đốt là 5.855 kg, bản 5 đốt 6.505 kg, lệch nhau 650 kg do cẩu, chân chống và cách đóng thùng. Mỗi ngày hai chuyến đầy, 250 kg chênh lệch thành nửa tấn hàng.",
+    "Muốn với xa thì vẫn phải lấy 5 đốt. Còn nếu hai năm nay chưa lần nào kéo cần quá 7 m thì đang chở không công mấy trăm ký thép."
+   ],
+   "nguon": "Khối lượng theo hồ sơ hai xe tại VietNhatCorp. Tỷ lệ là phép chia của chúng tôi."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Cần 7,51 m có với hết thùng 6,08 m không?",
+   "doan": "Vừa đủ. Cẩu đứng giữa cabin và thùng, nên tầm với phải đi hết chiều dài thùng rồi mới ra tới đuôi:",
+   "thanh": [
+    {
+     "so": 7.51,
+     "nhan": "7,51 m",
+     "chu": "cần URV343 kéo hết, nằm ngang"
+    },
+    {
+     "so": 6.6,
+     "nhan": "khoảng 6,6 m",
+     "chu": "từ trụ cẩu ra mép bửng sau"
+    },
+    {
+     "so": 6.08,
+     "nhan": "6,08 m",
+     "chu": "lòng thùng"
+    }
+   ],
+   "sau": [
+    "Còn dư chừng 0,9 m sau đuôi, đủ thả hàng sát bửng. Bó thép dài thì móc giữa bó, nên điểm móc chỉ cách trụ khoảng 3,5 m, nằm trong vùng cẩu còn khỏe.",
+    "Xếp hàng nên để kiện nặng phía đầu thùng, gần trụ. Kiện nhẹ mới đặt ra đuôi."
+   ],
+   "nguon": "Tầm với theo catalogue Furukawa Unic UR-V340. Khoảng cách từ trụ tới bửng là ước lượng, đo lại trên xe thật."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Ba bản Unic 3 tấn khác nhau ở đâu",
+   "doan": "Cả ba cùng dòng UR-V340, cùng nâng tối đa 3.030 kg. Khác ở chiều dài cần:",
+   "ten": "UR-V343, UR-V344, UR-V345",
+   "cot": [
+    "Mục",
+    "V343 · 3 đốt",
+    "V344 · 4 đốt",
+    "V345 · 5 đốt"
+   ],
+   "hang": [
+    [
+     "Với xa nhất",
+     "7,51 m",
+     "9,81 m",
+     "12,11 m"
+    ],
+    [
+     "Móc cao nhất",
+     "9,2 m",
+     "11,4 m",
+     "13,7 m"
+    ],
+    [
+     "Cần dài nhất",
+     "7,70 m",
+     "10,00 m",
+     "12,30 m"
+    ],
+    [
+     "Cần thu hết",
+     "3,31 m",
+     "3,41 m",
+     "3,54 m"
+    ],
+    [
+     "Giữ 3.030 kg tới",
+     "2,6 m",
+     "2,6 m",
+     "2,4 m"
+    ]
+   ],
+   "nguon": "Catalogue Furukawa Unic UR-V340, bản 02/2014. Tính trên sức bền của cẩu, ra hết chân chống, nền cứng và phẳng.",
+   "sau": [
+    "Từ 2,6 m trở ra tải tụt dần theo bảng dán trên thân cẩu. Hãng dặn trừ thêm móc 30 kg, dây buộc, và giảm tiếp theo cân nặng của xe với hàng đang nằm trên thùng."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Đọc cho chúng tôi loại thép, chiều dài bó và số chuyến mỗi tuần. Sẽ có phép tính 3 đốt với 5 đốt.",
+   "zalo": "Nhờ tính 3 đốt hay 5 đốt"
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng số FRR90NE5 và URV343",
+   "ten": "Isuzu FRR90NE5 · Unic URV343",
+   "nhom": [
+    [
+     "KHỐI LƯỢNG, KÍCH THƯỚC",
+     [
+      [
+       "Hàng được chở",
+       "4.550 kg"
+      ],
+      [
+       "Khối lượng bản thân",
+       "5.855 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "10.600 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "8.690 × 2.500 × 3.060 mm"
+      ],
+      [
+       "Lòng thùng",
+       "6.080 × 2.350 × 570 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "4.990 mm"
+      ],
+      [
+       "Số chỗ",
+       "3"
+      ]
+     ]
+    ],
+    [
+     "MÁY VÀ CABIN",
+     [
+      [
+       "Động cơ",
+       "4HK1E5S, 4 xi-lanh tăng áp, phun điện tử"
+      ],
+      [
+       "Dung tích",
+       "5.193 cm³"
+      ],
+      [
+       "Công suất",
+       "150 kW (205 PS) tại 2.600 vòng/phút"
+      ],
+      [
+       "Khí thải",
+       "Euro 5"
+      ],
+      [
+       "Thùng nhiên liệu",
+       "200 lít"
+      ],
+      [
+       "Cabin",
+       "Cabin vuông F-Series, ghế nệm hơi, gương bản lớn kèm gương cầu lồi"
+      ]
+     ]
+    ],
+    [
+     "CẨU UNIC URV343",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "3.030 kg tại 2,6 m"
+      ],
+      [
+       "Tầm với",
+       "0,65 – 7,51 m"
+      ],
+      [
+       "Chiều cao móc",
+       "9,2 m"
+      ],
+      [
+       "Cần",
+       "3 đốt, dài 3,31 / 5,55 / 7,70 m"
+      ],
+      [
+       "Góc nâng cần",
+       "1° – 78°"
+      ],
+      [
+       "Góc quay",
+       "360° liên tục"
+      ],
+      [
+       "Chân chống trước",
+       "2,0 / 2,7 / 3,5 m"
+      ],
+      [
+       "Cụm móc",
+       "30 kg"
+      ],
+      [
+       "Đặt thêm",
+       "Giỏ nâng người"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ FRR90NE5 gắn URV343 tại VietNhatCorp; công suất, số chỗ, thùng nhiên liệu theo Isuzu Việt Nam; phần cẩu theo catalogue Furukawa Unic UR-V340.",
+   "sau": [
+    "Kiểm tổng: 5.855 + 4.550 + 195 kg cho ba người bằng 10.600 kg. Riêng xe sát-xi Isuzu công bố nặng 3.320 kg, vậy cẩu, thùng và khung gia cường chiếm khoảng 2,5 tấn."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Hàng nào chạy có lời trên xe này",
+   "the": [
+    [
+     "Thép cây, thép hộp 6 m",
+     "Bó nằm phẳng, đóng được bửng sau. Chia bó dưới 1,5 tấn để cẩu nhẹ tay."
+    ],
+    [
+     "Ống nhựa, ống kẽm, giàn giáo",
+     "Nhẹ mà dài, chất cao tới thành rồi chằng. Bốc xuống trong vòng 7 m là gọn."
+    ],
+    [
+     "Khuôn, máy, pallet rộng",
+     "Sàn rộng 2,35 m xếp hai pallet 1,1 m cạnh nhau. Máy nặng thì đặt sát đầu thùng."
+    ],
+    [
+     "Cột đèn, khung biển",
+     "Chở tới nơi rồi dựng khi điểm móc thấp hơn 9 m. Cột cao hơn phải thuê cẩu khác."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Mở sổ giao hàng ra, tìm bốn câu trả lời",
+   "cau": [
+    "Lần đặt hàng xa nhất cách xe mấy mét?",
+    "Bao nhiêu chuyến một tháng chở trên 4 tấn?",
+    "Có khách nào đòi đưa hàng lên trên 9 m không?",
+    "Sau này có định gắn giỏ nâng người không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Cẩu ngắn cũng có kiểu tai nạn riêng",
+   "muc": [
+    "Với không tới nên kéo xiên cáp cho hàng lết lại gần. Cáp bật, hàng văng, cẩu hỏng tời.",
+    "Đỗ xe sát mép mương để rút ngắn khoảng cách. Chân chống đứng ngay chỗ đất dễ lở nhất.",
+    "Thấy còn chỗ trên thùng nên xếp quá 4.550 kg.",
+    "Lắp giỏ nâng người mà không làm hồ sơ riêng cho giỏ."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi kỹ hơn về FRR90NE5 gắn URV343",
+   "cau": [
+    [
+     "Sao gọi FRR650 mà giấy ghi FRR90NE5?",
+     "FRR650 là tên bán hàng dán trên cửa. FRR90NE5 là mã kiểu loại trên giấy tờ. Khi đặt phụ tùng, đọc mã sau."
+    ],
+    [
+     "Máy 4HK1 trên FRR có giống máy NQR không?",
+     "Cùng dung tích 5.193 cm³ nhưng chỉnh khác. FRR90NE5 ra 150 kW, NQR trong hồ sơ của chúng tôi là 114 kW. Chở 4,5 tấn lên dốc thì cảm nhận được ngay."
+    ],
+    [
+     "Đang dùng 3 đốt, sau này đổi 5 đốt được chứ?",
+     "Được, nhưng là thay cả cẩu và làm lại hồ sơ, tải hàng cũng tính lại. Nền FRR lắp được URV343, URV344, URV375 hoặc cẩu 5 tấn, nên chọn kỹ ngay từ đầu."
+    ],
+    [
+     "Gắn giỏ nâng người vào cẩu 3 đốt có hợp không?",
+     "Làm được ở độ cao thấp, vì móc chỉ lên 9,2 m. Hay làm trên cao thì chọn bản 5 đốt."
+    ],
+    [
+     "Đứng chỗ hẹp, ra nửa chân có cẩu được không?",
+     "Chân có nấc 2,0 và 2,7 m, nhưng bảng tải chỉ đúng khi ra hết 3,5 m. Nấc ngắn phải theo mức riêng của hãng, thấp hơn bảng này."
+    ],
+    [
+     "Trả trước bao nhiêu thì lấy xe?",
+     "Khoảng 20–30% giá trị xe. Phần vay 70–80%, tối đa 60 tháng, ngân hàng duyệt theo hồ sơ."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Các xe nên đặt cạnh để so",
+   "link": [
+    [
+     "/products/xe-tai-isuzu-frr-5-tan-cau-urv375k-2025",
+     "Cùng FRR, 5 đốt",
+     "Isuzu FRR gắn URV375K"
+    ],
+    [
+     "/products/xe-tai-gan-cau-3-tan-isuzu-unic-urv375",
+     "Isuzu gọn hơn, thùng 5,5 m",
+     "Isuzu NQR gắn URV375"
+    ],
+    [
+     "/products/xe-cau-tu-hanh-5-tan-unic-d8",
+     "Cẩu 5 tấn, thùng trên 6 m",
+     "Dongfeng D8 gắn Unic URV555"
+    ],
+    [
+     "/products/xe-tai-hyundai-w11sl-cau-unic-ur-v344",
+     "4 đốt, xe Hyundai",
+     "Hyundai W11SL gắn UR-V344"
+    ],
+    [
+     "/collections/unic",
+     "Mọi xe lắp Unic",
+     "Xe tải gắn cẩu Unic"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-3-tan",
+     "Mọi xe cẩu 3 tấn",
+     "Xe tải gắn cẩu 3 tấn"
+    ],
+    [
+     "/pages/cau-unic",
+     "Nghĩa của mã UR-V",
+     "Cẩu Unic Nhật Bản"
+    ],
+    [
+     "/blogs/news/huong-dan-mua-gio-nang-nguoi-lap-xe-tai-cau",
+     "Muốn thêm giỏ",
+     "Mua giỏ nâng người cho xe cẩu"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "Unic so với cẩu Hàn",
+     "So sánh cẩu tự hành các hãng"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Bó thép của anh chị dài mấy mét, hạ cách xe bao xa?",
+   "phu": "Trong vòng 7 m thì 3 đốt đủ. Xa hơn, chúng tôi chỉ sang chiếc FRR 5 đốt.",
+   "tags": "Isuzu FRR90NE5 gắn cẩu Unic URV343 3 tấn | Unic URV343 | cẩu Unic 3 đốt | xe cẩu Isuzu thùng 6m",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

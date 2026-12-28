@@ -67,6 +67,11 @@
 - Chữa cháy Isuzu 2,8 khối và 1,5 khối: cùng máy 4KH1CN6LB nhưng hồ sơ ghi Euro 5 và Euro 6, cần xem giấy chứng nhận. Bản 2,8 khối: bồn SUS304 hay SUS316, mã màu sơn (hồ sơ ghi RAL 300, không có mã này).
 - Chữa cháy Dongfeng 8000 lít: cần số chỗ cabin. Lăng PL8/32 catalogue trang này ghi nước trên 50 m, trang khác từ 60 m.
 - Cần ảnh xe thật: chữa cháy Isuzu 2,8 khối, Dongfeng 8000 lít (đang không có ảnh), Hino 5,5 khối (đang dùng ảnh minh họa).
+- Isuzu NPR gắn cẩu Taekang có rổ 14 m: ô giá trên web đang là 2.500.000.000 đ, chủ web xác nhận đúng hay để 'Liên hệ'. Cần bảng tải khi có rổ, phiếu thử cách điện.
+- Isuzu FRR90NE5 gắn URV343: hồ sơ ghi toàn bộ 10.600 kg, hãng công bố sát-xi 11.000 kg, cần xem giấy. Trang so với FRR gắn URV375K (4.300 / 6.505 / 11.000 kg), đổi số thì sửa cả hai.
+- Hino XZU730 gắn UR-V345 có giỏ: cần độ cao sàn giỏ, tầm với khi có người, kích thước thùng, tự trọng, tải, mã máy (N04C-WK hay WL). Hino XZU730L gắn UR-V344K: N04C-UV có thể là đời Euro 4, cần xác nhận đời đang bán.
+- Thaco Ollin gắn Palfinger 3,2 tấn: mã cẩu đúng là SPS8000B (không phải SPK8000B), rà các trang khác còn ghi SPK8000B. Cần giấy xe cho tự trọng, tổng tải, khí thải.
+- Thư viện ảnh ba trang Isuzu có rổ, Hino XZU730 UR-V345, Thaco Palfinger còn ảnh lộ biển số hoặc bảng hiệu đơn vị khác, nên gỡ trong Haravan. FRR URV343 và XZU730 UR-V345 cần ảnh thật.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
