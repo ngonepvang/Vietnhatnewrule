@@ -1,0 +1,348 @@
+{
+ "url": "/products/ban-bom-ben-hyva-thuy-luc",
+ "type": "product",
+ "id": "1071861554",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-phu-kien",
+   "Phụ tùng - phụ kiện"
+  ],
+  [
+   "/collections/hyva",
+   "Hyva"
+  ],
+  "Bơm ben Hyva"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Ba cỡ lưu lượng, cùng làm việc ở 250 bar: chọn theo cỡ ty ben",
+   "so": [
+    [
+     "61–105",
+     "lít/phút",
+     "Ba mức lưu lượng"
+    ],
+    [
+     "250",
+     "bar",
+     "Áp suất làm việc"
+    ],
+    [
+     "8 / 12",
+     "then",
+     "Kiểu trục"
+    ],
+    [
+     "2",
+     "kiểu",
+     "Cổng dầu hông hoặc đuôi"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0007-1k-vietnhatcorp_94eafb05ad01426983c00af551af4123.jpg",
+    "alt": "Hai bơm ben Hyva nhìn hai phía, thấy cửa hút dầu"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Bơm ben Hyva</strong> là bơm bánh răng thủy lực, nhận lực quay từ PTO trên hộp số rồi đẩy dầu vào ty ben ở áp suất làm việc 250 bar. Ba mức thường dùng là 61, 85 và 105 lít/phút.",
+    "Bơm dùng cho xe ben tự đổ Howo, Dongfeng, Chenglong, Shacman, Hyundai, đầu kéo đi moóc ben CIMC, Doosung và một số xe chuyên dùng cần nguồn dầu ổn định."
+   ],
+   "ten_hop": "Thay đúng bơm khi",
+   "hop": [
+    "Biết mã ty ben trên xe hoặc moóc",
+    "Đã đếm trục PTO là 8 hay 12 then",
+    "Biết chiều quay của PTO",
+    "Đã xác định cổng dầu bên hông hay ở đuôi"
+   ],
+   "ten_khong": "Khoan thay bơm nếu",
+   "khong": [
+    "Thùng dầu cạn hoặc ống hút bị gập",
+    "Van an toàn chỉnh sai, chưa đo áp",
+    "Ty ben xì phớt, tụt thùng",
+    "Lọc dầu tắc lâu ngày"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đẩy cùng 61 lít dầu, bơm 105 xong sớm hơn bơm 61 khoảng 25 giây",
+   "doan": [
+    "Thời gian lên ben đi theo lượng dầu ty cần chia cho lưu lượng bơm. Lấy mốc 61 lít dầu cho dễ tính, ở đúng lưu lượng ghi trên bơm:"
+   ],
+   "thanh": [
+    {
+     "so": 60,
+     "nhan": "Bơm 61",
+     "chu": "khoảng 60 giây"
+    },
+    {
+     "so": 43,
+     "nhan": "Bơm 85",
+     "chu": "khoảng 43 giây"
+    },
+    {
+     "so": 35,
+     "nhan": "Bơm 105",
+     "chu": "khoảng 35 giây"
+    }
+   ],
+   "sau": [
+    "Ty càng to, số giây chênh càng lớn, và một ngày đổ hàng chục chuyến thì cộng lại thấy rõ. Đổi lại, bơm lớn đòi PTO và động cơ khỏe hơn, ống hút và thùng dầu phải đủ. Lắp bơm quá to cho đường ống nhỏ làm dầu nóng nhanh, phớt ty ben mau hỏng."
+   ],
+   "nguon": "Phép chia đơn giản từ lưu lượng danh định. Lưu lượng thật đổi theo vòng tua PTO, nhiệt độ dầu và độ mòn bơm."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Công suất bơm đòi từ động cơ ở 250 bar",
+   "doan": "Lấy áp suất nhân lưu lượng rồi chia 600 thì ra công suất thủy lực, tính bằng kW:",
+   "thanh": [
+    {
+     "so": 44,
+     "nhan": "khoảng 44 kW",
+     "chu": "bơm 105 lít/phút"
+    },
+    {
+     "so": 35,
+     "nhan": "khoảng 35 kW",
+     "chu": "bơm 85 lít/phút"
+    },
+    {
+     "so": 25,
+     "nhan": "khoảng 25 kW",
+     "chu": "bơm 61 lít/phút"
+    }
+   ],
+   "sau": [
+    "Đây là mức khi hệ thống đạt đủ 250 bar, chưa tính hao hụt, nên lực thật lấy từ động cơ còn cao hơn. Trước khi nâng cỡ bơm, đối chiếu mô-men cho phép của PTO đang lắp."
+   ],
+   "nguon": "Ước lượng để chọn sơ bộ, không thay bảng thông số của bơm và PTO."
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi mã ty ben và ảnh đầu trục PTO, chúng tôi chọn lưu lượng và chiều quay trước khi báo giá.",
+   "zalo": "Gửi mã ty ben"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Ty ben nào thì lấy bơm nào?",
+   "ten": "Gợi ý phối bơm Hyva với ty ben FC/FE",
+   "cot": [
+    "Mã ty ben",
+    "Bơm khuyên dùng",
+    "Hay gặp ở"
+   ],
+   "hang": [
+    [
+     "FC/FE 118, 129",
+     "61 lít/phút",
+     "Ty cỡ vừa"
+    ],
+    [
+     "FC/FE 157, 179, 191",
+     "105 lít/phút",
+     "Moóc ben, xe ben nặng"
+    ]
+   ],
+   "nguon": "Theo hướng dẫn phối bơm của VietNhatCorp.",
+   "sau": [
+    "Mức 85 lít/phút nằm giữa hai nhóm trên. Muốn dùng cho ty nào thì gửi mã ty và loại xe để chúng tôi tính, đừng suy từ tên gọi. Lắp bơm 61 cho ty 179 hay 191 thì thùng lên rất lâu, tài xế lại phải ép ga và tốn dầu."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Trục, cổng dầu và thân bơm",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0008-1k-vietnhatcorp_1088a9a002354aba8201cc6f551deaaa.jpg",
+     "alt": "Bơm ben Hyva thân cong, đầu trục then hoa",
+     "h3": "Đếm then trước khi đặt",
+     "doan": "Trục 8 then và 12 then không lắp lẫn. Đếm trên trục bơm cũ hoặc lỗ PTO, chụp kèm thước. Ăn khớp đúng thì trục không rơ lệch tâm, phớt đầu bơm và phớt PTO bền hơn."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0011-1k-vietnhatcorp_4f1f8b1d0e304be89c58dbbf8c513bd9.jpg",
+     "alt": "Bơm thủy lực Hyva đặt trên sàn",
+     "h3": "Cổng hông hay cổng đuôi",
+     "doan": "Gầm xe chật ở phía nào thì tránh cổng phía đó. Đường ống phải đi gọn, không cọ khung sát-xi và xa trục các-đăng đang quay.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số dòng bơm",
+   "ten": "Bơm bánh răng thủy lực Hyva",
+   "nhom": [
+    [
+     "BƠM",
+     [
+      [
+       "Kiểu",
+       "Bơm bánh răng"
+      ],
+      [
+       "Lưu lượng",
+       "61 · 85 · 105 lít/phút"
+      ],
+      [
+       "Áp suất làm việc tiêu chuẩn",
+       "250 bar"
+      ],
+      [
+       "Trục then hoa",
+       "8 then hoặc 12 then"
+      ],
+      [
+       "Cổng dầu",
+       "Hai bên thân hoặc đuôi bơm"
+      ]
+     ]
+    ],
+    [
+     "ỨNG DỤNG",
+     [
+      [
+       "Xe ben",
+       "Howo, Dongfeng, Chenglong, Shacman, Hyundai"
+      ],
+      [
+       "Moóc ben",
+       "CIMC, Doosung"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: thông số dòng bơm Hyva tại VietNhatCorp."
+  },
+  {
+   "loai": "so",
+   "h2": "Thay bơm vỡ răng: làm đủ bốn việc",
+   "cau": [
+    "Xả hết dầu cũ và súc thùng, vì mạt sắt còn lại sẽ phá bơm mới.",
+    "Thay lọc dầu, đổ dầu đúng phẩm cấp.",
+    "Đối chiếu chiều quay PTO với chiều hút và đẩy trên thân bơm.",
+    "Chạy không tải, xả khí, rồi mới nâng thử thùng rỗng và đo áp ở van an toàn."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bơm này làm việc trên những xe nào?",
+   "the": [
+    [
+     "Đầu kéo kéo moóc ben",
+     "Ty đầu moóc dài và chứa nhiều dầu, thường lấy bơm 105. Ống nối sang moóc và khớp nối nhanh phải chịu được áp làm việc."
+    ],
+    [
+     "Ben 3 đến 4 chân chạy mỏ",
+     "Nâng liên tục trong nắng nên để ý nhiệt độ dầu, mức thùng và tình trạng ống hút."
+    ],
+    [
+     "Sàn trượt, xe chở máy công trình",
+     "Một số hệ thủy lực này cũng dùng bơm bánh răng. Cần biết lưu lượng cơ cấu yêu cầu chứ đừng chọn theo cỡ xe."
+    ],
+    [
+     "Đội xe đại tu thủy lực",
+     "Ghi lại mã ty, số then, chiều quay của từng xe một lần, lần sau đặt bơm khỏi phải chui gầm đo lại."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng ép bơm quá mức",
+   "muc": [
+    "Vặn van an toàn cao hơn 250 bar để cố nâng quá tải.",
+    "Để ống hút gập hoặc hở làm lọt khí, bơm rú và rỗ.",
+    "Chạy cạn dầu dù chỉ một lúc.",
+    "Quên ngắt PTO rồi lái xe đi."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giấy tờ và cách nhận hàng",
+   "doan": [
+    "Bơm Hyva chính hãng có tem nhãn nhà sản xuất, hóa đơn VAT và chứng từ nguồn gốc. Phòng vật tư doanh nghiệp cần mẫu hóa đơn nào thì báo từ lúc hỏi giá.",
+    "Anh chị ở tỉnh có thể nhận hàng gửi về, ở gần thì lấy tại 40 Ngô Gia Tự, Hà Nội. Muốn đổi cả cụm, có thể đặt kèm PTO Hyva để khớp then ngay từ đầu."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cụm thủy lực đi cùng bơm",
+   "link": [
+    [
+     "/products/bo-trich-cong-suat-pto-hyva-isuzu",
+     "PTO cho xe Isuzu",
+     "Bộ trích công suất PTO Hyva"
+    ],
+    [
+     "/products/trich-cong-suat-hino",
+     "PTO cho xe Hino",
+     "Bộ trích công suất PTO xe Hino"
+    ],
+    [
+     "/products/xylanh-thuy-luc-xe-tai-gan-cau",
+     "Cơ cấu chấp hành",
+     "Xy lanh thủy lực xe tải gắn cẩu"
+    ],
+    [
+     "/collections/hyva",
+     "Cùng hãng",
+     "Thiết bị và phụ tùng Hyva"
+    ],
+    [
+     "/collections/phu-tung-phu-kien",
+     "Phụ tùng khác",
+     "Phụ tùng, phụ kiện xe chuyên dùng"
+    ],
+    [
+     "/collections/xe-tai-ben",
+     "Mua cả xe",
+     "Danh mục xe tải ben"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Lái xe ben hay hỏi về bơm Hyva",
+   "cau": [
+    [
+     "Ben lên chậm là do bơm mòn phải không?",
+     "Chưa chắc. Xem mức dầu, lọc, ống hút, áp van an toàn và phớt ty trước. Bơm mòn thường chậm rõ khi dầu nóng."
+    ],
+    [
+     "Bơm 105 lắp cho ben nhỏ có được không?",
+     "Không nên nếu ống và thùng dầu làm cho bơm nhỏ. Dầu nóng nhanh và thùng lên giật."
+    ],
+    [
+     "Bơm quay ngược chiều thì sao?",
+     "Không lên dầu và có thể hỏng phớt ngay. Phải chọn đúng chiều theo PTO."
+    ],
+    [
+     "Dầu nóng nhanh khi chạy mỏ là sao?",
+     "Kiểm lại cỡ bơm so với đường ống, mức dầu trong thùng và van có xả liên tục không."
+    ],
+    [
+     "Đầu kéo kéo moóc ben nên chọn cỡ nào?",
+     "Theo ty trên moóc. Với ty FC/FE 157, 179, 191 thường dùng 105 lít/phút."
+    ],
+    [
+     "Có hóa đơn VAT không?",
+     "Có, kèm chứng từ nguồn gốc."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Chọn bơm theo ty ben, không theo giá",
+   "phu": "Gửi mã ty, số then và chiều quay PTO để chúng tôi đối chiếu.",
+   "ly_do": [
+    "Tư vấn lưu lượng và chiều quay trước khi xuất hàng",
+    "Hàng chính hãng, có hóa đơn VAT",
+    "Đặt kèm PTO Hyva được",
+    "Hỗ trợ kỹ thuật toàn quốc"
+   ],
+   "tags": "bơm ben Hyva | bơm thủy lực Hyva | bơm bánh răng 105 lít | bơm ben moóc CIMC Doosung",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

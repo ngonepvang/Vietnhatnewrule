@@ -1,0 +1,313 @@
+{
+ "url": "/products/xe-hut-tro-bay-nhiet-dien-giai-phap-hieu-qua-cho-nha-may-nhiet-dien",
+ "type": "product",
+ "id": "1064393420",
+ "breadcrumb": [
+  [
+   "/collections/xe-mt",
+   "Xe môi trường"
+  ],
+  "Xe hút tro bay"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Gom tro bay khô trong nhà máy đốt than và chở đi mà không xúc tay",
+   "so": [
+    [
+     "0,6–1,0",
+     "t/m³",
+     "Tro đổ đống, ước tính"
+    ],
+    [
+     "6–10",
+     "tấn",
+     "Tro trong bồn ví dụ 10 m³"
+    ],
+    [
+     "5",
+     "câu",
+     "Cần trả lời trước khi chọn xe"
+    ],
+    [
+     "3",
+     "kiểu",
+     "Cách xả thường gặp"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe hút tro bay nhà máy nhiệt điện</strong> là xe chuyên dùng tạo chân không để hút tro mịn sinh ra khi đốt than, giữ trong bồn kín rồi chở tới bãi hoặc nơi thu mua. So với xúc tay, bụi phát tán ít hơn và công nhân đỡ tiếp xúc.",
+    "Không có một mẫu dùng chung cho mọi nhà máy. Tro khô hay ẩm, nóng hay nguội, hút ở phễu hay dưới sàn sẽ ra cấu hình khác nhau, nên chúng tôi hỏi điều kiện làm việc trước khi đề xuất."
+   ],
+   "ten_hop": "Đáng đầu tư khi",
+   "hop": [
+    "Tro rơi vãi, đọng ở phễu và hố thu thường xuyên",
+    "Đường ống thải cố định không với tới điểm gom",
+    "Cần chở tro khô đi nơi khác",
+    "Đang tốn nhiều người xúc và đóng bao"
+   ],
+   "ten_khong": "Chưa hợp khi",
+   "khong": [
+    "Tro đã trộn nước thành bùn loãng",
+    "Toàn bộ tro đi thẳng bằng hệ ống ra silo",
+    "Lượng tro quá ít, vài tháng gom một lần",
+    "Điểm hút quá cao hoặc xa mà chưa khảo sát"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng bồn 10 m³, tro xốp và tro lèn chặt lệch nhau 4 tấn",
+   "doan": [
+    "Tro bay nhẹ hay nặng tùy độ ẩm và độ lèn. Lấy khoảng thường dùng để ước 0,6 tới 1,0 tấn mỗi mét khối, một bồn 10 m³ đầy sẽ chứa:"
+   ],
+   "thanh": [
+    {
+     "so": 10,
+     "nhan": "10 tấn",
+     "chu": "khi tro nặng 1,0 t/m³"
+    },
+    {
+     "so": 6,
+     "nhan": "6 tấn",
+     "chu": "khi tro nặng 0,6 t/m³"
+    }
+   ],
+   "sau": [
+    "Chọn bồn theo mét khối mà quên khối lượng thì dễ quá tải trục khi tro ẩm. Ngược lại, mua bồn nhỏ vì sợ quá tải thì tro khô chở chưa hết tải xe. Cách chắc nhất là xúc đầy một thùng đã biết thể tích rồi cân."
+   ],
+   "nguon": "Khoảng khối lượng thể tích là ước tính để minh họa phép tính, không phải số đo tro của nhà máy anh chị."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Ước khối lượng theo cỡ bồn",
+   "ten": "Khối lượng tro khi bồn đầy (ước tính)",
+   "cot": [
+    "Dung tích bồn",
+    "0,6 t/m³",
+    "1,0 t/m³"
+   ],
+   "hang": [
+    [
+     "6 m³",
+     "3,6 tấn",
+     "6 tấn"
+    ],
+    [
+     "8 m³",
+     "4,8 tấn",
+     "8 tấn"
+    ],
+    [
+     "10 m³",
+     "6 tấn",
+     "10 tấn"
+    ],
+    [
+     "12 m³",
+     "7,2 tấn",
+     "12 tấn"
+    ]
+   ],
+   "nguon": "Nhân dung tích với khối lượng thể tích giả định. Các cỡ bồn là ví dụ để tính, không phải danh sách xe.",
+   "sau": [
+    "Số ở bảng là riêng tro. Tải cho phép chở trên giấy đăng kiểm mới là giới hạn, và bồn thường không nên đổ kín đầy tới nắp."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Cho chúng tôi biết tro khô hay ẩm, mỗi ngày bao nhiêu tấn và hút ở đâu.",
+   "zalo": "Gửi bài toán hút tro"
+  },
+  {
+   "loai": "the",
+   "h2": "Ba cụm quyết định xe làm được việc",
+   "the": [
+    [
+     "Bơm chân không và quạt hút",
+     "Lưu lượng khí và độ chân không quyết định hút được xa bao nhiêu, cao bao nhiêu. Hỏi số đo ở điểm làm việc, đừng chỉ nhìn con số lớn nhất."
+    ],
+    [
+     "Bộ lọc bụi",
+     "Tro rất mịn, lọc kém là bụi qua bơm rồi ra ngoài. Hỏi mấy cấp lọc, cách rũ bụi và giá lõi thay."
+    ],
+    [
+     "Bồn chứa",
+     "Hỏi vật liệu và chiều dày chỗ dòng tro đập vào, độ kín của nắp và gioăng. Không mặc định bồn là thép không gỉ."
+    ],
+    [
+     "Đường ống hút",
+     "Ống và cút mòn nhanh vì tro cứng. Tính sẵn đoạn dự phòng và khớp nối tháo nhanh."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Xả tro ra bằng cách nào?",
+   "doan": [
+    "Thường gặp ba cách: nâng ben nghiêng bồn đổ ra bãi, thổi khí nén đẩy tro lên silo, hoặc đẩy bằng tấm ép. Đổ ben đơn giản nhưng bụi nhiều nếu tro khô. Thổi lên silo kín hơn nhưng phải khớp đầu nối và độ cao silo của nhà máy.",
+    "Hỏi người nhận tro muốn nhận kiểu nào trước khi đặt xe. Đổi cách xả sau khi đã đóng bồn là sửa lớn."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Phiếu khảo sát điểm hút",
+   "ten": "Thông tin gửi khi hỏi xe hút tro bay",
+   "nhom": [
+    [
+     "VỀ TRO",
+     [
+      [
+       "Trạng thái",
+       "Khô, ẩm hay vón cục"
+      ],
+      [
+       "Nhiệt độ khi hút",
+       "Đo tại phễu, hố thu"
+      ],
+      [
+       "Khối lượng",
+       "Tấn mỗi ngày hoặc mỗi ca"
+      ]
+     ]
+    ],
+    [
+     "VỀ VỊ TRÍ",
+     [
+      [
+       "Khoảng cách ống",
+       "Từ chỗ đỗ xe tới điểm hút"
+      ],
+      [
+       "Chênh cao",
+       "Điểm hút thấp hơn hay cao hơn xe"
+      ],
+      [
+       "Lối vào",
+       "Bề rộng, chiều cao cửa, chỗ quay đầu"
+      ]
+     ]
+    ],
+    [
+     "VỀ ĐẦU RA",
+     [
+      [
+       "Nơi nhận",
+       "Bãi thải, silo hay xe khác"
+      ],
+      [
+       "Cự ly chở",
+       "Km mỗi chuyến"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Danh sách câu hỏi để chọn cấu hình, không phải thông số của một xe cụ thể."
+  },
+  {
+   "loai": "so",
+   "h2": "So hai báo giá xe hút tro thế nào?",
+   "cau": [
+    "Lưu lượng hút và độ chân không ghi theo bơm nào, đo ở điều kiện gì?",
+    "Bụi ra ở cửa xả khí được lọc qua mấy cấp, lõi lọc mua ở đâu?",
+    "Thể tích bồn là tổng hay thể tích chứa được, xe đủ tải bao nhiêu tấn tro?",
+    "Bảo hành phần bơm, bồn, khung xe riêng ra sao và ai đến sửa tại nhà máy?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Chỗ dễ mất an toàn",
+   "muc": [
+    "Hút tro còn nóng khi chưa biết giới hạn nhiệt của lọc và gioăng.",
+    "Chui vào bồn hay silo khi chưa có quy trình làm việc trong không gian kín.",
+    "Mở nắp bồn lúc còn chênh áp.",
+    "Vào khu có đường ống, dây điện thấp mà chưa đo chiều cao xe khi nâng bồn.",
+    "Công nhân nối ống không đeo khẩu trang lọc bụi mịn và kính."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giữ xe bền trong môi trường bụi",
+   "doan": [
+    "Sau mỗi ca, rũ lọc, xả bẫy nước, lau gioăng nắp bồn và xem ống mềm có chỗ phồng, mỏng. Tro ẩm để qua đêm trong bồn dễ đóng bánh, sáng ra khó xả.",
+    "Theo dõi độ chân không theo thời gian. Kim tụt dần dù bơm vẫn chạy thường là do lọc bí, ống thủng hoặc gioăng hở, rẻ hơn nhiều so với đại tu bơm. Ghi sổ số giờ bơm để thay dầu đúng hạn theo hướng dẫn của hãng bơm."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xe môi trường và phụ tùng liên quan",
+   "link": [
+    [
+     "/collections/xe-mt",
+     "Cả nhóm",
+     "Danh mục xe môi trường"
+    ],
+    [
+     "/products/xe-hut-chat-thai-hyundai-5-khoi",
+     "Chất thải lỏng, bùn",
+     "Xe hút chất thải Hyundai 5 khối"
+    ],
+    [
+     "/products/xe-hut-chat-thai-hyundai-6-khoi-mighty-w11s",
+     "Chất thải lỏng, bùn",
+     "Xe hút chất thải Hyundai 6 khối"
+    ],
+    [
+     "/products/xe-quet-hut-rac-tu-do-yx-6c-5c-4c",
+     "Bụi, rác trên đường nội bộ",
+     "Xe quét hút rác YX"
+    ],
+    [
+     "/products/bo-trich-cong-suat",
+     "Lấy lực cho bơm",
+     "Bộ trích công suất PTO"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Nhà máy thường hỏi",
+   "cau": [
+    [
+     "Xe hút hầm cầu có hút tro khô được không?",
+     "Không nên. Xe hút chất lỏng không được thiết kế lọc bụi mịn, tro khô sẽ đi vào bơm."
+    ],
+    [
+     "Hút xa được bao nhiêu mét?",
+     "Tùy bơm, cỡ ống, độ cao và trạng thái tro. Cần khảo sát rồi mới cam kết được số."
+    ],
+    [
+     "Nên chọn bồn mấy khối?",
+     "Lấy tấn tro mỗi chuyến chia cho khối lượng thể tích đo được, rồi đối chiếu tải cho phép của xe nền."
+    ],
+    [
+     "Bao lâu phải thay lõi lọc?",
+     "Theo lượng bụi và cách rũ. Hỏi nhà cung cấp số giờ khuyến nghị và giá một bộ lõi."
+    ],
+    [
+     "Giá xe bao nhiêu?",
+     "Phụ thuộc xe nền, bơm, lọc và cách xả nên chúng tôi báo sau khi có thông tin khảo sát. Liên hệ 0918 666 480."
+    ],
+    [
+     "Tro hút xong dùng vào việc gì?",
+     "Tro bay đạt yêu cầu có thể làm phụ gia xi măng, bê tông. Nơi thu mua sẽ cho biết chỉ tiêu họ cần."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Hỏi xe bắt đầu từ mẻ tro của nhà máy",
+   "phu": "Gửi ảnh điểm hút, loại tro và lượng mỗi ngày. Chúng tôi trao đổi cấu hình trước, báo giá sau.",
+   "ly_do": [
+    "Hỏi điều kiện hút trước khi đề xuất",
+    "Tư vấn xe nền, bồn và cách xả",
+    "Liên hệ trực tiếp tại Hà Nội",
+    "Hỗ trợ thủ tục đăng ký, đăng kiểm khi mua xe"
+   ],
+   "tags": "xe hút tro bay | xe hút tro bay nhiệt điện | xe hút bụi công nghiệp | xử lý tro xỉ nhà máy than",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "url": "/products/ro-nang-nguoi-bang-thep",
+ "type": "product",
+ "id": "1074263755",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-phu-kien",
+   "Phụ tùng - phụ kiện"
+  ],
+  "Rọ nâng người bằng thép"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Rọ thép đưa hai người lên đầu cần cẩu, dành cho việc ở xa đường điện",
+   "so": [
+    [
+     "200",
+     "kg",
+     "Sức nâng của rọ, tính cả người"
+    ],
+    [
+     "130",
+     "kg",
+     "Trọng lượng vỏ rọ"
+    ],
+    [
+     "1400×850×970",
+     "mm",
+     "Dài, rộng, cao"
+    ],
+    [
+     "150",
+     "độ",
+     "Góc quay, chỉnh bằng tay"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/ro-nang-nguoi-bang-sat__2__093594156d75495f878859c9d72a7073.jpg",
+    "alt": "Rọ nâng người bằng thép màu vàng treo ở đầu cần cẩu"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Rọ nâng người bằng thép gắn xe cẩu</strong> là khoang khung thép hình, sơn tĩnh điện, lắp vào đầu cần để đưa 2 người cùng dụng cụ lên cao làm việc. Tổng tải trong rọ không quá 200 kg.",
+    "Đây là thiết bị nâng người. Trước khi có ai đứng vào phải kiểm định, sau đó kiểm định lại đúng kỳ, và làm theo quy trình an toàn của công trường. Gắn rọ lên cẩu cũng không biến xe tải cẩu thành xe nâng người chuyên dùng."
+   ],
+   "ten_hop": "Rọ thép hợp khi",
+   "hop": [
+    "Cắt tỉa cây, cành hay quệt vào thành rọ",
+    "Lắp dựng, bảo trì mặt ngoài nhà xưởng",
+    "Treo, vệ sinh biển quảng cáo",
+    "Cần vỏ chịu va đập, chi phí thấp hơn composite"
+   ],
+   "ten_khong": "Chọn loại khác khi",
+   "khong": [
+    "Làm gần đường dây điện: rọ thép không cách điện",
+    "Cần đứng hơn 2 người hoặc mang đồ nặng",
+    "Phải lên xuống liên tục cả ca, nên tính tới xe nâng người",
+    "Cẩu không còn dư tải ở tầm định làm"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đầy tải, đầu cần đang gánh 330 kg chứ không phải 200 kg",
+   "doan": [
+    "Con số 200 kg là phần được chất vào rọ. Cẩu còn phải giữ thêm chính cái rọ 130 kg. Lấy mỗi người 65 kg để tính thử:"
+   ],
+   "thanh": [
+    {
+     "so": 330,
+     "nhan": "330 kg",
+     "chu": "tổng treo đầu cần khi rọ đầy tải"
+    },
+    {
+     "so": 130,
+     "nhan": "130 kg",
+     "chu": "vỏ rọ, chiếm khoảng 39% tổng"
+    },
+    {
+     "so": 130,
+     "nhan": "130 kg",
+     "chu": "hai người, mỗi người ước 65 kg"
+    },
+    {
+     "so": 70,
+     "nhan": "70 kg",
+     "chu": "phần còn lại cho dụng cụ và vật tư"
+    }
+   ],
+   "sau": [
+    "Hai người nặng hơn mức tính, mỗi người 80 kg, thì đồ nghề chỉ còn 40 kg. Máy cưa, dây, sơn, khung biển cộng lại rất nhanh quá số đó. Cân thử bộ đồ mang theo một lần ở dưới đất."
+   ],
+   "nguon": "Tự trọng và sức nâng theo thông số rọ; cân nặng người là giả định để tính. 330 kg chưa gồm móc, càng lắp và lực giật khi cẩu dừng."
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi mã cẩu, ảnh đầu cần và độ cao cần làm để chúng tôi xem cẩu có gánh được 330 kg ở đó không.",
+   "zalo": "Gửi mã cẩu qua Zalo"
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn gần khung, càng lắp và cơ cấu quay",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ro-nang-nguoi-bang-sat_21b99046d4ba4aaab8e57aa6465e1011.jpg",
+     "alt": "Hình chú thích bộ càng gắn cẩu, xy lanh cân bằng, hộp giảm tốc quay và khung giỏ",
+     "h3": "Bốn cụm cần kiểm khi nhận rọ",
+     "doan": [
+      "Càng gắn đầu cần, xy lanh cân bằng, hộp giảm tốc quay tay và khung giỏ. Xy lanh cân bằng cỡ 40×25×195 mm giữ sàn rọ nằm ngang khi cần đổi góc.",
+      "Hộp giảm tốc tỉ số 1:10 cho người trên rọ xoay 150 độ để áp sát chỗ làm, đỡ phải chỉnh cần nhiều lần."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ro-nang-nguoi-bang-sat__3__2601b4c0eb104906a25f92a6e07add8c.jpg",
+     "alt": "Rọ nâng người bằng thép màu xanh lắp trên xe tải cẩu",
+     "h3": "Thép từ 3 mm, hai lớp sơn",
+     "doan": "Thép hình làm giỏ dày từ 3 mm trở lên, mối hàn ở khung chịu lực. Ngoài lớp chống gỉ còn một lớp sơn tĩnh điện. Sau mỗi đợt cắt cây nên rửa nhựa cây, soi các góc hàn và chỗ tróc sơn."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ro-nang-nguoi-bang-sat__5__7cafb35339fd495f8d0de8a211f33c63.jpg",
+     "alt": "Nhiều rọ nâng người các màu đặt tại xưởng",
+     "h3": "Lắp cho cẩu Hàn Quốc nào?",
+     "doan": "Rọ thường lắp cho cẩu Soosan, Dongyang, Kanglim, Hyundai Everdigm. Mỗi đầu cần một kiểu mặt bích và chốt, nên đo trước rồi mới gia công càng."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Số đo của rọ thép",
+   "ten": "Rọ nâng người bằng thép",
+   "nhom": [
+    [
+     "KHUNG GIỎ",
+     [
+      [
+       "Vật liệu",
+       "Thép hình, dày từ 3 mm"
+      ],
+      [
+       "Kích thước (D×R×C)",
+       "1400×850×970 mm"
+      ],
+      [
+       "Trọng lượng giỏ",
+       "130 kg"
+      ],
+      [
+       "Lớp phủ",
+       "Sơn chống gỉ và sơn tĩnh điện, 2 lớp"
+      ]
+     ]
+    ],
+    [
+     "LÀM VIỆC",
+     [
+      [
+       "Sức nâng tối đa",
+       "200 kg"
+      ],
+      [
+       "Số người",
+       "2 người và dụng cụ"
+      ],
+      [
+       "Góc quay giỏ",
+       "150 độ, quay tay"
+      ],
+      [
+       "Hộp giảm tốc",
+       "Tỉ số 1:10"
+      ],
+      [
+       "Xy lanh cân bằng",
+       "40×25×195 mm"
+      ],
+      [
+       "Giá tham khảo",
+       "Khoảng 25.000.000đ, đổi theo kích thước và cách lắp"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ sản phẩm của VietNhatCorp.",
+   "sau": [
+    "<a href=\"https://drive.google.com/file/d/18jyUtFKINS07LpcvERCoU6cj2KAEvATl/view?usp=sharing\">Xem catalogue PDF rọ nâng người</a>. Trang bị đi kèm gồm lan can, khóa an toàn cửa ra vào và hệ thống chống rơi."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giấy tờ phải có trước ca làm đầu tiên",
+   "doan": [
+    "Chế tạo và kiểm tra thiết bị nâng theo QCVN 22:2018/BGTVT. Kiểm định lần đầu và định kỳ theo quy định an toàn lao động đang có hiệu lực, đơn vị kiểm định ghi ngày của kỳ sau trên giấy. Khi đăng kiểm xe, chủ xe xuất trình giấy kiểm định thiết bị còn hiệu lực theo Thông tư 47/2024.",
+    "Lắp thêm rọ còn có thể phải lập hồ sơ cải tạo xe. Hỏi đơn vị đăng kiểm từ trước khi hàn càng, đừng đợi tới kỳ đăng kiểm. Trình tự từng bước có trong bài pháp lý ở phần liên kết bên dưới."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Đo và hỏi gì trước khi đặt rọ?",
+   "cau": [
+    "Biểu đồ tải của cẩu ở tầm với định làm còn dư ít nhất 330 kg không? Số trong biểu đồ còn phụ thuộc nền xe, chân chống và hướng quay cần.",
+    "Nhà sản xuất cẩu và đơn vị kiểm định có chấp nhận đầu cần này dùng để nâng người không?",
+    "Mặt bích và chốt đầu cần kích thước bao nhiêu?",
+    "Quanh chỗ làm có dây điện nào mà cần hoặc rọ có thể lại gần?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Những việc không được làm khi có người trên rọ",
+   "muc": [
+    "Cho người thứ ba trèo vào, hay chất thêm đồ khi đã đủ 200 kg.",
+    "Di chuyển xe lúc rọ còn người.",
+    "Nâng khi chân chống chưa đặt đủ trên nền chắc.",
+    "Đứng lên lan can hoặc tháo móc dây chống rơi.",
+    "Đưa rọ thép lại gần đường điện."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Mua ở Việt Nhật thì được hỗ trợ gì?",
+   "the": [
+    [
+     "Đo trước, lắp sau",
+     "Chúng tôi xem loại cẩu và đo mặt bích rồi mới làm càng."
+    ],
+    [
+     "Lắp tại xưởng",
+     "Mang xe đến kho xưởng thì được lắp đặt miễn phí."
+    ],
+    [
+     "Hồ sơ",
+     "Rọ mới 100%, được hỗ trợ hồ sơ kiểm định."
+    ],
+    [
+     "Giao xa",
+     "Giao toàn quốc, có hỗ trợ vay ngân hàng."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So sánh, chọn cẩu và cách lắp",
+   "link": [
+    [
+     "/products/ro-nang-nguoi-composite",
+     "Làm gần điện",
+     "Rọ nâng người composite gắn xe cẩu"
+    ],
+    [
+     "/products/xe-tai-isuzu-gan-cau-ro-nang-nguoi-3-tan-14m",
+     "Mua cả xe lẫn rọ",
+     "Isuzu gắn cẩu rổ nâng người 3 tấn cao 14 m"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-ro-nang-nguoi-qcvn",
+     "Thủ tục",
+     "Pháp lý, đăng kiểm rọ nâng người"
+    ],
+    [
+     "/blogs/news/huong-dan-mua-gio-nang-nguoi-lap-xe-tai-cau",
+     "Chọn mua",
+     "Cách đo mặt bích, chọn giỏ nâng người"
+    ],
+    [
+     "/blogs/news/huong-dan-lap-dat-gio-nang-nguoi-len-can-cau",
+     "Lắp đặt",
+     "Cách lắp giỏ lên cần cẩu"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Xe nền",
+     "Danh mục xe tải gắn cẩu"
+    ],
+    [
+     "/products/dongfeng-b180-gan-kanglim-ks1056-5-tan",
+     "Ví dụ xe cẩu 5 tấn",
+     "Dongfeng B180 gắn Kanglim KS1056"
+    ],
+    [
+     "/products/hino-fm8jw7a-gan-cau-ks2056t-s-8-tan",
+     "Ví dụ xe cẩu 8 tấn",
+     "Hino FM8JW7A gắn Kanglim KS2056T-S"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp về rọ thép",
+   "cau": [
+    [
+     "Hai người nặng 170 kg thì còn mang được bao nhiêu đồ?",
+     "Còn 30 kg. Sức nâng 200 kg tính chung người, dụng cụ và vật tư đặt trong rọ."
+    ],
+    [
+     "Rọ tự quay được không?",
+     "Không có mô tơ. Người trong rọ quay tay qua hộp giảm tốc, được 150 độ."
+    ],
+    [
+     "Rọ thép và rọ composite khác nhau ở đâu?",
+     "Thép chịu va đập tốt hơn, giá thấp hơn, không cách điện. Composite nhẹ hơn, cách điện, giá cao hơn."
+    ],
+    [
+     "Giá rọ khoảng bao nhiêu?",
+     "Khoảng 25.000.000đ. Kích thước và yêu cầu lắp làm giá thay đổi."
+    ],
+    [
+     "Có rọ rồi thì có cần xe nâng người nữa không?",
+     "Tùy việc. Rọ trên cẩu dùng được cho việc không quá thường xuyên. Làm trên cao cả ngày, ngày nào cũng làm, thì xe nâng người chuyên dùng là thiết bị đúng việc hơn."
+    ],
+    [
+     "Sàn rọ có bị nghiêng khi nâng cần không?",
+     "Xy lanh cân bằng giữ sàn ngang khi cần đổi góc. Xe đặt nghiêng thì vẫn phải chỉnh chân chống cho phẳng trước."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Gửi mã cẩu trước khi đặt rọ",
+   "phu": "Chúng tôi xem tải ở tầm làm việc và kiểu đầu cần, không hợp thì nói ngay.",
+   "ly_do": [
+    "Đo mặt bích trước khi gia công",
+    "Hỗ trợ hồ sơ kiểm định",
+    "Lắp miễn phí tại kho xưởng",
+    "Giao toàn quốc, hỗ trợ vay"
+   ],
+   "tags": "rọ nâng người bằng thép | giỏ nâng người gắn xe cẩu | rổ nâng người 200 kg | rọ thép 2 người",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

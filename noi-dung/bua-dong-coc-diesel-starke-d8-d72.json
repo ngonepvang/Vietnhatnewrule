@@ -1,0 +1,434 @@
+{
+ "url": "/products/bua-dong-coc-diesel-starke-d8-d72",
+ "type": "product",
+ "id": "1078819618",
+ "breadcrumb": [
+  [
+   "/pages/bua-dong-coc-starke",
+   "Búa đóng cọc STARKE"
+  ],
+  [
+   "/collections/bua-dong-coc-diesel",
+   "Búa đóng cọc diesel"
+  ],
+  "Búa đóng cọc diesel STARKE D8 – D72"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Mười cỡ piston từ 800 kg đến 7,2 tấn, tự nổ bằng dầu diesel trong xi lanh",
+   "so": [
+    [
+     "10",
+     "mã",
+     "D8 đến D72"
+    ],
+    [
+     "244,8",
+     "kN.m",
+     "Năng lượng lớn nhất (D72)"
+    ],
+    [
+     "27",
+     "tấn",
+     "Cọc tối đa (D72)"
+    ],
+    [
+     "3,8–26",
+     "l/giờ",
+     "Dầu diesel tối đa"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/starke-d46-cong-truong-viet-nam_ecc72219d66f458f9e2f5171c554675e.jpg",
+    "alt": "Búa đóng cọc diesel STARKE D46 trên giàn bánh xích đỏ tại công trường Việt Nam"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Búa đóng cọc diesel STARKE D8 – D72</strong> là dòng búa dạng ống cho cọc nhỏ và vừa: piston 800 đến 7.200 kg, năng lượng mỗi nhát từ 12,8 kN.m (D8 ở nấc thấp) đến 244,8 kN.m (D72 ở nấc cao).",
+    "Piston rơi, nén khí, nhiên liệu cháy rồi đẩy piston lên cho nhát tiếp theo. Không trạm nguồn, không ống thủy lực, chỉ cần tời của cẩu hoặc giàn để kéo piston nhát đầu. Cọc đi được gồm PHC, cọc vuông, cọc chữ U, cọc ống thép, cọc H và cọc ván liên kết, mỗi loại một mũ chụp."
+   ],
+   "hop": [
+    "Nhà xưởng, kho bãi, khu đô thị mới xa khu dân cư",
+    "Mố trụ cầu đường bộ, cầu dân sinh",
+    "Bến thủy nội địa, kè sông"
+   ],
+   "khong": [
+    "Sát bệnh viện, trường học, nhà dân ban đêm",
+    "Bùn quá nhão, SPT gần bằng 0, búa khó nổ đều",
+    "Nơi cấm khói dầu và tiếng nổ"
+   ],
+   "ten_hop": "Dùng được cho",
+   "ten_khong": "Nên đổi phương án khi"
+  },
+  {
+   "loai": "tim",
+   "h2": "D46 và D50 cùng uống 16,6 lít dầu một giờ",
+   "doan": [
+    "Hai mã đứng cạnh nhau trong bảng và có cùng mức dầu diesel tối đa. Khác nhau ở cọc đóng được:"
+   ],
+   "thanh": [
+    {
+     "so": 20,
+     "nhan": "D50",
+     "chu": "cọc tối đa 20 tấn, 180 kN.m, thân búa 11,4 tấn"
+    },
+    {
+     "so": 15,
+     "nhan": "D46",
+     "chu": "cọc tối đa 15 tấn, 156,4 kN.m, thân búa 9,2 tấn"
+    }
+   ],
+   "sau": [
+    "Lên D50, cọc tối đa thêm 5 tấn và năng lượng thêm khoảng 15% mà định mức dầu không đổi. Cái phải trả là 2,2 tấn thân búa treo thêm trên móc.",
+    "Cẩu dư sức ở tầm làm việc thì D50 đáng xem. Cẩu đã sát tải với D46 thì tiết kiệm dầu không bù được việc phải thuê cẩu lớn hơn. Cọc của dự án chỉ vài tấn thì cả hai đều quá cỡ."
+   ],
+   "nguon": "Số từ STARKE Diesel Hammer Catalog EN 2026; 180 so với 156,4 kN.m hơn khoảng 15%."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Mười mã, tra theo trọng lượng cọc",
+   "ten": "STARKE D8 – D72",
+   "cot": [
+    "Mã",
+    "Piston (kg)",
+    "Năng lượng (kN.m)",
+    "Nhịp (nhát/ph)",
+    "Cọc tối đa (kg)",
+    "Thân búa (kg)",
+    "Dầu (l/giờ)"
+   ],
+   "hang": [
+    [
+     "D8",
+     "800",
+     "27,2–12,8",
+     "35–52",
+     "3.000",
+     "2.050",
+     "3,8"
+    ],
+    [
+     "D12",
+     "1.280",
+     "43,52–20,48",
+     "35–52",
+     "5.000",
+     "3.110",
+     "5,0"
+    ],
+    [
+     "D19",
+     "1.820",
+     "61,88–29,43",
+     "35–52",
+     "6.000",
+     "3.750",
+     "6,5"
+    ],
+    [
+     "D25",
+     "2.500",
+     "85–39,2",
+     "35–52",
+     "7.000",
+     "5.550",
+     "9,1"
+    ],
+    [
+     "D30",
+     "3.000",
+     "103,32–48,51",
+     "35–52",
+     "8.000",
+     "6.050",
+     "10,1"
+    ],
+    [
+     "D36",
+     "3.600",
+     "112,9–56,5",
+     "35–52",
+     "10.000",
+     "8.200",
+     "12,6"
+    ],
+    [
+     "D46",
+     "4.600",
+     "156,4–72,13",
+     "35–52",
+     "15.000",
+     "9.200",
+     "16,6"
+    ],
+    [
+     "D50",
+     "5.000",
+     "180–80",
+     "35–52",
+     "20.000",
+     "11.400",
+     "16,6"
+    ],
+    [
+     "D62",
+     "6.200",
+     "217–108,5",
+     "35–50",
+     "25.000",
+     "12.300",
+     "20,4"
+    ],
+    [
+     "D72",
+     "7.200",
+     "244,8–122,4",
+     "35–50",
+     "27.000",
+     "13.100",
+     "26,0"
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Diesel Hammer Catalog EN 2026 và Product Manual 2026. Trọng lượng búa là số xấp xỉ.",
+   "doan": [
+    "Lấy đoạn cọc nặng nhất, tìm mã đầu tiên có cột cọc tối đa lớn hơn, rồi mới kiểm lại bằng địa chất và thử cọc."
+   ],
+   "sau": [
+    "Lực nổ lớn nhất lên đầu cọc đi từ 505 kN ở D8 tới 2.600 kN ở D62 và D72."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Cọc dài bao nhiêu, nặng mấy tấn, đóng bằng cẩu hay giàn? Nhắn ba ý đó.",
+   "zalo": "Gửi thông tin cọc"
+  },
+  {
+   "loai": "anh",
+   "h2": "Ba cách mang búa ra công trường",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-d62-hang-chau_f6ce85e1a806476189523c819ff84411.jpg",
+     "alt": "Búa diesel STARKE D62 lắp trên giàn đóng cọc ở Hàng Châu",
+     "h3": "D62 trên giàn ở Hàng Châu",
+     "doan": [
+      "Ghi nhận năm 2015. Lắp giàn bánh xích hoặc giàn chân bước thì búa có dẫn hướng cố định, chỉnh cọc đứng nhanh. Cự ly tâm dẫn hướng là 330 mm cho D8 đến D36, còn D36 đến D72 có 330 hoặc 600 mm."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-d50-treo-cau-estonia_f58895c8c0894cb89baa4037024ed6b1.jpg",
+     "alt": "Búa diesel STARKE D50 treo trên cẩu đóng cọc ống thép tại Estonia",
+     "h3": "D50 treo cẩu ở Estonia",
+     "doan": [
+      "Năm 2015, búa treo trực tiếp trên cẩu đóng cọc ống thép. Cách này hoặc lồng dẫn hướng dùng được cho cả cọc thẳng và cọc xiên, không phải đầu tư giàn."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-d36-indonesia_a6b125f1f1d94fb0a359e0e5b02217ed.jpg",
+     "alt": "Búa diesel STARKE D36 thi công đóng cọc tại Indonesia",
+     "h3": "D36 ở Indonesia",
+     "doan": [
+      "D36 đóng cọc công trình tại Indonesia năm 2016. Ở nấc cao mã này cho 112,9 kN.m với piston 3,6 tấn, cọc tối đa 10 tấn."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Nơi dải búa này đã làm việc",
+   "doan": [
+    "Theo ghi nhận dự án: D46 đóng cọc tại Việt Nam năm 2008, D19 gắn giàn LH40 thi công ở Nga năm 2015, D36 làm việc ở Indonesia và Thái Lan, D50 ở Estonia và D62 ở Hàng Châu năm 2015. D36 và D46 còn được dùng ở Uzbekistan và Nga trên giàn LH40.",
+    "STARKE chế tạo búa diesel đầu tiên năm 1994, có chứng nhận ISO 9001, CE và trung tâm nghiên cứu thiết bị cọc tại Quảng Đông."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Ghép giàn, ghép cẩu",
+   "ten": "Phụ kiện và cách lắp D8 – D72",
+   "nhom": [
+    [
+     "Treo và dẫn hướng",
+     [
+      [
+       "Móc giật nhả búa",
+       "160 – 600 kg"
+      ],
+      [
+       "Cáp đi kèm",
+       "đường kính 20 – 38 mm"
+      ],
+      [
+       "Tâm dẫn hướng",
+       "330 mm (D8 – D36); 330 hoặc 600 mm (D36 – D72)"
+      ],
+      [
+       "Ống nối dài xi lanh",
+       "Tùy chọn; chiều cao a1 tới 6.720 mm ở D62"
+      ]
+     ]
+    ],
+    [
+     "Giàn STARKE",
+     [
+      [
+       "LH65",
+       "Lắp tới HD62"
+      ],
+      [
+       "LH86, LH90",
+       "Lắp tới HD80"
+      ],
+      [
+       "Cách lắp khác",
+       "Giàn chân bước, treo cẩu xích, lồng dẫn hướng"
+      ]
+     ]
+    ],
+    [
+     "Bôi trơn",
+     [
+      [
+       "Dầu bôi trơn D46, D50",
+       "Tối đa 3,0 lít/giờ"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Catalog 2026.",
+   "sau": [
+    "Ống nối dài giúp dẫn piston ổn định hơn khi đóng cọc dài, đổi lại búa cao và nặng hơn, phải tính lại chiều cao giàn."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Gợi ý mã theo công trình",
+   "the": [
+    [
+     "Xưởng và kho logistics",
+     "D36, D46, D50 cho cọc ly tâm PHC D400 đến D600 số lượng lớn."
+    ],
+    [
+     "Khu đô thị vùng ven",
+     "D19 đến D36 đi với giàn LH hoặc giàn chân bước cho cọc vuông 300 đến 450 mm."
+    ],
+    [
+     "Mố cầu",
+     "D50, D62 treo cẩu hoặc trong lồng dẫn hướng, đóng được cọc xiên."
+    ],
+    [
+     "Bến sông, kè",
+     "D62, D72 cho cọc ống thép cỡ vừa và cọc bê tông dự ứng lực."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Bên trong búa và việc bảo dưỡng",
+   "doan": [
+    "Búa có tám cụm chính: móc giật, piston trên, xi lanh trên, bơm dầu bôi trơn, bơm nhiên liệu, bình dầu, xi lanh dưới và piston dưới. Thợ máy kiểm tra được ngay tại bãi.",
+    "Trước ca: xem dầu diesel, dầu bôi trơn, cáp móc giật và đệm mũ cọc. Sau ca: xả cặn, che đầu xi lanh khỏi mưa và bùn. Búa nổ yếu dần thường phải xem bơm nhiên liệu và xéc măng trước khi đổ cho đất."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu chốt cấu hình",
+   "cau": [
+    "Đoạn cọc nặng nhất là bao nhiêu tấn?",
+    "Công trường có bị giới hạn tiếng ồn, khói không?",
+    "Đang có cẩu xích hay cần mua cả giàn LH, giàn chân bước JB?",
+    "Giá dẫn hướng hiện có là khổ 330 hay 600 mm?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Sai lầm làm hỏng cọc và búa",
+   "muc": [
+    "Đóng khi đệm đầu cọc đã nát.",
+    "Để búa và cọc lệch trục rồi cố đóng tiếp.",
+    "Cố ép nổ liên tục trong lớp bùn mà piston không nảy, thay vì nhấc mồi lại.",
+    "Đứng dưới búa đang treo khi giật nổ."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Giải đáp nhanh cho nhà thầu",
+   "cau": [
+    [
+     "Ở bùn yếu búa không nổ thì làm gì?",
+     "Dùng cẩu nhấc giật mồi lại những mét đầu. Nếu lớp bùn dày và lặp lại cả công trình thì cân nhắc búa thủy lực HHP hoặc máy ép tĩnh."
+    ],
+    [
+     "D46 và D50 đóng được cọc nặng tối đa bao nhiêu?",
+     "Theo catalogue 2026 là 15 tấn với D46 và 20 tấn với D50."
+    ],
+    [
+     "Vì sao D36 có cả khổ 330 và 600 mm?",
+     "Để lắp được với giá dẫn hẹp của giàn nhỏ lẫn giá rộng của giàn cỡ trung và lớn."
+    ],
+    [
+     "Năng lượng ghi hai số, lấy số nào?",
+     "Số đầu là nấc nhiên liệu cao, số sau là nấc thấp. Chọn mã sao cho đất và cọc cần gì nằm trong khoảng đó, đừng chỉ nhìn số lớn."
+    ],
+    [
+     "Mũ chụp cọc đặt thế nào?",
+     "Gửi bản vẽ tiết diện đầu cọc, ví dụ vuông 350, 400, 450 hoặc PHC D400 đến D800, để đặt gia công đồng bộ từ nhà máy."
+    ],
+    [
+     "Một ca 8 giờ D36 tốn bao nhiêu dầu?",
+     "Nhân 12,6 lít với số giờ búa nổ thật. Nổ đủ 8 giờ thì tối đa khoảng 101 lít, thực tế ít hơn vì có giờ dựng cọc."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đối chiếu thêm",
+   "link": [
+    [
+     "/products/bua-dong-coc-diesel-starke-d80-d220",
+     "Cọc trên 27 tấn",
+     "Búa diesel STARKE D80 – D220"
+    ],
+    [
+     "/products/bua-dong-coc-thuy-luc-starke-hhp4-hhp14",
+     "Cần chỉnh lực, giảm khói",
+     "Búa thủy lực STARKE HHP4 – HHP14"
+    ],
+    [
+     "/products/gian-dong-coc-chan-buoc-starke-jb120b-jb160f",
+     "Giàn mang búa",
+     "Giàn chân bước STARKE JB120B – JB160F"
+    ],
+    [
+     "/blogs/news/so-sanh-bua-dong-coc-thuy-luc-va-bua-diesel-starke",
+     "Còn phân vân",
+     "Búa diesel hay búa thủy lực"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-chon-bua-dong-coc-starke-theo-duong-kinh-coc",
+     "Chọn theo cọc",
+     "Chọn búa theo đường kính cọc"
+    ],
+    [
+     "/collections/bua-dong-coc-diesel",
+     "Cả nhóm",
+     "Búa đóng cọc diesel STARKE"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Công trình của anh chị dùng cọc gì, nặng bao nhiêu một đoạn?",
+   "phu": "Gửi kèm hồ sơ địa chất và thiết bị nâng đang có. Chúng tôi trả lời mã nên thử và mũ cọc cần đặt.",
+   "ly_do": [
+    "Nhập khẩu, phân phối STARKE, có CO/CQ",
+    "Chọn búa và mũ chụp theo hồ sơ cọc, địa chất",
+    "Cung ứng phụ tùng, đệm giảm chấn, gioăng phớt",
+    "Hỗ trợ lắp đặt tận nơi, giao hàng toàn quốc"
+   ],
+   "tags": "búa đóng cọc diesel STARKE | D36 | D46 | D50 | D62 | búa diesel dạng ống",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

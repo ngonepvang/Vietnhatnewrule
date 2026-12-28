@@ -1,0 +1,322 @@
+{
+ "url": "/products/xe-hyundai-staria-cuu-thuong-thong-so",
+ "type": "product",
+ "id": "1071652018",
+ "breadcrumb": [
+  [
+   "/collections/xe-chuyen-dung",
+   "Xe chuyên dùng"
+  ],
+  "Hyundai Staria cứu thương"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Staria cứu thương: máy dầu số sàn 6 cấp hoặc máy xăng số tự động 8 cấp",
+   "so": [
+    [
+     "5.253",
+     "mm",
+     "Chiều dài tổng thể"
+    ],
+    [
+     "3.273",
+     "mm",
+     "Chiều dài cơ sở"
+    ],
+    [
+     "186",
+     "mm",
+     "Khoảng sáng gầm"
+    ],
+    [
+     "2",
+     "động cơ",
+     "Dầu 2.2 và xăng 3.5"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-hyundai-staria-cuu-thuong-1k__2__24099101f60a482f8dd959f951e3eb53.jpg",
+    "alt": "Khoang bệnh nhân xe Hyundai Staria cứu thương có cáng"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe cứu thương Hyundai Staria</strong> là bản chuyên dùng của Staria, có khoang lái cho tổ lái và khoang bệnh nhân với cáng, oxy, tủ dụng cụ, móc truyền dịch, đèn và còi ưu tiên. Hai cửa trượt hai bên giúp kíp cấp cứu vào từ cả hai phía.",
+    "Xe phù hợp bệnh viện, trung tâm y tế, phòng khám, đơn vị cấp cứu ngoài viện và nhà máy có trạm y tế cần xe chuyển người bệnh."
+   ],
+   "ten_hop": "Nên xem Staria khi",
+   "hop": [
+    "Chạy nội đô, chuyển viện đường nhựa",
+    "Muốn chọn giữa dầu số sàn và xăng tự động",
+    "Cần khoang rộng 2 m bề ngang ngoài",
+    "Cần cửa trượt hai bên"
+   ],
+   "ten_khong": "Cần cân nhắc khi",
+   "khong": [
+    "Ngõ, hầm gửi xe hẹp hoặc thấp hơn kích thước xe",
+    "Đường bùn, ổ gà sâu thường xuyên",
+    "Cần khoang hồi sức lớn với nhiều máy",
+    "Chưa xác định danh mục thiết bị đơn vị mình bắt buộc có"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Máy dầu có mô-men lớn hơn 37% ở một phần ba vòng tua",
+   "doan": [
+    "Trong phố, xe cứu thương liên tục giảm rồi tăng tốc. Lúc đó lực kéo ở vòng tua thấp đáng chú ý hơn công suất đỉnh:"
+   ],
+   "thanh": [
+    {
+     "so": 44,
+     "nhan": "Dầu 2.2",
+     "chu": "44 kg.m ở 1.500 – 2.500 vòng/phút"
+    },
+    {
+     "so": 32,
+     "nhan": "Xăng 3.5",
+     "chu": "32 kg.m ở 4.500 vòng/phút"
+    }
+   ],
+   "sau": [
+    "Máy xăng đổi lại mạnh hơn ở công suất: 240 mã lực so với 177 mã lực, tức hơn khoảng 36%, và đi cùng hộp số tự động 8 cấp nên người lái rảnh tay chân lúc tắc đường. Máy dầu đi với số sàn 6 cấp. Nên cho lái xe của đơn vị chạy thử rồi quyết."
+   ],
+   "nguon": "Tính từ bảng thông số hai động cơ bên dưới."
+  },
+  {
+   "loai": "bang",
+   "h2": "Kích thước và hai động cơ",
+   "ten": "Hyundai Staria cứu thương",
+   "nhom": [
+    [
+     "KÍCH THƯỚC",
+     [
+      [
+       "Tổng thể (D×R×C)",
+       "5.253 × 1.997 × 1.990 mm"
+      ],
+      [
+       "Chiều dài cơ sở",
+       "3.273 mm"
+      ],
+      [
+       "Khoảng sáng gầm",
+       "186 mm"
+      ]
+     ]
+    ],
+    [
+     "BẢN MÁY DẦU",
+     [
+      [
+       "Động cơ",
+       "Diesel R2.2 CRDi"
+      ],
+      [
+       "Công suất",
+       "177 HP / 3.800 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "44 kg.m / 1.500–2.500 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "Số sàn 6 cấp"
+      ],
+      [
+       "Bình nhiên liệu",
+       "75 lít"
+      ]
+     ]
+    ],
+    [
+     "BẢN MÁY XĂNG",
+     [
+      [
+       "Động cơ",
+       "SmartStream G3.5 MPI"
+      ],
+      [
+       "Công suất",
+       "240 HP / 6.000 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "32 kg.m / 4.500 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "Tự động 8 cấp"
+      ],
+      [
+       "Bình nhiên liệu",
+       "85 lít"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ sản phẩm của VietNhatCorp. Đối chiếu lại với hồ sơ của chiếc xe cụ thể khi ký."
+  },
+  {
+   "loai": "goi",
+   "cau": "Đơn vị anh chị cần bản dầu hay xăng, lắp những thiết bị gì? Gửi danh mục để chúng tôi đối chiếu.",
+   "zalo": "Gửi danh mục thiết bị"
+  },
+  {
+   "loai": "anh",
+   "h2": "Đi một vòng quanh xe",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-hyundai-staria-cuu-thuong-1k_fc46e6635c1b4e12bb8b214cb631fd07.jpg",
+     "alt": "Đầu xe Hyundai Staria cứu thương",
+     "h3": "Đầu xe và đèn",
+     "doan": "Đèn halogen, đèn sương mù, đèn tự bật tắt và dải LED chạy ban ngày. Gương chỉnh điện, gập điện. Vành hợp kim 18 inch, khi chọn lốp dự phòng phải đúng cỡ này.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-hyundai-staria-cuu-thuong-1k__1__1fb52b34fab44042b7943c992c8e370e.jpg",
+     "alt": "Cửa trượt bên của xe Hyundai Staria cứu thương đang mở",
+     "h3": "Cửa trượt hai bên",
+     "doan": "Xe đỗ sát lề vẫn còn một phía để lên xuống. Thử mở cửa ở đúng bãi đón của đơn vị xem có vướng cột, bậc thềm không.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-hyundai-staria-cuu-thuong-1k__5__50d0a3c20039495fb2abdd3036bf920c.jpg",
+     "alt": "Đuôi xe Hyundai Staria cứu thương",
+     "h3": "Cửa sau đưa cáng",
+     "doan": "Đẩy cáng thử lên xuống cùng điều dưỡng, xem mép sàn cao bao nhiêu và khóa cáng có chắc khi xe rung.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Trong xe có gì?",
+   "the": [
+    [
+     "Khoang lái",
+     "Vô lăng chỉnh 4 hướng, màn hình TFT 4,2 inch, ghế nỉ, kính ghế lái một chạm, điều hòa chỉnh cơ."
+    ],
+    [
+     "An toàn chủ động",
+     "ABS, phanh đa va chạm, cân bằng điện tử ESC, hỗ trợ khởi hành ngang dốc, phanh đĩa trước và sau."
+    ],
+    [
+     "Thiết bị y tế",
+     "Bình oxy, tủ dụng cụ, móc treo truyền dịch, túi cứu thương."
+    ],
+    [
+     "Tiện ích khoang",
+     "Đèn cho bệnh nhân, thông gió, bộ loa và micro ưu tiên, bình cứu hỏa."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Quy định cần biết với xe cứu thương",
+   "doan": [
+    "Thông tư 27/2017/TT-BYT quy định tiêu chuẩn và sử dụng xe cứu thương. Trong đó có cáng trượt có dây đai và bánh xe, ghế cho nhân viên y tế, sàn chống trơn dễ khử trùng, móc treo dịch truyền, ổ điện 12V, giá tủ cho oxy và thuốc, búa thoát hiểm. Anh chị soát từng mục này trên báo giá và kiểm lại bản văn đang còn hiệu lực lúc lập hồ sơ.",
+    "Đèn quay hoặc chớp màu đỏ và còi ưu tiên phải có giấy phép sử dụng theo pháp luật giao thông đường bộ, chỉ bật khi đang làm nhiệm vụ. Hỏi ai lo thủ tục này trước ngày nhận xe."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Nghiệm thu xe cứu thương, kiểm bốn việc",
+   "cau": [
+    "Đối chiếu số khung, số máy, động cơ với chứng từ.",
+    "Đặt người nằm thử lên cáng, khóa cáng, thử ghế điều dưỡng với tới được đầu bệnh nhân không.",
+    "Mở van oxy, thử ổ 12V với đúng máy đơn vị đang dùng, bật đèn khoang và quạt.",
+    "Kiểm hạn bình cứu hỏa, búa thoát hiểm, bộ đồ sơ cứu và giấy phép đèn còi."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng để xảy ra khi vận hành",
+   "muc": [
+    "Cho xe chạy khi cáng chưa khóa vào sàn.",
+    "Để bình oxy không đai giữ.",
+    "Bật còi, đèn ưu tiên khi không làm nhiệm vụ hoặc giấy phép hết hạn.",
+    "Lắp thêm thiết bị điện công suất lớn vào ổ có sẵn mà không kiểm nguồn."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đặt xe tại Việt Nhật",
+   "doan": [
+    "Số xe mỗi đợt có hạn và giá thay đổi theo thời điểm, anh chị gọi 0918 666 480 để hỏi thời gian giao và giá của đúng bản mình chọn. Công ty tư vấn chọn cấu hình, hỗ trợ vay ngân hàng và làm thủ tục đăng ký, đăng kiểm.",
+    "Đơn vị công lập cần báo giá để lập dự toán thì gửi kèm danh mục thiết bị yêu cầu và thời hạn nộp hồ sơ."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nhóm xe chuyên dùng khác",
+   "link": [
+    [
+     "/collections/xe-chuyen-dung",
+     "Cả nhóm",
+     "Xe chuyên dùng"
+    ],
+    [
+     "/collections/xe-hyundai",
+     "Cùng hãng",
+     "Xe Hyundai"
+    ],
+    [
+     "/collections/xe-cuu-ho-giao-thong",
+     "Ứng cứu trên đường",
+     "Xe cứu hộ giao thông"
+    ],
+    [
+     "/collections/xe-chua-chay-cuu-hoa",
+     "Đội ứng cứu nhà máy",
+     "Xe chữa cháy, cứu hỏa"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Đơn vị y tế hay hỏi",
+   "cau": [
+    [
+     "Staria cứu thương có số tự động không?",
+     "Có ở bản máy xăng 3.5, hộp số 8 cấp. Bản máy dầu 2.2 dùng số sàn 6 cấp."
+    ],
+    [
+     "Xe dài và cao bao nhiêu?",
+     "Dài 5.253 mm, rộng 1.997 mm, cao 1.990 mm. Đo cửa nhà xe và mái đón trước, tính cả đèn trên nóc nếu lắp thêm."
+    ],
+    [
+     "Gầm 186 mm đi đường quê được không?",
+     "Đường bê tông, đá dăm đi được. Chỗ ngập sâu hay sống trâu cao thì nên đi khảo sát tuyến."
+    ],
+    [
+     "Bình nhiên liệu bao nhiêu lít?",
+     "Bản dầu 75 lít, bản xăng 85 lít."
+    ],
+    [
+     "Có thêm máy sốc tim, máy thở được không?",
+     "Được hay không tùy chỗ đặt, giá đỡ và nguồn điện. Gửi mã máy để kiểm trước."
+    ],
+    [
+     "Giá bao nhiêu?",
+     "Giá thay đổi theo bản máy, trang bị và đợt xe. Liên hệ để nhận báo giá."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Chọn bản máy và danh mục thiết bị trước",
+   "phu": "Có hai thông tin đó, báo giá mới sát nhu cầu.",
+   "ly_do": [
+    "Tư vấn chọn bản dầu hay xăng",
+    "Đối chiếu trang bị theo yêu cầu đơn vị",
+    "Hỗ trợ vay ngân hàng",
+    "Làm thủ tục đăng ký, đăng kiểm"
+   ],
+   "tags": "xe cứu thương Hyundai Staria | Hyundai Staria cứu thương | xe cấp cứu Staria máy dầu",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

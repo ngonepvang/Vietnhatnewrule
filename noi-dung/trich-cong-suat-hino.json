@@ -1,0 +1,304 @@
+{
+ "url": "/products/trich-cong-suat-hino",
+ "type": "product",
+ "id": "1070001436",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-phu-kien",
+   "Phụ tùng - phụ kiện"
+  ],
+  "PTO xe Hino"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Lấy lực từ hộp số xe Hino để quay bơm cho cẩu, ben, bồn và xe môi trường",
+   "so": [
+    [
+     "500–1.500",
+     "USD",
+     "Khoảng giá tham khảo"
+    ],
+    [
+     "3",
+     "nhóm",
+     "XZU/WU, FC/FG, FM/FL"
+    ],
+    [
+     "700",
+     "USD",
+     "Độ chênh giá ở nhóm xe nhẹ"
+    ],
+    [
+     "6",
+     "loại",
+     "PTO trên bảng ảnh"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/coc-trich-luc-pto_b3336cff9f374a94b84a5520c150984d.png",
+    "alt": "Bảng ảnh sáu mẫu bộ trích công suất cho hộp số xe Hino"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Bộ trích công suất PTO xe Hino</strong> (dân nghề gọi là cóc trích lực) gắn ở hộp số, chuyển một phần lực của động cơ sang bơm thủy lực hoặc thiết bị phụ. Nhờ nó, một chiếc Hino chở hàng mới làm được việc của xe cẩu, xe ben, xe bồn nhiên liệu, xe ép rác hay xe hút chất thải.",
+    "Đặt hàng theo hộp số, không theo chữ trên cửa cabin. Hai xe cùng dòng XZU hay FC có thể khác hộp số, và cóc của xe này không bắt vừa xe kia."
+   ],
+   "ten_hop": "Gửi đủ để tra đúng",
+   "hop": [
+    "Ảnh tem hộp số",
+    "Đời xe và số khung đọc cho kỹ thuật",
+    "Thiết bị sẽ kéo: cẩu, ben, bơm bồn, ép rác",
+    "Ảnh bơm đang dùng nếu thay cóc cũ"
+   ],
+   "ten_khong": "Chưa nên đặt khi",
+   "khong": [
+    "Chỉ biết là xe Hino 5 tấn",
+    "Định dùng cóc tháo từ xe hãng khác",
+    "Bơm yếu nhưng chưa kiểm dầu, lọc dầu",
+    "Chưa biết vị trí lắp bên nào còn chỗ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Xe nhẹ Hino: hai đầu giá cóc cách nhau 700 USD, xe trung chỉ 100 USD",
+   "doan": [
+    "Bảng giá tham khảo cho thấy độ chênh giữa các nhóm rất khác nhau. Lấy mức cao trừ mức thấp:"
+   ],
+   "thanh": [
+    {
+     "so": 700,
+     "nhan": "XZU, WU",
+     "chu": "500 tới 1.200 USD, chênh 700 USD"
+    },
+    {
+     "so": 200,
+     "nhan": "FM, FL",
+     "chu": "1.300 tới 1.500 USD, chênh 200 USD"
+    },
+    {
+     "so": 100,
+     "nhan": "FC, FG",
+     "chu": "1.200 tới 1.300 USD, chênh 100 USD"
+    }
+   ],
+   "sau": [
+    "Với xe tải nhẹ, câu \"cóc Hino XZU giá bao nhiêu\" chưa trả lời được: PTO dọc hay PTO ngang, hàng chính hãng, OEM hay thay thế làm con số đổi hơn hai lần. Hãy đòi báo giá ghi rõ mã hàng, xuất xứ và đã gồm công lắp hay chưa."
+   ],
+   "nguon": "Tính từ bảng giá tham khảo theo dòng xe ở dưới."
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp tem hộp số chiếc Hino gửi sang, chúng tôi tra loại cóc rồi mới báo giá.",
+   "zalo": "Gửi tem hộp số Hino"
+  },
+  {
+   "loai": "bang",
+   "h2": "Dòng Hino nào đi với loại cóc nào?",
+   "ten": "PTO theo dòng xe Hino",
+   "nhom": [
+    [
+     "TẢI NHẸ",
+     [
+      [
+       "Hino XZU, WU",
+       "PTO dọc hoặc PTO ngang"
+      ],
+      [
+       "Giá tham khảo",
+       "Khoảng 500 – 1.200 USD"
+      ]
+     ]
+    ],
+    [
+     "TẢI TRUNG",
+     [
+      [
+       "Hino FC, FG",
+       "PTO cho cẩu hoặc bồn"
+      ],
+      [
+       "Giá tham khảo",
+       "Khoảng 1.200 – 1.300 USD"
+      ]
+     ]
+    ],
+    [
+     "XE 3 CHÂN",
+     [
+      [
+       "Hino FM, FL",
+       "PTO tải nặng: ben, xe môi trường"
+      ],
+      [
+       "Giá tham khảo",
+       "Khoảng 1.300 – 1.500 USD"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Giá để tham khảo, đổi theo công suất, xuất xứ và công tháo lắp, căn chỉnh.",
+   "sau": [
+    "Bốn thứ kéo giá lên xuống: thương hiệu (hàng Nhật chính hãng cao hơn hàng thay thế), công suất tải mà cóc phải chịu, xuất xứ (nhập khẩu, OEM hay chính hãng) và chi phí lắp."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Đọc bảng mẫu và nhìn con cóc",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/pto_hino_chinh_hang__1__fba27d50d7674b449394644985109ebd.png",
+     "alt": "Thân bộ trích công suất với mặt bích và bánh răng",
+     "h3": "Mặt bích và bánh răng",
+     "doan": "Bánh răng của cóc ăn khớp thẳng với bánh răng trong hộp số. Số răng hay mô-đun lệch một chút là kêu rít ngay khi đóng. Mặt bích phải phẳng, lắp kèm gioăng mới để không rỉ dầu hộp số.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/pto_hino_chinh_hang__2__96324d5d104a4da2b338c986ecf6017e.png",
+     "alt": "Bộ trích công suất nhìn vào phần bên trong",
+     "h3": "Phần trong của cóc",
+     "doan": "Cụm gài nằm trong vỏ. Đóng cóc mà đèn báo sáng nhưng bơm không quay thì kiểm đường điều khiển và cơ cấu gài trước khi nghĩ tới bơm.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ],
+   "doan": "Bảng ảnh đầu trang ghi mấy cặp để đối chiếu nhanh: MYY5S với XZU720, LX06S và MF06S với FC, M550 với WU342L, EATON8209 với FM, cùng một loại gắn liền bơm. Coi đó là gợi ý, tem hộp số trên xe mới quyết định."
+  },
+  {
+   "loai": "chu",
+   "h2": "Lắp xong chạy thử thế nào?",
+   "doan": [
+    "Đỗ chỗ phẳng, kéo phanh tay, cần số về 0. Đạp côn, đóng PTO, nhả côn từ từ rồi nghe tiếng ở hộp số. Cho bơm chạy không tải vài phút trước khi nâng thử.",
+    "Sau đó chui xuống xem quanh mặt bích và đầu bơm có vệt dầu không, rồi kiểm lại mức dầu hộp số. Vài ngày đầu nên nhìn lại một lần nữa vì gioăng và bu lông có thể cần siết kiểm tra.",
+    "Tại Việt Nhật, kỹ thuật viên quen xe Hino lắp theo quy chuẩn nhà máy, có bảo hành và hỗ trợ sau bán. Cóc Hino chính hãng Nhật Bản được bảo hành theo xe; khách mua xe tại công ty được giá ưu đãi."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Cóc làm việc khác nhau ra sao theo thiết bị?",
+   "the": [
+    [
+     "Cẩu trên FC, FG",
+     "Đóng cóc trước khi ra chân chống. Cần chậm đều ở mọi thao tác thì xem lưu lượng bơm và vòng tua."
+    ],
+    [
+     "Ben trên FM, FL",
+     "Chỉ đóng lúc nâng hạ thùng. Chạy đường mà còn gài là bơm quay không công tới hỏng."
+    ],
+    [
+     "Bồn nhiên liệu",
+     "Ở khu vực xăng dầu, hỏi kỹ yêu cầu phòng cháy cho đường dây và công tắc điều khiển."
+    ],
+    [
+     "Ép rác, hút chất thải",
+     "Đóng cắt nhiều lần trong ca, nên kiểm cơ cấu gài và ống hơi hoặc dây điện đều đặn."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi chốt báo giá cóc Hino, hỏi lại",
+   "cau": [
+    "Mã cóc trên báo giá có khớp mã hộp số trên tem không?",
+    "Đầu ra bắt được bơm đang có, hay phải thay cả bơm?",
+    "Giá đã gồm công lắp, gioăng, công tắc và dây chưa?",
+    "Bảo hành bao lâu, lỗi rỉ dầu ở mặt bích tính cho ai?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Mấy thói quen làm mẻ răng cóc",
+   "muc": [
+    "Gài cóc không đạp côn hết.",
+    "Đóng khi xe còn đang trôi.",
+    "Đạp ga cao để bơm chạy nhanh hơn mức thiết bị cần.",
+    "Thấy tiếng rít mà vẫn cố làm cho xong chuyến."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Phụ tùng và xe Hino liên quan",
+   "link": [
+    [
+     "/products/bo-trich-cong-suat",
+     "Xe hãng khác",
+     "Bộ trích công suất PTO xe tải"
+    ],
+    [
+     "/blogs/news/cach-chon-pto-theo-hop-so",
+     "Tự tra",
+     "Cách chọn PTO theo hộp số"
+    ],
+    [
+     "/products/ban-bom-ben-hyva-thuy-luc",
+     "Đi cùng cóc",
+     "Bơm ben Hyva"
+    ],
+    [
+     "/products/bom-thuy-luc-cho-xe-tai-cau-gan-cau",
+     "Cho xe cẩu",
+     "Bơm thủy lực xe tải gắn cẩu"
+    ],
+    [
+     "/products/hino-fl8jw-gan-cau-scs746l-8-tan",
+     "Xe Hino đã lắp cẩu",
+     "Hino FL8JW gắn cẩu Soosan SCS746L"
+    ],
+    [
+     "/products/hino-xzu730-cau-unic-3-tan-5-dot-urv345",
+     "Hino tải nhẹ",
+     "Hino XZU730 gắn cẩu Unic URV345"
+    ],
+    [
+     "/collections/phu-tung-phu-kien",
+     "Xem thêm",
+     "Phụ tùng, phụ kiện xe chuyên dùng"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ xe Hino hay thắc mắc",
+   "cau": [
+    [
+     "PTO Hino giá bao nhiêu?",
+     "Thường khoảng 500 tới 1.500 USD theo dòng xe, công suất và xuất xứ. Muốn số chính xác phải có mã hộp số."
+    ],
+    [
+     "Cóc PTO nằm ở đâu trên xe?",
+     "Thường ở hộp số, có loại gắn bên hông động cơ."
+    ],
+    [
+     "PTO dọc và PTO ngang khác gì?",
+     "Khác hướng lắp và hướng đầu ra so với hộp số. Chọn theo cửa chờ trên hộp số và chỗ trống để đặt bơm."
+    ],
+    [
+     "Hino 500 dùng cóc nào?",
+     "Hino 500 gồm nhiều mã FC, FG, FM, FL với hộp số khác nhau, nên tra theo từng tem. Đừng đặt theo tên dòng 500."
+    ],
+    [
+     "Cóc kêu to sau khi thay có sao không?",
+     "Nên dừng và kiểm khe hở lắp, gioăng đệm, mức dầu. Tiếng rít hay gõ lạ không tự hết."
+    ],
+    [
+     "Tự lắp cóc được không?",
+     "Thợ quen hộp số làm được, nhưng sai khe hở là hỏng cả hộp số. Nên giao xưởng có kinh nghiệm xe Hino."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Có tem hộp số thì tra được cóc",
+   "phu": "Kèm tên thiết bị cần kéo để chọn luôn bơm cho khớp.",
+   "ly_do": [
+    "Tra theo hộp số trước khi báo giá",
+    "Kỹ thuật viên am hiểu xe Hino",
+    "Lắp đúng quy chuẩn, hỗ trợ sau bán",
+    "Bảo hành rõ ràng"
+   ],
+   "tags": "bộ trích công suất PTO xe Hino | cóc trích lực Hino | PTO Hino XZU | PTO Hino FC FG FM",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

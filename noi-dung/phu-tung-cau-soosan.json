@@ -1,0 +1,427 @@
+{
+ "url": "/products/phu-tung-cau-soosan",
+ "type": "product",
+ "id": "1070018404",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-phu-kien",
+   "Phụ tùng - phụ kiện"
+  ],
+  "Phụ tùng cẩu Soosan"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Tìm chi tiết cẩu Soosan theo hệ thống, tra mã theo model và số serial",
+   "so": [
+    [
+     "5",
+     "hệ thống",
+     "Quay toa, chân, cần, tời, thủy lực"
+    ],
+    [
+     "2–20",
+     "tấn",
+     "Dải dòng SCS thường gặp"
+    ],
+    [
+     "15–30",
+     "ngày",
+     "Hàng nhập theo lô"
+    ],
+    [
+     "2",
+     "thông tin",
+     "Model và số serial để tra mã"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/phu-tung-cau-soosan__2__12f7733e32074692b96e3374558d3dca.jpg",
+    "alt": "Mô tơ thủy lực dùng cho cẩu Soosan"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Phụ tùng cẩu Soosan</strong> là chi tiết thay thế cho cẩu thủy lực Soosan Hàn Quốc gắn trên xe tải, từ xy lanh, van, mô tơ, hộp giảm tốc tới móc cẩu. VietNhatCorp nhập trực tiếp từ Hàn Quốc và giao toàn quốc.",
+    "Trang này là chỗ khoanh vùng: triệu chứng thuộc hệ nào, cần gửi gì để tra mã, đợi bao lâu. Áp dụng cho cả cẩu mới lẫn cẩu đã qua sử dụng đang chạy trong nước."
+   ],
+   "ten_hop": "Gọi ngay khi",
+   "hop": [
+    "Cần hoặc chân chống tự tụt",
+    "Móc có vết nứt, biến dạng",
+    "Dầu rò ở cổ xy lanh, đầu ống",
+    "Toa quay giật hoặc kêu lạ"
+   ],
+   "ten_khong": "Không dùng đồ Soosan khi",
+   "khong": [
+    "Cẩu là Kanglim hoặc Dongyang",
+    "Cẩu Tadano, Unic của Nhật",
+    "Cẩu Trung Quốc cùng cỡ tải",
+    "Chi tiết chỉ giống hình, chưa đối chiếu mã"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Dòng SCS trải từ 2 tới 20 tấn, chênh nhau 10 lần",
+   "doan": [
+    "Cùng một chữ Soosan nhưng máy nhỏ nhất và máy lớn nhất cách nhau xa như vậy, nên tên hãng chưa đủ để chọn hàng. Mức tải các dòng gặp nhiều:"
+   ],
+   "thanh": [
+    {
+     "so": 2,
+     "nhan": "SCS263",
+     "chu": "2 tấn"
+    },
+    {
+     "so": 3,
+     "nhan": "SCS334",
+     "chu": "3 tấn"
+    },
+    {
+     "so": 5,
+     "nhan": "SCS524",
+     "chu": "5 tấn"
+    },
+    {
+     "so": 7,
+     "nhan": "SCS746",
+     "chu": "7 tấn"
+    },
+    {
+     "so": 10,
+     "nhan": "SCS867, SCS1015LS",
+     "chu": "10 tấn"
+    },
+    {
+     "so": 20,
+     "nhan": "SCS2016",
+     "chu": "tới 20 tấn"
+    }
+   ],
+   "sau": [
+    "Ngay trong một mức tải cũng có nhiều đời. Hai cẩu cùng ghi 7 tấn vẫn có thể khác mã xy lanh, van hay hộp giảm tốc. Đọc nameplate, đừng đọc số tấn."
+   ],
+   "nguon": "Mức tải theo tên dòng, không phải sức nâng ở mọi tầm với; sức nâng thật xem biểu đồ tải của cẩu."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Dòng cẩu và loại xe hay lắp",
+   "ten": "Dòng Soosan SCS thường gặp",
+   "cot": [
+    "Dòng",
+    "Mức tải",
+    "Thường lắp cho"
+   ],
+   "hang": [
+    [
+     "SCS263",
+     "2 tấn",
+     "Xe tải nhỏ"
+    ],
+    [
+     "SCS334",
+     "3 tấn, cần 4 đốt",
+     "Xe tải 5 tấn"
+    ],
+    [
+     "SCS524",
+     "5 tấn",
+     "Xe tải 7–8 tấn"
+    ],
+    [
+     "SCS746",
+     "7 tấn",
+     "Xe tải 10–12 tấn"
+    ],
+    [
+     "SCS867, SCS1015LS",
+     "10 tấn",
+     "Xe tải lớn"
+    ],
+    [
+     "SCS1616, SCS2016",
+     "16–20 tấn",
+     "Công trình lớn, điện lực"
+    ]
+   ],
+   "nguon": "Theo dải cẩu VietNhatCorp đang lắp và phục vụ.",
+   "sau": [
+    "Xe hoàn chỉnh dùng các dòng này, từ SCS334 tới SCS1516S, có ở <a href=\"https://vietnhatcorp.net/collections/cau-soosan\">danh mục xe tải gắn cẩu Soosan</a>."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp nameplate và chi tiết hỏng gửi Zalo, chúng tôi tra mã và báo luôn hàng phải đợi bao lâu.",
+   "zalo": "Gửi ảnh nameplate"
+  },
+  {
+   "loai": "bang",
+   "h2": "Triệu chứng nằm ở hệ nào?",
+   "ten": "Phụ tùng cẩu Soosan theo năm hệ thống",
+   "nhom": [
+    [
+     "QUAY TOA",
+     [
+      [
+       "Chi tiết",
+       "Mâm quay toa, hộp giảm tốc quay, mô tơ quay"
+      ],
+      [
+       "Dấu hiệu",
+       "Quay giật, kêu lạ, rung khi mang tải"
+      ]
+     ]
+    ],
+    [
+     "CHÂN CHỐNG",
+     [
+      [
+       "Chi tiết",
+       "Xy lanh đứng trước và sau, xy lanh ra vào chân, van chống tụt"
+      ],
+      [
+       "Dấu hiệu",
+       "Chân tụt dần, xe nghiêng, rò dầu cổ xy lanh"
+      ]
+     ]
+    ],
+    [
+     "CẦN",
+     [
+      [
+       "Chi tiết",
+       "Xy lanh nâng cần, xy lanh ra cần, đốt cần, van cân bằng"
+      ],
+      [
+       "Dấu hiệu",
+       "Treo tải thì cần tụt, ra vào chậm hoặc giật, xước đốt"
+      ]
+     ]
+    ],
+    [
+     "TỜI",
+     [
+      [
+       "Chi tiết",
+       "Mô tơ tời, hộp giảm tốc tời, móc cẩu"
+      ],
+      [
+       "Dấu hiệu",
+       "Kéo yếu, tải trôi khi dừng, móc nứt hoặc méo"
+      ]
+     ]
+    ],
+    [
+     "THỦY LỰC",
+     [
+      [
+       "Chi tiết",
+       "Bơm, thùng dầu, trích công suất PTO"
+      ],
+      [
+       "Dấu hiệu",
+       "Mọi thao tác cùng chậm, dầu nóng nhanh, bơm rít"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Dấu hiệu để khoanh vùng, chưa thay cho việc kiểm máy.",
+   "sau": [
+    "Mâm quay toa có trang riêng kèm cách tra mã: <a href=\"https://vietnhatcorp.net/products/mam-quay-toa-soosan\">mâm quay toa cẩu Soosan</a>."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Vài nhóm chi tiết hay thay",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/phu-tung-cau-soosan__6__6449d7c9e1cf476cac32a5811802f48e.jpg",
+     "alt": "Xy lanh thủy lực nhiều loại cho cẩu Soosan",
+     "h3": "Xy lanh",
+     "doan": "Nhìn giống nhau nhưng khác đường kính, hành trình và kiểu đầu lắp. Cẩu làm công trình theo ca thường phải để ý xy lanh nâng cần và van cân bằng trước hết, vì hai thứ này quyết định cần có giữ được tải hay không."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/phu-tung-cau-soosan__1__9d4779ec19b5417eba91bcc42936ed40.jpg",
+     "alt": "Xy lanh và ruột xy lanh đã tháo rời",
+     "h3": "Phớt, ruột xy lanh",
+     "doan": "Rò ở cổ chưa chắc phải thay cả cây. Tháo ra xem ty có xước, cong không. Ty lành thì thay phớt, gioăng đúng chủng loại; ty rỗ thì phớt mới cũng nhanh rách."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/phu-tung-cau-soosan__3__08437f5686aa4f278bb3b85cb8e8460f.jpg",
+     "alt": "Mâm quay toa cẩu Soosan",
+     "h3": "Hệ quay toa",
+     "doan": "Dịch vụ cho thuê cẩu xoay toa và ra vào cần liên tục nên mòn theo giờ nhanh hơn dự tính. Chi tiết chọn mâm và đặt mã xem ở trang mâm quay toa."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Vì sao đừng mua theo hình dáng?",
+   "doan": [
+    "Van hay xy lanh gần đúng vẫn bắt vít được, nhưng áp làm việc lệch kéo bơm và mô tơ chịu tải bất thường. Phần hỏng lan thường tốn hơn nhiều khoản tiết kiệm lúc mua.",
+    "Van chống tụt chân và van cân bằng giữ tải khi mất áp. Hai món này cùng móc cẩu là chi tiết an toàn, không thay bằng hàng không rõ nguồn gốc."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Chuẩn bị gì để báo giá đúng ngay lần đầu?",
+   "cau": [
+    "Ảnh nameplate trên thân cẩu, đọc rõ model và serial.",
+    "Ảnh chi tiết cũ, đặt cạnh thước để thấy kích thước.",
+    "Mô tả lỗi: xảy ra khi nào, nguội hay nóng máy, có tải hay không.",
+    "Cẩu mua mới hay nhập bãi, đã từng thay gì, và anh chị cần xe chạy lại trước ngày nào."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Đợi hàng nhập thì xe nằm bao lâu?",
+   "doan": "Chi tiết phải nhập theo lô mất khoảng 15 tới 30 ngày. Mốc được xác nhận trước khi nhận cọc.",
+   "thanh": [
+    {
+     "so": 30,
+     "nhan": "30 ngày",
+     "chu": "đầu trên của thời gian nhập lô"
+    },
+    {
+     "so": 15,
+     "nhan": "15 ngày",
+     "chu": "đầu dưới"
+    }
+   ],
+   "sau": [
+    "Biết trước thì còn thuê xe thay hoặc dời lịch. Đừng tháo cẩu nằm bãi trước khi hỏi hàng."
+   ],
+   "nguon": "Thời gian đặt hàng từ Hàn Quốc theo VietNhatCorp."
+  },
+  {
+   "loai": "the",
+   "h2": "Đi kèm chi tiết thay",
+   "the": [
+    [
+     "Dầu và mỡ",
+     "Đổi cùng lúc với chi tiết thủy lực để mạt cũ không đi vào hệ mới."
+    ],
+    [
+     "Phớt, gioăng",
+     "Đúng chủng loại, chặn bụi, mạt kim loại và rò dầu."
+    ],
+    [
+     "Bu lông cấp bền cao",
+     "Xác nhận cỡ và cấp bền khi đặt, nhất là bu lông hệ quay toa; xin kèm mô-men siết."
+    ],
+    [
+     "Lắp tại chỗ",
+     "Đội kỹ thuật lắp và hướng dẫn vận hành khi khách yêu cầu, hỗ trợ khoanh lỗi qua điện thoại trước khi tháo."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lắp sai thì đồ mới cũng hỏng",
+   "muc": [
+    "Siết bu lông theo cảm tay, không theo mô-men.",
+    "Thay bơm mà không vệ sinh thùng và đường dầu.",
+    "Kê tải thử ngay khi chưa xả khí.",
+    "Tự hàn đắp đốt cần hay đổi kết cấu cẩu: việc này phát sinh hồ sơ cải tạo và đăng kiểm lại."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Ai đang đứng sau kho phụ tùng này?",
+   "doan": [
+    "VietNhatCorp vừa cung cấp phụ tùng vừa đóng xe tải gắn cẩu Soosan trên nền Isuzu, Hino, Dongfeng, Chenglong, FAW, có xưởng và đội kỹ thuật riêng, đội ngũ trên 10 năm kinh nghiệm. Nên khi mô tả lỗi, người nghe máy là người đã lắp loại cẩu đó.",
+    "Cẩu đời trước, cẩu nhập bãi chưa phải hết đường tìm đồ: nhiều chi tiết dùng chung với các đời đang lắp mới."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Trang chi tiết và bài đọc thêm",
+   "link": [
+    [
+     "/products/mam-quay-toa-soosan",
+     "Hệ quay toa",
+     "Mâm quay toa cẩu Soosan"
+    ],
+    [
+     "/products/bom-thuy-luc-cho-xe-tai-cau-gan-cau",
+     "Hệ thủy lực",
+     "Bơm thủy lực xe tải gắn cẩu"
+    ],
+    [
+     "/products/chan-chong-sau",
+     "Hệ chân chống",
+     "Chân chống thủy lực"
+    ],
+    [
+     "/collections/mam-quay-toa-xe-tai-gan-cau",
+     "Hãng cẩu khác",
+     "Mâm quay toa xe tải gắn cẩu"
+    ],
+    [
+     "/blogs/news/quy-trinh-lap-dat-bao-duong-mam-quay-toa-cau",
+     "Bảo dưỡng",
+     "Quy trình lắp và bảo dưỡng mâm quay toa"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Thủ tục",
+     "Pháp lý và đăng kiểm xe tải gắn cẩu"
+    ],
+    [
+     "/pages/cau-soosan",
+     "Đọc mã máy",
+     "Cẩu Soosan là gì, đọc mã SCS"
+    ],
+    [
+     "/collections/cau-soosan",
+     "Xe hoàn chỉnh",
+     "Xe tải gắn cẩu Soosan"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp khi thay đồ cẩu Soosan",
+   "cau": [
+    [
+     "Không đọc được model trên tem thì làm sao?",
+     "Chụp nguyên tấm nameplate, thân cẩu và chi tiết cần thay gửi qua Zalo 0918 666 480. Chỉ có số tấn thì chưa tra được."
+    ],
+    [
+     "Cẩu nhập bãi có còn phụ tùng không?",
+     "Nhiều chi tiết đời trước dùng chung với đời mới nên vẫn tra được mã. Cần đối chiếu từng món."
+    ],
+    [
+     "Phải đợi bao lâu?",
+     "Hàng nhập theo lô khoảng 15 tới 30 ngày, xác nhận trước khi nhận cọc."
+    ],
+    [
+     "Đồ Soosan lắp sang Kanglim được không?",
+     "Không. Ba hãng Hàn Quốc Soosan, Kanglim, Dongyang thiết kế chi tiết khác nhau."
+    ],
+    [
+     "Thay xong có phải đăng kiểm lại?",
+     "Thay chi tiết tương đương để phục hồi là bảo dưỡng. Đổi kết cấu cẩu hoặc nâng mức tải mới phải làm hồ sơ cải tạo."
+    ],
+    [
+     "Bên bạn có đến lắp không?",
+     "Có hỗ trợ lắp đặt và hướng dẫn vận hành tận nơi khi khách yêu cầu."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Gửi model, serial và ảnh chỗ hỏng",
+   "phu": "Chúng tôi tra mã, nói rõ thời gian chờ rồi mới nhận cọc.",
+   "ly_do": [
+    "Nhập trực tiếp từ Soosan Hàn Quốc",
+    "Tra mã theo model và serial trước khi báo giá",
+    "Có xưởng và đội kỹ thuật lắp cẩu",
+    "Hỗ trợ lắp đặt, hướng dẫn vận hành"
+   ],
+   "tags": "phụ tùng cẩu Soosan | xy lanh cẩu Soosan | van chống tụt cẩu | tời cẩu Soosan",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
