@@ -212,3 +212,11 @@ Cẩu bánh lốp mới, xe gắn cẩu XCMG (28/12, đêm):
 - M3 200HP GSQS125-5: thiếu thùng, tự trọng, tải chở.
 - QY30K5C giá tham khảo 3,3 tỷ, QY30K5H ô giá 3,4 tỷ: còn đúng không. Cần catalogue đúng mã của hai xe này và của RT100 (link cũ là file XCA130, đã gỡ).
 - XCA2600: bảng trong catalogue ghi "500 t" và 50.960 kN.m, không khớp tên 2.600 tấn; bài không nêu bán kính của mức 2.600 tấn.
+
+Đầu kéo gắn cẩu gập (28/12, đêm):
+- PK32080: catalogue và trang Palfinger ghi nâng tối đa 8.500 kg, bản C 8.100 kg ở 3,6 m. Hồ sơ cũ ghi 12.000 kg ở 2 m. Sáu trang đã theo catalogue, "12 tấn" giải thích là tên gọi. Trang Hino FM8JN7A gắn PK32080 còn 12.000 kg và 6.660 kg ở 4,4 m, cần sửa cho khớp.
+- Howo 420HP gắn PK32080C: tải mâm 9.350 kg, kéo theo 26.714 kg tính ngược ra xe nặng 14.520 kg, cao bất thường; cần giấy chứng nhận.
+- FAW JH6: 38.420 kg là của cả đoàn hay phần kéo theo. UD Quester: chưa có tải mâm được phép.
+- Shacman S6000 gắn K268: cần bảng tải K268, tự trọng, tải mâm, tải kéo.
+- Giá đang ghi: Daewoo CL4TF 3 tỷ, FAW J6P 2,39 tỷ. Còn đúng không.
+- Bỏ tên "Môi trường Bình Dương" khỏi trang Isuzu Giga; khách thật thì báo.
