@@ -1,6 +1,12 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 28/12/2026, 22:26 tới 22:40. Tiếp "Làm luôn đi"
+- Đăng 33 trang: 10 đầu kéo gắn cẩu gập, 12 cẩu bánh xích cũ, 11 cẩu bánh lốp cũ. Đã mở trang thật kiểm: mã 200, link và ảnh không hỏng. Tên trang giữ nguyên.
+- Sửa Hino FM8JN7A gắn PK32080 theo catalogue Palfinger (8.500 kg cho dòng máy; bản C 8.100 kg ở 3,6 m, 6.600 kg ở 4,4 m), bỏ câu "12.000 kg ở 2,0 m".
+- Câu hỏi mới cho chủ web: mục "Cẩu cũ, 23 trang" trong 03-CHO-CHU-WEB.md.
+- Đang làm: 36 trang sản phẩm mạnh (danh sách trong 02-VIEC-CON-LAI.csv). Làm kỹ từng trang, giữ tên trang và cụm từ khách đang tìm. Xong thì tới blog, danh mục, trang tĩnh.
+
 ## 28/12/2026, 22:23. Lập hồ sơ bàn giao
 - Chủ web yêu cầu: lưu lịch sử vào `H:\My Drive\Claude AGent`, sau mỗi lệnh đọc lại và cập nhật, để AI khác làm tiếp được khi hết hạn mức.
 - Đã làm: tạo bộ hồ sơ này.
