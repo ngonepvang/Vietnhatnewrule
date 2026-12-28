@@ -1,0 +1,432 @@
+{
+ "url": "/products/may-xuc-dao-dien-xcmg-xe215ev",
+ "type": "product",
+ "id": "1074102799",
+ "breadcrumb": [
+  [
+   "/collections/xe-tai-dien-viet-nam",
+   "Xe tải điện"
+  ],
+  "Máy xúc đào điện XCMG XE215EV"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cùng một bộ pin, có người đào được 8 giờ, có người chỉ 5 giờ",
+   "so": [
+    [
+     "422,87",
+     "kWh",
+     "Pin LFP, làm mát bằng chất lỏng"
+    ],
+    [
+     "23,5",
+     "tấn",
+     "Trọng lượng làm việc"
+    ],
+    [
+     "149",
+     "kN",
+     "Lực đào gầu"
+    ],
+    [
+     "1,5",
+     "giờ",
+     "Sạc nhanh ở 247 kW"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Máy xúc đào điện XCMG XE215EV</strong> là máy bánh xích 23,5 tấn chạy bằng pin, không kéo theo dây điện. Gầu tiêu chuẩn 1,05 khối, quen gọi là máy 1,1 khối. Đào sâu 6,68 m, với xa 9,94 m, sức đào ngang máy dầu cùng cỡ.",
+    "Phần đáng bàn không phải sức đào mà là điện. Máy hết pin giữa ca thì cả đoàn xe ben đứng chờ. Bài này tính giúp anh chị một ngày ăn bao nhiêu kWh, cắm trụ nào, nghỉ lúc nào."
+   ],
+   "ten_hop": "Chỗ máy điện thắng",
+   "ten_khong": "Chỗ máy dầu vẫn hơn",
+   "hop": [
+    "Hầm, tầng hầm, kho kín không được xả khói",
+    "Đào móng gần khu dân cư, bệnh viện, trường học",
+    "Bãi liệu, mỏ có sẵn trạm điện lớn"
+   ],
+   "khong": [
+    "Công trường vùng xa, chưa có điện 3 pha",
+    "Việc chuyển chỗ liên tục, mỗi nơi vài ngày",
+    "Làm ba ca liền không có giờ nghỉ để sạc"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "5 giờ hay 8 giờ? Chênh nhau 32 kWh mỗi giờ",
+   "doan": [
+    "Thời gian làm việc một lần sạc nằm trong khoảng 5 đến 8 giờ. Chia dung lượng pin cho hai mốc ấy sẽ thấy máy ăn điện khác nhau thế nào:"
+   ],
+   "thanh": [
+    {
+     "so": 84.6,
+     "nhan": "khoảng 85 kWh mỗi giờ",
+     "chu": "hết pin sau 5 giờ, đào đất cứng, xúc liên tục"
+    },
+    {
+     "so": 52.9,
+     "nhan": "khoảng 53 kWh mỗi giờ",
+     "chu": "hết pin sau 8 giờ, xúc đất tơi, có lúc chờ xe"
+    }
+   ],
+   "sau": [
+    "Người lái quyết định phần lớn khoảng chênh ấy. Gầu mòn răng, cắm quá sâu, quay toa 180 độ thay vì 90 độ đều kéo số kWh lên. Mài răng gầu và xếp chỗ đỗ xe ben gần hơn có khi thêm được cả giờ làm.",
+    "Khi xem máy, đừng hỏi “chạy được mấy tiếng”. Hỏi “một giờ đào loại đất của tôi hết bao nhiêu kWh”, rồi nhìn đồng hồ pin mà kiểm."
+   ],
+   "nguon": "Phép chia 422,87 kWh cho 5 và 8 giờ, coi như dùng hết pin. Thực tế nên chừa lại một phần pin nên thời gian ngắn hơn."
+  },
+  {
+   "loai": "goi",
+   "cau": "Đất nhà anh chị thuộc loại nào, mỗi ngày đào bao nhiêu khối? Gửi sang, chúng tôi ước số kWh và số lần cắm sạc.",
+   "zalo": "Gửi bài toán đào"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Trụ sạc nhỏ thì bữa trưa không đủ",
+   "doan": "XCMG ghi sạc nhanh 247,2 kW trong 1,5 giờ. Công trường ít nơi kéo được từng ấy điện. Trụ yếu hơn thì lâu hơn:",
+   "ten": "Thời gian nạp 422,87 kWh theo công suất trụ",
+   "cot": [
+    "Trụ sạc",
+    "Nạp đầy từ cạn",
+    "Nên cắm lúc"
+   ],
+   "hang": [
+    [
+     "247 kW",
+     "khoảng 1,7 giờ",
+     "Nghỉ trưa"
+    ],
+    [
+     "120 kW",
+     "khoảng 3,5 giờ",
+     "Giữa hai ca"
+    ],
+    [
+     "60 kW",
+     "khoảng 7 giờ",
+     "Ban đêm"
+    ]
+   ],
+   "nguon": "Lấy dung lượng pin chia công suất trụ, chưa tính hao hụt và đoạn cuối sạc chậm. Mốc 1,5 giờ là số trong catalogue XCMG, thường ứng với pin chưa cạn hẳn.",
+   "sau": "Trụ 247 kW thì trạm biến áp phải còn dư khoảng 300 kVA. Hỏi điện lực trước khi hỏi giá máy. Nhiều công trường vỡ kế hoạch ở đúng chỗ này."
+  },
+  {
+   "loai": "anh",
+   "h2": "Đi một vòng quanh máy",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-xcmg-chay-dien__2__8c32fc9430fc4fa096e7e9c030ad771d.png",
+     "alt": "Máy xúc đào điện XCMG nhìn ngang, cần và gầu đặt xuống đất",
+     "h3": "Cần 5,68 m, tay 2,91 m",
+     "doan": "Bộ cần này cho chiều sâu đào 6,68 m và chiều cao đổ 6,78 m, đủ gạt qua thành xe ben 4 chân. Gầu cắm sát thân thì quay toa an toàn nhất, bán kính quay phía trước nhỏ nhất 3,53 m.",
+     "chu_thich": "Ảnh máy xúc điện XCMG dòng XE215E, tem và màu sơn đổi theo đợt."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-xcmg-chay-dien__1__99b508b23d4541fd9ffccb402d7f21b7.png",
+     "alt": "Phía sau máy xúc điện XCMG với khoang pin và khối làm mát",
+     "h3": "Khoang pin nằm sau, có khối làm mát trên nóc",
+     "doan": "Pin nặng đặt phía sau, vừa cấp điện vừa làm đối trọng. Đuôi máy quét bán kính 2,95 m khi quay toa. Căng dây quanh vòng ấy, đừng để người đứng giữa đuôi máy và vách hố."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-xcmg-chay-dien__4__0afd0e04eb8b4cfd8bf37d631b3c70fd.png",
+     "alt": "Cabin và dải xích máy xúc điện XCMG trên bãi",
+     "h3": "Cabin màn hình 10 inch, xích rộng 600 mm",
+     "doan": "Màn hình LCD báo mức pin, lỗi điện áp cao ba cấp, có báo động ngay khi xảy ra. Ghế giảm xóc chỉnh nhiều hướng. Guốc xích 600 mm ép lên nền khoảng 46 kPa, tương đương 4,7 tấn mỗi mét vuông."
+    }
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn bài toán đào, máy này làm được không?",
+   "the": [
+    [
+     "Hố móng sâu 6 m, vách đứng",
+     "Được. Đào vách đứng sâu nhất 6,145 m, sát giới hạn. Sâu hơn thì phải hạ bậc cho máy."
+    ],
+    [
+     "Đổ lên xe ben thành cao 3,8 m",
+     "Được. Chiều cao đổ 6,78 m, còn dư gần 3 m để nhả gầu từ từ."
+    ],
+    [
+     "Tầng hầm trần cao 3,5 m",
+     "Chưa chắc. Thân máy cao 3,145 m chui vào được, nhưng nâng cần là chạm trần. Phải tính lại bằng cần ngắn hoặc máy nhỏ."
+    ],
+    [
+     "Leo dốc 30 độ ra khỏi hố",
+     "Nằm trong mức 35 độ trên giấy. Đất ướt thì làm dốc thoải hơn, máy điện nặng cũng trượt như máy dầu."
+    ]
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Với tới đâu, sâu tới đâu",
+   "doan": "Bốn số đo hay dùng nhất khi vẽ mặt bằng đào:",
+   "thanh": [
+    {
+     "so": 9.94,
+     "nhan": "9,94 m",
+     "chu": "tầm với xa nhất"
+    },
+    {
+     "so": 9.62,
+     "nhan": "9,62 m",
+     "chu": "chiều cao đào"
+    },
+    {
+     "so": 6.78,
+     "nhan": "6,78 m",
+     "chu": "chiều cao đổ"
+    },
+    {
+     "so": 6.68,
+     "nhan": "6,68 m",
+     "chu": "chiều sâu đào"
+    }
+   ],
+   "sau": "Lực đào mạnh nhất không nằm ở mép ngoài. Với hết 9,94 m thì chỉ gạt được đất tơi, muốn cắn đất cứng phải cho máy tiến lại gần.",
+   "nguon": "Theo catalogue XCMG XE215EV, cần 5.680 mm, tay cần 2.910 mm."
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số XCMG XE215EV",
+   "ten": "Máy xúc đào điện XCMG XE215EV",
+   "nhom": [
+    [
+     "PIN, ĐỘNG CƠ, SẠC",
+     [
+      [
+       "Pin",
+       "LFP 422,87 kWh, 618 V, làm mát và sưởi bằng chất lỏng"
+      ],
+      [
+       "Thời gian làm việc",
+       "5–8 giờ mỗi lần sạc"
+      ],
+      [
+       "Sạc nhanh",
+       "247,2 kW, 1,5 giờ"
+      ],
+      [
+       "Động cơ",
+       "TZ380XS044A, đồng bộ nam châm vĩnh cửu, chống nước IP68"
+      ],
+      [
+       "Công suất, mô-men",
+       "120 kW định mức; 1.100 Nm"
+      ]
+     ]
+    ],
+    [
+     "THỦY LỰC",
+     [
+      [
+       "Bơm chính",
+       "2 bơm biến thiên, 2 × 216 lít/phút"
+      ],
+      [
+       "Áp suất làm việc / tăng lực",
+       "34,3 / 37 MPa"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "150 lít"
+      ]
+     ]
+    ],
+    [
+     "SỨC ĐÀO, DI CHUYỂN",
+     [
+      [
+       "Gầu tiêu chuẩn",
+       "1,05 m³, chọn thêm 1,2 m³"
+      ],
+      [
+       "Lực đào gầu / tay cần",
+       "149 / 111 kN"
+      ],
+      [
+       "Lực kéo lớn nhất",
+       "200 kN"
+      ],
+      [
+       "Tốc độ di chuyển",
+       "5,4 / 3,3 km/h"
+      ],
+      [
+       "Quay toa",
+       "12 vòng/phút"
+      ],
+      [
+       "Leo dốc",
+       "35° (70%)"
+      ]
+     ]
+    ],
+    [
+     "TẦM LÀM VIỆC",
+     [
+      [
+       "Với xa nhất",
+       "9.940 mm; ngang mặt đất 9.800 mm"
+      ],
+      [
+       "Đào sâu / đào vách đứng",
+       "6.680 / 6.145 mm"
+      ],
+      [
+       "Cao đào / cao đổ",
+       "9.620 / 6.780 mm"
+      ],
+      [
+       "Bán kính quay trước / đuôi",
+       "3.530 / 2.950 mm"
+      ]
+     ]
+    ],
+    [
+     "KÍCH THƯỚC",
+     [
+      [
+       "Trọng lượng làm việc",
+       "23.500 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "9.720 × 2.990 × 3.145 mm"
+      ],
+      [
+       "Dải xích dài × cao, bề rộng guốc",
+       "4.440 × 940 mm; 600 mm"
+      ],
+      [
+       "Khoảng sáng gầm",
+       "490 mm"
+      ],
+      [
+       "Áp lực lên nền",
+       "46,2 kPa"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: catalogue XCMG XE215EV bản 2025; mô-men, mã động cơ và thời gian làm việc theo hồ sơ máy. Cấu hình có thể đổi theo thị trường, đối chiếu với tem máy."
+  },
+  {
+   "loai": "chu",
+   "h2": "Chuyển máy tới công trường cần gì?",
+   "doan": [
+    "Máy rộng 2,99 m, quá bề ngang 2,5 m thông thường của xe đường bộ. Đi đường phải có rơ moóc sàn thấp và giấy phép chở hàng quá khổ. Máy cao 3,145 m, đặt trên sàn cao chừng 0,9 m là hơn 4 m, nhớ xem cầu vượt, dây điện dọc đường.",
+    "Tới nơi, máy tự bò nhanh nhất 5,4 km/h. Bò xa cũng tốn pin, nên hạ máy sát hố và sát trụ sạc. Khai trường có xe ben điện thì tính chung một trạm sạc cho cả máy xúc lẫn xe chở."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Đứng trước máy, hỏi bốn câu này",
+   "cau": [
+    "Chuẩn đầu sạc là gì, trụ ngoài trạm công cộng cắm vừa không?",
+    "Pin còn bao nhiêu phần trăm sức chứa sau bao nhiêu giờ thì hãng bảo hành?",
+    "Hết pin giữa hố thì kéo máy lên bằng cách nào, có cáp cứu hộ không?",
+    "Ai ở Việt Nam đủ dụng cụ sửa phần điện áp cao 618 V, có mặt trong mấy giờ?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Điện 618 V không giống ắc quy 24 V",
+   "muc": [
+    "Tự mở khoang pin khi máy báo lỗi. Tắt máy rồi mà tụ điện vẫn còn giữ điện.",
+    "Xịt nước áp lực thẳng vào đầu sạc, khe tản nhiệt.",
+    "Dùng cạn pin rồi để máy nằm nhiều tuần. Pin LFP cũng hỏng nếu bỏ đói lâu.",
+    "Kéo dây sạc qua lối xe ben chạy mà không có ống che.",
+    "Đào gần cáp ngầm vì nghĩ máy chạy êm thì an toàn hơn."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người ta hay hỏi gì về máy đào điện?",
+   "cau": [
+    [
+     "Gầu 1,05 hay 1,1 khối?",
+     "Catalogue ghi 1,05 m³, dân trong nghề làm tròn 1,1. Đất nhẹ có thể lắp gầu 1,2 m³, đất đá thì giữ gầu tiêu chuẩn."
+    ],
+    [
+     "Tiền điện một ngày bao nhiêu?",
+     "Lấy số kWh nhân giá điện của công trường. Một lần sạc đầy khoảng 423 kWh, cộng thêm phần hao khi sạc. Sạc ban đêm giá thấp điểm sẽ rẻ hơn."
+    ],
+    [
+     "Máy có ồn không?",
+     "Không có tiếng máy nổ. Vẫn nghe tiếng quạt làm mát, bơm thủy lực và tiếng gầu va đá, nên làm đêm gần nhà dân vẫn phải xin phép."
+    ],
+    [
+     "Trời mưa có đào được không?",
+     "Động cơ đạt mức chống nước IP68. Hố ngập thì vẫn phải dừng, vì đầu nối, khoang pin và nền đất mới là chỗ nguy hiểm."
+    ],
+    [
+     "Vừa cắm sạc vừa đào được không?",
+     "Máy này làm cho kiểu chạy pin rời dây. Đừng tự ý vừa cắm vừa đào, hỏi kỹ thuật hãng nếu có nhu cầu đó."
+    ],
+    [
+     "So với máy dầu thì mất gì?",
+     "Tiền mua cao hơn và phải có điện lớn tại chỗ. Được lại là không khói, không thay dầu máy, lọc gió động cơ."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đọc tiếp về máy và xe chạy điện",
+   "link": [
+    [
+     "/products/xe-tai-tu-do-mo-chay-dien-xge136",
+     "Xe chở đi cùng máy đào ở mỏ",
+     "Xe tải tự đổ mỏ chạy điện XGE136"
+    ],
+    [
+     "/products/dau-keo-dien-xcmg-ex700s",
+     "Pin tới 801 kWh",
+     "Đầu kéo điện XCMG EX700S"
+    ],
+    [
+     "/products/dau-keo-dien-sany-425",
+     "Kéo container, pin 423 kWh",
+     "Đầu kéo điện Sany 425"
+    ],
+    [
+     "/blogs/news/ha-tang-tram-sac-dc-va-doi-pin-xe-tai-dien",
+     "Trước khi kéo điện về bãi",
+     "Trạm sạc DC và đổi pin"
+    ],
+    [
+     "/blogs/news/so-sanh-chi-phi-van-hanh-xe-tai-dien-va-xe-dau-diesel",
+     "Điện và dầu, tính ra tiền",
+     "Chi phí vận hành xe điện và xe dầu"
+    ],
+    [
+     "/pages/xe-tai-dien",
+     "Pin LFP là gì",
+     "Xe tải điện: công nghệ pin và phân loại"
+    ],
+    [
+     "/collections/xe-tai-dien-viet-nam",
+     "Các mẫu chạy điện khác",
+     "Danh mục xe tải điện"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Hố của anh chị sâu mấy mét, trạm điện còn dư bao nhiêu kVA?",
+   "phu": "Nhắn hai số đó. Chúng tôi tính thử một ngày làm: đào mấy giờ, cắm sạc lúc nào, có kịp ca chiều không.",
+   "ly_do": [
+    "Tính giúp số kWh theo loại đất và khối lượng đào",
+    "Gửi catalogue, CO/CQ của máy để đối chiếu",
+    "Hướng dẫn vận hành, sạc và an toàn điện tại công trường",
+    "Bảo hành chính hãng, hỗ trợ kỹ thuật toàn quốc"
+   ],
+   "tags": "máy xúc đào điện XCMG XE215EV | máy xúc điện 23,5 tấn | máy đào điện pin LFP 422,87 kWh | xe cuốc điện",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

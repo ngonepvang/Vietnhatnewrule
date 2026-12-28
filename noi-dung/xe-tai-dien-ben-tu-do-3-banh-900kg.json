@@ -1,0 +1,365 @@
+{
+ "url": "/products/xe-tai-dien-ben-tu-do-3-banh-900kg",
+ "type": "product",
+ "id": "1074993446",
+ "breadcrumb": [
+  [
+   "/collections/xe-thu-gom-rac-dien",
+   "Xe thu gom rác điện"
+  ],
+  "Xe tải điện ben tự đổ 3 bánh 900kg"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Bấm nâng ben, rác tuột xuống hố, khỏi cầm xẻng",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-dien-ben-tu-do-3-banh-nang-ben-thuy-luc_635558c0e65f422d87bda3b7ddde69a9.jpg",
+    "alt": "Xe tải điện ben tự đổ 3 bánh Mingma đang nâng thùng bằng ty thủy lực"
+   },
+   "so": [
+    [
+     "900",
+     "kg",
+     "Tải trọng thiết kế"
+    ],
+    [
+     "1.200",
+     "lít",
+     "Cỡ thùng của nhóm tự đổ"
+    ],
+    [
+     "1.200",
+     "W",
+     "Động cơ, điều khiển 24 ống"
+    ],
+    [
+     "1,0",
+     "m",
+     "Rộng toàn xe"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe tải điện ben tự đổ 3 bánh 900kg Mingma</strong> khác xe rác thùng kín thông thường ở chỗ thùng tự nâng lên và trút ra sau. Chở rác, lá cây, phế phẩm, phân bón, đất cát đều được, miễn đừng quá tải.",
+    "Lái xe đổ xong là đi, không phải xuống xúc. Tổ ít người, mỗi ngày đổ năm bảy lượt thì cái ben này đáng tiền nhất trên xe."
+   ],
+   "ten_hop": "Dùng đáng tiền khi",
+   "ten_khong": "Không cần khi",
+   "hop": [
+    "Một ngày phải đổ nhiều lượt, ít người bốc",
+    "Điểm đổ là hố, sàn trung chuyển hoặc bãi phẳng",
+    "Vừa gom rác vừa chở vật liệu lặt vặt trong khu"
+   ],
+   "khong": [
+    "Rác nằm sẵn trong thùng nhựa 240 lít",
+    "Phải đổ lên miệng xe ép rác cao",
+    "Lối đi hẹp dưới 1,2 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Chở rác thì đầy thùng, chở cát thì mới nửa thùng đã đủ 900 kg",
+   "doan": [
+    "Thùng 1.200 lít chất đầy tới miệng thì nặng bao nhiêu? Hãy nhìn ba thứ hay chở:"
+   ],
+   "thanh": [
+    {
+     "so": 480,
+     "nhan": "khoảng 480 kg",
+     "chu": "rác sinh hoạt rời, xe còn dư sức"
+    },
+    {
+     "so": 900,
+     "nhan": "900 kg",
+     "chu": "mức xe được chở",
+     "mau": "#c9a227"
+    },
+    {
+     "so": 1800,
+     "nhan": "khoảng 1.800 kg",
+     "chu": "cát, gấp đôi tải cho phép"
+    }
+   ],
+   "sau": [
+    "Vậy chở cát chỉ xúc tới nửa thùng, khoảng 0,6 khối là dừng. Kẻ một vạch sơn trong thành thùng ở mức đó, ai lái cũng biết điểm dừng mà không cần cân."
+   ],
+   "nguon": "Ước lượng với rác rời khoảng 400 kg/m³, cát khoảng 1.500 kg/m³. Vật liệu ướt nặng hơn."
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số xe ben 900 kg",
+   "ten": "Mingma tự đổ thủy lực, nhóm 1.200 lít",
+   "nhom": [
+    [
+     "TẢI VÀ THÙNG",
+     [
+      [
+       "Tải trọng thiết kế",
+       "900 kg"
+      ],
+      [
+       "Kích thước xe tham chiếu",
+       "2.920 × 1.000 × 1.350 mm"
+      ],
+      [
+       "Kích thước thùng tham chiếu",
+       "1.540 × 1.000 × 800 mm"
+      ],
+      [
+       "Thành thùng",
+       "Có gân tăng cứng, chống rò nước bẩn"
+      ],
+      [
+       "Vật liệu",
+       "Thép sơn hoặc inox 201"
+      ],
+      [
+       "Cách đổ",
+       "Ben thủy lực, trút ra sau"
+      ]
+     ]
+    ],
+    [
+     "TRUYỀN ĐỘNG",
+     [
+      [
+       "Động cơ",
+       "1.200W"
+      ],
+      [
+       "Bộ điều khiển",
+       "24 ống, báo lùi bằng giọng nói"
+      ],
+      [
+       "Cầu sau",
+       "Vi sai liền khối"
+      ],
+      [
+       "Giảm xóc",
+       "Thủy lực, lò xo ngoài"
+      ],
+      [
+       "Tốc độ tối đa",
+       "25–45 km/h, tùy cấu hình"
+      ],
+      [
+       "Quãng đường",
+       "30–60 km mỗi lần sạc"
+      ],
+      [
+       "Thời gian sạc",
+       "Khoảng 6–8 giờ, điện 220V"
+      ],
+      [
+       "Khung",
+       "Hàn liền, sơn điện di"
+      ],
+      [
+       "Đèn, đồng hồ",
+       "Pha LED thấu kính, hậu LED, LCD"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Mingma tại VietNhatCorp. Kích thước tham chiếu theo bản 1.200 lít tự đổ, chốt lại theo xe thực giao."
+  },
+  {
+   "loai": "anh",
+   "h2": "Các kiểu thùng của nhóm xe ben",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/thung-thep-ben-tu-do-3-banh-900kg_c81980f45d2d4e0fad36b0ad3b32f64f.jpg",
+     "alt": "Thùng thép xe ben điện 3 bánh mở nắp, có ty hơi đỡ",
+     "h3": "Thép sơn, nắp trắng có ty hơi",
+     "doan": "Nắp mở cao để hất rác vào, ty hơi giữ nắp khỏi sập. Trước khi nâng ben phải mở chốt cửa đuôi, quên là rác dồn vào cửa làm cong bản lề."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-tai-dien-ben-tu-do-3-banh-900kg-mingma_afa1dc0297f64ed3858cf14d391e282f.jpg",
+     "alt": "Xe tải điện 3 bánh Mingma thùng thép sơn xanh dương nhìn ngang",
+     "h3": "Vách phẳng, bản lề ở mép dưới",
+     "doan": "Hàng cồng kềnh thì kiểu vách cao này tiện. Nhìn khoảng cách từ thùng tới yên lái: ghế có tựa lưng hay chưa, nên ngồi thử."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/thung-inox-tu-do-xe-thu-gom-rac-dien-mingma_340297a78a9547b3b0ea16cecd8ced38.jpg",
+     "alt": "Xe điện 3 bánh thùng inox tự đổ 1.200 lít có mái che",
+     "h3": "Inox 201, có mái che người lái",
+     "doan": "Dành cho rác ướt, rác chợ. Cửa nạp mở ở hông, cửa đuôi có tay cầm. Xe nặng khoảng 330 kg."
+    }
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Ben tiết kiệm được mấy phút?",
+   "doan": "Dỡ một chuyến chừng 900 kg:",
+   "thanh": [
+    {
+     "so": 20,
+     "nhan": "15–20 phút",
+     "chu": "xúc bằng xẻng"
+    },
+    {
+     "so": 1,
+     "nhan": "dưới 1 phút",
+     "chu": "nâng ben"
+    }
+   ],
+   "sau": [
+    "Sáu chuyến một ngày là đỡ được khoảng một tiếng rưỡi tới gần hai tiếng, chưa kể cái lưng người xúc. Rác ướt dính đáy thì vẫn phải cào qua, nên rửa thùng sau mỗi ca để lần sau trôi nhanh."
+   ],
+   "nguon": "Thời gian xúc và nâng ben theo hồ sơ xe, tính tròn theo sáu chuyến."
+  },
+  {
+   "loai": "goi",
+   "cau": "Chở gì, mỗi chuyến bao nhiêu ký, đổ ở đâu? Trả lời ba câu này là báo giá được.",
+   "zalo": "Hỏi xe ben 900 kg"
+  },
+  {
+   "loai": "chu",
+   "h2": "Bơm ben cũng ăn pin",
+   "doan": [
+    "Mỗi lần nâng thùng, bơm thủy lực kéo một dòng điện lớn trong thời gian ngắn. Ắc quy chì gần cạn hay tụt áp đúng lúc này, thùng lên nửa chừng rồi đứng.",
+    "Vì vậy nhóm xe ben nên đi pin lithium 60V/88Ah, giá tham khảo khoảng 17 triệu đồng, quãng đường tham khảo 70–90 km. Vẫn dùng ắc quy thì tập thói quen đổ chuyến cuối khi bình còn trên một phần ba. Dầu thủy lực kiểm tra 3–6 tháng một lần."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Ngoài rác ra còn chở gì",
+   "the": [
+    [
+     "Khu đô thị đang hoàn thiện",
+     "Rác, lá cây, đất cát thừa. Đất ướt thì chở vơi hơn nữa."
+    ],
+    [
+     "Nhà máy",
+     "Phế phẩm, mạt kim loại đổ thẳng xuống hố gom. Mạt sắt rất nặng, tính bằng ký chứ đừng nhìn thể tích."
+    ],
+    [
+     "Trang trại",
+     "Phân bón, thức ăn chăn nuôi. Rửa sạch trước khi đổi loại hàng."
+    ],
+    [
+     "Điểm gom rác dân cư",
+     "Lấy rác từ ngõ vừa, trút tại trạm. Xe rộng 1 m nên cần lối từ 1,2 m."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Xem chỗ đổ trước, xem xe sau",
+   "cau": [
+    "Chỗ đổ là hố, là sàn hay là thùng xe khác, cao bao nhiêu?",
+    "Nền chỗ đổ có phẳng và cứng để hai bánh sau không lún?",
+    "Mỗi chuyến nặng bao nhiêu kg, một ngày đổ mấy lần?",
+    "Hàng ướt hay khô để chọn thùng thép hay inox?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Xe ben ba bánh dễ lật hơn anh chị nghĩ",
+   "muc": [
+    "Nâng ben trên dốc ngang hoặc nền đất mềm. Thùng lên cao, trọng tâm lệch là xe đổ.",
+    "Vừa nâng ben vừa nhích xe cho rác rơi.",
+    "Chất hàng lệch một bên rồi nâng.",
+    "Sửa chữa dưới thùng mà chỉ tin vào ty thủy lực. Phải chống cứng bằng thanh thép."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So với các xe cùng nhà",
+   "link": [
+    [
+     "/products/xe-dien-3-banh-tu-do-1800l-mingma",
+     "Cũng có ben, thùng to hơn",
+     "Xe tự đổ thủy lực 1.800L"
+    ],
+    [
+     "/products/xe-thu-gom-rac-chay-dien-500kg",
+     "Ngõ nhỏ",
+     "Xe thu gom rác 500kg"
+    ],
+    [
+     "/products/xe-thu-gom-rac-dien-2-tan-lithium-2-khoi",
+     "Chạy hai ca",
+     "Xe thu gom rác điện 2 khối lithium"
+    ],
+    [
+     "/products/xe-dien-san-phang-cho-4-thung-rac-240l",
+     "Dùng thùng nhựa",
+     "Xe sàn phẳng chở 4 thùng 240L"
+    ],
+    [
+     "/blogs/news/cac-loai-pin-acquy-xe-gom-rac-dien-3-banh",
+     "Chọn pin cho xe ben",
+     "Pin và ắc quy xe gom rác điện"
+    ],
+    [
+     "/blogs/news/so-sanh-xe-thu-gom-rac-dien-va-xang-nen-mua-gi-2026",
+     "So tiền điện, tiền xăng",
+     "Xe rác điện hay xe xăng"
+    ],
+    [
+     "/blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong",
+     "Giấy tờ",
+     "Xe điện thu gom rác có cần đăng ký không"
+    ],
+    [
+     "/pages/xe-dien-3-banh",
+     "Các nhóm xe",
+     "Tổng quan xe điện 3 bánh Mingma"
+    ],
+    [
+     "/collections/xe-thu-gom-rac-dien",
+     "Mẫu khác",
+     "Danh mục xe thu gom rác điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi trước khi mua xe ben điện",
+   "cau": [
+    [
+     "Có trút được lên thùng xe tải không?",
+     "Không. Ben lật ra sau và xuống thấp. Muốn đổ lên cao phải làm bục dốc cho xe leo lên, hoặc chọn dòng có cơ cấu nâng cao."
+    ],
+    [
+     "Chở đủ 900 kg có leo dốc được không?",
+     "Dốc nội khu thông thường thì được. Dốc hầm dài hoặc đường đất trơn thì chở vơi đi. Tốt nhất là chạy thử đúng con dốc đó với tải thật."
+    ],
+    [
+     "Chở gạch, bê tông vỡ được không?",
+     "Ít thì được, tính theo ký. Thả từ cao xuống sẽ móp đáy, nên lót tấm ván hoặc cao su."
+    ],
+    [
+     "Hỏng ty ben có thay riêng được không?",
+     "Phớt và ty là các món tháo rời được, gọi để hỏi đúng loại theo xe. Rịn dầu ít thì thay phớt sớm, để lâu xước ty là tốn hơn."
+    ],
+    [
+     "Chạy trong nhà máy có phải đăng kiểm không?",
+     "Trong khuôn viên thì không bắt buộc. Ra đường công cộng thì xe ba bánh điện chưa được cấp biển rộng rãi, cần hỏi địa phương trước."
+    ],
+    [
+     "Xem xe, bảo hành ở đâu?",
+     "Tại 40 Ngô Gia Tự, Long Biên, Hà Nội, gọi 0918 666 480 hẹn trước. Theo chính sách Mingma, toàn xe bảo hành 12 tháng, pin lithium 24 tháng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Hàng của anh chị nặng hay cồng kềnh?",
+   "phu": "Nặng thì tính theo 900 kg, cồng kềnh thì tính theo 1.200 lít. Gửi ảnh hàng và chỗ đổ, chúng tôi trả lời có nên lấy xe ben hay không.",
+   "ly_do": [
+    "Thùng thép hoặc inox 201",
+    "CO/CQ, hồ sơ kỹ thuật theo xe",
+    "Tư vấn theo khối lượng hàng và chỗ đổ",
+    "Hướng dẫn thay dầu, giữ ty ben",
+    "Bảo hành theo hãng, có phụ tùng thay thế"
+   ],
+   "tags": "xe tải điện ben tự đổ | xe điện 3 bánh 900kg | xe chở rác tự đổ | xe ba bánh điện ben thủy lực | xe điện chở rác 1200l",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
