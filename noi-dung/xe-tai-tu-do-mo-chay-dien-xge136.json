@@ -1,0 +1,354 @@
+{
+ "url": "/products/xe-tai-tu-do-mo-chay-dien-xge136",
+ "type": "product",
+ "id": "1074102461",
+ "breadcrumb": [
+  [
+   "/collections/xe-tai-dien-viet-nam",
+   "Xe tải điện"
+  ],
+  "Xe tải mỏ chạy điện XGE136"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Ở mỏ có xe xuống dốc nặng 142 tấn, leo lên chỉ còn 52: chỗ để xe điện ăn điểm",
+   "so": [
+    [
+     "90",
+     "tấn",
+     "Tải trọng định mức"
+    ],
+    [
+     "704",
+     "kWh",
+     "Pin CATL"
+    ],
+    [
+     "830",
+     "kW",
+     "Công suất cực đại"
+    ],
+    [
+     "36",
+     "%",
+     "Leo dốc tối đa"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-tai-tu-do-mo-chay-dien-xge136-1k_bd04d07312384a9f80c35df9f99a5e23.jpg",
+    "alt": "Xe tải tự đổ mỏ chạy điện XGE136 màu vàng nhìn chéo đầu"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe tải tự đổ mỏ chạy điện XGE136</strong> của XCMG là xe ben 6×4 chở 90 tấn, tự trọng 52 tấn, thùng 50 m³ gạt phẳng hoặc 59 m³ có ngọn, dùng pin CATL 704 kWh.",
+    "Xe rộng 4.140 mm, cao 4.600 mm, tổng khoảng 142 tấn khi đầy. Kích thước đó chỉ dùng trong khai trường và công trường khép kín, không chạy trên đường công cộng."
+   ],
+   "ten_hop": "Phù hợp với",
+   "hop": [
+    "Mỏ đá, mỏ than, mỏ quặng lộ thiên",
+    "Công trường thủy điện, san lấp khối lượng lớn",
+    "Cung đường cố định có đoạn xuống dốc khi chở nặng"
+   ],
+   "ten_khong": "Không phù hợp với",
+   "khong": [
+    "Nhu cầu chạy quốc lộ",
+    "Đường mỏ hẹp, không đủ cho bán kính quay 12,5 m",
+    "Nơi chưa kéo được điện công suất lớn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đi xuống mang theo năng lượng gấp 2,7 lần chuyến đi lên",
+   "doan": [
+    "Trạm nghiền nằm thấp hơn gương khai thác thì xe leo lên tay không và xuống đầy đá. Cùng một độ cao 100 m, thế năng tỷ lệ với khối lượng:"
+   ],
+   "thanh": [
+    {
+     "so": 38.7,
+     "nhan": "Xuống đầy tải, 142 tấn",
+     "chu": "khoảng 38,7 kWh thế năng"
+    },
+    {
+     "so": 14.2,
+     "nhan": "Leo lên xe rỗng, 52 tấn",
+     "chu": "khoảng 14,2 kWh"
+    }
+   ],
+   "sau": [
+    "142 ÷ 52 = 2,73. Phanh tái tạo đưa một phần thế năng lúc xuống về pin. Phần đó nạp lại được bao nhiêu còn tùy hiệu suất, ma sát lăn, độ dốc và cách lái, nên không thể coi là xe tự chạy không cần sạc.",
+    "Mỏ làm ngược lại, chở đá lên khỏi moong, thì lợi thế này mất và pin phải gánh cả 142 tấn khi leo."
+   ],
+   "nguon": "Thế năng = khối lượng × 9,81 × 100 m, tính từ 90 tấn tải và 52 tấn tự trọng; chưa tính tổn hao."
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi độ chênh cao, chiều dài cung đường và số chuyến mỗi ca để ước lượng nhu cầu điện của mỏ.",
+   "zalo": "Gửi hồ sơ cung đường"
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng thông số XGE136",
+   "ten": "XCMG XGE136 6×4, ben mỏ điện",
+   "nhom": [
+    [
+     "TẢI TRỌNG, KÍCH THƯỚC",
+     [
+      [
+       "Tải trọng định mức",
+       "90.000 kg"
+      ],
+      [
+       "Tự trọng",
+       "52.000 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "10.285 × 4.140 × 4.600 mm"
+      ],
+      [
+       "Trong lòng thùng",
+       "6.200 × 3.900 × 2.050 mm"
+      ],
+      [
+       "Thể tích thùng",
+       "50 m³ phẳng / 59 m³ có ngọn"
+      ],
+      [
+       "Chiều dày thép thùng",
+       "Đáy 16 mm, thành 10 mm"
+      ],
+      [
+       "Khoảng sáng gầm",
+       "480 mm"
+      ],
+      [
+       "Góc tới / góc thoát",
+       "35° / 55°"
+      ],
+      [
+       "Bán kính quay",
+       "12,5 m"
+      ]
+     ]
+    ],
+    [
+     "PIN, MÔ-TƠ, TRUYỀN ĐỘNG",
+     [
+      [
+       "Pin",
+       "CATL 704 kWh"
+      ],
+      [
+       "Mô-tơ",
+       "EK310950PMS2, 620 kW định mức, 830 kW cực đại"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.300 N.m định mức, 1.900 N.m cực đại"
+      ],
+      [
+       "Hộp số",
+       "eDMT EK-4DMTC-29K"
+      ],
+      [
+       "Tỷ số truyền",
+       "18,722"
+      ],
+      [
+       "Leo dốc",
+       "36%"
+      ]
+     ]
+    ],
+    [
+     "KHUNG GẦM, NÂNG THÙNG, CABIN",
+     [
+      [
+       "Trục trước / giữa / sau",
+       "30 / 55 / 55 tấn"
+      ],
+      [
+       "Treo",
+       "Trước khí nén thủy lực, sau nhíp 14 lá"
+      ],
+      [
+       "Lốp",
+       "505/95R29"
+      ],
+      [
+       "Nâng thùng",
+       "Góc 48°, nâng 30 giây, hạ 25 giây"
+      ],
+      [
+       "Phanh",
+       "Khí nén mạch kép, tùy chọn phanh chậm dòng xoáy"
+      ],
+      [
+       "Cabin",
+       "Lệch hẹp, làm mát 5,4 kW, sưởi 8 kW"
+      ],
+      [
+       "Tùy chọn thêm",
+       "Lan can nóc cabin, GPS, đa phương tiện giám sát"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: thông số kỹ thuật xe tải tự đổ mỏ chạy điện XCMG XGE136."
+  },
+  {
+   "loai": "chu",
+   "h2": "Thùng 50 khối chở 90 tấn đá nghĩa là gì",
+   "doan": [
+    "90 tấn trong 50 m³ tương ứng khoảng 1,8 tấn mỗi khối. Đá đã nổ mìn thường quanh 1,5–1,8 tấn mỗi khối tùy loại, nên gạt phẳng thùng là đã gần đủ tải.",
+    "Vật liệu nhẹ như than hay đất tơi mới cần chất ngọn tới 59 m³. Đá nặng mà chất ngọn thì dễ quá tải, hại lốp, nhíp và tốn điện. Cân thử vài chuyến đầu để dạy người lái máy xúc đếm gầu.",
+    "Đáy 16 mm chịu đá hộc dội xuống. Đây là chỗ hao mòn chính, nên kiểm độ dày định kỳ."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Một lần đổ mất bao lâu",
+   "ten": "Nâng và hạ thùng",
+   "cot": [
+    "Động tác",
+    "Thời gian"
+   ],
+   "hang": [
+    [
+     "Nâng tới góc 48°",
+     "30 giây"
+    ],
+    [
+     "Hạ về",
+     "25 giây"
+    ],
+    [
+     "Cộng một lần đổ",
+     "55 giây, chưa kể lùi vào và đá trôi hết"
+    ]
+   ],
+   "nguon": "Theo bảng thông số.",
+   "sau": "Ca 40 chuyến thì phần nâng hạ chiếm khoảng 37 phút. Muốn tăng sản lượng, thời gian chờ máy xúc và chờ trạm nghiền thường đáng rút hơn."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn kiểu công trường",
+   "the": [
+    [
+     "Mỏ đá vật liệu",
+     "Đá hộc từ gương về trạm nghiền, thùng đáy dày chịu va đập."
+    ],
+    [
+     "Mỏ than, khoáng sản lộ thiên",
+     "Dốc dài, chạy nhiều ca; trạm sạc đặt gần xưởng mỏ."
+    ],
+    [
+     "Xi măng, luyện kim",
+     "Trung chuyển nguyên liệu thô nội khu, giảm khói trong nhà máy."
+    ],
+    [
+     "Thủy điện, san lấp lớn",
+     "Thùng có ngọn 59 m³ cho đất tơi, đẩy nhanh khối lượng."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Mỏ cần sẵn sàng ở bốn điểm",
+   "cau": [
+    "Đường vận chuyển và bãi đổ có đủ rộng cho thân xe 4,14 m và vòng quay 12,5 m không?",
+    "Nguồn trung thế, trạm biến áp đủ cho trạm sạc khối pin 704 kWh chưa?",
+    "Máy xúc hiện có đổ đầy thùng trong mấy gầu?",
+    "Mặt đường chịu được trục 55 tấn không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Giới hạn phải chấp nhận",
+   "muc": [
+    "Không được lưu hành trên đường bộ công cộng vì quá khổ, quá tải.",
+    "Phải đầu tư trạm điện công suất lớn ngay tại mỏ.",
+    "Vốn ban đầu cao, chỉ đáng với mỏ có sản lượng lớn và ổn định.",
+    "Chuyển xe tới mỏ phải tháo hoặc chở bằng phương tiện chuyên dụng, tính chi phí này từ đầu."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Máy điện cho cùng khai trường",
+   "link": [
+    [
+     "/products/may-xuc-dao-dien-xcmg-xe215ev",
+     "Xúc chạy pin 422,87 kWh",
+     "Máy xúc đào điện XCMG XE215EV"
+    ],
+    [
+     "/products/dau-keo-dien-xcmg-ex700s",
+     "Kéo hàng ra ngoài mỏ",
+     "Đầu kéo điện XCMG EX700S"
+    ],
+    [
+     "/products/dau-keo-dien-sany-mtb-588",
+     "Đổi pin 5 phút",
+     "Đầu kéo điện Sany MTB 588"
+    ],
+    [
+     "/pages/xe-tai-dien",
+     "Pin và sạc",
+     "Xe tải điện là gì"
+    ],
+    [
+     "/collections/xe-tai-dien-viet-nam",
+     "Xem thêm",
+     "Danh mục xe tải điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi về xe ben mỏ XGE136",
+   "cau": [
+    [
+     "XGE136 nặng bao nhiêu khi đầy tải?",
+     "Tự trọng 52 tấn cộng 90 tấn hàng là khoảng 142 tấn, chưa tính người lái."
+    ],
+    [
+     "Một lần sạc chạy được mấy chuyến?",
+     "Tùy độ dốc, chiều chở và cân hàng. Cần đo cung đường của mỏ rồi mới tính, đừng lấy số của mỏ khác."
+    ],
+    [
+     "Mô-tơ 830 kW có chạy liên tục được mức đó không?",
+     "Không. Mức duy trì là 620 kW; 830 kW dành cho lúc khởi hành và đoạn dốc gắt."
+    ],
+    [
+     "Phanh làm chậm dòng xoáy để làm gì?",
+     "Hỗ trợ ghìm xe khi đổ dốc dài, giảm việc cho phanh khí. Đây là tùy chọn, cần ghi vào cấu hình đặt hàng."
+    ],
+    [
+     "Xe có được lái ra quốc lộ để về xưởng không?",
+     "Không. Xe chỉ hoạt động trong khai trường và công trường khép kín, mọi việc bảo dưỡng nên bố trí tại chỗ."
+    ],
+    [
+     "Phụ tùng và kỹ thuật hỗ trợ ra sao?",
+     "VietNhatCorp cấp CO/CQ, đào tạo vận hành và hỗ trợ kỹ thuật, bảo hành tại công trường."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Mỏ của anh chị chở xuống hay chở lên?",
+   "phu": "Câu trả lời quyết định xe điện tiết kiệm được nhiều hay ít. Gửi mặt cắt cung đường để cùng tính.",
+   "ly_do": [
+    "Đại lý phân phối chính hãng, CO/CQ đầy đủ",
+    "Tư vấn cấu hình xe và trạm sạc theo cung đường",
+    "Hỗ trợ vay 70–80% tới 60 tháng",
+    "Đào tạo vận hành tận nơi",
+    "Bảo hành, hỗ trợ kỹ thuật tại công trường"
+   ],
+   "tags": "xe tải tự đổ mỏ xge136 | xe ben điện 90 tấn | xcmg xge136 | xe tải mỏ chạy điện | xe tải điện",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

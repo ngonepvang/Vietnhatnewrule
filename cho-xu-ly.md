@@ -197,3 +197,9 @@ Nâng người, STARKE nhỏ, xe điện vệ sinh, phụ tùng, cẩu tháp (28
 - Phụ tùng Soosan: ô giá đang 18.000.000 và 40.000.000 đ, có để "Liên hệ" không.
 - Rọ thép: giá tham khảo khoảng 25.000.000 đ giữ theo bài cũ.
 - Cẩu tháp D800-42: slug ghi d800-43, bảng tốc độ nâng của bài cũ ghi nhãn chế độ lặp.
+
+Xe điện, xe cẩu nhẹ XCMG (28/12, đêm):
+- Xe cứu hộ EX8 GTL gắn cẩu: thiếu khối lượng, kích thước sàn, bảng tải GSQS68TL-4. Tên ảnh ghi EX8L.
+- Ollin S720: slug ghi GSQS86TL-4, hồ sơ ghi SQS68TL-4, bài dùng SQS68TL-4.
+- Chenglong L3 GSQS84VN-5: ô giá 1.250.000.000 đ còn đúng không.
+- EX700S: 48.000 kg là của xe hay cả đoàn; giá tham khảo 3,2 tỷ còn đúng không. GK48EV: 480 triệu còn đúng không.

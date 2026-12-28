@@ -1,0 +1,378 @@
+{
+ "url": "/products/dau-keo-dien-sany-mtb-588",
+ "type": "product",
+ "id": "1074042536",
+ "breadcrumb": [
+  [
+   "/collections/xe-tai-dien-viet-nam",
+   "Xe tải điện"
+  ],
+  "Đầu kéo điện Sany MTB 588"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Pin cạn thì thay khối khác trong 5 phút, không phải đứng chờ gần một giờ",
+   "so": [
+    [
+     "588",
+     "kWh",
+     "Pin Sany Mota"
+    ],
+    [
+     "480",
+     "kW",
+     "Công suất lớn nhất"
+    ],
+    [
+     "80",
+     "tấn",
+     "Tổng tải kết hợp tối đa"
+    ],
+    [
+     "5",
+     "phút",
+     "Đổi pin tại trạm"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/dau-keo-dien-sany-mtb-588-1k__1__c1f8a434164e40638a357d91ed3473d8.jpg",
+    "alt": "Đầu kéo điện Sany MTB 588 màu xanh, khối pin đặt sau cabin"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Đầu kéo điện Sany MTB 588</strong> là đầu kéo 6×4 chạy pin, mô-tơ trung tâm 480 kW, 2.800 N.m, đi cùng hộp số tự động AMT 6 cấp. Tự trọng 12.800 kg, tổng trọng tải kết hợp hãng công bố tối đa 80.000 kg.",
+    "Điểm khiến đội xe để mắt tới là hai cách nạp: cắm hai súng sạc, hoặc đổi nguyên khối pin tại trạm. Xe sinh ra cho bãi chạy hai, ba ca. Đội một ngày vài chuyến rồi nghỉ sẽ khó khai thác hết."
+   ],
+   "ten_hop": "Phát huy khi",
+   "hop": [
+    "Chạy 2–3 ca tại cảng, mỏ vật liệu, nhà máy",
+    "Tuyến cố định, quay về một điểm để nạp",
+    "Bãi đủ điện cho trạm DC hoặc trạm đổi pin"
+   ],
+   "ten_khong": "Khó có lãi khi",
+   "khong": [
+    "Mỗi ngày ít chuyến, xe nằm bãi nhiều",
+    "Chạy tuyến xa không lặp lại",
+    "Chưa có kế hoạch đầu tư hạ tầng điện"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Ba lần nạp một ngày, chênh nhau hai tiếng rưỡi",
+   "doan": [
+    "Sạc hai súng 600A từ 20% lên 80% mất tối đa 55 phút. Đổi pin mất 5 phút. Với một xe chạy ba ca, mỗi ca nạp một lần, thời gian đứng bãi như sau:"
+   ],
+   "thanh": [
+    {
+     "so": 165,
+     "nhan": "165 phút",
+     "chu": "ba lần cắm sạc, mỗi lần 55 phút"
+    },
+    {
+     "so": 15,
+     "nhan": "15 phút",
+     "chu": "ba lần đổi pin, mỗi lần 5 phút"
+    }
+   ],
+   "sau": [
+    "Chênh 150 phút mỗi xe mỗi ngày. Đoàn mười xe là 25 giờ xe được trả lại cho việc chở hàng. Lần đổi còn đưa pin về đầy, trong khi mốc sạc 55 phút chỉ dừng ở 80%.",
+    "Phần chênh này chỉ thành tiền khi có hàng chờ sẵn. Xe xếp hàng đợi cẩu bến cả tiếng thì cắm sạc ngay lúc đó cũng ổn, chưa cần trạm đổi pin."
+   ],
+   "nguon": "Tính từ 55 phút và 5 phút trong bảng; số ca là giả định ví dụ, chưa kể thời gian chạy vào trạm."
+  },
+  {
+   "loai": "goi",
+   "cau": "Đội xe chạy mấy ca, mỗi chuyến bao nhiêu cây số, kéo nặng mấy tấn? Gửi ba số để so phương án sạc và đổi pin.",
+   "zalo": "So sạc với đổi pin"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số MTB 588",
+   "ten": "Sany MTB 588 6×4, pin 588 kWh",
+   "nhom": [
+    [
+     "KÍCH THƯỚC, KHỐI LƯỢNG",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "7.440 × 2.545 × 3.715 mm"
+      ],
+      [
+       "Chiều dài cơ sở",
+       "3.800 + 1.350 mm"
+      ],
+      [
+       "Trọng lượng không tải",
+       "12.800 kg"
+      ],
+      [
+       "Tổng trọng tải kết hợp (GCW)",
+       "80.000 kg"
+      ],
+      [
+       "Khoảng sáng gầm tối thiểu",
+       "280 mm"
+      ],
+      [
+       "Mâm kéo",
+       "Loại 50#, tùy chọn 90#"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ, PIN, TRUYỀN ĐỘNG",
+     [
+      [
+       "Mô-tơ",
+       "Truyền động trung tâm"
+      ],
+      [
+       "Định mức",
+       "330 kW / 1.370 N.m"
+      ],
+      [
+       "Cực đại",
+       "480 kW / 2.800 N.m"
+      ],
+      [
+       "Hộp số, PTO",
+       "AMT 6 cấp, PTO QH50"
+      ],
+      [
+       "Pin",
+       "Sany Mota 588 kWh, 4.000–4.500 chu kỳ"
+      ],
+      [
+       "Sạc nhanh",
+       "Hai súng 600A, tối đa 55 phút (20–80%)"
+      ],
+      [
+       "Đổi pin",
+       "5 phút tại trạm tự động"
+      ],
+      [
+       "Chuẩn sạc",
+       "CCS2 hoặc GB/T"
+      ],
+      [
+       "Điện năng",
+       "Dưới 135 kWh/100 km, thu hồi khi phanh trên 36%"
+      ]
+     ]
+    ],
+    [
+     "KHUNG GẦM, AN TOÀN",
+     [
+      [
+       "Khung sát-xi",
+       "300 × 80 × (8+5) mm"
+      ],
+      [
+       "Cầu trước / hai cầu sau",
+       "7,5 tấn / 13 + 13 tấn, tỷ số truyền 5,286"
+      ],
+      [
+       "Lốp, nhíp",
+       "12R22.5 18PR, nhíp lá 3 / 5"
+      ],
+      [
+       "Phanh",
+       "ABS, ESC, phanh tái tạo (bản tay lái trái)"
+      ],
+      [
+       "Lái",
+       "Bơm trợ lực hai nguồn 600V và 24V dự phòng"
+      ],
+      [
+       "Điều khiển",
+       "Bộ điều khiển miền XCU, cập nhật OTA, giám sát đám mây"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: bảng thông số đầu kéo điện Sany MTB 588. Cấu hình thực theo đợt xe."
+  },
+  {
+   "loai": "luoi",
+   "h2": "588 kWh đi được bao xa?",
+   "doan": "Hãng ghi mức tiêu thụ dưới 135 kWh/100 km nhưng không kèm tải trọng khi đo. Kéo nặng, leo dốc sẽ tốn hơn, nên lập tuyến theo vài kịch bản:",
+   "ten": "Quãng đường ước tính theo mức điện tiêu thụ",
+   "cot": [
+    "kWh/100 km",
+    "Cả khối 588 kWh",
+    "Phần 60% (20→80%)"
+   ],
+   "hang": [
+    [
+     "135, số hãng",
+     "khoảng 436 km",
+     "khoảng 261 km"
+    ],
+    [
+     "170",
+     "khoảng 346 km",
+     "khoảng 208 km"
+    ],
+    [
+     "200",
+     "khoảng 294 km",
+     "khoảng 176 km"
+    ]
+   ],
+   "nguon": "Phép chia từ dung lượng pin; mức 170 và 200 là giả định để dự phòng. Quãng đường phụ thuộc tải và đường.",
+   "sau": "Cách chắc nhất là xin chạy thử đúng tuyến, đúng cân hàng, rồi đọc số kWh trên đồng hồ xe."
+  },
+  {
+   "loai": "anh",
+   "h2": "Cấu hình này trông ra sao",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/dau-keo-dein-588_48eb301b64f84683a26957f06c933f63.jpeg",
+     "alt": "Minh họa đầu kéo điện Sany MTB 588 kéo rơ moóc ben trong mỏ",
+     "h3": "Kéo ben trong mỏ",
+     "doan": "Nếu chiều chở nặng của mỏ đi xuống dốc, phanh tái tạo thu lại được một phần điện ngay trên đoạn đó.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "80 tấn trên bảng và 80 tấn ngoài đường",
+   "doan": [
+    "Tổng trọng tải kết hợp 80.000 kg là khả năng của xe, tính cả đầu kéo, rơ moóc và hàng. Trên đường bộ công cộng, tổng tải đoàn xe còn bị giới hạn theo số trục và theo biển báo cầu đường. Lấy mức thấp hơn để lập phương án.",
+    "Đầu kéo đã nặng 12.800 kg vì mang pin. Khi so với đầu kéo dầu, hãy trừ phần tự trọng chênh ra khỏi lượng hàng được chở hợp pháp rồi mới tính doanh thu chuyến."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn chỗ xe có việc đều",
+   "the": [
+    [
+     "Cảng nước sâu, ICD",
+     "Vòng ngắn, chạy ngày đêm. Đây là nơi đổi pin 5 phút đáng tiền nhất."
+    ],
+    [
+     "Thép, luyện kim",
+     "Phôi, thép cuộn nặng, đi giữa kho và xưởng trong khu kín."
+    ],
+    [
+     "Mỏ, nhà máy xi măng",
+     "Công suất 480 kW kết hợp hộp số 6 cấp cho đường dốc, mặt đường xấu."
+    ],
+    [
+     "Hợp đồng logistics dài hạn",
+     "Sản lượng ổn định giúp tính được kỳ hoàn vốn của cả xe lẫn trạm."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Câu cần chốt bằng giấy trước khi ký",
+   "cau": [
+    "Trạm đổi pin do ai đầu tư, pin dự phòng tính tiền thế nào: mua, thuê hay trả theo lượt?",
+    "Pin bảo hành bao nhiêu năm hoặc bao nhiêu chu kỳ, dung lượng còn bao nhiêu thì được đổi?",
+    "Trạm sạc tại bãi có ra được dòng 600A trên hai súng không, đúng chuẩn CCS2 hay GB/T?",
+    "Kỹ thuật viên điện cao áp ở đâu, xe dừng giữa ca thì bao lâu có người tới?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Trước khi xuống tiền, biết rõ các điểm trừ",
+   "muc": [
+    "Giá mua ban đầu cao hơn đầu kéo diesel cùng hạng.",
+    "Muốn đổi pin 5 phút phải có trạm đổi đồng bộ ngay tại bãi trung tâm.",
+    "Tự trọng 12.800 kg, phải tính tải trên từng trục theo quy định.",
+    "Mức điện dưới 135 kWh/100 km chưa nói kéo bao nhiêu tấn, đừng lấy làm số hạch toán."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đặt cạnh các đầu kéo điện khác",
+   "link": [
+    [
+     "/products/dau-keo-dien-sany-425",
+     "Pin 423 kWh, đầu tư nhẹ hơn",
+     "Đầu kéo điện Sany 425"
+    ],
+    [
+     "/products/dau-keo-dien-xcmg-ex700s",
+     "520 kW, tối đa 801,24 kWh",
+     "Đầu kéo điện XCMG EX700S"
+    ],
+    [
+     "/products/xe-tai-tu-do-mo-chay-dien-xge136",
+     "Ben mỏ 90 tấn",
+     "Xe tải mỏ điện XGE136"
+    ],
+    [
+     "/blogs/news/so-sanh-dau-keo-dien-sany-va-xcmg-ex700s",
+     "Hai hãng, cùng bảng",
+     "So sánh đầu kéo điện Sany và XCMG"
+    ],
+    [
+     "/blogs/news/ha-tang-tram-sac-dc-va-doi-pin-xe-tai-dien",
+     "Chuẩn bị bãi",
+     "Trạm sạc DC và đổi pin"
+    ],
+    [
+     "/pages/xe-tai-dien",
+     "Nền tảng",
+     "Xe tải điện là gì"
+    ],
+    [
+     "/collections/xe-tai-dien-viet-nam",
+     "Các mẫu khác",
+     "Danh mục xe tải điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp về đầu kéo Sany 588 kWh",
+   "cau": [
+    [
+     "MTB 588 có bắt buộc dùng trạm đổi pin không?",
+     "Không. Xe vẫn sạc trực tiếp bằng hai súng 600A, từ 20% lên 80% trong tối đa 55 phút. Đổi pin là phương án thêm khi có trạm."
+    ],
+    [
+     "Pin Mota bền cỡ nào?",
+     "Số công bố là 4.000 đến 4.500 chu kỳ sạc, và khối pin nhẹ hơn thế hệ trước 350 kg."
+    ],
+    [
+     "Hệ thống 600V hỏng thì còn lái được không?",
+     "Bơm trợ lực lái 24V dự phòng tự kích hoạt để xe vẫn điều khiển được mà vào chỗ an toàn. Hệ thống chẩn đoán FDM và chống trượt dốc hỗ trợ thêm."
+    ],
+    [
+     "Kéo được rơ moóc Việt Nam đang dùng không?",
+     "Cổng điện rơ moóc 7 chân, 24V, mâm kéo loại 50# (tùy chọn 90#). Đối chiếu chốt kéo và chiều cao mâm của rơ moóc hiện có trước khi đặt."
+    ],
+    [
+     "XCU là gì?",
+     "Bộ điều khiển miền trung tâm gộp hơn 20 hộp điều khiển, cập nhật phần mềm từ xa và gửi dữ liệu lên đám mây để theo dõi đội xe."
+    ],
+    [
+     "Giá xe và thời gian giao?",
+     "Liên hệ 0918 666 480. Báo giá cần biết bạn lấy kèm trạm sạc hay đổi pin, chênh lệch nằm nhiều ở phần này."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Bãi của anh chị mỗi ngày quay bao nhiêu chuyến?",
+   "phu": "Có số chuyến và giờ chờ thực tế là tính được nên cắm sạc hay đổi pin.",
+   "ly_do": [
+    "Đại lý phân phối chính hãng, CO/CQ đầy đủ",
+    "Tư vấn cấu hình xe cùng phương án trạm",
+    "Hỗ trợ vay 70–80% tới 60 tháng",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Đào tạo vận hành tận nơi",
+    "Bảo hành, bảo dưỡng chính hãng, hỗ trợ kỹ thuật toàn quốc"
+   ],
+   "tags": "đầu kéo điện sany mtb 588 | sany mtb 588 | đầu kéo điện đổi pin 5 phút | đầu kéo điện 588 kwh | đầu kéo điện sany",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
