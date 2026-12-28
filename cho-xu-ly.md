@@ -233,3 +233,10 @@ Máy nền móng, 5 trang (28/12, đêm):
 - DH658-135M đời 1995: bảng ghi động cơ J08E-TM là của bản 2007. Xin ảnh tem động cơ.
 - DH558-110M: chưa có năm sản xuất, số giờ.
 - XR280E: kelly và gầu đi kèm gồm những gì.
+
+Trang mạnh, đêm 28/12:
+- Mâm quay toa Komatsu, Sumitomo, Kobelco, Dongyang, Tadano Unic vẫn hiện giá 12.000.000. Có đổi "Liên hệ" như ba trang mâm trước không?
+- Công ty Thảo Uyên (Nghệ An) có phải khách mua mâm Shinil thật không (đã bỏ tên khỏi bài)?
+- Mâm SH260/SH265: bảng ghi 1.169 mm, nhỏ hơn SH200. Nhờ nhà cung cấp xác nhận.
+- Mâm Komatsu, Sumitomo, Kobelco chỉ có ảnh ghép chữ, cần ảnh hàng thật.
+- Cẩu XGC75, XCA300H, XCA1200, STC800: chủ yếu là ảnh minh họa, cần ảnh thật.

@@ -1,0 +1,669 @@
+{
+ "url": "/products/mam-quay-toa-may-xuc-komatsu",
+ "type": "product",
+ "id": "1075906054",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-may-cong-trinh",
+   "Phụ tùng máy công trình"
+  ],
+  "Mâm quay toa máy xúc Komatsu"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Máy xúc Komatsu cỡ PC200 có năm bộ số đo mâm khác nhau. Máy anh chị là bộ nào?",
+   "so": [
+    [
+     "35",
+     "dòng",
+     "Trong bảng tra"
+    ],
+    [
+     "614,5–1.563",
+     "mm",
+     "Đường kính ngoài"
+    ],
+    [
+     "76–110",
+     "răng",
+     "Tùy đời máy"
+    ],
+    [
+     "42–516",
+     "kg",
+     "Khối lượng"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/mam-quay-toa-may-xuc-komatsu_._d97dfcd163274e86b81c6f44beca12a7.jpg",
+    "alt": "Mâm quay toa máy xúc Komatsu, hình máy xúc và vành răng"
+   },
+   "chu_thich": "Ảnh minh họa"
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa máy xúc Komatsu</strong> tra theo số máy và đuôi đời, từ PC30-2 tới PC460-7. Cùng là PC200, đời -2, -3, -6, -8 đều dùng mâm khác nhau.",
+    "Dưới đây là bảng số đo đầy đủ để anh chị đối chiếu với mâm quay toa máy xúc cũ đang tháo ra. Khớp đủ sáu cột thì đặt, lệch một cột thì gọi hỏi."
+   ],
+   "ten_hop": "Cần có trước khi tra",
+   "hop": [
+    "Số máy đầy đủ, cả phần sau dấu gạch: PC200-8, PC120-6E",
+    "Tên động cơ, với đời -6: S6D95 hay S6D102",
+    "Số răng đếm trên mâm cũ"
+   ],
+   "ten_khong": "Tránh ba việc",
+   "khong": [
+    "Nói “mâm PC200” rồi chuyển tiền",
+    "Lấy mâm PC75 lắp PC60 vì trông giống nhau",
+    "Thay mâm khi chưa thử mô-tơ quay toa"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Chỉ đếm răng đã loại được quá nửa số mâm PC200",
+   "doan": [
+    "Mỗi đời PC200 một kiểu răng. Đếm răng mất năm phút, không cần thước:"
+   ],
+   "thanh": [
+    {
+     "so": 110,
+     "nhan": "110 răng",
+     "chu": "PC200-3, PC200-5, PC200-6"
+    },
+    {
+     "so": 96,
+     "nhan": "96 răng",
+     "chu": "PC200-8"
+    },
+    {
+     "so": 92,
+     "nhan": "92 răng",
+     "chu": "PC210-7, PC220-7/8, PC240-8"
+    },
+    {
+     "so": 78,
+     "nhan": "78 răng",
+     "chu": "PC200-2"
+    }
+   ],
+   "sau": [
+    "Ra 78, 92 hay 96 là gần như xong. Ra 110 thì phải đo tiếp: PC200-3 và -5 đường kính ngoài 1.302–1.303 mm với 26 lỗ ren, PC200-6 là 1.323 mm với 32 lỗ trơn.",
+    "Cách đếm cho khỏi nhầm: lấy phấn đánh dấu một răng, đếm một vòng, đếm lại ngược chiều. Hai lần ra khác nhau thì đếm lần ba."
+   ],
+   "nguon": "Số răng theo bảng tra bên dưới."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tra mâm quay toa Komatsu PC30 tới PC460",
+   "ten": "Kích thước theo đời máy",
+   "cot": [
+    "Máy",
+    "Ngoài (mm)",
+    "Trong (mm)",
+    "Lỗ ngoài",
+    "Lỗ trong",
+    "Số răng",
+    "Nặng (kg)"
+   ],
+   "hang": [
+    [
+     "PC30-2",
+     "614,5",
+     "452",
+     "20-Ø13,5",
+     "20-Ø13,5",
+     "92",
+     "42"
+    ],
+    [
+     "PC50-7 / PC55",
+     "748",
+     "573,5",
+     "27-Ø14",
+     "24-Ø14",
+     "90",
+     "73"
+    ],
+    [
+     "PC60-5",
+     "852",
+     "627",
+     "24-Ø18",
+     "24-Ø18",
+     "80",
+     "100"
+    ],
+    [
+     "PC60-6 (bản 1)",
+     "806",
+     "596",
+     "24-Ø18,5",
+     "24-Ø18,5",
+     "76",
+     "93"
+    ],
+    [
+     "PC60-6 (bản 2)",
+     "852",
+     "627",
+     "24-Ø18",
+     "24-Ø18",
+     "80",
+     "105"
+    ],
+    [
+     "PC60-7 / PC75",
+     "806",
+     "596",
+     "23-Ø18,5",
+     "24-Ø18,5",
+     "76",
+     "94"
+    ],
+    [
+     "PC60-7",
+     "852",
+     "627",
+     "22-Ø18",
+     "24-Ø18",
+     "80",
+     "103"
+    ],
+    [
+     "PC70",
+     "806",
+     "596",
+     "24-Ø18,5",
+     "24-Ø18,5",
+     "76",
+     "93"
+    ],
+    [
+     "PC75",
+     "852",
+     "627",
+     "24-Ø18",
+     "24-Ø18",
+     "80",
+     "105"
+    ],
+    [
+     "PC78",
+     "852",
+     "627",
+     "25-Ø18",
+     "24-Ø18",
+     "80",
+     "105"
+    ],
+    [
+     "PC100-3",
+     "1.112",
+     "872,5",
+     "30-Ø18",
+     "30-Ø18",
+     "89",
+     "153"
+    ],
+    [
+     "PC120-3",
+     "1.200",
+     "964",
+     "35-Ø22",
+     "36-M20",
+     "98",
+     "203"
+    ],
+    [
+     "PC120-6 (4D95) / PC128",
+     "1.111",
+     "882",
+     "34-Ø18",
+     "38-Ø18",
+     "90",
+     "150"
+    ],
+    [
+     "PC120-6 (4D102)",
+     "1.106",
+     "884",
+     "34-Ø18",
+     "36-M16",
+     "90",
+     "149"
+    ],
+    [
+     "PC120-6E",
+     "1.122",
+     "824",
+     "36-Ø22",
+     "36-Ø22",
+     "83",
+     "246"
+    ],
+    [
+     "PC100-5 / PC120-5",
+     "1.111",
+     "873",
+     "38-Ø18",
+     "38-Ø18",
+     "89",
+     "154"
+    ],
+    [
+     "PC130-7",
+     "1.106",
+     "884",
+     "34-Ø18",
+     "36-M16",
+     "90",
+     "149"
+    ],
+    [
+     "PC150-5/7",
+     "1.190",
+     "922",
+     "26-Ø22,5",
+     "30-Ø22",
+     "94",
+     "197"
+    ],
+    [
+     "PC160-7",
+     "1.224",
+     "973",
+     "32-Ø24",
+     "36-M20",
+     "99",
+     "195"
+    ],
+    [
+     "PC200-2",
+     "1.209",
+     "916",
+     "22-Ø24",
+     "36-Ø24",
+     "78",
+     "251"
+    ],
+    [
+     "PC200-3 / PC220-3",
+     "1.303",
+     "1.084",
+     "26-M22",
+     "36-M20",
+     "110",
+     "228"
+    ],
+    [
+     "PC200-5 / PC220-5",
+     "1.302",
+     "1.084",
+     "26-M24",
+     "36-M20",
+     "110",
+     "232"
+    ],
+    [
+     "PC200-6 (S6D102)",
+     "1.323",
+     "1.084",
+     "32-Ø24",
+     "36-M20",
+     "110",
+     "248"
+    ],
+    [
+     "PC200-6 / PC220-6 (S6D95)",
+     "1.323",
+     "1.084",
+     "32-Ø26",
+     "36-M20",
+     "110",
+     "240"
+    ],
+    [
+     "PC200-8",
+     "1.321",
+     "1.080",
+     "32-Ø24",
+     "36-M20",
+     "96",
+     "240"
+    ],
+    [
+     "PC210-7 / PC220-7/8 / PC240-8",
+     "1.323",
+     "1.073",
+     "32-Ø24",
+     "36-M22",
+     "92",
+     "261"
+    ],
+    [
+     "PC270-7",
+     "1.533",
+     "1.235",
+     "35-Ø26",
+     "40-M24",
+     "90",
+     "419"
+    ],
+    [
+     "PC300-5",
+     "1.526",
+     "1.236",
+     "35-M24",
+     "40-M24",
+     "90",
+     "389"
+    ],
+    [
+     "PC300-6/7",
+     "1.532",
+     "1.235",
+     "35-Ø26",
+     "40-M24",
+     "90",
+     "399"
+    ],
+    [
+     "PC350-6/7",
+     "1.532",
+     "1.235",
+     "35-Ø26",
+     "40-M24",
+     "90",
+     "399"
+    ],
+    [
+     "PC360-6/7",
+     "1.532",
+     "1.235",
+     "35-Ø26",
+     "40-M24",
+     "90",
+     "399"
+    ],
+    [
+     "PC400-5 / PC450-5",
+     "1.550",
+     "1.238",
+     "35-Ø26",
+     "40-M24",
+     "84",
+     "500"
+    ],
+    [
+     "PC400-6/7/8",
+     "1.563",
+     "1.240",
+     "35-Ø29",
+     "40-M24",
+     "84",
+     "516"
+    ],
+    [
+     "PC450-6/7",
+     "1.563",
+     "1.240",
+     "35-Ø29",
+     "40-M24",
+     "84",
+     "516"
+    ],
+    [
+     "PC460-7",
+     "1.563",
+     "1.240",
+     "35-Ø29",
+     "40-M24",
+     "84",
+     "516"
+    ]
+   ],
+   "nguon": "Ø là lỗ trơn, M là lỗ ren. Nguồn: tài liệu tra phụ tùng thay thế tại VietNhatCorp. Đo lại mâm cũ trước khi đặt.",
+   "sau": [
+    "Máy từ PC650 trở lên không có trong bảng: gửi số máy và số đo, chúng tôi hỏi nhà cung cấp rồi báo lại."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Tem mờ, không rõ đuôi đời? Gửi ảnh tem, số răng và đường kính ngoài. Ba thứ đó thường đủ để ra mã.",
+   "zalo": "Gửi ảnh tem Komatsu"
+  },
+  {
+   "loai": "chu",
+   "h2": "PC60 là chỗ đặt nhầm nhiều nhất",
+   "doan": [
+    "PC60-6 có hai bản: 806 mm với 76 răng và 852 mm với 80 răng. PC60-7 cũng vậy, lại thêm chuyện 22 hay 23 lỗ ngoài. PC70 trùng bản 806, PC75 trùng bản 852. Chênh 46 mm, nhìn bằng mắt lúc nằm riêng không thấy, đặt lên máy mới biết.",
+    "Riêng cỡ này, xin anh chị đo đường kính ngoài rồi hãy gọi. Thước cuộn cũng được, vì chỉ cần phân biệt 80 với 85 phân."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "PC120-6 có ba loại, tùy máy gắn động cơ gì",
+   "doan": [
+    "Bản động cơ 4D95: 1.111 mm, lỗ trong trơn Ø18. Bản 4D102: 1.106 mm, lỗ trong ren M16. Bản E: 1.122 mm, 83 răng, nặng 246 kg, hơn hai bản kia cả tạ. Mở nắp máy đọc tem động cơ là biết đi hướng nào.",
+    "PC130-7 dùng chung số đo với PC120-6 bản 4D102, nên hỏi hàng bằng một trong hai tên đều được."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Lỗ ren hay lỗ trơn, nhầm là không bắt được bu lông",
+   "doan": [
+    "Cột “Lỗ ngoài”, “Lỗ trong” ghi M là ren sẵn, Ø là lỗ suốt. Bu lông vặn vào mâm khác với bu lông xuyên qua mâm vặn vào khung. PC200-3 ngoài ren M22, PC200-6 ngoài lỗ trơn 24 mm. Hai mâm gần bằng nhau mà bắt hai kiểu."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Trước khi kết tội cái mâm",
+   "the": [
+    [
+     "Mô-tơ quay toa",
+     "Tháo ống, bịt lại, thử. Toa vẫn trôi khi dừng thường do mô-tơ, van."
+    ],
+    [
+     "Pinion",
+     "Bánh răng nhỏ mòn vẹt cũng gây giật, kêu. Rẻ hơn mâm rất nhiều."
+    ],
+    [
+     "Bu lông lỏng",
+     "Siết lại đủ lực, đủ chéo rồi nghe lại."
+    ],
+    [
+     "Rãnh lăn",
+     "Mỡ thải có vụn sáng, toa nhấc khi ghì gầu: tới đây mới là mâm."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Đặt mâm Komatsu: hàng gì, bao lâu",
+   "ten": "Mâm thay thế cho máy xúc Komatsu",
+   "nhom": [
+    [
+     "HÀNG",
+     [
+      [
+       "Loại",
+       "Hàng thay thế theo số đo gốc, có trường hợp hàng hãng"
+      ],
+      [
+       "Răng",
+       "Tôi cao tần bề mặt"
+      ],
+      [
+       "Phớt",
+       "Hai lớp"
+      ],
+      [
+       "Chứng từ",
+       "CO/CQ theo lô nhập"
+      ],
+      [
+       "Bảo hành",
+       "Ghi trên hóa đơn, hợp đồng theo từng loại"
+      ]
+     ]
+    ],
+    [
+     "THỜI GIAN",
+     [
+      [
+       "PC60 tới PC220",
+       "Thường có sẵn hoặc vài ngày"
+      ],
+      [
+       "PC400 trở lên",
+       "Có thể phải đặt nhập"
+      ],
+      [
+       "Đời rất cũ",
+       "Hãng có thể đã ngừng, dùng hàng tương đương"
+      ]
+     ]
+    ],
+    [
+     "ĐI KÈM",
+     [
+      [
+       "Bu lông, phớt",
+       "Đặt thêm theo máy"
+      ],
+      [
+       "Mỡ",
+       "Loại chịu tải, theo sách Komatsu"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Hỏi tồn kho trước khi tháo máy."
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn điều ghi ra giấy trước khi gọi",
+   "cau": [
+    "Số máy đầy đủ và số khung.",
+    "Ngoài, trong, số răng của mâm cũ.",
+    "Số lỗ và cỡ lỗ của từng vòng.",
+    "Máy đang nằm ở đâu, có cẩu nhấc toa không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Ba cách làm mất tiền",
+   "muc": [
+    "Tháo toa ra rồi mới hỏi hàng. Máy nằm chờ mỗi ngày đều tốn.",
+    "Dùng lại bu lông cũ đã giãn.",
+    "Lắp mâm mới với pinion mòn. Răng mới bị răng cũ mài hỏng trong vài tháng."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Tra tiếp",
+   "link": [
+    [
+     "/products/mam-quay-toa-may-xuc-hitachi",
+     "Hitachi",
+     "Mâm quay toa máy xúc Hitachi"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-kobelco",
+     "Kobelco",
+     "Mâm quay toa máy xúc Kobelco"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-sumitomo",
+     "Sumitomo",
+     "Mâm quay toa máy xúc Sumitomo"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-hyundai",
+     "Hyundai",
+     "Mâm quay toa máy xúc Hyundai"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-doosan",
+     "Doosan",
+     "Mâm quay toa máy xúc Doosan"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-caterpillar",
+     "Caterpillar",
+     "Mâm quay toa máy xúc Caterpillar"
+    ],
+    [
+     "/pages/cach-chon-mam-quay-toa-may-cong-trinh",
+     "Chưa biết tra",
+     "Cách chọn mâm quay toa máy công trình"
+    ],
+    [
+     "/blogs/news/chi-phi-thay-mam-quay-toa-may-xuc",
+     "Hỏi về giá",
+     "Giá mâm quay toa máy xúc"
+    ],
+    [
+     "/blogs/news/dau-hieu-mam-quay-toa-may-xuc-bi-hong",
+     "Máy bắt đầu kêu",
+     "Dấu hiệu mâm quay toa hỏng"
+    ],
+    [
+     "/blogs/news/cach-bao-duong-mam-quay-toa-may-xuc",
+     "Giữ mâm bền",
+     "Bảo dưỡng mâm quay toa máy xúc"
+    ],
+    [
+     "/collections/phu-tung-may-cong-trinh",
+     "Cả nhóm",
+     "Phụ tùng máy công trình"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ máy Komatsu hỏi",
+   "cau": [
+    [
+     "Mâm quay toa PC200 giá bao nhiêu?",
+     "Theo đời máy và đợt hàng. PC200-6 và PC200-8 không cùng giá. Đọc bài giá mâm quay toa, hoặc gọi 0918 666 480 kèm số máy."
+    ],
+    [
+     "PC200-5 và PC200-6 lắp lẫn được không?",
+     "Không. Cùng 110 răng nhưng ngoài 1.302 và 1.323 mm, số lỗ cũng khác."
+    ],
+    [
+     "PC300 và PC350 chung mâm chứ?",
+     "Bảng ghi PC300-6/7, PC350-6/7, PC360-6/7 cùng 1.532 × 1.235 mm, 90 răng, 399 kg."
+    ],
+    [
+     "Mua mâm quay toa máy xúc cũ có nên không?",
+     "Mâm bãi rẻ, nhưng rãnh lăn bên trong không nhìn thấy. Chỉ mua khi đo được độ rơ và quay thử thấy đều."
+    ],
+    [
+     "Thay bi thôi được không?",
+     "Được nếu răng và rãnh còn tốt. Tháo ra xem rồi quyết."
+    ],
+    [
+     "Có người tới lắp không?",
+     "Gần Hà Nội có thể sắp thợ. Nơi xa thì hướng dẫn qua điện thoại, video."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Gửi một ảnh tem, nhận lại một dòng trong bảng",
+   "phu": "Đối chiếu xong mới báo giá, khỏi lo nhầm đời.",
+   "ly_do": [
+    "Tra theo số máy, số khung, số răng",
+    "Báo hàng sẵn hay phải đặt trước khi tháo máy",
+    "CO/CQ theo lô",
+    "Giao toàn quốc, hướng dẫn lắp từ xa"
+   ],
+   "tags": "mâm quay toa máy xúc Komatsu | mâm quay toa PC200 | mâm quay toa máy xúc | quay toa máy xúc | mâm quay toa PC60",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

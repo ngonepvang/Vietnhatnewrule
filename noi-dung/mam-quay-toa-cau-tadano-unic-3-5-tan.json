@@ -1,0 +1,421 @@
+{
+ "url": "/products/mam-quay-toa-cau-tadano-unic-3-5-tan",
+ "type": "product",
+ "id": "1072448345",
+ "breadcrumb": [
+  [
+   "/collections/mam-quay-toa-xe-tai-gan-cau",
+   "Mâm quay toa xe cẩu"
+  ],
+  "Mâm quay toa cẩu Tadano, Unic 3–5 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Bốn cái mâm cùng 456 mm, cùng 74 răng, mà không cái nào lắp thay cái nào",
+   "so": [
+    [
+     "9",
+     "mã",
+     "Có đủ số đo"
+    ],
+    [
+     "456–559",
+     "mm",
+     "Đường kính ngoài"
+    ],
+    [
+     "74–91",
+     "răng",
+     "Tùy cẩu"
+    ],
+    [
+     "Shinil",
+     "",
+     "Hàn Quốc"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0005-1k-vietnhatcorp_85b8c784ab714553b9760c9bc02ae8c7.jpg",
+    "alt": "Mâm quay toa cẩu Tadano Unic 3–5 tấn của Shinil, răng ngoài"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa cẩu Tadano, Unic 3–5 tấn</strong> do Shinil Precision (Hàn Quốc) sản xuất, là hàng thay thế theo đúng số đo gốc, không phải phụ tùng do Tadano hay Unic phát hành.",
+    "Lắp được cho Tadano Z300, TM30, TM45, ZFX500 và Unic UR30V, UR330, UR500, UV500. Riêng Z300, TM30, TM45, bảng của Shinil ghi dùng được cho cả hai hãng."
+   ],
+   "ten_hop": "Trang này giúp",
+   "hop": [
+    "Xưởng sửa cẩu 3 tấn, 5 tấn đời cũ",
+    "Chủ xe mất tem, phải đo để tra",
+    "Người cần đủ chín mã trên một bảng"
+   ],
+   "ten_khong": "Trang này không có",
+   "khong": [
+    "Cẩu Hàn Quốc: xem Soosan, Kanglim, Dongyang",
+    "Cẩu Tadano, Unic trên 5 tấn",
+    "Mâm hàng hãng nguyên hộp Tadano, Unic"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Chiều cao là chỗ tố cáo mâm nào ra mâm nào",
+   "doan": [
+    "TM30, Z300, UR30V, UR330 đều 456 mm, 74 răng. Úp thước lên thì giống hệt. Đo chiều cao mới lòi ra:"
+   ],
+   "thanh": [
+    {
+     "so": 78.5,
+     "nhan": "Tadano TM30",
+     "chu": "cao 78,5 mm, lỗ ngoài trơn Ø18"
+    },
+    {
+     "so": 76,
+     "nhan": "Tadano Z300",
+     "chu": "cao 76 mm, lỗ ngoài ren M18"
+    },
+    {
+     "so": 74,
+     "nhan": "Unic UR30V",
+     "chu": "cao 74 mm, lỗ ngoài trơn Ø18"
+    },
+    {
+     "so": 74,
+     "nhan": "Unic UR330",
+     "chu": "cao 74 mm, lỗ ngoài ren M16"
+    }
+   ],
+   "sau": [
+    "Lấy mâm UR30V lắp cho TM30 thì thấp hơn 4,5 mm. Trụ hạ xuống chừng ấy, pinion ăn lệch, răng mòn một nửa bề rộng. Xe vẫn chạy được mấy tháng, đủ lâu để người ta quên nguyên nhân.",
+    "Hai Unic cùng cao 74 thì nhìn lỗ: suốt là UR30V, có ren là UR330."
+   ],
+   "nguon": "Theo bảng số đo của Shinil Precision."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Chín mã, bảy số đo",
+   "ten": "Mâm quay toa Shinil cho Tadano và Unic",
+   "cot": [
+    "Cẩu",
+    "Ngoài (mm)",
+    "Trong (mm)",
+    "Cao (mm)",
+    "Lỗ vòng ngoài",
+    "Lỗ vòng trong",
+    "Số răng"
+   ],
+   "hang": [
+    [
+     "Tadano TM30",
+     "456",
+     "238",
+     "78,5",
+     "11-Ø18",
+     "(20–1)-Ø20",
+     "74"
+    ],
+    [
+     "Tadano TM45",
+     "523",
+     "309",
+     "73",
+     "9-M18×2,5",
+     "(24–1)-Ø20",
+     "85"
+    ],
+    [
+     "Tadano ZFX500",
+     "559",
+     "336",
+     "73",
+     "10-M18×2,5",
+     "(26–1)-Ø22",
+     "91"
+    ],
+    [
+     "Tadano Z300",
+     "456",
+     "240",
+     "76",
+     "10-M18×2,5",
+     "(22–1)-Ø22",
+     "74"
+    ],
+    [
+     "Unic UR30V",
+     "456",
+     "238",
+     "74",
+     "11-Ø18",
+     "(20–1)-Ø22",
+     "74"
+    ],
+    [
+     "Unic UR330",
+     "456",
+     "238",
+     "74",
+     "11-M16×2",
+     "(20–1)-Ø20",
+     "74"
+    ],
+    [
+     "Unic UR500 (OL)",
+     "544",
+     "295",
+     "79",
+     "12-M18×2,5",
+     "(24–1)-Ø22",
+     "89"
+    ],
+    [
+     "Unic UR500 (NE)",
+     "544",
+     "295",
+     "79",
+     "14-M18×2,5",
+     "(24–1)-Ø22",
+     "89"
+    ],
+    [
+     "Unic UV500",
+     "544",
+     "295",
+     "79",
+     "14-M18×2,5",
+     "(25–1)-Ø22",
+     "89"
+    ]
+   ],
+   "nguon": "(24–1) là 24 vị trí nhưng chừa một chỗ không khoan. Lỗ vòng ngoài chia không đều, lỗ vòng trong chia đều. Nguồn: Shinil Precision, cập nhật 09/2026.",
+   "sau": [
+    "UR500 có hai bản, 12 lỗ và 14 lỗ ngoài. UV500 giống UR500 bản 14 lỗ, khác ở vòng trong: 25 vị trí thay vì 24. Ba mâm này nhất định phải đếm lỗ."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Đo được chiều cao và đếm lỗ ngoài rồi? Nhắn hai số, chúng tôi trả lời mã nào.",
+   "zalo": "Nhắn hai số đo"
+  },
+  {
+   "loai": "anh",
+   "h2": "Mâm Shinil trong kho",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/ket-qua-0009-1k-vietnhatcorp_d19bd6e6ca034a929524e48ac2b615fb_1024x1024.jpg",
+     "alt": "Mâm quay toa Shinil nhìn từ trên, lỗ vòng trong và răng ngoài",
+     "h3": "Vòng trong thiếu một lỗ",
+     "doan": [
+      "Chỗ chừa không khoan thường nằm ở điểm bít lỗ nạp bi. Khi lắp, quay điểm này sang hông, tránh hướng cẩu hay làm việc nhất."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/ket-qua-0008-1k-vietnhatcorp_539a2db4a8c047139d58aecdef82862b_1024x1024.jpg",
+     "alt": "Cận cảnh vành răng và hai hàng lỗ của mâm quay toa Shinil",
+     "h3": "Răng tôi bề mặt",
+     "doan": [
+      "Bề mặt răng cứng, lõi vẫn dẻo để chịu va. Răng mòn qua lớp cứng thì xuống rất nhanh, nên thấy đỉnh răng nhọn là lên kế hoạch thay."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0002-1k-vietnhatcorp__1__68a9dbe1b49d480da76a142324fa3f3b.jpg",
+     "alt": "Mâm quay toa đã bọc nilon trong kho phụ tùng",
+     "h3": "Hàng bọc kín tới lúc lắp",
+     "doan": [
+      "Đừng bóc ra để ở góc xưởng. Bụi mài bay vào khe là hỏng từ khi chưa chạy."
+     ],
+     "chu_thich": "Ảnh minh họa"
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đo năm số trong mười phút",
+   "doan": [
+    "Ngoài: từ đỉnh răng tới đỉnh răng đối diện. Trong: hai hướng vuông góc. Cao: đặt mâm nằm phẳng, đo từ mặt dưới cùng tới mặt trên cùng. Lỗ ngoài: đếm, thử xem có ren. Lỗ trong: đếm, nhớ ghi chỗ thiếu.",
+    "Thước kẹp đo chiều cao phải chuẩn tới nửa milimét, vì các mã chỉ chênh nhau 2 mm. Rửa sạch mỡ bùn trước, một lớp bùn khô đã dày hơn 2 mm rồi."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Lỗ không đều, đừng tự chia góc",
+   "doan": [
+    "Lỗ vòng ngoài của cẩu Nhật chia không đều để tránh chỗ vướng trên chân đế. Hai mâm cùng 11 lỗ mà chia khác nhau thì vẫn không bắt được. Úp tờ giấy cứng lên mâm cũ, đục dấu từng lỗ, chụp ảnh kèm thước gửi cho chúng tôi là cách chắc tay nhất."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Cẩu 3 tấn đời cũ có đáng thay mâm mới?",
+   "doan": [
+    "Cẩu Nhật 3–5 tấn khung chắc, thủy lực bền, nên nhiều chiếc trên hai mươi năm vẫn đi làm. Nếu cần chưa nứt, trụ chưa cong, bơm còn áp thì thay mâm, bạc, phớt là chạy thêm được lâu.",
+    "Còn cần đã hàn vá, trụ nghiêng, chân chống tụt thì cộng hết tiền sửa lại rồi so với cẩu khác. Đừng thay mâm trước rồi mới phát hiện trụ nứt."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Hàng Shinil: thông tin mua",
+   "ten": "Mâm thay thế, răng ngoài",
+   "nhom": [
+    [
+     "HÀNG",
+     [
+      [
+       "Hãng làm",
+       "Shinil Precision, Hàn Quốc"
+      ],
+      [
+       "Loại",
+       "Thay thế theo số đo gốc"
+      ],
+      [
+       "Vật liệu",
+       "Thép hợp kim, răng tôi cao tần"
+      ],
+      [
+       "Lắp",
+       "Thay thẳng, không khoan sửa khi đúng mã"
+      ]
+     ]
+    ],
+    [
+     "DÙNG CHO VIỆC",
+     [
+      [
+       "Xe tải gắn cẩu 3–5 tấn",
+       "Vật liệu xây dựng, kho bãi"
+      ],
+      [
+       "Lắp máy, bốc máy",
+       "Cần quay êm, dừng đúng chỗ"
+      ],
+      [
+       "Gỗ, nông sản",
+       "Bụi nhiều, bơm mỡ dày hơn"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Thời gian có hàng báo theo từng mã."
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn dấu hiệu, có hai thì kiểm ngay",
+   "cau": [
+    "Quay cẩu nghe ken két hoặc lục cục?",
+    "Trụ lắc khi nhấc hàng nặng?",
+    "Đẩy tay vào cần thấy rơ ở gốc?",
+    "Mỡ rỉ ra quanh phớt, có vụn sáng?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Tránh",
+   "muc": [
+    "Chọn mâm chỉ theo 456 mm và 74 răng.",
+    "Chêm long đền dưới mâm thấp cho đủ cao.",
+    "Lắp xong chưa bơm mỡ đã cẩu."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đọc thêm, tra thêm",
+   "link": [
+    [
+     "/blogs/news/kinh-nghiem-chon-mam-quay-toa-cau-tadano-unic-3-5-tan",
+     "Cách chọn",
+     "Chọn mâm quay toa cẩu Tadano, Unic"
+    ],
+    [
+     "/blogs/news/so-sanh-mam-quay-toa-cau-tadano-unic-soosan-kanglim",
+     "So các hãng",
+     "So sánh mâm quay toa cẩu"
+    ],
+    [
+     "/blogs/news/quy-trinh-lap-dat-bao-duong-mam-quay-toa-cau",
+     "Cho thợ",
+     "Quy trình lắp đặt, bảo dưỡng"
+    ],
+    [
+     "/products/mam-quay-toa-soosan",
+     "Cẩu Soosan",
+     "Mâm quay toa Soosan"
+    ],
+    [
+     "/products/mam-quay-toa-kanglim",
+     "Cẩu Kanglim",
+     "Mâm quay toa Kanglim"
+    ],
+    [
+     "/products/mam-quay-toa-dongyang",
+     "Cẩu Dongyang",
+     "Mâm quay toa Dongyang"
+    ],
+    [
+     "/products/mam-quay-toa-cau-zoomlion-xcmg",
+     "Cẩu Trung Quốc",
+     "Mâm quay toa Zoomlion, XCMG"
+    ],
+    [
+     "/products/mam-quay-toa-cau-sany",
+     "Cẩu Sany",
+     "Mâm quay toa Sany"
+    ],
+    [
+     "/products/mam-quay-toa-slewing-bearing-cau-css-hiab",
+     "Cẩu Hiab",
+     "Mâm CSS cho cẩu Hiab"
+    ],
+    [
+     "/collections/mam-quay-toa-xe-tai-gan-cau",
+     "Cả nhóm",
+     "Mâm quay toa xe cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Xưởng và chủ xe hỏi",
+   "cau": [
+    [
+     "Tadano và Unic có chung mâm không?",
+     "Ở ba mã Z300, TM30, TM45 thì bảng Shinil ghi dùng cho cả hai. Các mã khác riêng từng hãng."
+    ],
+    [
+     "Đây có phải hàng chính hãng Tadano?",
+     "Không. Là hàng Shinil làm theo số đo gốc."
+    ],
+    [
+     "Giá mâm bao nhiêu?",
+     "Theo mã. Gọi hoặc nhắn 0918 666 480 kèm số đo để có giá đúng."
+    ],
+    [
+     "UR500 và UV500 đổi nhau được không?",
+     "Không. Vòng trong lệch một vị trí lỗ."
+    ],
+    [
+     "Có hàng cũ không?",
+     "Mâm cũ khó biết rãnh bi còn tốt không. Cẩu còn làm hằng ngày thì nên dùng mới."
+    ],
+    [
+     "Tự lắp được không?",
+     "Cần cẩu nhấc trụ và cờ lê lực. Xưởng quen cẩu tải làm sẽ an toàn hơn."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Mâm cũ còn nằm trên xe hay đã tháo ra?",
+   "phu": "Còn trên xe thì gửi ảnh tem. Tháo rồi thì gửi năm số đo. Cách nào cũng ra mã.",
+   "ly_do": [
+    "Đối chiếu đủ bảy cột trước khi báo giá",
+    "Phân biệt giúp các bản UR500, UV500",
+    "Gửi hướng dẫn lắp cho thợ",
+    "Giao toàn quốc"
+   ],
+   "tags": "mâm quay toa cẩu Tadano | mâm quay toa Unic | mâm quay toa xe cẩu | Shinil | TM30 | Z300 | UR330",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

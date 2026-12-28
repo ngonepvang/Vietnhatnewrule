@@ -1,0 +1,458 @@
+{
+ "url": "/products/mam-quay-toa-may-xuc-sumitomo",
+ "type": "product",
+ "id": "1075908231",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-may-cong-trinh",
+   "Phụ tùng máy công trình"
+  ],
+  "Mâm quay toa máy xúc Sumitomo"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Một cái tên SH280, ba cái mâm: cái nặng 218, cái nặng 258 kg",
+   "so": [
+    [
+     "14",
+     "dòng",
+     "Trong bảng tra"
+    ],
+    [
+     "615–1.510",
+     "mm",
+     "Đường kính ngoài"
+    ],
+    [
+     "71–98",
+     "răng",
+     "Tùy máy"
+    ],
+    [
+     "42–458",
+     "kg",
+     "Khối lượng"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/mam-quay-toa-may-xuc-sumitomo_._c0f77e9b76fb47ee8995bce4ac7a0b71.jpg",
+    "alt": "Mâm quay toa máy xúc Sumitomo, hình máy xúc và vành răng"
+   },
+   "chu_thich": "Ảnh minh họa"
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa máy xúc Sumitomo</strong> dòng SH, tra từ SH50 tới SH350. Máy xúc Sumitomo có kiểu đặt đuôi A1, A2, A3, C3, Z3 làm người mới rất rối.",
+    "Tin vui là phần lớn các đuôi ấy chung một mâm. Tin không vui là SH280 và SH60-1 thì ngược lại, một tên mà nhiều mâm. Bài này chỉ ra chỗ nào được dễ dãi, chỗ nào phải đo."
+   ],
+   "ten_hop": "Chỗ được dễ dãi",
+   "hop": [
+    "SH120: A1, A2, A3, Z3, C3, -1, -2 chung một mâm",
+    "SH200: A1, A2, A3, C2, C3, Z3 chung một mâm",
+    "SH225 gần như trùng SH200, chỉ khác một lỗ ngoài"
+   ],
+   "ten_khong": "Chỗ phải đo cho bằng được",
+   "khong": [
+    "SH280: ba bản",
+    "SH60-1: hai bản",
+    "SH260, SH265: mâm nhỏ hơn hẳn SH200",
+    "SH240-3 và SH240-5: khác một lỗ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "SH280 bản nào? Cân nặng và số lỗ sẽ khai ra",
+   "doan": [
+    "Ba bản SH280 cùng 92 răng, nên đếm răng vô ích. Phải nhìn chỗ khác:"
+   ],
+   "thanh": [
+    {
+     "so": 258,
+     "nhan": "Bản 3",
+     "chu": "258 kg, ngoài 1.330 mm, 28 lỗ ngoài"
+    },
+    {
+     "so": 218,
+     "nhan": "Bản 2",
+     "chu": "218 kg, ngoài 1.330 mm, 32 lỗ ngoài"
+    },
+    {
+     "so": 218,
+     "nhan": "Bản 1",
+     "chu": "218 kg, ngoài 1.315 mm, 32 lỗ ngoài"
+    }
+   ],
+   "sau": [
+    "Đếm lỗ trước: 28 lỗ là bản 3, xong. Ra 32 lỗ thì đo đường kính ngoài: 131 phân rưỡi là bản 1, 133 phân là bản 2.",
+    "Bản 3 nặng hơn 40 kg vì dày hơn. Đặt nhầm bản nhẹ vào máy vốn chạy bản nặng, bu lông có thể vẫn vào được vài lỗ, và đó là kiểu nhầm nguy hiểm nhất."
+   ],
+   "nguon": "Theo bảng tra SH-Series bên dưới."
+  },
+  {
+   "loai": "goi",
+   "cau": "Đang có máy SH, không rõ bản nào? Nhắn số lỗ ngoài và đường kính ngoài. Hai số là đủ.",
+   "zalo": "Nhắn hai số đo"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tra mâm quay toa Sumitomo SH50 tới SH350",
+   "ten": "Kích thước theo máy",
+   "cot": [
+    "Máy",
+    "Ngoài (mm)",
+    "Trong (mm)",
+    "Lỗ ngoài",
+    "Lỗ trong",
+    "Số răng",
+    "Nặng (kg)"
+   ],
+   "hang": [
+    [
+     "SH50",
+     "615",
+     "451",
+     "20-Ø13,5",
+     "20-Ø13,5",
+     "92",
+     "42"
+    ],
+    [
+     "SH60-1 (bản 1)",
+     "766",
+     "560",
+     "21-Ø17",
+     "20-Ø17",
+     "71",
+     "97"
+    ],
+    [
+     "SH60-1 (bản 2)",
+     "765",
+     "562",
+     "22-Ø17",
+     "20-Ø17",
+     "71",
+     "97"
+    ],
+    [
+     "SH120 (A1/A2/A3/Z3/C3/-1/-2)",
+     "1.171",
+     "973",
+     "28-Ø18,5",
+     "36-M16",
+     "98",
+     "160"
+    ],
+    [
+     "SH260 / SH265",
+     "1.169",
+     "973",
+     "28-Ø18,5",
+     "36-M16",
+     "98",
+     "145"
+    ],
+    [
+     "SH200 (A1/A2/A3/C2/C3/Z3)",
+     "1.330",
+     "1.093",
+     "31-Ø22",
+     "36-M20",
+     "92",
+     "240"
+    ],
+    [
+     "SH220-3",
+     "1.375",
+     "1.094",
+     "26-Ø26",
+     "36-M24",
+     "92",
+     "327"
+    ],
+    [
+     "SH225",
+     "1.329",
+     "1.093",
+     "32-Ø22",
+     "36-M20",
+     "92",
+     "241"
+    ],
+    [
+     "SH240-3",
+     "1.376",
+     "1.092",
+     "27-Ø26",
+     "36-M24",
+     "92",
+     "347"
+    ],
+    [
+     "SH240-5",
+     "1.377",
+     "1.094",
+     "28-Ø26",
+     "36-M24",
+     "92",
+     "344"
+    ],
+    [
+     "SH280 (bản 1)",
+     "1.315",
+     "1.083",
+     "32-Ø22,5",
+     "36-M20",
+     "92",
+     "218"
+    ],
+    [
+     "SH280 (bản 2)",
+     "1.330",
+     "1.083",
+     "32-Ø22,5",
+     "36-M20",
+     "92",
+     "218"
+    ],
+    [
+     "SH280 (bản 3)",
+     "1.330",
+     "1.082",
+     "28-Ø22",
+     "36-M20",
+     "92",
+     "258"
+    ],
+    [
+     "SH350",
+     "1.510",
+     "1.193",
+     "38-Ø26",
+     "43-M24",
+     "86",
+     "458"
+    ]
+   ],
+   "nguon": "Ø là lỗ trơn, M là lỗ ren. Nguồn: tài liệu tra phụ tùng thay thế tại VietNhatCorp. Đo lại mâm cũ trước khi đặt.",
+   "sau": [
+    "SH260 và SH265 ghi 1.169 mm, tức nhỏ hơn mâm SH200 tới 16 phân. Số tên máy lớn hơn không có nghĩa mâm lớn hơn. Máy hai mã này nhất định phải đo trước khi đặt."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đọc đuôi Sumitomo: chữ nào quan trọng?",
+   "doan": [
+    "Với SH120, SH200, chữ A, C, Z sau số chỉ đời và kiểu máy, mâm không đổi. Anh chị nói “SH200A3” hay “SH200Z3” thì chúng tôi lấy cùng một dòng: 1.330 × 1.093 mm, 31 lỗ ngoài, 92 răng, 240 kg.",
+    "Với đời đánh số -3, -5 thì khác. SH220-3 nặng 327 kg, SH240-3 nặng 347, SH240-5 nặng 344. Ba mâm này đường kính sát nhau tới từng milimét, chỉ khác số lỗ ngoài: 26, 27, 28. Đếm lỗ là cách phân biệt nhanh nhất."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Một lỗ lẻ cũng đủ hỏng việc",
+   "doan": [
+    "31 lỗ và 32 lỗ trên cùng vòng tròn: bắt được một lỗ thì lỗ bên cạnh đã lệch chừng 4 mm, càng đi xa càng lệch. Có thợ khoan thêm lỗ mới cạnh lỗ cũ cho vừa. Mâm yếu đi đúng chỗ chịu kéo mạnh nhất. Đừng làm thế.",
+    "Cách đếm lỗ: buộc một sợi dây vào lỗ bắt đầu, đếm đi một vòng tới khi gặp lại dây."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Răng ở phía trong, nên đo đường kính trong phải cẩn thận",
+   "doan": [
+    "Máy xúc SH có răng quay vào tâm. Đo đường kính trong thì đặt thước từ đỉnh răng này sang đỉnh răng đối diện, đo hai hướng vuông góc rồi lấy trung bình. Đo vào chân răng là ra số lớn hơn mấy phân, tra không thấy dòng nào khớp."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Đặt hàng mâm Sumitomo",
+   "ten": "Mâm thay thế cho dòng SH",
+   "nhom": [
+    [
+     "HÀNG",
+     [
+      [
+       "Loại",
+       "Thay thế theo số đo gốc"
+      ],
+      [
+       "Răng",
+       "Tôi cao tần bề mặt"
+      ],
+      [
+       "Phớt",
+       "Hai lớp"
+      ],
+      [
+       "Chứng từ",
+       "CO/CQ theo lô"
+      ]
+     ]
+    ],
+    [
+     "THỜI GIAN",
+     [
+      [
+       "SH120 tới SH240",
+       "Thường có sẵn hoặc vài ngày"
+      ],
+      [
+       "SH350",
+       "Có thể đặt nhập"
+      ]
+     ]
+    ],
+    [
+     "ĐI KÈM",
+     [
+      [
+       "Bu lông, phớt",
+       "Đặt theo máy"
+      ],
+      [
+       "Mỡ",
+       "Chịu tải, theo sách Sumitomo"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Xác nhận hàng trước khi nhấc toa."
+  },
+  {
+   "loai": "the",
+   "h2": "Tiếng kêu nói lên điều gì",
+   "the": [
+    [
+     "Lục cục khi đổi chiều",
+     "Hở giữa pinion và răng mâm, hoặc bu lông lỏng."
+    ],
+    [
+     "Ken két đều đều",
+     "Khô mỡ, phớt rách, cát vào rãnh."
+    ],
+    [
+     "Khựng ở một góc",
+     "Rãnh lăn rỗ ở đúng góc máy hay múc."
+    ],
+    [
+     "Nghiêng toa khi vươn gầu",
+     "Rơ dọc trục. Kê đồng hồ so đo ngay."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Kiểm trước khi trả tiền",
+   "cau": [
+    "Đã đếm số lỗ ngoài hai lần chưa?",
+    "Đường kính trong đo ở đỉnh răng chứ?",
+    "Bu lông mới đã có trong đơn chưa?",
+    "Pinion còn đủ răng không hay thay luôn?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng",
+   "muc": [
+    "Đặt mâm SH280 chỉ bằng tên.",
+    "Hàn đắp răng mẻ rồi mài tay.",
+    "Siết bu lông một vòng tròn. Phải siết chéo, ba lượt tăng dần."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Tra tiếp",
+   "link": [
+    [
+     "/products/mam-quay-toa-may-xuc-komatsu",
+     "Komatsu",
+     "Mâm quay toa máy xúc Komatsu"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-kobelco",
+     "Kobelco",
+     "Mâm quay toa máy xúc Kobelco"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-kato",
+     "Kato",
+     "Mâm quay toa máy xúc Kato"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-hitachi",
+     "Hitachi",
+     "Mâm quay toa máy xúc Hitachi"
+    ],
+    [
+     "/products/mam-quay-toa-cau-banh-xich-kobelco-sumitomo-hitachi-ihi",
+     "Cẩu xích Sumitomo",
+     "Mâm quay toa cẩu bánh xích Nhật"
+    ],
+    [
+     "/pages/cach-chon-mam-quay-toa-may-cong-trinh",
+     "Chưa biết tra",
+     "Cách chọn mâm quay toa máy công trình"
+    ],
+    [
+     "/blogs/news/chi-phi-thay-mam-quay-toa-may-xuc",
+     "Hỏi về giá",
+     "Giá mâm quay toa máy xúc"
+    ],
+    [
+     "/blogs/news/dau-hieu-mam-quay-toa-may-xuc-bi-hong",
+     "Máy bắt đầu kêu",
+     "Dấu hiệu mâm quay toa hỏng"
+    ],
+    [
+     "/blogs/news/cach-bao-duong-mam-quay-toa-may-xuc",
+     "Giữ mâm bền",
+     "Bảo dưỡng mâm quay toa máy xúc"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ máy xúc Sumitomo hỏi",
+   "cau": [
+    [
+     "Giá mâm quay toa máy xúc Sumitomo SH200?",
+     "Theo đợt hàng. Gọi 0918 666 480 kèm số máy, hoặc xem bài giá mâm quay toa để biết các khoản phải cộng."
+    ],
+    [
+     "SH120A2 và SH120-2 chung mâm không?",
+     "Chung: 1.171 × 973 mm, 98 răng, 160 kg."
+    ],
+    [
+     "SH200 lắp mâm SH225 được không?",
+     "Không. SH225 có 32 lỗ ngoài, SH200 có 31."
+    ],
+    [
+     "Máy cần cẩu xích Sumitomo SC có trong bảng này không?",
+     "Không, bảng này là máy xúc SH. Cẩu xích xem trang mâm cẩu bánh xích."
+    ],
+    [
+     "Bao lâu có hàng?",
+     "SH120 tới SH240 thường nhanh. SH350 hỏi trước."
+    ],
+    [
+     "Có cần đăng kiểm lại không?",
+     "Máy xúc thường không, trừ khi công trường hoặc đơn vị kiểm định yêu cầu."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đếm được số lỗ rồi thì gọi luôn",
+   "phu": "Đọc cho chúng tôi số lỗ, đường kính, số răng. Vài phút là có dòng đúng.",
+   "ly_do": [
+    "Đối chiếu ba bản SH280, hai bản SH60-1",
+    "Báo sẵn hay đặt trước khi tháo",
+    "CO/CQ theo lô",
+    "Giao toàn quốc"
+   ],
+   "tags": "mâm quay toa máy xúc Sumitomo | mâm quay toa SH200 | giá mâm quay toa máy xúc | SH280 | SH120",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
