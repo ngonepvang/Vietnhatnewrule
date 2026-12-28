@@ -30,7 +30,7 @@
      "Chiều dài sàn"
     ],
     [
-     "140",
+     "150",
      "kW",
      "Động cơ Isuzu 5.2L"
     ]
@@ -238,7 +238,7 @@
      [
       [
        "Động cơ",
-       "4HK1E4CC, 4 kỳ, 4 xi lanh thẳng hàng, tăng áp"
+       "4HK1E5S, 4 kỳ, 4 xi lanh thẳng hàng, tăng áp"
       ],
       [
        "Dung tích",
@@ -246,7 +246,7 @@
       ],
       [
        "Công suất",
-       "140 kW tại 2.600 vòng/phút"
+       "150 kW tại 2.600 vòng/phút"
       ],
       [
        "Nhiên liệu",
@@ -302,7 +302,7 @@
    "loai": "so",
    "h2": "Kiểm bốn thứ khi xem xe",
    "cau": [
-    "Mã động cơ trên xe là 4HK1E4CC hay 4HK1E5S, có khớp giấy không?",
+    "Mã động cơ đóng trên máy có đúng 4HK1E5S và khớp giấy không?",
     "Tải trên giấy có đúng 5.500 kg, hay người bán chỉ nói 6 tấn?",
     "Nhấc đầu xe hết cỡ rồi để yên 10 phút, chân chống có tụt không?",
     "Bộ thủy lực và cầu dẫn bảo hành bao lâu, tách khỏi xe nền Isuzu?"
@@ -368,8 +368,8 @@
      "6 tấn là tên gọi theo cỡ xe. Bộ chân chống, sàn và cầu dẫn đã chiếm một phần, còn lại 5.500 kg."
     ],
     [
-     "Động cơ 140 kW hay 150 kW?",
-     "Bảng thông số bản nâng đầu ghi 4HK1E4CC, 140 kW. Bản 4HK1E5S mạnh 150 kW. Xem mã đóng trên máy của chiếc sắp nhận."
+     "Máy mạnh bao nhiêu?",
+     "150 kW ở 2.600 vòng/phút, mã máy 4HK1E5S, dung tích 5,2 lít. Bản đời trước 4HK1E4CC là 140 kW, nên khi xem xe hãy đọc mã đóng trên thân máy."
     ],
     [
      "Chở máy gặt có vừa không?",

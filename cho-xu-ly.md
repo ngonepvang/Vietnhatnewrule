@@ -2,7 +2,6 @@
 
 ## Chờ chủ web trả lời
 - Chenglong L3 nâng đầu: tự trọng 5.905 + tải 6.350 + người 195 không bằng 12.990 kg. Cần giấy chứng nhận.
-- Dongfeng 3 chức năng: xe mới hay cũ, đời nào? Số khung trong bài cũ gợi ý đời 2019.
 - Isuzu cứu hộ NQR75ME5: cần giấy chứng nhận đúng xe, giấy trong bài cũ là của FRR90NE5.
 - Dongfeng sàn trượt càng kéo: ảnh tem càng, sức nâng và sức kéo.
 - Xe rác Isuzu 5 khối: bảo hành 12 tháng hay 3 năm. Công suất đã rõ: 120 PS (88 kW) tại 2.900 vòng/phút theo isuzu-vietnam.com, trang chassis QLR77FE5.
@@ -12,7 +11,6 @@
 - Xe rác Chenglong 22 khối: mô-men máy (số cũ 1.300 Nm sai, đã bỏ), tự trọng. Thư viện ảnh còn 2 ảnh có logo MTC, cần thay.
 - Xe rác Isuzu 6 khối: tự trọng, bảo hành.
 - JAC N900 Plus: bài cũ ghi lẫn 170 PS và 154 kW. Bài mới dùng 154 kW theo mã máy B4.5EV210. Xác nhận theo giấy; bảo hành mấy năm, có tời không?
-- Isuzu FRR650 nâng đầu: xe đang bán dùng máy 4HK1E4CC 140 kW hay 4HK1E5S 150 kW?
 - Isuzu FRR650 cứu hộ: chiều cao, khoảng cách trục theo giấy, sức kéo tời, bảo hành.
 - Chenglong 3 chân nóc thấp: mã động cơ, lốp, hộp số, khối lượng toàn bộ. Thư viện ảnh còn ảnh lộ biển số, nên gỡ.
 - XGC45: chưa tìm được catalogue và bảng tải của hãng. XCR30H: chưa có bảng tải đúng bản H. Có file thì gửi, không gấp.
@@ -22,7 +20,7 @@
 - Xe hút Hyundai 5 khối: xe nền là W110S hay W11S, công suất 125 hay 110 kW; ảnh thật xe nền Hyundai (web đang có ảnh nền Hino).
 - Xe hút Hyundai W11S 6 khối: chiều dài ống hút, chân không tối đa của bơm.
 - Chenglong H7 5 chân: giấy đang có cấp 2021, cần bản còn hiệu lực; khoảng cách trục, hộp số. Thư viện ảnh còn ảnh có số tạm, biển đơn vị khác, nên gỡ.
-- HOWO 4 chân nâng đầu: hộp số, mô-men, có tời không, bảo hành. Khách Công ty Hà Quy (Lào Cai) trong bài cũ: có thật thì gửi số lượng, năm giao để thêm lại.
+- HOWO 4 chân nâng đầu: hộp số, mô-men, có tời không, bảo hành.
 - Dongfeng L315 nâng đầu: số giấy chứng nhận, bảo hành. Bài nói rõ mô tơ tời là đồ Nhật bãi, xem có muốn giữ không.
 - Hino XZU720 cứu hộ: ảnh thật, góc sàn, sức kéo tời, số giấy chứng nhận.
 - Đầu kéo GX450: giá 1,20–1,28 tỷ là số từ 2024, cập nhật nếu đổi; năm sản xuất, bảo hành.
@@ -37,7 +35,7 @@
 - Bồn xăng dầu UD 22 khối: tự trọng xe đã đóng bồn, tải ghi trên giấy; bảo hành 24 tháng/300.000 km còn áp dụng không?
 - Isuzu NPR 400: ảnh xe thật (ảnh trên web đều là AI).
 - Dongfeng B180 thùng dài: giấy chứng nhận (tự trọng, tải, kích thước), ảnh thật không lộ biển tạm.
-- Chenglong 6x4 thùng lửng: khách Công ty Minh Vạn (Thạch Thất) trong bài cũ, có thật thì gửi số lượng, năm giao.
+- Chenglong 6x4 thùng lửng: cần số lượng, năm giao của khách Minh Vạn (đã thêm tên).
 - Sunhunk H8280: catalogue, bảng tải; giấy xe (cửa xe sơn 55.000 kg, hồ sơ ghi tự trọng 55.200 kg).
 - Sunhunk K2680: catalogue, bảng tải cần chính, tải được chở. H7280: bảng tải đối trọng 0/10/20 tấn.
 - Thư viện ảnh Sunhunk: trang H7280 toàn ảnh H8280, trang K2680 lẫn ảnh H8280 và H5280, trang H3480 có 3 ảnh AI. Nên thay trong Haravan.
@@ -58,25 +56,22 @@
 - Everdigm HLC-8016, HLC-5014, HLC-12015: độ mở chân chống; hộp số, khí thải của các xe nền.
 - Hino FC9JLTC gắn TM-ZE304: khối lượng toàn bộ, trục cơ sở. Hyundai EX8L gắn TM-ZE304: giấy xe (tổng tải, hàng, thùng, dung tích máy 2.891 cm³). JAC N750 gắn SPK8500B: kích thước thùng, hàng được chở. Isuzu FVZ gắn PK18500: bản C hay D, giấy ghi 24 hay 25 tấn.
 - Kanglim: Chenglong M3 gắn KS1256G-II cần tự trọng đúng (hồ sơ 11.305 kg cộng 4.800 kg vượt 16 tấn); Chenglong LZ1340 gắn KS5206 cần tự trọng, tải, thùng; Dongfeng B180 gắn KS1056 cần tải, thùng; UD CGE 350 cần ảnh đúng xe.
-- Giá HOWO TX350 (3,14 tỷ) và Dongfeng DFH1310A3 gắn KS3105 (3,11 tỷ) đang ghi đã gồm VAT 8%: rà lại mức thuế suất VAT áp dụng từ 01/01/2027.
 - Soosan SCS1516S: chưa có bảng tải của hãng (đang lấy từ hai trang bán hàng). KL340, L315, LZ1340: giấy chứng nhận. Hino FL8JW: tự trọng. Giá 3 tỷ của Hino FL8JW, UD CGE350 cao hơn khung 2,25–2,85 tỷ trên /pages/cau-soosan: xác nhận.
 - Dongyang SS3506: Chenglong 5 chân cần giấy (tự trọng, tải, số số lùi); UD Quester 8x4 cần lòng thùng, tự trọng; N270 gắn SS2036 cần giấy; Hino FL8JT7A cần giấy còn hiệu lực (bản hiện có cấp 2020). Bơm SS3506: VIPEC 113,5, hãng 126 L/phút.
-- Trang N270 gắn SS2036: đã bỏ dự án 'Công ty Xây lắp Phúc Minh, 02 xe, 2023' vì chưa có gì chứng minh. Chủ web xác nhận thì thêm lại.
 - Đổi giá nhóm SS3506 (3,25 / 3,35 / 3,45 / 4,1 tỷ) thì sửa cả phép chia ở trang UD Quester 8x4.
 - Chữa cháy Hino 5,5 khối: cần mã, lưu lượng, tầm phun lăng Shilla; độ sâu hút, thời gian mồi; số chỗ cabin; khối lượng bản thân; năm sản xuất xe nền Euro 4. Số bơm Ebara 4.000 lít/phút ở 10 bar chưa đối chiếu được catalogue hãng.
 - Chữa cháy Isuzu 2,8 khối và 1,5 khối: cùng máy 4KH1CN6LB nhưng hồ sơ ghi Euro 5 và Euro 6, cần xem giấy chứng nhận. Bản 2,8 khối: bồn SUS304 hay SUS316, mã màu sơn (hồ sơ ghi RAL 300, không có mã này).
 - Chữa cháy Dongfeng 8000 lít: cần số chỗ cabin. Lăng PL8/32 catalogue trang này ghi nước trên 50 m, trang khác từ 60 m.
 - Cần ảnh xe thật: chữa cháy Isuzu 2,8 khối, Dongfeng 8000 lít (đang không có ảnh), Hino 5,5 khối (đang dùng ảnh minh họa).
-- Isuzu NPR gắn cẩu Taekang có rổ 14 m: ô giá trên web đang là 2.500.000.000 đ, chủ web xác nhận đúng hay để 'Liên hệ'. Cần bảng tải khi có rổ, phiếu thử cách điện.
+- Isuzu NPR gắn cẩu Taekang có rổ 14 m: giá 2,5 tỷ đã được xác nhận 28/12. Cần bảng tải khi có rổ, phiếu thử cách điện.
 - Isuzu FRR90NE5 gắn URV343: hồ sơ ghi toàn bộ 10.600 kg, hãng công bố sát-xi 11.000 kg, cần xem giấy. Trang so với FRR gắn URV375K (4.300 / 6.505 / 11.000 kg), đổi số thì sửa cả hai.
 - Hino XZU730 gắn UR-V345 có giỏ: cần độ cao sàn giỏ, tầm với khi có người, kích thước thùng, tự trọng, tải, mã máy (N04C-WK hay WL). Hino XZU730L gắn UR-V344K: N04C-UV có thể là đời Euro 4, cần xác nhận đời đang bán.
 - Thaco Ollin gắn Palfinger 3,2 tấn: mã cẩu đúng là SPS8000B (không phải SPK8000B), rà các trang khác còn ghi SPK8000B. Cần giấy xe cho tự trọng, tổng tải, khí thải.
 - Thư viện ảnh ba trang Isuzu có rổ, Hino XZU730 UR-V345, Thaco Palfinger còn ảnh lộ biển số hoặc bảng hiệu đơn vị khác, nên gỡ trong Haravan. FRR URV343 và XZU730 UR-V345 cần ảnh thật.
-- UD Quester 8x4 CGE84R: tổng tải thiết kế, hồ sơ trang SS3506 và xe bồn 22 m³ ghi 39.400 kg, hồ sơ trang Taekang 15 tấn ghi 37.400 kg. Trang Taekang đang viết 'hơn 37 tấn'. Xem giấy xe rồi thống nhất. Trang này bài cũ ghi 4,5 tỷ, ô giá trên web 3,6 tỷ, cần giá đúng.
-- Cẩu Z-TON Atom1506, Atom 1205: thiếu catalogue hãng, bảng tải Atom1506; '28 m' là tầm với hay chiều cao. Xe Chenglong đang bán là H5 hay H7, chuẩn khí thải, tự trọng.
+- UD Quester 8x4 CGE84R: tổng tải thiết kế, hồ sơ trang SS3506 và xe bồn 22 m³ ghi 39.400 kg, hồ sơ trang Taekang 15 tấn ghi 37.400 kg. Trang Taekang đang viết 'hơn 37 tấn'. Xem giấy xe rồi thống nhất. Giá đúng 4,5 tỷ (xác nhận 28/12); chủ web cần sửa ô giá 3,6 tỷ trong Haravan.
+- Cẩu Z-TON Atom1506, Atom 1205: thiếu catalogue hãng, bảng tải Atom1506; '28 m' là tầm với hay chiều cao. Chenglong cabin H5: chuẩn khí thải, tự trọng.
 - Hyundai 110XL gắn TM-ZE365MH: giấy ghi toàn bộ 10.600 kg nhưng cộng ra 10.500 kg. Hino FC9 gắn TM-ZE306MH: xe đang bán đã có chân chống sau chưa (Tadano bắt buộc), công suất J05E-UA.
 - Cần ảnh thật: Chenglong gắn Atom1506, Dongfeng gắn Atom 1205, Hyundai 110XL gắn TM-ZE365MH, Hino FC9 gắn TM-ZE306MH.
-- Chủ web xác nhận: ảnh, biểu đồ tải có dấu 'Minh Hải Auto' có được dùng trên vietnhatcorp.net không (đang bỏ ở trang HLC-15026). Được thì thêm lại biểu đồ tải, bản vẽ.
 - Everdigm: Chenglong LZ1310 gắn HLC-12015 thiếu hộp số, khí thải, thùng dầu, độ mở chân; HLC-15026 cần giấy chứng nhận (tự trọng, tải) và ảnh xe thật; M3 và B180 gắn HLC-5014 thiếu hộp số.
 - Nên gỡ khỏi thư viện ảnh trong Haravan: ảnh AI ba người uống bia (B180 gắn HLC-7016), ba ảnh xe sai cabin hoặc lộ số (LZ1310 gắn HLC-15026), ảnh lộ số T16-198.89 và ảnh bảng tải đời cũ HKTC (B180 gắn HLC-5014).
 - Dongyang SS2037: ra cần đúng là 17,8 m trong 36 giây (hãng), không phải 8,9 m trong 28 giây; sửa ở mrtu-v6.5 và blog. Tải ở 22,6 m: VIPEC 280 kg, hãng 250 kg (bài ghi cả hai). Mô-men, bơm, thời gian nâng cần VIPEC và hãng lệch nhẹ, bài theo VIPEC.
@@ -84,6 +79,9 @@
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
+- Ảnh dấu 'Minh Hải Auto' được dùng (28/12): thêm lại biểu đồ tải, bản vẽ vào HLC-15026 và các trang đã bỏ vì dấu này.
+- Chenglong H5 gắn Atom1506: ảnh cũ là cabin H5 nên dùng lại được, trừ ảnh lộ giấy số tạm.
+- Chữa cháy Isuzu 2,8 khối: chủ web gửi 8 ảnh thật, chờ tải lên Haravan rồi chèn.
 - `/collections/xe-mt`: ghi xe phun nước 2–17 khối, đang bán tới 21 khối.
 - `/pages/xe-tuoi-nuoc-rua-duong`: ảnh Isuzu 13,4 khối lặp tiền tố https://cdn…, xem có vỡ không.
 - `/pages/cau-lop-liugong`: ghi nhóm 35–55 tấn là 3 trục, tài liệu hãng ghi 4 trục.

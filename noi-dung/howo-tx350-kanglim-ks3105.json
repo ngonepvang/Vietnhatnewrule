@@ -21,7 +21,7 @@
     [
      "3,14",
      "tỷ",
-     "Giá bản tiêu chuẩn, có VAT 8%"
+     "Giá bản tiêu chuẩn"
     ],
     [
      "8.900",
@@ -397,7 +397,7 @@
      "8,2 m"
     ]
    ],
-   "nguon": "Hồ sơ hai xe tại VietNhatCorp, giá đã gồm VAT 8%.",
+   "nguon": "Hồ sơ hai xe tại VietNhatCorp.",
    "sau": [
     "HOWO có khoảng cách trục giữa ngắn hơn 85 cm nên cắt cua gọn hơn, lốp to đi công trường xấu đỡ lo. Dongfeng chở hơn 700 kg. Bán cước theo tấn thì Dongfeng có lý, hay vào bãi đất chật thì nghiêng về HOWO."
    ]
@@ -428,7 +428,7 @@
   {
    "loai": "bang",
    "h2": "Bản tiêu chuẩn và bản đủ đồ chênh nhau 270 triệu",
-   "ten": "Giá tham khảo, đã gồm VAT 8%",
+   "ten": "Giá tham khảo",
    "nhom": [
     [
      "GIÁ TỪNG PHẦN",

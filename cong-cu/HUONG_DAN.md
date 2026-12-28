@@ -93,3 +93,10 @@ Tiêu đề, câu hỏi, câu dẫn không chép giữa các trang. Đổi thứ
 ## Số liệu lệch nhau thì theo catalogue
 
 Chủ web đã chốt ngày 28/12/2026: số trong bài cũ khác catalogue hãng của đúng mã máy thì dùng số catalogue, không hỏi lại. Không có catalogue đúng mã thì giữ số hồ sơ cũ và ghi vào `cho-xu-ly.md`. Ảnh không khớp bản trong catalogue (khác số trục, khác mã) thì không dùng.
+
+
+## Chủ web trả lời 28/12/2026
+- CDVN là Chuyên dùng Việt Nhật. Ảnh, biểu đồ có dấu CDVN và Minh Hải Auto đều được dùng.
+- Không ghi "đã gồm VAT 8%" trong bài mới; để giá tham khảo.
+- Chenglong gắn cẩu là cabin H5 (cabin thấp).
+- Khách thật: Công ty Xây lắp Phúc Minh (2 xe cẩu Dongyang, 2023), Công ty Hà Quy (Lào Cai), Công ty Minh Vạn (Thạch Thất).
