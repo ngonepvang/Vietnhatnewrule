@@ -1,0 +1,356 @@
+{
+ "url": "/products/bua-dong-coc-thuy-luc-starke-hhp40-hhp50-hhd1000",
+ "type": "product",
+ "id": "1078819615",
+ "breadcrumb": [
+  [
+   "/pages/bua-dong-coc-starke",
+   "Búa đóng cọc STARKE"
+  ],
+  [
+   "/collections/bua-dong-coc-thuy-luc",
+   "Búa đóng cọc thủy lực"
+  ],
+  "Búa đóng cọc thủy lực STARKE HHP40 – HHD1000"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Quả đập 40 đến 65 tấn cho cọc cầu vượt biển và điện gió",
+   "so": [
+    [
+     "1.040",
+     "kN.m",
+     "Một nhát HHD1000"
+    ],
+    [
+     "65",
+     "tấn",
+     "Quả đập HHD1000"
+    ],
+    [
+     "109",
+     "tấn",
+     "Thân búa HHD1000"
+    ],
+    [
+     "3.500",
+     "mm",
+     "Ống vách đã đóng"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/starke-hhd1000-cau-vuot-bien-3500mm_da2edb46c9924d7481f04ec46a75ceae.jpg",
+    "alt": "Tàu đóng cọc và cụm cọc ống thép dùng búa thủy lực STARKE"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Búa đóng cọc thủy lực STARKE HHP40, HHP50, HHD1000</strong> đập 600, 750 và 1.040 kN.m, đi với trạm nguồn đôi P1200 hoặc P1400.",
+    "Chỉ dành cho công trình biển và cầu lớn: tàu đóng cọc, sà lan cẩu, tàu tự nâng."
+   ],
+   "ten_hop": "Hợp khi",
+   "hop": [
+    "Cọc ống thép 1.500 đến trên 3.500 mm",
+    "Cát chặt, đá phong hóa sâu dưới đáy biển",
+    "Cần chỉnh năng lượng khi qua bùn mặt, giới hạn ồn"
+   ],
+   "ten_khong": "Không hợp khi",
+   "khong": [
+    "Cọc trên bờ cỡ dân dụng",
+    "Cẩu xích dưới 250 tấn",
+    "Cần giao ngay, không có thời gian gia công mũ cọc"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Nấc lên HHD1000 tốn cẩu nhất tính trên mỗi kN.m thêm được",
+   "doan": [
+    "Mỗi lần lên một mã, so phần năng lượng được thêm với số tấn phải treo thêm:"
+   ],
+   "thanh": [
+    {
+     "so": 12.5,
+     "nhan": "HHP40 lên HHP50: 12,5 kN.m mỗi tấn thêm",
+     "chu": "thêm 150 kN.m, thêm 12 tấn"
+    },
+    {
+     "so": 8.4,
+     "nhan": "HHP50 lên HHD1000: 8,4 kN.m mỗi tấn thêm",
+     "chu": "thêm 290 kN.m, thêm 34,4 tấn"
+    }
+   ],
+   "sau": [
+    "Nếu HHP50 đủ đưa cọc tới cao độ theo tính toán đóng cọc, chọn HHD1000 là trả thêm hơn 34 tấn trên móc cho cả chiến dịch. Chỉ lên 65 tấn quả đập khi phân tích đóng cọc nói HHP50 không tới."
+   ],
+   "nguon": "Tính từ năng lượng và trọng lượng búa trong STARKE Catalog 2026."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Ba mã siêu nặng",
+   "ten": "STARKE HHP40 – HHD1000",
+   "cot": [
+    "Mã",
+    "Năng lượng (kN.m)",
+    "Hành trình (mm)",
+    "Nhịp (nhát/ph)",
+    "Quả đập (kg)",
+    "Thân búa (kg)",
+    "Trạm"
+   ],
+   "hang": [
+    [
+     "HHP40",
+     "600",
+     "1.500",
+     "60 / 30",
+     "40.000",
+     "62.600",
+     "P1200"
+    ],
+    [
+     "HHP50",
+     "750",
+     "1.500",
+     "60 / 28",
+     "50.000",
+     "74.600",
+     "P1200"
+    ],
+    [
+     "HHD1000",
+     "1.040",
+     "1.600",
+     "60 / 28",
+     "65.000",
+     "109.000",
+     "P1400"
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Product Manual / Catalog 2026. Thân búa chưa gồm mũ chụp cọc.",
+   "sau": [
+    "1 kN.m bằng 1 kJ, nên bảng hãng khác ghi theo kJ so trực tiếp được."
+   ],
+   "doan": []
+  },
+  {
+   "loai": "goi",
+   "cau": "Đường kính, chiều dày, chiều dài cọc và tàu dự kiến: gửi đủ bốn mục để bắt đầu tính đóng cọc.",
+   "zalo": "Gửi hồ sơ cọc biển"
+  },
+  {
+   "loai": "bang",
+   "h2": "Trạm nguồn đôi P1200 và P1400",
+   "ten": "Nguồn thủy lực cho búa siêu nặng",
+   "nhom": [
+    [
+     "P1200",
+     [
+      [
+       "Động cơ",
+       "Cummins QSX15-C600 × 2, 894 kW ở 2.000 v/ph"
+      ],
+      [
+       "Áp suất, lưu lượng",
+       "26 MPa, 1.520 lít/phút"
+      ],
+      [
+       "Thùng dầu thủy lực / DO",
+       "5.100 / 2.250 lít"
+      ],
+      [
+       "Trọng lượng",
+       "23.300 kg"
+      ],
+      [
+       "Kích thước",
+       "6.200 × 3.420 × 2.635 mm"
+      ]
+     ]
+    ],
+    [
+     "P1400",
+     [
+      [
+       "Động cơ",
+       "CAT-C18 × 2, 1.048 kW ở 1.800 v/ph"
+      ],
+      [
+       "Áp suất, lưu lượng",
+       "26 MPa, 1.872 lít/phút"
+      ],
+      [
+       "Thùng dầu thủy lực / DO",
+       "7.986 / 2.450 lít"
+      ],
+      [
+       "Trọng lượng",
+       "26.000 kg"
+      ],
+      [
+       "Kích thước",
+       "7.000 × 3.550 × 2.680 mm"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Product Manual / Catalog 2026. Cấu hình chuẩn dùng diesel, chạy độc lập trên sà lan."
+  },
+  {
+   "loai": "anh",
+   "h2": "Trên tàu và sà lan",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-hhp50-sa-lan-ngoai-khoi_bc5dea39f1cc45d78c4c95d14c6bc919.jpg",
+     "alt": "Búa thủy lực STARKE trên giá dẫn của tàu đóng cọc",
+     "h3": "HHP50 trên giá tàu",
+     "doan": "STARKE ghi 3 tổ hợp HHP50 làm cùng lúc ở cầu Châu Sơn – Đại Sơn năm 2024, và một HHP50 trên sà lan ngoài khơi Chiết Giang năm 2018."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-hhd1000-sa-lan-tuong-son_963b6bcc97cd43968bacee53bd300f73.jpg",
+     "alt": "Búa thủy lực STARKE nhìn từ trên cao cạnh cụm sáu cọc ống",
+     "h3": "HHD1000 ở cảng Tượng Sơn",
+     "doan": "HHD1000 trên tàu Shui Xin Qi 1, tháp dẫn 137 m, đã đóng ống vách đường kính 3.500 mm dài 57 m cho cầu đường sắt vượt biển (2023)."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Khởi đóng nhẹ, tăng dần",
+   "doan": [
+    "Cọc mới cắm vào bùn biển có thể tụt đột ngột nếu đập hết lực. Búa thủy lực cho bắt đầu ở hành trình ngắn rồi nâng dần khi cọc gặp đất chặt. Cũng nhờ vậy ứng suất trong thành ống được giữ trong giới hạn và mối hàn nối đỡ mỏi.",
+    "So với búa diesel cỡ lớn, búa thủy lực êm hơn và ghép được màn bọt khí khi đóng gần vùng biển cần bảo vệ. Có cần màn bọt khí, ống giảm ồn hay không do đánh giá môi trường của dự án quyết định."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Mũ chụp cọc và lịch đặt hàng",
+   "doan": [
+    "Mũ chụp trên và dưới làm theo đường kính cọc, từ 1.500 mm tới trên 3.500 mm. Trạm nguồn đôi cũng được cấu hình theo dự án. Đặt muộn là tàu cẩu nằm chờ, mà ngày tàu là khoản đắt nhất.",
+    "Đi kèm nên có lồng dẫn hướng hoặc giá đỡ khi đóng treo bằng cẩu, và bộ ghi số nhát đập theo mét để tư vấn giám sát nghiệm thu."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Các dạng cọc hay gặp",
+   "the": [
+    [
+     "Điện gió, chân đế Jacket",
+     "Pin-pile 1.200–2.500 mm; khảo sát ở Bạc Liêu, Cà Mau, Trà Vinh, Bến Tre cần số liệu riêng từng vị trí."
+    ],
+    [
+     "Cầu vượt biển",
+     "Ống vách 2,5–3,5 m và cọc chịu lực chính."
+    ],
+    [
+     "Cảng nước sâu",
+     "Cọc ống thép dài 50–70 m đóng từ tàu."
+    ],
+    [
+     "Móng đài cao",
+     "Cọc 800–1.500 mm cho trụ và bến."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn điều phải rõ trước khi chọn mã",
+   "cau": [
+    "Phân tích đóng cọc (driveability) đã có chưa, ai lập?",
+    "Cẩu tàu nâng được 62,6 đến 109 tấn cộng mũ cọc ở chiều cao cần không?",
+    "Giới hạn tiếng ồn dưới nước của dự án là bao nhiêu?",
+    "Tiến độ cho phép gia công mũ cọc mấy tuần?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Rủi ro ngoài khơi",
+   "muc": [
+    "Đập hết năng lượng khi cọc còn trong bùn mềm.",
+    "Đóng tiếp khi độ chối bất thường mà chưa dừng kiểm tra.",
+    "Chạy một nhánh trạm nguồn lâu mà vẫn giữ nhịp cũ.",
+    "Đóng khi sóng vượt giới hạn làm búa lệch trục cọc."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cùng chiến dịch",
+   "link": [
+    [
+     "/products/bua-rung-thuy-luc-kep-starke-tandem-2xsv400-2xsv600",
+     "Hạ cọc qua bùn trước",
+     "Búa rung kép Tandem SV400, SV600"
+    ],
+    [
+     "/products/bua-dong-coc-thuy-luc-starke-hhp16-hhp35",
+     "Cọc cảng nhỏ hơn",
+     "Búa thủy lực HHP16 – HHP35"
+    ],
+    [
+     "/products/bua-dong-coc-diesel-starke-d80-d220",
+     "Phương án diesel",
+     "Búa diesel D80 – D220"
+    ],
+    [
+     "/blogs/news/bua-dong-coc-thuy-luc-dien-gio-ngoai-khoi-starke",
+     "Điện gió",
+     "Búa thủy lực cho công trình ngoài khơi"
+    ],
+    [
+     "/blogs/news/so-sanh-bua-dong-coc-thuy-luc-va-bua-diesel-starke",
+     "So hai loại búa",
+     "Búa thủy lực và búa diesel"
+    ],
+    [
+     "/collections/bua-dong-coc-thuy-luc",
+     "Cả nhóm",
+     "Búa đóng cọc thủy lực"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi về búa siêu nặng",
+   "cau": [
+    [
+     "HHD1000 có phải là 1.000 kN.m?",
+     "Catalogue ghi 1.040 kN.m tối đa, quả đập 65 tấn, hành trình 1.600 mm."
+    ],
+    [
+     "Vì sao trạm nguồn có hai động cơ?",
+     "Để đủ lưu lượng 1.520–1.872 lít/phút. Khi một cụm cần bảo dưỡng, việc cô lập và chạy giảm tải phải theo hướng dẫn của hãng."
+    ],
+    [
+     "Dùng trạm điện thay diesel được không?",
+     "Cấu hình chuẩn trong catalogue là diesel P1200, P1400. Muốn điện thì phải hỏi hãng thiết kế riêng."
+    ],
+    [
+     "Nhịp 28 và 60 nhát khác nhau ra sao?",
+     "Nhịp thấp đi với hành trình dài, nhiều năng lượng mỗi nhát. Nhịp cao dùng khi cọc còn đi dễ. Đội đóng chỉnh theo độ chối."
+    ],
+    [
+     "Kết hợp búa rung kép thế nào?",
+     "2×SV400 dựng và hạ cọc qua bùn cát mềm, sau đó HHP hoặc HHD đóng tới độ chối thiết kế. Hai thiết bị cần lịch cẩu rõ ràng."
+    ],
+    [
+     "Hồ sơ giao thiết bị có gì?",
+     "CO/CQ STARKE, ISO 9001, CE, phối hợp lắp và chạy thử ở cảng tập kết. Thời hạn bảo hành thỏa thuận trong hợp đồng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cọc của dự án đường kính bao nhiêu, tàu cẩu nâng được mấy tấn?",
+   "phu": "Gửi hồ sơ địa chất biển và bản vẽ cọc. Chúng tôi chuyển cho kỹ thuật tính đóng cọc và đề xuất mã búa kèm trạm nguồn.",
+   "ly_do": [
+    "STARKE chính hãng, CO/CQ, CE",
+    "Mũ chụp cọc theo bản vẽ",
+    "Phối hợp báo cáo mô phỏng đóng cọc",
+    "Lắp đặt, chạy thử tại cảng tập kết"
+   ],
+   "tags": "búa đóng cọc thủy lực | STARKE HHP40 | STARKE HHP50 | STARKE HHD1000 | cọc điện gió ngoài khơi",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

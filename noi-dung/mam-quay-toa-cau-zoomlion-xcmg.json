@@ -1,0 +1,364 @@
+{
+ "url": "/products/mam-quay-toa-cau-zoomlion-xcmg",
+ "type": "product",
+ "id": "1070807098",
+ "breadcrumb": [
+  [
+   "/collections/mam-quay-toa-xe-tai-gan-cau",
+   "Mâm quay toa cần cẩu"
+  ],
+  "Mâm cẩu Zoomlion, XCMG"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Mâm cẩu Zoomlion và XCMG: chốt theo model trên tem, đường kính và vành răng",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/m_m-c_u-zoomlion__2__3987637344454b8f91af07ea6a8e3683.jpg",
+    "alt": "Nhiều mâm quay toa răng ngoài trên giá trong kho"
+   },
+   "so": [
+    [
+     "3",
+     "loại lực",
+     "Dọc trục, hướng kính, mô men lật"
+    ],
+    [
+     "3",
+     "kiểu lăn",
+     "Bi một dãy, bi hai dãy, con lăn"
+    ],
+    [
+     "4",
+     "số đo",
+     "Đường kính ngoài, trong, lỗ, răng"
+    ],
+    [
+     "360",
+     "độ",
+     "Góc quay liên tục"
+    ]
+   ],
+   "chu_thich": "Ảnh minh họa."
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa cẩu Zoomlion, XCMG</strong> là vòng bi xoay nằm giữa khung gầm và phần quay. Cẩu bánh lốp, bánh xích và cẩu tháp đều có, nhưng cấu hình bi và vành răng khác nhau.",
+    "Mâm của cẩu hạng nặng Trung Quốc không theo chuẩn mâm xe tải gắn cẩu Hàn Quốc. Lắp chéo là hỏng rãnh lăn và cơ cấu quay. Chúng tôi chỉ nhận cung cấp sau khi đối chiếu model và số đo của máy."
+   ],
+   "ten_hop": "Lý do thay hay gặp",
+   "hop": [
+    "Kêu lọc xọc, rè khi quay không tải",
+    "Đảo chiều nghe tiếng \"bạch\", rơ thấy được",
+    "Va đập, quá tải kéo dài"
+   ],
+   "ten_khong": "Chưa đủ để đặt",
+   "khong": [
+    "Mới biết hãng và số tấn",
+    "Ảnh mâm \"nhìn giống\"",
+    "Số đo làm tròn theo ước chừng"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "QY25K, QY50K, QY70K: tải gấp gần ba lần, không có mâm chung",
+   "doan": [
+    "Ba model XCMG hay được hỏi. Số trong tên đi theo sức nâng, và mâm phải đi theo từng máy:"
+   ],
+   "thanh": [
+    {
+     "so": 70,
+     "nhan": "QY70K",
+     "chu": "cẩu cỡ 70 tấn"
+    },
+    {
+     "so": 50,
+     "nhan": "QY50K",
+     "chu": "cẩu cỡ 50 tấn"
+    },
+    {
+     "so": 25,
+     "nhan": "QY25K",
+     "chu": "cẩu cỡ 25 tấn"
+    }
+   ],
+   "sau": [
+    "Mâm thiếu tải so với máy thì rãnh lăn hỏng sớm. Mâm to hơn cần thiết vừa tốn tiền vừa không bắt vừa bích. Gửi đúng chữ trên tem, cả đuôi phía sau, vì QY25K và các đời QY25 khác không mặc nhiên giống nhau."
+   ],
+   "nguon": "Sức nâng ghi theo ký hiệu model; kích thước mâm xác nhận theo mã và số đo từng máy."
+  },
+  {
+   "loai": "chu",
+   "h2": "Đọc tem và giấy tờ cẩu",
+   "doan": [
+    "Tem thường ghi model, số xuất xưởng, năm sản xuất và sức nâng. Chụp thẳng, đủ sáng, đọc rõ từng ký tự. Một dấu gạch hay một chữ cái cuối cũng nên giữ.",
+    "Xe cẩu bánh lốp đã đăng kiểm thì giấy chứng nhận giúp đối chiếu model. Nhưng giấy ghi xe, không ghi mã mâm, nên vẫn cần số serial của cẩu.",
+    "Cẩu nhập bãi mất tem: đo trên mâm và gửi kèm ảnh toàn máy. Zoomlion và XCMG sơn khác màu nhưng cẩu qua nhiều chủ hay được sơn lại, đừng nhận hãng bằng màu."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Đo mâm theo thứ tự nào",
+   "ten": "Số đo cần lấy",
+   "cot": [
+    "Số đo",
+    "Cách lấy",
+    "Sai thì ra sao"
+   ],
+   "hang": [
+    [
+     "Đường kính ngoài (OD)",
+     "Thước dây thép, hai hướng vuông góc",
+     "Không lọt mặt bích gầm"
+    ],
+    [
+     "Đường kính trong (ID)",
+     "Đo lòng mâm qua tâm",
+     "Lệch vài mm cũng phải gia công lại bích"
+    ],
+    [
+     "Số răng, vị trí răng",
+     "Đánh dấu phấn, đếm hai lần",
+     "Không ăn khớp mô tơ quay"
+    ],
+    [
+     "Bước răng, mô-đun",
+     "Kẹp đo 5 răng liền nhau",
+     "Kêu to, mòn nhanh, có thể vỡ răng"
+    ],
+    [
+     "Lỗ bu lông hai vòng",
+     "Đếm riêng, ghi cỡ",
+     "Bu lông không vào"
+    ],
+    [
+     "Chiều cao mâm",
+     "Đo khi đã tháo",
+     "Bánh răng nhỏ ăn hụt"
+    ]
+   ],
+   "nguon": "Răng ngoài: đường kính ngoài chia cho số răng cộng 2 ra mô-đun gần đúng. Răng trong: đường kính trong chia số răng trừ 2.",
+   "sau": [
+    "Báo giá kèm bảng đường kính, loại vòng lăn, bước răng để anh chị so trước khi chốt."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi model cẩu và ảnh mâm đang lắp trên máy. Ảnh chụp được cả răng là tốt nhất.",
+   "zalo": "Gửi tem Zoomlion, XCMG"
+  },
+  {
+   "loai": "anh",
+   "h2": "Kiểu mâm trên cẩu Trung Quốc",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/m_m-c_u-zoomlion--xcmg_c55431e7ad9d48d7a7f6ac162c3da8db.jpg",
+     "alt": "Mâm quay toa răng ngoài cạnh hình cẩu bánh lốp",
+     "h3": "Răng nằm ngoài thì đếm ngay được",
+     "doan": "Với mâm răng ngoài, đếm răng không cần tháo toa. Bơm mỡ xong lau sạch một đoạn rồi soi biên dạng.",
+     "chu_thich": ""
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/m_m-c_u-zoomlion__3__2306e857180c4245a4ed639233e4b372.jpg",
+     "alt": "Một mâm răng ngoài và một mâm không răng",
+     "h3": "Có mâm không răng",
+     "doan": "Một số cơ cấu dùng vòng không răng. Đừng cho rằng mâm nào cũng có vành răng, chụp mâm thật gửi đi.",
+     "chu_thich": ""
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Khi cẩu đang nằm bãi mà chưa dám tháo",
+   "doan": [
+    "Đo được trước hai thứ: răng phần lộ ra và số bu lông vòng nhìn thấy. Phần còn lại chốt theo serial.",
+    "Đặt hàng xong rồi mới hạ toa. Cẩu vài chục tấn mà tháo phần trên ra chờ hàng thì vừa chiếm chỗ vừa để hở mô tơ, ống dầu.",
+    "Trước khi tháo, tắt tải, hạ cần về giá đỡ, chụp và đánh dấu mọi ống dầu đi qua khớp quay. Lắp lại nhầm ống là mất thêm một ngày."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Thay mâm thường thay kèm",
+   "the": [
+    [
+     "Bu lông bích",
+     "Loại cường độ cao đúng cỡ lỗ, không dùng lại bộ cũ."
+    ],
+    [
+     "Phớt, gioăng",
+     "Công trường bụi cần phớt kín. Đối chiếu theo model cẩu."
+    ],
+    [
+     "Mỡ chịu tải",
+     "Bơm đầy trước khi chạy thử, quay từng đoạn khi bơm."
+    ],
+    [
+     "Bánh răng dẫn động",
+     "Răng đã nhọn thì thay, nếu không sẽ gặm răng mâm mới."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Hàng và chứng từ",
+   "ten": "Mâm thay thế cho Zoomlion, XCMG",
+   "nhom": [
+    [
+     "SẢN PHẨM",
+     [
+      [
+       "Loại",
+       "Vòng bi xoay (mâm quay toa)"
+      ],
+      [
+       "Dùng cho",
+       "Cẩu bánh lốp, bánh xích, cẩu tháp"
+      ],
+      [
+       "Đường kính",
+       "Từ vài trăm tới vài nghìn mm tùy máy"
+      ],
+      [
+       "Lựa chọn",
+       "Hàng chính hãng hoặc thay thế tương đương"
+      ]
+     ]
+    ],
+    [
+     "CUNG CẤP",
+     [
+      [
+       "Kho",
+       "Hà Nội, hoặc đặt theo catalog hãng"
+      ],
+      [
+       "Chứng từ",
+       "CO/CQ"
+      ],
+      [
+       "Giao hàng",
+       "Toàn quốc"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Thời gian có hàng tùy model, hỏi trước khi tháo."
+  },
+  {
+   "loai": "so",
+   "h2": "Chốt đơn qua bốn câu",
+   "cau": [
+    "Model và serial trên tem là gì?",
+    "OD, ID trong báo giá khớp số tự đo chưa?",
+    "Răng trong hay ngoài, bao nhiêu răng?",
+    "Hàng chính hãng hay tương đương, giấy tờ gì đi kèm?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng làm khi thay mâm cẩu lớn",
+   "muc": [
+    "Ép mâm lệch kích thước bằng cách gia công bích cho vừa.",
+    "Lấy mâm xe tải gắn cẩu Hàn Quốc lắp thử.",
+    "Siết bu lông theo vòng tròn thay vì chéo đối xứng.",
+    "Đưa cẩu vào nâng khi chưa quay thử không tải."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cùng cụm mâm cẩu",
+   "link": [
+    [
+     "/blogs/news/kinh-nghiem-chon-mam-quay-toa-cau-tadano-unic-3-5-tan",
+     "Cẩu nhỏ",
+     "Kinh nghiệm chọn mâm cẩu Tadano Unic"
+    ],
+    [
+     "/products/mam-quay-toa-cau-sany",
+     "Sany",
+     "Mâm quay toa cẩu Sany"
+    ],
+    [
+     "/products/mam-quay-toa-cau-thap-zoomlion-tc7035-16",
+     "Cẩu tháp",
+     "Mâm cẩu tháp Zoomlion TC7035-16"
+    ],
+    [
+     "/products/mam-quay-toa-cau-banh-xich-kobelco-sumitomo-hitachi-ihi",
+     "Cẩu xích Nhật",
+     "Mâm cẩu bánh xích Nhật"
+    ],
+    [
+     "/products/mam-quay-toa-slewing-bearing-cau-css-hiab",
+     "CSS, Hiab",
+     "Mâm quay toa CSS, Hiab"
+    ],
+    [
+     "/products/mam-quay-toa-cau-tadano-unic-3-5-tan",
+     "Cẩu 3–5 tấn",
+     "Mâm cẩu Tadano Unic"
+    ],
+    [
+     "/blogs/news/quy-trinh-lap-dat-bao-duong-mam-quay-toa-cau",
+     "Lắp đặt",
+     "Quy trình lắp, bảo dưỡng mâm"
+    ],
+    [
+     "/pages/mam-quay-toa-can-cau",
+     "Cấu tạo",
+     "Mâm quay toa cần cẩu là gì"
+    ],
+    [
+     "/collections/mam-quay-toa-xe-tai-gan-cau",
+     "Danh mục",
+     "Mâm quay toa xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách có cẩu Zoomlion, XCMG hỏi",
+   "cau": [
+    [
+     "Mâm Zoomlion và XCMG lắp lẫn được không?",
+     "Không phải mâm nào cũng được. Có model thiết kế tương đương, nhưng phải so số đo mâm thật."
+    ],
+    [
+     "Mâm cẩu tháp có dùng cho cẩu bánh lốp?",
+     "Không. Cẩu tháp chịu tải tĩnh và mô men lật lớn hơn, vòng bi và vành răng khác."
+    ],
+    [
+     "Mâm thay thế kém mâm hãng ở đâu?",
+     "Giá mềm hơn, nhưng phải kiểm vật liệu và độ chính xác. Đòi giấy tờ theo lô."
+    ],
+    [
+     "Ở tỉnh có giao không?",
+     "Có. Thời gian theo model: hàng sẵn ở Hà Nội hoặc đặt theo catalog hãng."
+    ],
+    [
+     "Cẩu quay ì có chắc hỏng mâm?",
+     "Chưa chắc. Kiểm mỡ, phanh quay và áp dầu mô tơ trước."
+    ],
+    [
+     "Bảo hành ra sao?",
+     "Theo từng đơn, ghi rõ trong báo giá. Hỏi trước khi cọc."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Zoomlion, XCMG: gửi tem và bốn số đo",
+   "phu": "Model, serial, ảnh mâm, đường kính, lỗ, răng. Chúng tôi trả bảng thông số trước khi chốt.",
+   "ly_do": [
+    "Đối chiếu model và số đo trước khi báo",
+    "CO/CQ theo lô",
+    "Kho tại Hà Nội hoặc đặt theo catalog",
+    "Giao toàn quốc",
+    "Nói rõ hàng hãng hay tương đương"
+   ],
+   "tags": "mâm quay toa cẩu Zoomlion | mâm quay toa cẩu XCMG | mâm quay QY25K | mâm quay QY50K | vòng bi xoay cẩu hạng nặng",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

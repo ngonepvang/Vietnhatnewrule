@@ -1,0 +1,400 @@
+{
+ "url": "/products/mam-quay-toa-may-xuc-doosan",
+ "type": "product",
+ "id": "1075907573",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-may-cong-trinh",
+   "Phụ tùng máy công trình"
+  ],
+  "Mâm quay toa máy xúc Doosan"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Bảng mâm quay toa Doosan DH55 tới DH500: hai đường kính, lỗ, răng và cân nặng",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/mam-quay-toa-may-xuc-doosan_._42ff419b1c69425fa3d9809ef59d5daa.jpg",
+    "alt": "Hình minh họa mâm quay toa cạnh máy xúc Doosan"
+   },
+   "so": [
+    [
+     "12",
+     "dòng",
+     "Trong bảng, DH và DX"
+    ],
+    [
+     "811–1.682",
+     "mm",
+     "Đường kính ngoài"
+    ],
+    [
+     "79–111",
+     "răng",
+     "Răng nằm ở lòng trong"
+    ],
+    [
+     "95–570",
+     "kg",
+     "Khối lượng một mâm"
+    ]
+   ],
+   "chu_thich": "Ảnh minh họa."
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa máy xúc Doosan</strong> là vòng bi lớn nằm giữa gầm và bàn xoay, răng ăn khớp ở lòng trong. Máy ở Việt Nam mang hai kiểu tên: DH đời cũ và DX đời sau. Chữ đổi mà mâm có khi giữ nguyên, số giữ nguyên mà mâm có khi đã khác.",
+    "Vì vậy đừng đặt theo câu \"máy 220\" hay \"máy 300\". Đọc hết hậu tố sau gạch ngang, rồi so với cái mâm đang tháo."
+   ],
+   "ten_hop": "Đặt được ngay khi có",
+   "hop": [
+    "Tem máy còn rõ model và hậu tố",
+    "Ảnh mâm cũ chụp cả lỗ lẫn răng",
+    "Số răng đã đếm hai lần"
+   ],
+   "ten_khong": "Chưa nên đặt khi",
+   "khong": [
+    "Mới biết số tấn của máy",
+    "Chỉ đo đường kính ngoài",
+    "Chưa loại trừ mô tơ quay và bơm"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng gọi là DH220, một mâm 79 răng, một mâm 92 răng",
+   "doan": [
+    "Hai đời máy này có cùng đường kính trong 1.084 mm và cùng 36 lỗ mỗi vòng. Răng thì khác hẳn:"
+   ],
+   "thanh": [
+    {
+     "so": 92,
+     "nhan": "92 răng",
+     "chu": "DH220-5/7, DH215-7, DH/DX225: ngoài 1.327 mm, nặng 270 kg"
+    },
+    {
+     "so": 79,
+     "nhan": "79 răng",
+     "chu": "DH220-2/3: ngoài 1.310 mm, nặng 240 kg"
+    }
+   ],
+   "sau": [
+    "Chia thử đường kính trong cho số răng trừ 2: bản 92 răng ra mô-đun gần 12, bản 79 răng ra gần 14. Bước răng tương ứng khoảng 37,7 mm và 44 mm. Bánh răng nhỏ của mô tơ quay làm cho răng 14 thì không ăn được răng 12.",
+    "Đếm răng mất chừng mười phút. Đặt nhầm thì mất một lượt chở mâm 240 kg đi, chở về."
+   ],
+   "nguon": "Số răng, đường kính theo bảng tra phụ tùng thay thế của VietNhatCorp; mô-đun là số tính ra."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tra DH và DX",
+   "ten": "Kích thước mâm quay toa Doosan",
+   "cot": [
+    "Máy",
+    "Ngoài (mm)",
+    "Trong (mm)",
+    "Lỗ ngoài",
+    "Lỗ trong",
+    "Số răng",
+    "Nặng (kg)"
+   ],
+   "hang": [
+    [
+     "DH55-5 / DH60",
+     "811",
+     "617",
+     "24-Ø17,5",
+     "24-Ø17,5",
+     "90",
+     "95"
+    ],
+    [
+     "DH80-7",
+     "901",
+     "640",
+     "24-Ø20",
+     "24-M18",
+     "82",
+     "138"
+    ],
+    [
+     "DH150-5/7",
+     "1.202",
+     "947",
+     "36-Ø22",
+     "36-M20",
+     "80",
+     "198"
+    ],
+    [
+     "DH220-2/3",
+     "1.310",
+     "1.084",
+     "36-Ø21,5",
+     "36-M20×1,5",
+     "79",
+     "240"
+    ],
+    [
+     "DH220-5/7, DH215-7, DH/DX225",
+     "1.327",
+     "1.084",
+     "36-Ø21,5",
+     "36-M20×1,5",
+     "92",
+     "270"
+    ],
+    [
+     "DH258-7",
+     "1.410",
+     "1.131",
+     "35-Ø25",
+     "36-M24×2",
+     "82",
+     "336"
+    ],
+    [
+     "DH300LC-7",
+     "1.475",
+     "1.165",
+     "35-Ø25",
+     "36-M24",
+     "85",
+     "394"
+    ],
+    [
+     "DH300-5 / DH280 / DH290-5",
+     "1.461",
+     "1.162",
+     "35-Ø25",
+     "36-M24×2",
+     "85",
+     "387"
+    ],
+    [
+     "DX300",
+     "1.475",
+     "1.165",
+     "35-Ø25",
+     "36-M24",
+     "85",
+     "410"
+    ],
+    [
+     "DH340 / DH360-5",
+     "1.543",
+     "1.235",
+     "35-Ø25",
+     "40-M24",
+     "90",
+     "446"
+    ],
+    [
+     "DH370LC-7/9 / DH420LC-7",
+     "1.552",
+     "1.236",
+     "35-Ø25",
+     "40-M24",
+     "90",
+     "457"
+    ],
+    [
+     "DH500-7",
+     "1.682",
+     "1.319",
+     "44-Ø25",
+     "44-Ø25",
+     "111",
+     "570"
+    ]
+   ],
+   "nguon": "Ø là lỗ trơn, M là lỗ ren. Nguồn: tài liệu tra phụ tùng thay thế của VietNhatCorp. Xác nhận theo số khung, số máy trước khi đặt.",
+   "sau": [
+    "Trên điện thoại, vuốt ngang để xem hết cột."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi ảnh tem máy và số răng đếm được, chúng tôi chỉ đúng dòng trong bảng.",
+   "zalo": "Gửi tem máy Doosan"
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn chỗ hay đặt nhầm",
+   "the": [
+    [
+     "DH300LC-7 và DH300-5",
+     "Ngoài 1.475 và 1.461 mm, lệch 14 mm. Cùng 85 răng nên nhìn răng không phân biệt được."
+    ],
+    [
+     "DX300 và DH300",
+     "DX300 trùng số đo với DH300LC-7, không trùng với DH300-5, DH280, DH290-5."
+    ],
+    [
+     "Ren thường và ren bước 2",
+     "DH300LC-7, DX300 ghi 36-M24. DH258-7 và nhóm DH300-5 ghi M24×2. Thử bu lông trước khi nhấc toa."
+    ],
+    [
+     "DH370 và DH340",
+     "Chỉ hơn kém 9 mm ở vòng ngoài và 1 mm ở lòng trong. Đo bằng thước lá dài, đừng ước."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đo lỗ bu lông thế nào cho khỏi sai",
+   "doan": [
+    "Đếm riêng vòng ngoài và vòng trong. Đánh dấu phấn lỗ đầu tiên rồi đi một vòng, vì vài mâm có 35 lỗ, chia không đều nên đếm nhẩm dễ thiếu một.",
+    "Lỗ trơn thì đo đường kính lỗ. Lỗ ren thì vặn thử một con bu lông cũ: vào nhẹ tay hết ren mới đúng bước. Bu lông vào được hai vòng rồi cứng là sai bước, dừng lại.",
+    "Khoảng cách tâm hai lỗ kề nhau cũng nên ghi thêm. Số này giúp phát hiện mâm khoan lại."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Mâm, phụ kiện và thời gian",
+   "ten": "Điều kiện cung cấp mâm Doosan",
+   "nhom": [
+    [
+     "CÁI MÂM",
+     [
+      [
+       "Vành răng",
+       "Thép hợp kim, tôi cao tần mặt răng"
+      ],
+      [
+       "Con lăn",
+       "Bi cầu hoặc bi đũa tùy mã"
+      ],
+      [
+       "Làm kín",
+       "Phớt hai lớp"
+      ],
+      [
+       "Giấy tờ",
+       "CO/CQ theo lô nhập"
+      ]
+     ]
+    ],
+    [
+     "ĐẶT KÈM",
+     [
+      [
+       "Bu lông",
+       "Chốt theo từng đơn"
+      ],
+      [
+       "Mỡ",
+       "Loại chịu tải, bơm theo khuyến cáo Doosan"
+      ],
+      [
+       "Phớt rời",
+       "Mua thêm nếu muốn thay đồng bộ"
+      ]
+     ]
+    ],
+    [
+     "CHỜ HÀNG",
+     [
+      [
+       "DH150 tới DH258",
+       "Thường có sẵn hoặc giao trong vài ngày"
+      ],
+      [
+       "DH370 trở lên",
+       "Có thể phải đặt nhập, báo ngày khi xác nhận"
+      ],
+      [
+       "Đời DH-2, DH-3",
+       "Hàng hãng có thể không còn, dùng hàng thay thế"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Hỏi tồn kho trước khi tháo toa."
+  },
+  {
+   "loai": "do",
+   "h2": "Trước khi nhấc toa",
+   "muc": [
+    "Kê đối trọng và cần chắc chắn, không để toa treo một dây mà chui xuống dưới.",
+    "Đánh dấu vị trí mâm cũ trên gầm và bàn xoay để lắp lại đúng hướng.",
+    "Kiểm bánh răng mô tơ quay. Răng đã nhọn thì thay cùng lượt.",
+    "Đừng khoan rộng lỗ để ép mâm sai vào. Mặt bích vênh là rò dầu."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Trang cùng việc",
+   "link": [
+    [
+     "/products/mam-quay-toa-may-xuc-komatsu",
+     "Komatsu PC",
+     "Mâm quay toa máy xúc Komatsu"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-hyundai",
+     "Hyundai R",
+     "Mâm quay toa máy xúc Hyundai"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-hitachi",
+     "Hitachi EX, ZAX",
+     "Mâm quay toa máy xúc Hitachi"
+    ],
+    [
+     "/pages/cach-chon-mam-quay-toa-may-cong-trinh",
+     "Đo lần đầu",
+     "Cách chọn mâm quay toa máy công trình"
+    ],
+    [
+     "/collections/phu-tung-may-cong-trinh",
+     "Món khác",
+     "Phụ tùng máy công trình"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ máy Doosan hỏi",
+   "cau": [
+    [
+     "Tem mờ, chỉ còn đọc được chữ DH thì sao?",
+     "Gửi số khung hoặc số máy để tra. Không có cả hai thì đo hai đường kính, đếm lỗ và răng."
+    ],
+    [
+     "DX225 lắp mâm DH220-7 được không?",
+     "Bảng ghi chung một dòng: DH220-5/7, DH215-7, DH/DX225 cùng 1.327 × 1.084 mm, 92 răng. Vẫn so lỗ trên mâm thật."
+    ],
+    [
+     "DX300 và DH300LC-7 nặng khác nhau sao gọi là giống?",
+     "Số đo lắp ghép trùng nhau, cân nặng tham khảo 410 và 394 kg. Quyết định lắp được hay không là đường kính, lỗ, răng."
+    ],
+    [
+     "Toa rơ thì có chắc phải thay mâm?",
+     "Chưa. Siết kiểm bu lông mâm trước. Toa trôi hay yếu thì xem phanh, mô tơ, bơm."
+    ],
+    [
+     "Chỉ thay bi và phớt được không?",
+     "Được khi răng còn tốt và rãnh lăn chưa tróc. Rãnh đã rỗ thì bi mới cũng mau hỏng."
+    ],
+    [
+     "Thợ ở xa có được chỉ cách lắp không?",
+     "Có, qua điện thoại hoặc gọi video. Gần Hà Nội hoặc dự án lớn thì trao đổi để hẹn hỗ trợ tại chỗ."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Doosan: đọc hậu tố, đếm răng, rồi mới đặt",
+   "phu": "Tem máy, hai đường kính, lỗ từng vòng, số răng. Thiếu gì chúng tôi chỉ cách lấy.",
+   "ly_do": [
+    "Bảng tra 12 dòng để đối chiếu",
+    "Tách rõ các cặp DH, DX hay lẫn",
+    "CO/CQ theo lô",
+    "Giao toàn quốc",
+    "Nói rõ hàng thay thế hay hàng hãng"
+   ],
+   "tags": "mâm quay toa máy xúc Doosan | mâm quay DH220 | mâm quay DH225 | mâm quay DX300 | vòng răng Doosan",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

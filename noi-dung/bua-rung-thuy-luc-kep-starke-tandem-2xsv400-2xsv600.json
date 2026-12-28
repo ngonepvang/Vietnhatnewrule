@@ -1,0 +1,360 @@
+{
+ "url": "/products/bua-rung-thuy-luc-kep-starke-tandem-2xsv400-2xsv600",
+ "type": "product",
+ "id": "1078819622",
+ "breadcrumb": [
+  [
+   "/pages/bua-dong-coc-starke",
+   "Búa đóng cọc STARKE"
+  ],
+  [
+   "/collections/bua-rung-thuy-luc",
+   "Búa rung và máy ép cọc"
+  ],
+  "Búa rung kép STARKE Tandem 2×SV400 / 2×SV600"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Hai đầu rung trên một dầm kẹp, cho cọc ống ngoài biển",
+   "so": [
+    [
+     "8.230",
+     "kN",
+     "Lực ly tâm 2×SV600"
+    ],
+    [
+     "404",
+     "kg.m",
+     "Mô-men 2×SV600"
+    ],
+    [
+     "6.246",
+     "kN",
+     "Lực nhổ 2×SV600"
+    ],
+    [
+     "350",
+     "tấn",
+     "Cẩu tối thiểu cho 2×SV400"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/starke-tandem-2xsv400-gian-khoan-bien_fee10f2a666d40829ec6ebc27a4bd109.jpg",
+    "alt": "Búa rung kép STARKE kẹp cọc thép cạnh giàn khoan biển"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Búa rung kép STARKE Tandem 2×SV400, 2×SV600</strong> ghép hai hộp rung SV trên một dầm kẹp chung, chạy đồng pha để dồn lực dọc trục cọc ống thép đường kính 1,5 đến trên 3 m.",
+    "Đây là thiết bị cho tổng thầu công trình biển, đi cùng tàu cẩu lớn và hai trạm nguồn AP1200."
+   ],
+   "ten_hop": "Hợp khi",
+   "hop": [
+    "Cọc ống đường kính lớn: điện gió, giàn khoan, cầu vượt biển",
+    "Cần hạ nhanh qua lớp bùn cát trong một con nước",
+    "Đã có sà lan cẩu hoặc tàu tự nâng từ 350 tấn"
+   ],
+   "ten_khong": "Không hợp khi",
+   "khong": [
+    "Cầu nhỏ, cảng sông, công trình dân dụng",
+    "Cẩu dưới 300 tấn",
+    "Cọc phải đóng vào đá gốc hoặc nghiệm thu bằng độ chối"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Búa nặng 37 tấn, lên boong lại thành ít nhất 66 tấn",
+   "doan": [
+    "Nhiều người tính sà lan theo trọng lượng búa. Riêng bộ 2×SV400 còn hai trạm nguồn đi theo:"
+   ],
+   "thanh": [
+    {
+     "so": 37.3,
+     "nhan": "Hai búa SV400: 37,3 tấn",
+     "chu": "treo trên móc, chưa gồm ngàm kẹp và ống dầu"
+    },
+    {
+     "so": 29,
+     "nhan": "Hai trạm AP1200: 29 tấn",
+     "chu": "nằm trên boong, mỗi trạm 6,4 × 2,8 m"
+    },
+    {
+     "so": 66.3,
+     "nhan": "Cộng lại: 66,3 tấn",
+     "chu": "chưa tính dầm kẹp, ống, dầu trong thùng và phụ kiện"
+    }
+   ],
+   "sau": [
+    "Hai thùng DO của hai trạm chứa 2.800 lít, thùng dầu thủy lực 8.200 lít. Đưa cả những thứ này vào bảng ổn định sà lan và sơ đồ xếp boong trước khi chốt tàu."
+   ],
+   "nguon": "Cộng từ trọng lượng và dung tích trong STARKE Catalog 2026."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Hai cấu hình kép",
+   "ten": "STARKE Tandem",
+   "cot": [
+    "Mã",
+    "Mô-men (kg.m)",
+    "Lực ly tâm (kN)",
+    "Vòng/phút",
+    "Lực nhổ (kN)",
+    "Búa trần (kg)",
+    "Cẩu / trạm"
+   ],
+   "hang": [
+    [
+     "2×SV400",
+     "270",
+     "6.400",
+     "1.450",
+     "4.164",
+     "37.330",
+     "≥ 350 t · 2 AP1200"
+    ],
+    [
+     "2×SV600",
+     "404",
+     "8.230",
+     "1.350",
+     "6.246",
+     "44.000",
+     "≥ 400 t · 2 AP1200"
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Product Manual / Catalog 2026.",
+   "sau": [
+    "Từ 2×SV400 lên 2×SV600, búa nặng thêm 6,7 tấn, mô-men tăng gần một nửa và lực nhổ tăng 50%. Cẩu phải lên một bậc, từ 350 lên 400 tấn."
+   ],
+   "doan": []
+  },
+  {
+   "loai": "goi",
+   "cau": "Đường kính cọc, chiều dài, tàu cẩu dự kiến là gì? Gửi để chúng tôi soát cấu hình dầm kẹp.",
+   "zalo": "Gửi thông số cọc biển"
+  },
+  {
+   "loai": "bang",
+   "h2": "Trạm nguồn AP1200, mỗi tổ hợp dùng hai bộ",
+   "ten": "STARKE AP1200 × 2",
+   "nhom": [
+    [
+     "MỖI TRẠM",
+     [
+      [
+       "Động cơ",
+       "Weichai 12M33, 900 kW"
+      ],
+      [
+       "Áp suất làm việc",
+       "30 MPa"
+      ],
+      [
+       "Lưu lượng",
+       "1.278 lít/phút"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "4.100 lít"
+      ],
+      [
+       "Thùng DO",
+       "1.400 lít"
+      ],
+      [
+       "Trọng lượng",
+       "14.500 kg"
+      ],
+      [
+       "Kích thước",
+       "6.400 × 2.800 × 2.630 mm"
+      ]
+     ]
+    ],
+    [
+     "CẢ CẶP",
+     [
+      [
+       "Công suất",
+       "1.800 kW"
+      ],
+      [
+       "Điều khiển",
+       "tủ hòa đồng bộ cho hai đầu rung chạy cùng pha"
+      ]
+     ]
+    ],
+    [
+     "TRÊN DẦM",
+     [
+      [
+       "Ngàm",
+       "hai hoặc bốn ngàm kẹp, đặt theo đường kính cọc"
+      ],
+      [
+       "Đường kính cọc",
+       "1.500 đến trên 3.500 mm theo hồ sơ"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Catalog 2026."
+  },
+  {
+   "loai": "anh",
+   "h2": "Treo trên biển và trên bờ",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-sv400-dam-nen-duoi-nuoc-37m_2738756f5d054bb0bc811b6346e509fd.jpg",
+     "alt": "Búa rung kép STARKE treo trên mặt biển",
+     "h3": "Một nhánh khác: đầm nền đáy biển",
+     "doan": "STARKE còn có bản SV400 gắn mâm đầm 4,0 × 2,5 m. Tại cảng Thâm Quyến, máy đầm ở độ sâu trung bình 28 m, sâu nhất 37 m, đạt 180–200 điểm mỗi ngày (2023–2024)."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-bua-rung-kep-coc-ong_bd5cd256c8344d719813fc57d39c0ff7.jpg",
+     "alt": "Búa rung kép STARKE được cẩu trên bờ",
+     "h3": "Dầm kẹp và hai hộp rung",
+     "doan": "Khoảng cách ngàm trên dầm làm theo đường kính cọc của dự án. Đổi cỡ cọc lớn giữa chừng là phải tính lại dầm, nên chốt danh sách đường kính ngay khi đặt."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Rung trước, đóng sau",
+   "doan": [
+    "Trên móng Jacket hay trụ giàn khoan, 20 đến 30 m đầu thường là bùn yếu. Đập bằng búa xung kích ở đoạn này chậm và khó giữ cọc. Búa rung kép dựng cọc, hạ nhanh qua lớp mềm, rồi búa thủy lực HHP40 đến HHD1000 đóng đoạn vào tầng chịu lực.",
+    "Lực nhổ lớn cũng cho phép rút cọc lên vài mét để chỉnh khi thấy nghiêng. Làm sớm ở đoạn đầu, đừng đợi cọc đã ngàm sâu."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Ghép đôi thay vì một búa SV600",
+   "doan": [
+    "Một SV600 cho 4.115 kN và 202 kg.m. Ghép hai SV400 đã được 6.400 kN, hai điểm kẹp đối xứng nên giữ cọc lớn cân hơn. Vỏ hộp không hàn gối bi và giảm chấn elastomer hai tầng giống dòng đơn, phần giảm chấn che cho cần cẩu tàu khỏi rung dội."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Hồ sơ STARKE công bố",
+   "the": [
+    [
+     "Trạm Giang, 2024",
+     "2×SV400 đóng cọc ống thép 1.524 mm × 52 m."
+    ],
+    [
+     "Ngoài khơi, 2022",
+     "2×SV400 chạy thử và làm trụ giàn khoan dầu khí."
+    ],
+    [
+     "Cảng Thâm Quyến",
+     "Bản SV400 đầm nén dưới nước sâu tới 37 m."
+    ],
+    [
+     "Dự án điện gió",
+     "Hạ cọc chân đế Jacket và cọc dẫn hướng trước khi đóng chốt."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu hỏi trước khi thuê tàu",
+   "cau": [
+    "Cọc đường kính lớn nhất, nặng bao nhiêu tấn?",
+    "Cẩu tàu nâng bao nhiêu ở tầm với đóng cọc, sóng cho phép mấy mét?",
+    "Boong đủ chỗ cho hai trạm nguồn và đường ống kép chưa?",
+    "Đoạn nào rung, đoạn nào chuyển sang búa đóng?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Sai một bước là mất cả con nước",
+   "muc": [
+    "Chạy hai đầu rung khi chưa kiểm tra đồng bộ pha.",
+    "Để ống thủy lực dài kéo lê qua mép boong.",
+    "Rung tiếp khi cọc đã đứng lại nhiều phút.",
+    "Kẹp cọc khi mép ống bị móp chưa sửa."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đi cùng trong một chiến dịch đóng cọc biển",
+   "link": [
+    [
+     "/products/bua-dong-coc-thuy-luc-starke-hhp40-hhp50-hhd1000",
+     "Đóng phần cuối",
+     "Búa thủy lực HHP40 – HHD1000"
+    ],
+    [
+     "/products/bua-rung-thuy-luc-starke-sv325-sv600",
+     "Cọc nhỏ hơn",
+     "Búa rung đơn SV325 – SV600"
+    ],
+    [
+     "/products/bua-dong-coc-thuy-luc-starke-hhp16-hhp35",
+     "Cầu cảng vừa",
+     "Búa thủy lực HHP16 – HHP35"
+    ],
+    [
+     "/blogs/news/bua-dong-coc-thuy-luc-dien-gio-ngoai-khoi-starke",
+     "Điện gió",
+     "Búa đóng cọc cho công trình ngoài khơi"
+    ],
+    [
+     "/blogs/news/bua-rung-thuy-luc-starke-sv-series-thi-cong-cang-bien",
+     "Đọc thêm",
+     "Búa rung SV trong thi công cảng biển"
+    ],
+    [
+     "/pages/bua-dong-coc-starke",
+     "Tổng quan",
+     "Thiết bị nền móng STARKE"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi từ phía tổng thầu biển",
+   "cau": [
+    [
+     "Một SV600 có thay được 2×SV400 không?",
+     "Không tương đương. Một SV600 bằng khoảng 64% lực và 75% mô-men của 2×SV400, lại không có hai điểm kẹp đối xứng như bộ ghép. Chọn theo đường kính và trọng lượng cọc."
+    ],
+    [
+     "Sao cẩu yêu cầu 350 tấn khi búa chỉ 37 tấn?",
+     "Trên móc còn dầm kẹp, ngàm, ống dầu và cả cọc khi nhổ, ở tầm với dài trên biển động. 350 tấn là mức tối thiểu catalogue cho 2×SV400."
+    ],
+    [
+     "Rung xong có cần đóng nữa không?",
+     "Nếu thiết kế đòi độ chối hoặc ngàm vào tầng cứng thì có. Búa rung không thay búa xung kích ở bước nghiệm thu."
+    ],
+    [
+     "Một trạm nguồn hỏng thì sao?",
+     "Mỗi trạm cấp một nhánh, có thể cô lập để sửa. Nhưng tổ hợp cần đủ hai trạm để làm hết công suất, nên chuẩn bị phụ tùng thay nhanh trên tàu."
+    ],
+    [
+     "Dầm kẹp đổi theo cọc được không?",
+     "Được. Vị trí ngàm làm theo dải đường kính của từng dự án, gửi bản vẽ cọc khi đặt."
+    ],
+    [
+     "VietNhatCorp cấp cả búa đóng đi kèm không?",
+     "Có thể lên cấu hình chung Tandem SV và HHP40, HHP50, HHD1000. Thời hạn bảo hành và chuyên gia hiện trường ghi trong hợp đồng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cọc biển của dự án đường kính mấy mét, dài bao nhiêu?",
+   "phu": "Gửi hồ sơ cọc và thông số tàu cẩu. Chúng tôi trả lời bằng cấu hình búa, dầm kẹp và trạm nguồn cần soát với hãng.",
+   "ly_do": [
+    "STARKE, CO/CQ, hồ sơ CE",
+    "Cấu hình dầm kẹp theo bản vẽ cọc",
+    "Ghép búa rung với búa đóng",
+    "Ống biển, khớp nối, phụ tùng thay nhanh"
+   ],
+   "tags": "búa rung thủy lực kép | STARKE Tandem SV400 | SV600x2 | cọc ống ngoài khơi | đầm nén dưới nước",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

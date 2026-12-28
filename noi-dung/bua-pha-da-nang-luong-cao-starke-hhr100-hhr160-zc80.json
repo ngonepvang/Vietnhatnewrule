@@ -1,0 +1,366 @@
+{
+ "url": "/products/bua-pha-da-nang-luong-cao-starke-hhr100-hhr160-zc80",
+ "type": "product",
+ "id": "1078819631",
+ "breadcrumb": [
+  [
+   "/pages/bua-dong-coc-starke",
+   "Búa đóng cọc STARKE"
+  ],
+  [
+   "/collections/bua-dong-coc-starke",
+   "Thiết bị STARKE"
+  ],
+  "Búa phá đá năng lượng cao STARKE HHR và ZC"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Búa 15–19 tấn cho máy xúc cỡ mỏ, tách đá không nổ mìn",
+   "so": [
+    [
+     "160",
+     "kN.m",
+     "Một nhát HHR160"
+    ],
+    [
+     "350",
+     "mm",
+     "Mũi đục HHR160"
+    ],
+    [
+     "1.200",
+     "mm",
+     "Chiều sâu xuyên"
+    ],
+    [
+     "55",
+     "tấn",
+     "Máy xúc nhỏ nhất (HHR100, cần ngắn)"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/starke-hhr100-komatsu-pc750_609a59b25ee1423287776c371a99e31e.jpg",
+    "alt": "Búa phá đá STARKE lắp trên máy xúc ở mỏ đá"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Búa phá đá năng lượng cao STARKE HHR100 / HHR160 & ZC50 / ZC80</strong> là búa cỡ lớn treo đầu cần máy xúc, dùng tách đá granite, bazan, đá vôi ở nơi không được nổ mìn.",
+    "HHR100, HHR160 chạy bằng thủy lực máy xúc. ZC50, ZC80 là búa diesel tự nổ, ít đòi dầu từ bơm máy xúc."
+   ],
+   "ten_hop": "Hợp khi",
+   "hop": [
+    "Mỏ đá, hạ nền đồi đá gần dân, gần hồ đập",
+    "Đã có máy khoan lỗ Ø130–160 mm",
+    "Máy xúc từ 55 tấn trở lên"
+   ],
+   "ten_khong": "Không hợp khi",
+   "khong": [
+    "Máy xúc 20–45 tấn",
+    "Phá mặt đường, sàn bê tông mỏng",
+    "Mong đập đá nguyên khối mà không khoan lỗ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Nặng thêm 4 tấn, mỗi nhát mạnh thêm 60%",
+   "doan": [
+    "HHR160 không phải HHR100 phóng to theo cùng tỷ lệ. Chia năng lượng cho tổng trọng lượng búa:"
+   ],
+   "thanh": [
+    {
+     "so": 6.7,
+     "nhan": "HHR100: 6,7 kN.m mỗi tấn búa",
+     "chu": "100 kN.m trên 15 tấn"
+    },
+    {
+     "so": 8.4,
+     "nhan": "HHR160: 8,4 kN.m mỗi tấn búa",
+     "chu": "160 kN.m trên 19 tấn"
+    }
+   ],
+   "sau": [
+    "Cái giá nằm ở máy xúc: HHR160 đòi thêm 10 tấn hạng máy, 65 tấn với cần ngắn hoặc 80 tấn với cần nguyên bản. Đã có máy 70 tấn cần zin thì HHR100 là con lắp được ngay, HHR160 phải đổi cần."
+   ],
+   "nguon": "Phép chia từ số trong STARKE Catalog 2026."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Máy xúc nào treo được búa nào",
+   "ten": "Hạng máy xúc tối thiểu",
+   "cot": [
+    "Búa",
+    "Cần ngắn",
+    "Cần nguyên bản",
+    "Tổng búa",
+    "Quả đập"
+   ],
+   "hang": [
+    [
+     "HHR100",
+     "≥ 55 tấn",
+     "≥ 70 tấn",
+     "15 tấn",
+     "5 tấn"
+    ],
+    [
+     "HHR160",
+     "≥ 65 tấn",
+     "≥ 80 tấn",
+     "19 tấn",
+     "8 tấn"
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Catalog 2026.",
+   "sau": [
+    "Đủ tấn chưa đủ. Kỹ thuật còn phải xem lưu lượng, áp của mạch búa và kích thước ắc đầu cần. ZC50, ZC80 cần hãng xác nhận riêng theo model máy."
+   ],
+   "doan": []
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi model máy xúc và ảnh đầu cần. Kỹ thuật xem có treo được không, cần cải tạo gì.",
+   "zalo": "Gửi ảnh đầu cần"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số HHR100 và HHR160",
+   "ten": "STARKE HHR",
+   "nhom": [
+    [
+     "NĂNG LƯỢNG",
+     [
+      [
+       "Năng lượng tối đa",
+       "100 / 160 kN.m"
+      ],
+      [
+       "Hành trình tối đa",
+       "1.000 / 1.000 mm"
+      ],
+      [
+       "Tần số",
+       "45–130 nhát/phút"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG",
+     [
+      [
+       "Quả đập",
+       "5.000 / 8.000 kg"
+      ],
+      [
+       "Tổng búa",
+       "15.000 / 19.000 kg"
+      ]
+     ]
+    ],
+    [
+     "MŨI ĐỤC",
+     [
+      [
+       "Đường kính",
+       "290 / 350 mm"
+      ],
+      [
+       "Chiều sâu xuyên",
+       "1.200 / 1.200 mm"
+      ],
+      [
+       "Chiều dài tổng cộng",
+       "tới 2.150 mm"
+      ]
+     ]
+    ],
+    [
+     "MÁY XÚC",
+     [
+      [
+       "Cần ngắn",
+       "≥ 55 / ≥ 65 tấn"
+      ],
+      [
+       "Cần nguyên bản",
+       "≥ 70 / ≥ 80 tấn"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Product Manual / Catalog 2026. Số trước là HHR100, số sau là HHR160."
+  },
+  {
+   "loai": "anh",
+   "h2": "Trên bãi đá",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-zc80-hitachi-pha-da_74f5036697824134b0aec2092cda9bac.jpg",
+     "alt": "Búa phá đá STARKE lắp máy xúc màu cam trên bãi đá",
+     "h3": "Dòng diesel ZC",
+     "doan": "ZC nổ bằng nhiên liệu của chính búa. Máy xúc chủ yếu nâng, đặt và giữ, đỡ phải trích nhiều dầu thủy lực cho việc đập."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-zc50-volvo-pha-da_b0d89d690ea14cd48129b8c64759c082.jpg",
+     "alt": "Mũi búa phá đá STARKE đang phá khối đá",
+     "h3": "Mũi đục vào đá",
+     "doan": "Mũi Ø290–350 mm đóng vai cái nêm. Đá có mặt thoáng thì nứt theo nêm; đá liền khối chưa khoan thì mũi chỉ khoét lỗ và nóng lên."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Ba bước: khoan, đập, xúc",
+   "doan": [
+    "Khoan lỗ Ø130–160 mm sâu khoảng 1,5 m. Đá granite cứng khoan lưới 1,2–1,5 m, đá vôi trung bình 1,5–2 m. Đặt búa vuông góc 90 độ với mặt đá rồi đập tách từng khối, sau đó xúc lên xe.",
+    "Đặt xiên thì một phần lực bẻ ngang mũi, hại bạc dẫn hướng. Khoảng cách lỗ trên chỉ là điểm xuất phát, chỉnh theo vỡ thực tế của vỉa đá."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Việc hay dùng",
+   "the": [
+    [
+     "Mỏ đá xây dựng, xi măng",
+     "Tách khối ở khu vực cấm thuốc nổ."
+    ],
+    [
+     "Mở đường xuyên núi",
+     "Hạ tầng đá lộ vướng tuyến."
+    ],
+    [
+     "Hố móng thủy điện, cảng",
+     "Xử lý lớp đá trước khi đổ kết cấu."
+    ],
+    [
+     "Trạm nghiền",
+     "Chẻ đá quá cỡ trước khi vào hàm kẹp."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Không nổ mìn đổi lấy điều gì",
+   "doan": [
+    "Bỏ được thuốc nổ nghĩa là không có sóng nổ, đá văng xa và giờ cấm người ra vào mỏ. Phần này hợp với mỏ sát bản làng, hạ nền cạnh đường đang chạy, đào móng gần đập.",
+    "Đổi lại là giờ máy. Mỗi khối đá phải khoan, đặt búa, đập rồi mới xúc, và máy xúc từ 55 tấn trở lên ăn dầu cả ca. Trước khi mua, tính giá một khối đá tách ra: tiền khoan, tiền máy xúc, mũi đục hao mòn và tiền búa. So với phương án nổ mìn hợp pháp tại chính mỏ đó nếu còn được phép."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Chuẩn bị máy xúc trước khi lắp",
+   "doan": [
+    "Búa 15 đến 19 tấn đổi hẳn cách cân bằng của máy. Máy 55–65 tấn phải thay sang cần ngắn để trọng tâm nằm gần thân. Đối trọng, mạch thủy lực búa, lọc dầu hồi và két làm mát cần được kiểm tra.",
+    "Khi làm việc, quay toa chậm, giữ búa gần máy lúc di chuyển, không với hết tầm về phía hông."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Máy STARKE công bố đã lắp",
+   "doan": [
+    "HHR100 lắp trên Komatsu PC750 ở mỏ đá. ZC50 lắp trên Hitachi EX550 phá vỉa cứng. ZC80 lắp trên máy xúc Volvo hạ nền đá. Bộ gá chốt làm theo ắc của Komatsu, Hitachi, Volvo, CAT."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu cần trả lời",
+   "cau": [
+    "Máy xúc hạng mấy tấn, đang dùng cần ngắn hay cần zin?",
+    "Đá gì, liền khối hay nứt sẵn?",
+    "Đã có máy khoan lỗ Ø130–160 mm chưa?",
+    "Muốn lấy dầu từ máy xúc (HHR) hay búa tự nổ (ZC)?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Cách làm gãy mũi và hại máy",
+   "muc": [
+    "Đập không tải khi mũi chưa tì vào đá.",
+    "Cạy, bẩy đá bằng mũi đục.",
+    "Đập mãi một điểm khi đá không nứt, phải dời sang cạnh mép.",
+    "Treo búa 15–19 tấn lên máy thiếu hạng rồi với xa."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Sau khi hạ nền",
+   "link": [
+    [
+     "/products/may-ep-coc-nghieng-khoan-ep-starke-ph350x-ph800x-ph1200z",
+     "Đất còn lớp cứng",
+     "Máy khoan ép PH1200Z"
+    ],
+    [
+     "/products/gian-dong-coc-banh-xich-starke-lh65-lh145",
+     "Đóng cọc",
+     "Giàn bánh xích LH65 – LH145"
+    ],
+    [
+     "/products/bua-dong-coc-thuy-luc-starke-hhp4-hhp14",
+     "Búa đóng cọc nhỏ",
+     "Búa thủy lực HHP4 – HHP14"
+    ],
+    [
+     "/products/may-ep-coc-thuy-luc-tinh-starke-ph180-ph1200b",
+     "Móng cạnh nhà dân",
+     "Máy ép tĩnh PH180 – PH1200B"
+    ],
+    [
+     "/pages/bua-dong-coc-starke",
+     "Bảy dòng thiết bị",
+     "Thiết bị nền móng STARKE"
+    ],
+    [
+     "/collections/bua-dong-coc-starke",
+     "Danh mục",
+     "Thiết bị STARKE tại VietNhatCorp"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ mỏ hay hỏi",
+   "cau": [
+    [
+     "Một ca phá được bao nhiêu khối đá?",
+     "Không có con số chung. Phụ thuộc độ cứng, khe nứt, lưới lỗ khoan và tay lái. Đập thử một mảng rồi đo khối lượng thật."
+    ],
+    [
+     "Khác gì búa phá thủy lực thường?",
+     "Búa thường chỉ vài chục kN.m, hợp phá bê tông, sửa đường. HHR 100–160 kN.m dùng cho khối đá mỏ và cần máy xúc từ 55 tấn."
+    ],
+    [
+     "Không khoan lỗ trước có đập được không?",
+     "Đá đã nứt thì được một phần. Đá liền khối mà không có mặt thoáng thì năng suất thấp và mòn mũi nhanh."
+    ],
+    [
+     "Nhịp 130 nhát một phút có phải lúc nào cũng dùng?",
+     "Tần số chạy trong dải 45–130. Đá cứng cần đúng điểm và đủ năng lượng hơn là đập thật nhanh."
+    ],
+    [
+     "Có sẵn mũi đục, bạc dẫn dự phòng không?",
+     "Đặt được mũi Ø290, Ø350 mm và phụ tùng theo mã. Nên mua kèm ít nhất một mũi dự phòng cho mỏ làm liên tục."
+    ],
+    [
+     "Phá đá thay nổ mìn có cần xin phép gì?",
+     "Không dùng thuốc nổ nhưng khai thác mỏ, tiếng ồn, bụi vẫn theo giấy phép và quy định địa phương. Kiểm tra trước khi đưa máy vào."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Máy xúc của anh chị mấy tấn, đá ở mỏ cứng cỡ nào?",
+   "phu": "Nhắn hai thông tin và một ảnh vỉa đá. Chúng tôi nói rõ treo được mã nào, hay chưa nên mua.",
+   "ly_do": [
+    "STARKE chính hãng, CO/CQ",
+    "Soát tải, lưu lượng máy xúc trước khi chốt",
+    "Bộ gá theo ắc đầu cần",
+    "Mũi đục, bạc dẫn theo mã"
+   ],
+   "tags": "búa phá đá năng lượng cao | STARKE HHR100 | STARKE HHR160 | STARKE ZC80 | phá đá không nổ mìn",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

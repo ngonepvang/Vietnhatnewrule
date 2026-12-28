@@ -1,0 +1,365 @@
+{
+ "url": "/products/may-ep-coc-nghieng-khoan-ep-starke-ph350x-ph800x-ph1200z",
+ "type": "product",
+ "id": "1078819627",
+ "breadcrumb": [
+  [
+   "/pages/bua-dong-coc-starke",
+   "Búa đóng cọc STARKE"
+  ],
+  [
+   "/collections/bua-rung-thuy-luc",
+   "Búa rung và máy ép cọc"
+  ],
+  "Máy ép cọc nghiêng STARKE PH350X – PH1200Z"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Hai việc máy ép thẳng không làm: ép xiên và khoan dẫn",
+   "so": [
+    [
+     "40",
+     "độ",
+     "Góc nghiêng PH350X, PH800X"
+    ],
+    [
+     "12.000",
+     "kN",
+     "Lực ép PH1200Z"
+    ],
+    [
+     "1.000",
+     "mm",
+     "Cọc tròn lớn nhất"
+    ],
+    [
+     "4",
+     "mã",
+     "LXZ200B đến PH1200Z"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/starke-ph350x-ep-coc-nghieng-30-do_9a6f5ca14bfd4310bd5a8f22d2d59dbb.jpg",
+    "alt": "Máy ép cọc nghiêng STARKE chụp từ trên cao cạnh bãi cọc"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Máy ép cọc nghiêng STARKE PH350X, PH800X, PH1200Z</strong> và LXZ200B gồm hai nhánh. Ba mã LXZ200B, PH350X, PH800X ép cọc xiên tới 30 hoặc 40 độ. PH1200Z ép đứng 1.200 tấn và có đầu khoan dẫn trên cùng máy."
+   ],
+   "ten_hop": "Hợp khi",
+   "hop": [
+    "Kè sông, mố cầu, tường chắn cần cọc xiên chịu lực ngang",
+    "Gần sân bay, khu dân cư không được đóng búa",
+    "Lớp cát chặt hoặc thấu kính cứng chặn cọc giữa chừng (PH1200Z)"
+   ],
+   "ten_khong": "Không hợp khi",
+   "khong": [
+    "Cảng nước sâu, cọc thép dài đóng từ sà lan",
+    "Nền không đỡ nổi máy 145–275 tấn cùng đối trọng",
+    "Chỉ ép thẳng qua đất thường: máy ép tĩnh tiêu chuẩn rẻ hơn để huy động"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cọc 20 m ép nghiêng 40 độ chỉ xuống được 15,3 m",
+   "doan": [
+    "Chiều dài cọc và độ sâu là hai con số khác nhau khi cọc xiên. Góc tính từ phương thẳng đứng, một cây cọc 20 m:"
+   ],
+   "thanh": [
+    {
+     "so": 20,
+     "nhan": "Ép đứng: sâu 20 m",
+     "chu": "mũi cọc ngay dưới đầu cọc"
+    },
+    {
+     "so": 17.3,
+     "nhan": "Nghiêng 30°: sâu 17,3 m",
+     "chu": "mũi lệch ngang 10 m"
+    },
+    {
+     "so": 15.3,
+     "nhan": "Nghiêng 40°: sâu 15,3 m",
+     "chu": "mũi lệch ngang 12,9 m"
+    }
+   ],
+   "sau": [
+    "Muốn mũi cọc tới lớp chịu lực ở 20 m với góc 40°, cọc phải dài khoảng 26 m. Và 12,9 m lệch ngang có thể đã vượt ranh đất, chạm cống ngầm hoặc móng cũ. Soi hai việc này trên mặt cắt trước khi thuê máy."
+   ],
+   "nguon": "Phép tính lượng giác cho cọc thẳng, chưa kể sai số thi công."
+  },
+  {
+   "loai": "goi",
+   "cau": "Hồ sơ yêu cầu góc nghiêng bao nhiêu độ, cọc dài mấy mét? Gửi mặt cắt nếu có.",
+   "zalo": "Gửi góc và chiều dài cọc"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bốn mã, bốn kiểu việc",
+   "ten": "STARKE ép nghiêng và khoan ép",
+   "cot": [
+    "Mã",
+    "Lực ép (kN)",
+    "Cọc vuông (mm)",
+    "Cọc tròn (mm)",
+    "Góc nghiêng",
+    "Dài × rộng × cao (m)",
+    "Tự trọng (t)",
+    "Công suất (kW)"
+   ],
+   "hang": [
+    [
+     "LXZ200B",
+     "2.000",
+     "400",
+     "500",
+     "0–30°",
+     "11,44 × 10,5 × 8,02",
+     "145",
+     "108,5"
+    ],
+    [
+     "PH350X",
+     "3.500",
+     "500",
+     "600",
+     "0–40°",
+     "11,5 × 10,5 × 7,23",
+     "183",
+     "155"
+    ],
+    [
+     "PH800X",
+     "6.000",
+     "450 × 600",
+     "600",
+     "0–40°",
+     "14,5 × 8,83 × 8,35",
+     "215",
+     "188,5"
+    ],
+    [
+     "PH1200Z",
+     "12.000",
+     "600",
+     "1.000",
+     "ép đứng, có khoan",
+     "15,9 × 9,7 × 8,41",
+     "275",
+     "229,5"
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Product Manual / Catalog 2026. PH1200Z là bản tích hợp khoan dẫn.",
+   "sau": [
+    "Tên mã không phải số tấn: PH800X ép tối đa 6.000 kN, tức khoảng 600 tấn. Đặt hàng theo cột lực ép."
+   ],
+   "doan": []
+  },
+  {
+   "loai": "anh",
+   "h2": "Máy có đối tải trên bãi",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-ph900b-doi-trong_5e041347bf88479eb8be4ce56269c421.jpg",
+     "alt": "Máy ép cọc STARKE xếp đối tải bê tông, cọc ống đặt phía trước",
+     "h3": "Đối tải là một phần của máy ép",
+     "doan": "Ảnh một máy ép STARKE đã xếp tải bê tông, cọc ống chờ phía trước. Máy ép xiên cũng lấy phản lực từ tải này. Thành phần lực ngang khi ép nghiêng làm yêu cầu chống trượt cho máy gắt hơn ép đứng."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Cọc xiên dùng ở đâu",
+   "doan": [
+    "Cọc đứng chịu tải dọc tốt nhưng yếu khi đất xô ngang. Mố cầu, kè sông, tường chắn và hố đào sâu thường có hàng cọc xiên để giữ lực đó. Góc và hướng nghiêng nằm trong bản vẽ, đội ép chỉ thi công đúng theo.",
+    "Khi cả công trình có cả cọc đứng lẫn cọc xiên, hỏi ngay: một máy PH-X làm hết có kịp tiến độ không, hay ép đứng bằng máy tĩnh tiêu chuẩn và chỉ huy động PH-X cho hàng xiên."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Cọc xiên: vì sao ép mà không đóng",
+   "doan": [
+    "Treo búa đóng cọc nghiêng 30 đến 40 độ thì đầu cọc dễ trượt khỏi búa, kèm tiếng ồn và rung. Máy PH-X kẹp thân cọc trong hộp dẫn đã nghiêng sẵn bằng thủy lực, cọc đi theo đúng trục đó.",
+    "Dù vậy, vào đất rồi cọc vẫn có thể đổi hướng khi gặp đá mồ côi hay lớp nghiêng. Đo lại góc sau vài mét đầu, đừng chỉ tin số đặt trên máy."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "PH1200Z: khoan rồi ép, không đổi máy",
+   "doan": [
+    "Đầu khoan gắn đồng trục trên dầm ép. Khoan qua lớp cát chặt 8 đến 12 m đang làm “chối giả”, rồi ép cọc xuống tầng chịu tải. Một lần định vị tim nên bớt lệch giữa lỗ khoan và cọc so với dùng hai máy.",
+    "Đường kính, chiều sâu khoan dẫn do thiết kế cho. Khoan quá rộng hoặc quá sâu làm giảm sức chịu tải của cọc, cần thử tĩnh để xác nhận. So với PH1200B, máy trần nặng hơn 29 tấn: 275 so với 246 tấn."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Điều kiện huy động",
+   "ten": "Máy, điện và hàm kẹp",
+   "nhom": [
+    [
+     "KÍCH CỠ CỌC",
+     [
+      [
+       "Hàm kẹp vuông",
+       "400–600 mm"
+      ],
+      [
+       "Hàm kẹp tròn",
+       "500–1.000 mm"
+      ]
+     ]
+    ],
+    [
+     "ĐIỆN VÀ MẶT BẰNG",
+     [
+      [
+       "Công suất điện 3 pha",
+       "108,5–229,5 kW"
+      ],
+      [
+       "Chiều dài cần mặt bằng",
+       "11,5–15,9 m"
+      ],
+      [
+       "Tự trọng chưa đối trọng",
+       "145–275 tấn"
+      ]
+     ]
+    ],
+    [
+     "TRANG BỊ",
+     [
+      [
+       "Khung dẫn hướng",
+       "ngả 0–40° trên PH350X, PH800X, có đo góc"
+      ],
+      [
+       "Cẩu phục vụ",
+       "trên khung máy, đưa cọc vào máng dẫn"
+      ],
+      [
+       "Đầu khoan",
+       "trên PH1200Z"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Catalog 2026."
+  },
+  {
+   "loai": "the",
+   "h2": "Hai công trình STARKE công bố",
+   "the": [
+    [
+     "Quảng Châu, 2021",
+     "PH350X ép cọc nghiêng 30° gần sân bay Bạch Vân và khu Hoàng Phố."
+    ],
+    [
+     "Hà Trì, Quảng Tây",
+     "PH1200Z khoan và ép cho dự án nhà ở, nền có lớp đá vôi, cát chặt."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Chỗ máy nghiêng hay gây sự cố",
+   "muc": [
+    "Ép xiên khi nền dưới chân máy mềm một bên.",
+    "Chỉnh góc bằng cách đẩy ngang đầu cọc đã cắm sâu.",
+    "Khoan dẫn khi chưa dò cáp, ống ngầm theo đường nghiêng.",
+    "Lấy lực ép của cọc đứng áp nguyên cho cọc xiên."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Gửi trước bốn thông tin",
+   "cau": [
+    "Cọc xiên bao nhiêu độ, hay cọc đứng qua lớp cứng?",
+    "Cọc vuông hay tròn, cỡ lớn nhất là bao nhiêu?",
+    "Lô đất và hành lang phía cọc nghiêng tới còn rộng mấy mét?",
+    "Trạm biến áp công trường còn dư bao nhiêu kW?"
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Phương án khác cho cùng bài toán",
+   "link": [
+    [
+     "/products/may-ep-coc-thuy-luc-tinh-starke-ph180-ph1200b",
+     "Chỉ ép đứng",
+     "Máy ép tĩnh PH180 – PH1200B"
+    ],
+    [
+     "/products/bua-pha-da-nang-luong-cao-starke-hhr100-hhr160-zc80",
+     "Đá lộ trên mặt",
+     "Búa phá đá HHR100, HHR160"
+    ],
+    [
+     "/products/bua-rung-thuy-luc-starke-sv325-sv600",
+     "Cọc ván giữ mái",
+     "Búa rung SV325 – SV600"
+    ],
+    [
+     "/products/gian-dong-coc-banh-xich-starke-lh65-lh145",
+     "Được đóng cọc xiên",
+     "Giàn bánh xích LH65 – LH145"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-chon-bua-dong-coc-starke-theo-duong-kinh-coc",
+     "Đất cứng nên chọn gì",
+     "Ép hay đóng theo địa chất"
+    ],
+    [
+     "/pages/bua-dong-coc-starke",
+     "Tổng quan",
+     "Thiết bị nền móng STARKE"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi về ép xiên và khoan ép",
+   "cau": [
+    [
+     "PH350X ép được cọc tròn cỡ nào?",
+     "Theo catalogue 2026: tròn 600 mm, vuông 500 mm. Cọc tròn 1.000 mm thuộc PH1200Z, máy đó ép đứng."
+    ],
+    [
+     "LXZ200B khác PH350X ở đâu?",
+     "LXZ200B ép 2.000 kN, nghiêng tối đa 30°, máy trần 145 tấn. PH350X ép 3.500 kN, nghiêng 40°, 183 tấn."
+    ],
+    [
+     "Có phải thuê cẩu dựng cọc khi ép nghiêng?",
+     "Máy có cẩu phục vụ trên khung để đưa cọc vào máng. Bốc cọc từ xe xuống bãi vẫn có thể cần cẩu riêng, tùy tổ chức mặt bằng."
+    ],
+    [
+     "Cần PH1200Z hay khoan dẫn bằng máy riêng?",
+     "Số tim cọc nhiều và hầu hết phải khoan thì một máy gọn hơn. Chỉ vài tim gặp cứng thì thuê khoan riêng có thể rẻ hơn."
+    ],
+    [
+     "Kiểm tra mặt bằng thế nào?",
+     "Gửi kích thước lô, mực nước ngầm và báo cáo địa chất qua Zalo 0918 666 480. Chúng tôi soát bán kính xoay trở theo bản vẽ máy."
+    ],
+    [
+     "Bảo hành và hướng dẫn ra sao?",
+     "Máy có CO/CQ, bảo hành theo tiêu chuẩn nhà sản xuất, thời hạn ghi trong hợp đồng. Có hướng dẫn vận hành tại Việt Nam."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cọc nghiêng mấy độ, hay cọc đang bị chặn ở mét thứ mấy?",
+   "phu": "Gửi mặt cắt địa chất và bản vẽ bố trí cọc. Chúng tôi trả lời mã nào vào được và cần kiểm tra thêm gì.",
+   "ly_do": [
+    "Đối chiếu góc, lực ép với hồ sơ thiết kế",
+    "CO/CQ máy STARKE",
+    "Hướng dẫn vận hành, chỉnh góc tại chỗ",
+    "Phụ tùng thủy lực và hàm kẹp"
+   ],
+   "tags": "máy ép cọc nghiêng | STARKE PH350X | STARKE PH800X | PH1200Z khoan ép | cọc xiên",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

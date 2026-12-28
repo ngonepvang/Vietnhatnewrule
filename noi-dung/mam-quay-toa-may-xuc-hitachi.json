@@ -1,0 +1,467 @@
+{
+ "url": "/products/mam-quay-toa-may-xuc-hitachi",
+ "type": "product",
+ "id": "1075898328",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-may-cong-trinh",
+   "Phụ tùng máy công trình"
+  ],
+  "Mâm quay toa máy xúc Hitachi"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Mâm quay toa Hitachi tra theo ba hệ tên EX, ZAX và UH, từ EX40 tới EX350",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/bearing-factory-wholesale-hitach_f6dd4b03bd3f49b3a60bf846c34b2c6c.jpg",
+    "alt": "Mâm quay toa răng trong dựng đứng cho máy xúc"
+   },
+   "so": [
+    [
+     "17",
+     "dòng",
+     "EX40 tới EX350"
+    ],
+    [
+     "615–1.630",
+     "mm",
+     "Đường kính ngoài"
+    ],
+    [
+     "71–98",
+     "răng",
+     "Răng ở lòng trong"
+    ],
+    [
+     "45–657",
+     "kg",
+     "Cân nặng một mâm"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa máy xúc Hitachi</strong> phải tra theo đúng hệ tên. EX là đời cũ, ZAX (Zaxis) là đời mới, UH là dòng cỡ trung trước thời EX. Sang thế hệ mới, Hitachi đổi luôn chữ đầu, và mâm đổi theo.",
+    "Nói \"Hitachi 200\" thì chưa tra được. Bảng này có bốn dòng quanh cỡ 200 với bốn bộ số đo khác nhau."
+   ],
+   "ten_hop": "Cần chuẩn bị",
+   "hop": [
+    "Ảnh tem: EX, ZAX hay UH",
+    "Hậu tố -1, -3, -5 hoặc -6",
+    "Ảnh lỗ bu lông từng vòng"
+   ],
+   "ten_khong": "Đừng làm",
+   "khong": [
+    "Suy mâm ZAX từ mâm EX cùng số",
+    "Đặt theo số tấn",
+    "Đổ lỗi cho mâm khi chưa thử mô tơ quay"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng số 60: ZAX nhẹ hơn EX 22 kg mà nhiều hơn 19 răng",
+   "doan": [
+    "EX60 và ZAX60 nghe như anh em. Cân và đếm răng thì không:"
+   ],
+   "thanh": [
+    {
+     "so": 98,
+     "nhan": "EX60-1/2/3: 98 kg",
+     "chu": "781 × 554 mm, 24 lỗ mỗi vòng Ø18, 71 răng"
+    },
+    {
+     "so": 76,
+     "nhan": "ZAX60: 76 kg",
+     "chu": "755 × 574 mm, 27 lỗ ngoài và 24 lỗ trong Ø15,5, 90 răng"
+    }
+   ],
+   "sau": [
+    "Răng ZAX60 nhỏ hơn nhiều: đường kính trong chia số răng trừ 2 ra khoảng 6,5, còn EX60 ra 8. Mô tơ quay của máy này không ăn được mâm máy kia."
+   ],
+   "nguon": "Theo bảng tra mâm Hitachi của VietNhatCorp."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tra EX, ZAX, UH",
+   "ten": "Kích thước mâm quay toa Hitachi",
+   "cot": [
+    "Máy",
+    "Ngoài (mm)",
+    "Trong (mm)",
+    "Lỗ ngoài",
+    "Lỗ trong",
+    "Số răng",
+    "Nặng (kg)"
+   ],
+   "hang": [
+    [
+     "EX40-1",
+     "615",
+     "446",
+     "24-Ø13,5",
+     "20-Ø13,5",
+     "76",
+     "45"
+    ],
+    [
+     "EX60-1/2/3",
+     "781",
+     "554",
+     "24-Ø18",
+     "24-Ø18",
+     "71",
+     "98"
+    ],
+    [
+     "EX60-5 / EX70-5",
+     "774",
+     "554",
+     "24-Ø18",
+     "24-Ø18",
+     "71",
+     "95"
+    ],
+    [
+     "ZAX60",
+     "755",
+     "574",
+     "27-Ø15,5",
+     "24-Ø15,5",
+     "90",
+     "76"
+    ],
+    [
+     "ZAX70/80",
+     "806",
+     "593",
+     "25-Ø17,5",
+     "24-Ø17,5",
+     "76",
+     "94"
+    ],
+    [
+     "EX100-1 / EX120-1",
+     "1.195",
+     "962",
+     "36-Ø17",
+     "36-Ø19",
+     "98",
+     "181"
+    ],
+    [
+     "EX120-2/3/5, EX100/110-5, EX130-5",
+     "1.092",
+     "862",
+     "36-Ø20",
+     "36-Ø20",
+     "88",
+     "157"
+    ],
+    [
+     "ZAX110/120/130",
+     "1.092",
+     "860",
+     "30-Ø20",
+     "36-Ø18",
+     "88",
+     "158"
+    ],
+    [
+     "UH063",
+     "1.195",
+     "962",
+     "36-Ø20",
+     "36-Ø20",
+     "98",
+     "185"
+    ],
+    [
+     "UH07-7",
+     "1.310",
+     "1.084",
+     "36-Ø21",
+     "36-M20×1,5",
+     "79",
+     "240"
+    ],
+    [
+     "EX200-1/2/3/5, EX210-5",
+     "1.312",
+     "1.083,5",
+     "36-Ø22",
+     "36-M20×1,5",
+     "92",
+     "232"
+    ],
+    [
+     "ZAX200-3 / ZAX210-3",
+     "1.315",
+     "1.084",
+     "37-Ø22",
+     "36-M20×1,5",
+     "92",
+     "226"
+    ],
+    [
+     "ZAX200/210/200-6",
+     "1.310",
+     "1.080",
+     "32-Ø21",
+     "36-M20×1,5",
+     "92",
+     "233"
+    ],
+    [
+     "ZAX230/240/220-5/270",
+     "1.420",
+     "1.138",
+     "36-Ø24",
+     "36-M24×2",
+     "83",
+     "329"
+    ],
+    [
+     "EX300-1",
+     "1.530",
+     "1.234",
+     "32-Ø25",
+     "36-M24×2",
+     "90",
+     "381"
+    ],
+    [
+     "EX300-2/3",
+     "1.530",
+     "1.250",
+     "32-Ø25",
+     "36-M24×2",
+     "91",
+     "350"
+    ],
+    [
+     "EX300-5, EX/ZX330, EX350",
+     "1.630",
+     "1.297",
+     "36-Ø29",
+     "36-M27×2",
+     "83",
+     "657"
+    ]
+   ],
+   "nguon": "Ø: lỗ trơn. M: lỗ ren. Nguồn: tài liệu tra phụ tùng thay thế của VietNhatCorp.",
+   "sau": [
+    "EX400 trở lên, ZAX750, EX870 không có trong bảng: kích thước xác nhận theo mã máy và số đo từng máy."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đọc tem Hitachi",
+   "doan": [
+    "Đo đường kính trong qua đỉnh răng theo hai hướng vuông góc, vì răng quay vào tâm.",
+    "Tìm tấm tem trên khung hoặc trong buồng lái. Chép nguyên dòng model, gồm cả chữ đầu, số và đuôi sau gạch. EX200-5 và ZAX200-3 là hai dòng khác nhau trên bảng.",
+    "Máy bãi Nhật hay sơn lại, chữ dán trên đối trọng có thể không còn đúng. Số khung đóng trên máy đáng tin hơn decal. Chụp cả hai gửi đi nếu thấy chúng không khớp.",
+    "Tem mất hẳn thì đo. Năm số cần lấy: ngoài, trong, lỗ ngoài, lỗ trong, số răng. EX120-1 rộng 1.195 mm, EX120-2 chỉ 1.092 mm, lệch hơn 10 cm, thước cuộn cũng thấy."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Đời tem không rõ? Gửi ảnh tem, ảnh số khung và hai đường kính trong một tin nhắn.",
+   "zalo": "Gửi ảnh tem Hitachi"
+  },
+  {
+   "loai": "anh",
+   "h2": "Vị trí mâm trên máy",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/mam-quay-toa-may-xuc-hitachi__2__fe63c5026644400b8cf0e9881aa14d59.jpg",
+     "alt": "Hình minh họa mâm quay toa với máy xúc Hitachi",
+     "h3": "Nằm giữa gầm xích và bàn xoay",
+     "doan": "Muốn lấy mâm ra phải nhấc cả bàn xoay. Chuẩn bị cẩu hoặc palăng trước ngày thợ tới.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Ba hệ tên, và một trường hợp EX160",
+   "the": [
+    [
+     "EX",
+     "Đời cũ. Cùng cỡ 120 mà -1 và -2 đã dùng hai mâm khác nhau."
+    ],
+    [
+     "ZAX",
+     "Đời Zaxis. Cỡ 200 có hai dòng: 37 lỗ ngoài cho đời -3, 32 lỗ cho nhóm còn lại."
+    ],
+    [
+     "UH",
+     "UH063 gần với EX120-1, chỉ khác cỡ lỗ. UH07-7 có 79 răng, không phải 92."
+    ],
+    [
+     "EX160",
+     "Có hai biến thể 36 lỗ và 40 lỗ. Không có trong bảng trên, phải đếm trên mâm thật."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Hàng và giao hàng",
+   "ten": "Mâm thay thế cho máy Hitachi",
+   "nhom": [
+    [
+     "HÀNG",
+     [
+      [
+       "Loại",
+       "Hàng thay thế theo thông số gốc"
+      ],
+      [
+       "Răng",
+       "Tôi cao tần bề mặt"
+      ],
+      [
+       "Phớt",
+       "Hai lớp"
+      ],
+      [
+       "Chứng từ",
+       "CO/CQ theo lô nhập"
+      ]
+     ]
+    ],
+    [
+     "THỜI GIAN",
+     [
+      [
+       "EX60 tới ZAX210",
+       "Thường có sẵn hoặc giao trong vài ngày"
+      ],
+      [
+       "EX300 trở lên",
+       "Có thể đặt nhập, không phải mã nào cũng sẵn"
+      ],
+      [
+       "Đời EX-1, EX-2",
+       "Hàng hãng có thể không còn"
+      ]
+     ]
+    ],
+    [
+     "PHỤ KIỆN",
+     [
+      [
+       "Bu lông",
+       "Theo đơn"
+      ],
+      [
+       "Mỡ",
+       "Loại chịu tải, theo khuyến cáo Hitachi"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Xác nhận tồn kho trước khi tháo máy."
+  },
+  {
+   "loai": "do",
+   "h2": "Lỗi hay mắc với máy đã đổi chủ",
+   "muc": [
+    "Tin chữ sơn trên đối trọng mà không xem số khung.",
+    "Đo đường kính rồi thôi, không đếm lỗ.",
+    "Lắp mâm mới ăn khớp với bánh răng mô tơ đã mòn nhọn.",
+    "Dùng lại bu lông cũ đã giãn."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Khi nào chưa phải thay cả cụm",
+   "doan": [
+    "Vành răng còn đủ biên dạng, rãnh lăn chưa tróc, chỉ phớt rách hoặc bi mòn thì hỏi phương án thay bi, phớt. Đỡ được tiền cái mâm.",
+    "Ngược lại, mỡ cũ trào ra có mạt sắt lấp lánh và cabin nhấc thấy rõ khi ghì gầu thì rãnh đã hỏng. Thay bi vào rãnh rỗ chỉ kéo dài được một đoạn ngắn rồi phải tháo lần nữa.",
+    "Máy đào mỏ cỡ lớn quay toa liên tục, nên kiểm sớm hơn máy san lấp dân dụng. Thủy lợi, nạo vét thì để ý phớt trước tiên."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Trang liên quan",
+   "link": [
+    [
+     "/products/mam-quay-toa-may-xuc-komatsu",
+     "Komatsu",
+     "Mâm quay toa máy xúc Komatsu"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-kato",
+     "Kato HD",
+     "Mâm quay toa máy xúc Kato"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-hyundai",
+     "Hyundai",
+     "Mâm quay toa máy xúc Hyundai"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-doosan",
+     "Doosan",
+     "Mâm quay toa máy xúc Doosan"
+    ],
+    [
+     "/blogs/news/cach-bao-duong-mam-quay-toa-may-xuc",
+     "Giữ mâm bền",
+     "Cách bảo dưỡng mâm quay toa máy xúc"
+    ],
+    [
+     "/pages/cach-chon-mam-quay-toa-may-cong-trinh",
+     "Tra mã",
+     "Cách chọn mâm quay toa máy công trình"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách dùng Hitachi hỏi",
+   "cau": [
+    [
+     "EX200 đời 1 và đời 5 chung mâm không?",
+     "Bảng gộp EX200-1/2/3/5 và EX210-5 một dòng: 1.312 mm, 92 răng."
+    ],
+    [
+     "ZAX200 có dùng mâm EX200 được không?",
+     "Không nên. ZAX200 ghi 32 lỗ ngoài hoặc 37 với đời -3, EX200 là 36 lỗ."
+    ],
+    [
+     "ZX330 tra ở dòng nào?",
+     "Dòng EX300-5, EX/ZX330, EX350: 1.630 × 1.297 mm, 83 răng."
+    ],
+    [
+     "EX300-1 và EX300-2 khác gì?",
+     "Cùng 1.530 mm ngoài, lòng trong 1.234 và 1.250 mm, răng 90 và 91."
+    ],
+    [
+     "Chỉ thay bi, phớt được không?",
+     "Được khi răng còn tốt, rãnh lăn chưa rỗ."
+    ],
+    [
+     "Thay ở công trường được không?",
+     "Được nếu có nền cứng và thiết bị nâng. Chúng tôi hướng dẫn thợ qua điện thoại hoặc video."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Hitachi: chữ đầu trên tem quyết định bảng tra",
+   "phu": "Gửi tem, số khung, hai đường kính, số lỗ, số răng.",
+   "ly_do": [
+    "17 dòng EX, ZAX, UH",
+    "Đối chiếu số khung trước khi báo giá",
+    "CO/CQ theo lô",
+    "Giao toàn quốc",
+    "Nói trước mã phải đặt"
+   ],
+   "tags": "mâm quay toa máy xúc Hitachi | mâm quay EX200 | mâm quay ZAX200 | mâm quay EX120 | mâm quay UH07",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

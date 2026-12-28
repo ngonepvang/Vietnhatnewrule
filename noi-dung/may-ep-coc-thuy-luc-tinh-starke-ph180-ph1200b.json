@@ -1,0 +1,445 @@
+{
+ "url": "/products/may-ep-coc-thuy-luc-tinh-starke-ph180-ph1200b",
+ "type": "product",
+ "id": "1078819626",
+ "breadcrumb": [
+  [
+   "/pages/bua-dong-coc-starke",
+   "Búa đóng cọc STARKE"
+  ],
+  [
+   "/collections/bua-rung-thuy-luc",
+   "Búa rung và máy ép cọc"
+  ],
+  "Máy ép cọc thủy lực tĩnh STARKE PH180 – PH1200B"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Ép cọc bằng sức nặng và xi lanh, không có nhát búa nào",
+   "so": [
+    [
+     "180–1.200",
+     "tấn",
+     "Lực ép lớn nhất"
+    ],
+    [
+     "11",
+     "mã",
+     "PH180 đến PH1200B"
+    ],
+    [
+     "1.000",
+     "mm",
+     "Cọc tròn lớn nhất"
+    ],
+    [
+     "225",
+     "kW",
+     "Nguồn điện PH1200B"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/starke-ph500b-ha-lan_b206396aa7534c178124246ad018f74e.jpg",
+    "alt": "Máy ép cọc thủy lực tĩnh STARKE màu xanh dương có cẩu trên thân"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Máy ép cọc thủy lực tĩnh STARKE PH180 – PH1200B</strong> ấn cọc vuông 250 đến 700 mm và cọc tròn PHC 250 đến 1.000 mm bằng xi lanh, lấy đối trọng làm phản lực.",
+    "Máy tự đi bằng cơ cấu chân bước, có cẩu trên thân để nạp đốt cọc và đồng hồ hiển thị lực ép theo thời gian thực. STARKE làm dòng này từ năm 1997."
+   ],
+   "ten_hop": "Hợp khi",
+   "hop": [
+    "Cạnh nhà dân, bệnh viện, trường học",
+    "Cần ghi lực ép từng tim cọc để nghiệm thu",
+    "Nền đã san phẳng, chịu được máy và đối trọng"
+   ],
+   "ten_khong": "Không hợp khi",
+   "khong": [
+    "Đầm lầy, ngập nước, bãi dốc",
+    "Tầng cuội sỏi dày, đá gốc nằm trên mũi cọc thiết kế",
+    "Lô đất hẹp hơn thân máy, ít cọc, chở đối trọng không bõ"
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Lực ép và kích thước đi cùng nhau",
+   "doan": "Lực ép lớn nhất của một số mã:",
+   "thanh": [
+    {
+     "so": 180,
+     "nhan": "PH180: 180 tấn",
+     "chu": "máy nặng 60 tấn"
+    },
+    {
+     "so": 320,
+     "nhan": "PH320: 320 tấn",
+     "chu": "máy nặng 120 tấn"
+    },
+    {
+     "so": 600,
+     "nhan": "PH600: 600 tấn",
+     "chu": "máy nặng 178 tấn"
+    },
+    {
+     "so": 1200,
+     "nhan": "PH1200B: 1.200 tấn",
+     "chu": "máy nặng 246 tấn"
+    }
+   ],
+   "sau": [
+    "PH320 đến PH500 thường đi với nhà xưởng và chung cư 10 đến 25 tầng dùng cọc D400–D600. PH880B trở lên dành cho cao ốc cọc lớn. Đó chỉ là khung để hỏi giá, lực ép cuối cùng lấy theo thiết kế và thử tĩnh."
+   ],
+   "nguon": "Nguồn: STARKE Catalog 2026."
+  },
+  {
+   "loai": "tim",
+   "h2": "Mua 600 tấn lực ép, máy giao đến mới có 178 tấn",
+   "doan": [
+    "Máy chỉ ép được lực nhỏ hơn tổng sức nặng đang đè xuống. Lấy tổng máy và đối trọng bằng 1,2 lần lực ép thiết kế (mức thấp của khoảng 1,2–1,4), phần đối trọng phải chở thêm là:"
+   ],
+   "thanh": [
+    {
+     "so": 156,
+     "nhan": "PH180: khoảng 156 tấn",
+     "chu": "180 × 1,2 − 60"
+    },
+    {
+     "so": 542,
+     "nhan": "PH600: khoảng 542 tấn",
+     "chu": "600 × 1,2 − 178"
+    },
+    {
+     "so": 1194,
+     "nhan": "PH1200B: khoảng 1.194 tấn",
+     "chu": "1.200 × 1,2 − 246"
+    }
+   ],
+   "sau": [
+    "Ở PH600, đối trọng nặng gấp ba lần máy. Đó là hàng chục chuyến xe, một cẩu xếp tải và một nền bãi phải tính trước. Công trình ép ở lực thấp hơn mức tối đa thì xếp ít tải hơn."
+   ],
+   "nguon": "Phép tính từ tự trọng catalogue và hệ số 1,2; đối trọng thật theo biện pháp thi công được duyệt."
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi lực ép thiết kế và bề rộng lô đất. Biết ngay cần mã nào, chở bao nhiêu tải.",
+   "zalo": "Gửi lực ép P max"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Mười một mã tiêu chuẩn",
+   "ten": "STARKE PH180 – PH1200B",
+   "cot": [
+    "Mã",
+    "Lực ép (kN)",
+    "Cọc vuông (mm)",
+    "Cọc tròn PHC (mm)",
+    "Dài × rộng × cao (m)",
+    "Tự trọng (t)",
+    "Công suất (kW)"
+   ],
+   "hang": [
+    [
+     "PH180",
+     "1.800",
+     "300 / 350",
+     "300 / 400",
+     "9,14 × 5,14 × 6,0",
+     "60",
+     "75"
+    ],
+    [
+     "PH240",
+     "2.400",
+     "300 / 350",
+     "300 / 400 / 500",
+     "9,6 × 5,84 × 6,22",
+     "80",
+     "82"
+    ],
+    [
+     "PH320",
+     "3.200",
+     "250–450",
+     "250–600",
+     "12 × 9,5 × 6,9",
+     "120",
+     "89"
+    ],
+    [
+     "PH400",
+     "4.000",
+     "250–450",
+     "250–600",
+     "12,9 × 10 × 7,4",
+     "140",
+     "122"
+    ],
+    [
+     "PH500",
+     "5.000",
+     "250–450",
+     "250–600",
+     "12,8 × 11,4 × 7,7",
+     "160",
+     "114"
+    ],
+    [
+     "PH600",
+     "6.000",
+     "250–450 / 500",
+     "250–600",
+     "13,6 × 12 × 7,5",
+     "178",
+     "132"
+    ],
+    [
+     "PH700",
+     "7.000",
+     "500",
+     "400–800",
+     "13,1 × 13,6 × 7,5",
+     "186",
+     "177"
+    ],
+    [
+     "PH880B",
+     "8.800",
+     "500",
+     "400–800",
+     "13,8 × 14,6 × 7,4",
+     "197",
+     "185"
+    ],
+    [
+     "PH1000B",
+     "10.000",
+     "500",
+     "400–800",
+     "15,1 × 9,3 × 7,3",
+     "219",
+     "200"
+    ],
+    [
+     "PH1080B",
+     "10.800",
+     "500",
+     "400–800",
+     "14,6 × 14,6 × 8,4",
+     "240",
+     "200"
+    ],
+    [
+     "PH1200B",
+     "12.000",
+     "700",
+     "800 / 1.000",
+     "15,9 × 9,7 × 8,4",
+     "246",
+     "225"
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Product Manual / Catalog 2026. Tự trọng chưa gồm đối trọng.",
+   "sau": [
+    "Các cỡ tròn trong dải gồm 250, 300, 400, 450, 500, 600, 700, 800 mm, tùy mã và bộ hàm kẹp đặt kèm."
+   ],
+   "doan": []
+  },
+  {
+   "loai": "anh",
+   "h2": "Trên công trường",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-ph1080b-phuc-kien_d13785fd4e2047518d0a7fc59cd15cfb.jpg",
+     "alt": "Máy ép cọc tĩnh STARKE làm việc giữa khu nhà cao tầng",
+     "h3": "Ép giữa các tòa đã xây",
+     "doan": "PH1080B được STARKE ghi đã làm dự án đô thị ở Phúc Kiến năm 2022. Cạnh nhà cao tầng, ưu thế là không có tiếng nổ và chấn động va đập."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-ph800-quang-dong_62ba2f5ec3ac497f9ba77efeb86861bd.jpg",
+     "alt": "Đối trọng xếp trên máy ép cọc STARKE và cẩu cọc",
+     "h3": "Đối trọng xếp hai bên",
+     "doan": "Khối tải xếp cân hai bên hộp kẹp. Cẩu trên máy đưa đốt cọc vào, đỡ phải thuê cẩu phụ cho việc nạp cọc."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Trang bị đi theo máy",
+   "ten": "Cấu hình làm việc",
+   "nhom": [
+    [
+     "KẸP VÀ NẠP CỌC",
+     [
+      [
+       "Hàm kẹp",
+       "bộ cho cọc vuông và cọc tròn PHC"
+      ],
+      [
+       "Cẩu phục vụ",
+       "gắn trên thân máy"
+      ],
+      [
+       "Ép biên",
+       "cụm gá để ép sát tường, đặt thêm"
+      ]
+     ]
+    ],
+    [
+     "ĐIỆN VÀ THEO DÕI",
+     [
+      [
+       "Nguồn",
+       "điện 3 pha, 75–225 kW; không có lưới thì dùng máy phát"
+      ],
+      [
+       "Đồng hồ",
+       "hiển thị lực ép theo hành trình, ghi dữ liệu"
+      ]
+     ]
+    ],
+    [
+     "DI CHUYỂN",
+     [
+      [
+       "Kiểu đi",
+       "chân bước: dọc, ngang, xoay góc"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Catalog 2026."
+  },
+  {
+   "loai": "the",
+   "h2": "Thị trường STARKE công bố đã giao máy",
+   "the": [
+    [
+     "Hà Lan, 2026",
+     "PH500B."
+    ],
+    [
+     "Malaysia, 2022",
+     "6 máy PH600 cùng một công trình."
+    ],
+    [
+     "Macau, 2012",
+     "PH1000, móng tổ hợp Galaxy Hotel."
+    ],
+    [
+     "Nga 2015, Quảng Đông 2021",
+     "PH320 làm trong băng tuyết; PH1200B tại Quảng Đông."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Ép êm chưa có nghĩa là không ảnh hưởng nhà bên",
+   "doan": [
+    "Máy không gõ nên không có tiếng búa và chấn động va đập, còn động cơ điện, bơm dầu và cẩu vẫn chạy. Cọc ép xuống vẫn đẩy đất sang ngang: ép dày cọc đặc sát móng nông có thể làm trồi nền, nứt tường. Trình tự ép từ phía công trình cũ đi ra, có mốc quan trắc, là việc của biện pháp thi công.",
+    "Đường vào cũng phải xem trước. Máy rộng từ hơn 5 m ở PH180 tới gần 15 m ở PH880B, PH1080B khi lắp đủ; ngõ nhỏ không đưa được moóc vào thì chọn phương án khác ngay từ đầu."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Ba bốn lỗi làm hỏng cọc và máy",
+   "muc": [
+    "Ép cố khi gặp lớp cứng, cọc rung hoặc nứt đầu.",
+    "Kẹp quá áp làm nứt thân cọc dự ứng lực.",
+    "Cho máy đứng trên nền mới lấp, mưa xong không lót thép.",
+    "Xếp đối trọng lệch một bên, chân nghiêng vẫn ép."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn điều cần có trước khi hỏi giá",
+   "cau": [
+    "Lực ép lớn nhất mà thiết kế yêu cầu cho một tim cọc?",
+    "Cọc vuông hay tròn, cỡ lớn nhất?",
+    "Mặt bằng rộng mấy mét, có tim cọc sát tường không?",
+    "Công trường có điện 3 pha đủ công suất, hay phải thuê máy phát?"
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Khi đất hoặc hàng cọc khác đi",
+   "link": [
+    [
+     "/products/may-ep-coc-nghieng-khoan-ep-starke-ph350x-ph800x-ph1200z",
+     "Cọc xiên, lớp cứng xen kẹp",
+     "Máy ép nghiêng và khoan ép PH350X – PH1200Z"
+    ],
+    [
+     "/products/gian-dong-coc-chan-buoc-starke-jb120b-jb160f",
+     "Được phép đóng cọc",
+     "Giàn chân bước JB120B – JB160F"
+    ],
+    [
+     "/products/bua-rung-thuy-luc-starke-sv325-sv600",
+     "Cọc ván, ống vách",
+     "Búa rung STARKE SV325 – SV600"
+    ],
+    [
+     "/products/bua-dong-coc-thuy-luc-starke-hhp4-hhp14",
+     "Đóng thay ép",
+     "Búa thủy lực HHP4 – HHP14"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-chon-bua-dong-coc-starke-theo-duong-kinh-coc",
+     "Đọc thêm",
+     "Chọn thiết bị theo đường kính cọc và đất"
+    ],
+    [
+     "/pages/bua-dong-coc-starke",
+     "Cả bảy nhóm máy",
+     "Thiết bị nền móng STARKE"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ đầu tư và nhà thầu thường hỏi",
+   "cau": [
+    [
+     "Tự trọng trong bảng đã gồm đối trọng chưa?",
+     "Chưa. 60 đến 246 tấn là máy trần. Tải chất thêm tính theo lực ép yêu cầu và biện pháp thi công."
+    ],
+    [
+     "Đồng hồ đạt lực ép thiết kế là cọc đạt sức chịu tải?",
+     "Chưa đủ để kết luận. Lực dừng ép, chiều sâu tối thiểu và thử tĩnh do hồ sơ thiết kế quy định. Đồng hồ cho số liệu để tư vấn giám sát đối chiếu."
+    ],
+    [
+     "Ép sát tường nhà bên được không?",
+     "Được khi có cụm ép biên đưa hộp kẹp ra mép máy. Khoảng cách tối thiểu lấy theo bản vẽ của đúng mã, và kiểm tra ép trồi với nhà liền kề."
+    ],
+    [
+     "Gặp lớp cát chặt ở 10–15 m ép không xuống?",
+     "Không tăng tải bừa. Báo thiết kế. Phương án thường là khoan dẫn, hoặc dùng PH1200Z khoan và ép trên một máy."
+    ],
+    [
+     "Chi phí chuyển máy có lớn không?",
+     "Lớn hơn chuyển búa nhiều: thân máy tách kiện và hàng trăm tấn tải đi nhiều chuyến. Cọc ít thì chia chi phí này ra mỗi mét sẽ rất cao."
+    ],
+    [
+     "Bàn giao gồm những gì?",
+     "CO/CQ, hướng dẫn xếp đối trọng, chỉnh thủy lực và vận hành tại chỗ. Thời hạn bảo hành ghi trong hợp đồng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Lô đất của anh chị rộng mấy mét, lực ép thiết kế bao nhiêu tấn?",
+   "phu": "Nhắn hai số đó. Chúng tôi lập danh sách mã vừa lực, vừa mặt bằng và ước số tấn đối trọng phải chở.",
+   "ly_do": [
+    "STARKE chính hãng, CO/CQ đầy đủ",
+    "Đối chiếu mã máy với bản vẽ mặt bằng",
+    "Hướng dẫn lắp đối trọng và vận hành",
+    "Cung ứng phụ tùng thủy lực, hàm kẹp"
+   ],
+   "tags": "máy ép cọc thủy lực tĩnh | robot ép cọc STARKE | PH600 | PH1200B | ép cọc đô thị",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

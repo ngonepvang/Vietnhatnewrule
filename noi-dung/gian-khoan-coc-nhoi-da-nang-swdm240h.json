@@ -1,0 +1,373 @@
+{
+ "url": "/products/gian-khoan-coc-nhoi-da-nang-swdm240h",
+ "type": "product",
+ "id": "1071917995",
+ "breadcrumb": [
+  [
+   "/collections/khoan-coc-nhoi",
+   "Máy khoan cọc nhồi"
+  ],
+  "Sunward SWDM240H"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cùng một máy, khoan sâu 69 m hay 54 m là do cần kelly",
+   "so": [
+    [
+     "2.000",
+     "mm",
+     "Đường kính cọc lớn nhất"
+    ],
+    [
+     "69",
+     "m",
+     "Sâu nhất, kelly ma sát"
+    ],
+    [
+     "248",
+     "kN.m",
+     "Mô-men đầu xoay"
+    ],
+    [
+     "79",
+     "tấn",
+     "Trọng lượng vận hành"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/gian-khoan-coc-nhoi-da-nang-swdm240h__3__729dd892e298426b9907abaa12cd5ac1.jpg",
+    "alt": "Máy khoan cọc nhồi Sunward SWDM240H giữa khu nhà đang xây"
+   },
+   "chu_thich": "Ảnh minh họa."
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Máy khoan cọc nhồi Sunward SWDM240H</strong> là giàn khoan xoay bánh xích cho cọc tới đường kính 2 m, động cơ Cummins 242 kW, nặng 79 tấn.",
+    "Máy hợp với nhà thầu làm móng cầu, cao ốc, nhà máy. Chỗ cần nghĩ kỹ là đường vào: một cỗ máy 79 tấn, chở đi dài hơn 16 m."
+   ],
+   "ten_hop": "Nên đưa SWDM240H vào khi",
+   "ten_khong": "Nên tìm máy nhỏ hơn khi",
+   "hop": [
+    "Cọc nhồi D1.000 đến D2.000 cho cầu, nhà cao tầng",
+    "Móng nhà xưởng, khu công nghiệp tải lớn",
+    "Cọc chống sạt lở, tường cọc",
+    "Đơn vị cần một máy chạy nhiều chiều sâu"
+   ],
+   "khong": [
+    "Ngõ nhỏ, sân dưới 6 m bề rộng",
+    "Phía trên có dây điện thấp hơn 23 m",
+    "Vài cọc đường kính nhỏ cho nhà dân",
+    "Nền yếu chưa lu, chưa lót được tấm thép"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "69 m hay 54 m: chọn cần theo địa chất",
+   "doan": [
+    "Con số 69 m đi với cần kelly ma sát. Loại này nhẹ tay trong đất mềm, đồng nhất. Gặp lớp cứng cần truyền lực ép xuống thì phải dùng kelly khóa lồng, và độ sâu còn 54 m."
+   ],
+   "thanh": [
+    {
+     "so": 69,
+     "nhan": "Ma sát 440 5×15 m",
+     "chu": "69 m, cần nặng 11,9 tấn"
+    },
+    {
+     "so": 54,
+     "nhan": "Khóa lồng 440 4×15 m",
+     "chu": "54 m, cần nặng 10,7 tấn"
+    },
+    {
+     "so": 49,
+     "nhan": "Ma sát 440 5×11 m",
+     "chu": "49 m, cần nặng 9,2 tấn"
+    },
+    {
+     "so": 39,
+     "nhan": "Khóa lồng 440 4×11 m",
+     "chu": "39 m, cần nặng 8,2 tấn"
+    }
+   ],
+   "sau": [
+    "Đưa hồ sơ khoan khảo sát trước khi hỏi giá. Cọc 45 m xuyên cát chặt rồi ngàm đá phong hóa là một cấu hình. Cọc 60 m trong sét mềm là cấu hình khác."
+   ],
+   "nguon": "Độ sâu và khối lượng cần theo tài liệu kỹ thuật của máy."
+  },
+  {
+   "loai": "goi",
+   "cau": "Có hồ sơ địa chất và bản vẽ cọc? Gửi sang, chúng tôi đối chiếu xem cần kelly nào hợp.",
+   "zalo": "Gửi hồ sơ cọc"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Một cọc nuốt bao nhiêu bê tông?",
+   "doan": "Máy khoan xong lỗ thì đến lượt xe bồn. Tính thể tích lý thuyết của lỗ để đặt bê tông và bãi đất thải:",
+   "thanh": [
+    {
+     "so": 217,
+     "nhan": "D2.000, sâu 69 m",
+     "chu": "khoảng 217 m³, gần 22 xe 10 m³"
+    },
+    {
+     "so": 95,
+     "nhan": "D1.500, sâu 54 m",
+     "chu": "khoảng 95 m³, gần 10 xe"
+    },
+    {
+     "so": 35,
+     "nhan": "D1.000, sâu 45 m",
+     "chu": "khoảng 35 m³, gần 4 xe"
+    }
+   ],
+   "sau": [
+    "Lỗ thật thường rộng hơn lỗ trên giấy, bê tông đổ hao thêm. Đất moi lên còn nở rời, nên bãi chứa phải lớn hơn mấy con số này."
+   ],
+   "nguon": "Thể tích hình trụ π × bán kính² × chiều sâu."
+  },
+  {
+   "loai": "anh",
+   "h2": "Hai chỗ nên nhìn kỹ",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/gian-khoan-coc-nhoi-da-nang-swdm240h__2__ffbd4d5be58e492d8af3b4d4a0653b45.jpg",
+     "alt": "Toàn máy khoan cọc nhồi SWDM240H trên nền trắng",
+     "h3": "Khung xích rộng từ 3 m ra 4,5 m",
+     "doan": [
+      "Lúc chở, khung gầm thu còn 3.000 mm. Tới công trường mở ra tới 4.500 mm rồi mới dựng tháp, chân đế rộng hơn một rưỡi lần. Bản xích 800 mm, khung dài 5.755 mm."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/gian-khoan-coc-nhoi-da-nang-swdm240h__6__8c218db6a87e47cabac8b2a67723260c.jpg",
+     "alt": "Đầu xoay màu vàng và cần kelly của SWDM240H",
+     "h3": "Đầu xoay và cần kelly",
+     "doan": [
+      "Đầu xoay quay 6 đến 32 vòng/phút, mô-men 248 kN.m. Chế độ quay nhanh 72 vòng/phút là tùy chọn, dùng để hất đất khỏi gầu khoan. Hỏi báo giá xem có kèm không, và kèm những loại gầu, mũi nào."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số SWDM240H",
+   "ten": "Sunward SWDM240H",
+   "nhom": [
+    [
+     "KHẢ NĂNG KHOAN",
+     [
+      [
+       "Đường kính lớn nhất",
+       "2.000 mm"
+      ],
+      [
+       "Sâu, kelly ma sát / khóa lồng",
+       "69 / 54 m"
+      ],
+      [
+       "Mô-men đầu xoay",
+       "248 kN.m"
+      ],
+      [
+       "Tốc độ quay",
+       "6–32 v/ph; xả đất 72 v/ph (tùy chọn)"
+      ],
+      [
+       "Lực ấn / lực kéo",
+       "220 / 240 kN, hành trình 5.000 mm"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ, TỜI",
+     [
+      [
+       "Động cơ",
+       "Cummins QSL9 C325, 242 kW tại 2.100 v/ph"
+      ],
+      [
+       "Tời chính",
+       "280 kN, 72 m/phút, cáp 32 mm"
+      ],
+      [
+       "Tời phụ",
+       "80 kN, 58 m/phút, cáp 20 mm"
+      ]
+     ]
+    ],
+    [
+     "THÁP VÀ KHUNG GẦM",
+     [
+      [
+       "Nghiêng ngang",
+       "±5°"
+      ],
+      [
+       "Nghiêng trước / sau",
+       "5° / 90°"
+      ],
+      [
+       "Rộng thu / mở",
+       "3.000 / 4.500 mm"
+      ],
+      [
+       "Bản xích / dài khung",
+       "800 / 5.755 mm"
+      ]
+     ]
+    ],
+    [
+     "KÍCH THƯỚC, TRỌNG LƯỢNG",
+     [
+      [
+       "Cao làm việc",
+       "22.272 mm"
+      ],
+      [
+       "Vận chuyển dài × rộng × cao",
+       "16.357 × 3.000 × 3.457 mm"
+      ],
+      [
+       "Trọng lượng vận hành",
+       "79 tấn"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Theo tài liệu kỹ thuật SWDM240H. Cấu hình cần, gầu và tùy chọn có thể làm số khác đi."
+  },
+  {
+   "loai": "chu",
+   "h2": "Chở máy tới công trường",
+   "doan": [
+    "Dài 16,357 m, rộng 3 m, cao 3,457 m, nặng 79 tấn: đây là chuyến hàng siêu trường, siêu trọng. Phải có rơ moóc chuyên dùng, giấy phép lưu hành và khảo sát cầu trên tuyến. Đặt lên sàn moóc thì tổng chiều cao còn tăng.",
+    "Gầu khoan, ống vách và cần dự phòng thường đi chuyến riêng. Tính cả chi phí đó vào giá mỗi cọc, nhất là công trình chỉ có vài chục tim."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Trên công trường, máy cần thêm gì",
+   "doan": [
+    "Giàn khoan chỉ làm một khâu. Muốn ra được cọc còn phải có cẩu phụ hạ lồng thép, ống vách, bể dung dịch giữ thành, máy xúc dọn đất và xe chở. Thiếu một thứ là máy đứng chờ.",
+    "Trình tự quen thuộc: định vị tim, hạ ống vách, khoan có giữ thành, vét đáy, thả lồng thép, hạ ống đổ rồi đổ bê tông liên tục. Hỏi đội khoan đã quen bước nào, yếu bước nào."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn loại công trình thường gọi tới cỡ máy này",
+   "the": [
+    [
+     "Cầu và cầu vượt",
+     "Cọc đường kính lớn, sâu. Mặt bằng ven sông phải gia cố trước khi cho 79 tấn đứng."
+    ],
+    [
+     "Nhà cao tầng",
+     "Nhiều tim sát nhau. Lập thứ tự khoan để máy không đè lên cọc vừa đổ."
+    ],
+    [
+     "Khu công nghiệp",
+     "Mặt bằng rộng, chạy nối tiếp được. Đất san lấp mới thì phải lu lại."
+    ],
+    [
+     "Chống sạt, tường cọc",
+     "Đứng sát mái dốc là chỗ nguy hiểm nhất. Tính ổn định mái trước khi đặt máy."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi mua, hỏi cho rõ bốn điều",
+   "cau": [
+    "Cọc sâu nhất và to nhất của các hợp đồng sắp tới là bao nhiêu?",
+    "Báo giá gồm loại cần kelly nào, mấy gầu, mấy mũi khoan đá?",
+    "Thợ sửa thủy lực và phụ tùng Sunward lấy ở đâu, bao lâu có?",
+    "Ai lo chở máy, xin phép và lắp dựng tại công trường đầu tiên?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Những việc dễ làm đổ máy hoặc hỏng cần",
+   "muc": [
+    "Dựng tháp khi khung xích chưa mở rộng.",
+    "Đứng máy trên nền chưa kiểm, mép hố vừa đào hoặc đất lấp mới.",
+    "Lắc ngang cần kelly để phá đá thay cho đổi mũi.",
+    "Kéo ống vách kẹt bằng tời chính vượt tải 280 kN.",
+    "Để người đứng trong vòng quay của đối trọng."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp về giàn khoan SWDM240H",
+   "cau": [
+    [
+     "Khoan đá được không?",
+     "Tùy độ cứng của đá, mũi khoan và cần. Đá phong hóa khác hẳn đá gốc. Gửi kết quả nén mẫu rồi mới trả lời được."
+    ],
+    [
+     "248 kN.m là của động cơ hay đầu xoay?",
+     "Là mô-men đầu xoay, thứ quyết định khả năng cắt đất. Động cơ Cummins cấp công suất 242 kW."
+    ],
+    [
+     "Chiều cao làm việc bao nhiêu?",
+     "22,272 m. Phải rà toàn bộ dây điện và cần cẩu tháp quanh tim cọc."
+    ],
+    [
+     "Đổi cần khóa lồng sang ma sát được không?",
+     "Máy dùng được cả hai loại. Hỏi rõ bộ cần nào đi kèm trong báo giá."
+    ],
+    [
+     "Giá bao nhiêu?",
+     "Giá liên hệ, phụ thuộc bộ cần, gầu khoan và phạm vi giao. Có hỗ trợ hồ sơ vay ngân hàng."
+    ],
+    [
+     "Có làm được cọc xi măng đất không?",
+     "Việc đó thường dùng giàn khoan trộn sâu riêng. Xem nhóm máy khoan xi măng đất ở liên kết bên dưới."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem thêm máy nền móng",
+   "link": [
+    [
+     "/collections/khoan-coc-nhoi",
+     "Các giàn khoan khác",
+     "Máy khoan cọc nhồi mới và cũ"
+    ],
+    [
+     "/products/ban-may-khoan-coc-nhoi-xcmg-xr280e-cu-2020-5000h",
+     "Phương án đã qua sử dụng",
+     "XCMG XR280E đời 2020"
+    ],
+    [
+     "/products/khoan-xi-mang-dat-nippon-sharyo-dh608-120m",
+     "Trộn đất tại chỗ",
+     "Nippon Sharyo DH608-120M"
+    ],
+    [
+     "/products/may-khoan-xi-mang-dat-sunward-swch650v-125m",
+     "Cùng hãng Sunward",
+     "Máy khoan xi măng đất SWCH650V"
+    ],
+    [
+     "/blogs/news/cong-nghe-khoan-xi-mang-dat-giai-phap-thiet-bi-sunward-tai-viet-nam",
+     "Chọn công nghệ",
+     "Khoan cọc xi măng đất DSM/CDM là gì"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cọc của anh chị đường kính bao nhiêu, sâu bao nhiêu, xuyên qua lớp đất gì?",
+   "phu": "Gửi ba thông tin đó kèm đường vào công trường. Chúng tôi nói cấu hình nào đủ, và có nên dùng cỡ máy này không.",
+   "ly_do": [
+    "Đối chiếu địa chất với loại cần kelly",
+    "Gửi tài liệu kỹ thuật, CO/CQ của máy",
+    "Hỗ trợ hồ sơ vay ngân hàng",
+    "Trao đổi phương án vận chuyển, lắp dựng"
+   ],
+   "tags": "Sunward SWDM240H | máy khoan cọc nhồi | giàn khoan cọc nhồi D2000 | kelly ma sát khóa lồng",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

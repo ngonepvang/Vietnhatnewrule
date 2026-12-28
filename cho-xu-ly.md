@@ -165,3 +165,12 @@ Xe quét, xe rửa điện Mingma, cần hãng xác nhận (28/12):
 - Xe 4 thùng giữ xích: mức leo dốc 25 độ (47%) rất cao, chỉ bản inox ghi có số leo dốc.
 - Xe rửa M2/M3 và xe rửa 4 bánh: áp suất, lưu lượng bơm, dung lượng pin; bản 500 lít có đúng là MJ-02/M2, bản 800 lít là M3 không.
 - Các mã quét YX: khối lượng xe, bán kính quay, độ dốc; bề rộng phủ bì trong hồ sơ bằng đúng vệt quét.
+
+Bơm bê tông, khoan, STARKE, mâm quay (28/12, tối):
+- Bơm 56X-6RZ: chủ web cho giữ trang nhận hỏi hàng (28/12); bài không khẳng định xe có sẵn. Bơm 40X, 47X: khẩu độ chân chống, giấy chứng nhận.
+- DH608-120M đời 1991: chủ web cho giữ trang nhận hỏi hàng (28/12), bài không khẳng định máy có sẵn; có bộ khoan trộn kèm không, bề rộng vận chuyển 4,9 m có đúng không.
+- STARKE 2×SV400: bảng catalogue 6.400 kN, trang hãng ghi 6.500 kN. PH800X 6.000 kN và lực nhổ SV325-4 cần hãng xác nhận.
+- Mâm Soosan: chủ web xác nhận Vinacomin và Thành Hưng là khách thật (28/12), đã đưa lại vào bài.
+- Mâm Hitachi: bài cũ nói 22 model, bảng chỉ có 17 dòng; cần số đo EX400, ZAX750, EX870.
+- Mâm cẩu bánh xích: chủ web chốt để "Liên hệ" (28/12), ô giá trong Haravan cần đổi từ 50.000.000 về 0. Cần sức nâng đúng của KH100–KH230.
+- Bốn trang mâm máy xúc (Doosan, Hyundai, Hitachi, Kato) đã sửa răng ngoài thành răng trong.
