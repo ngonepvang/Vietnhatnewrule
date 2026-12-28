@@ -172,7 +172,7 @@ Bơm bê tông, khoan, STARKE, mâm quay (28/12, tối):
 - STARKE 2×SV400: bảng catalogue 6.400 kN, trang hãng ghi 6.500 kN. PH800X 6.000 kN và lực nhổ SV325-4 cần hãng xác nhận.
 - Mâm Soosan: chủ web xác nhận Vinacomin và Thành Hưng là khách thật (28/12), đã đưa lại vào bài.
 - Mâm Hitachi: bài cũ nói 22 model, bảng chỉ có 17 dòng; cần số đo EX400, ZAX750, EX870.
-- Mâm cẩu bánh xích: chủ web chốt để "Liên hệ" (28/12), ô giá trong Haravan cần đổi từ 50.000.000 về 0. Cần sức nâng đúng của KH100–KH230.
+- Mâm cẩu bánh xích, mâm Soosan, mâm Zoomlion XCMG: chủ web chốt để "Liên hệ", đã đổi ô giá về 0 (28/12). Cần sức nâng đúng của KH100–KH230.
 - Bốn trang mâm máy xúc (Doosan, Hyundai, Hitachi, Kato) đã sửa răng ngoài thành răng trong.
 
 Cẩu cũ, lô 64 (28/12, tối), cần chủ web:
