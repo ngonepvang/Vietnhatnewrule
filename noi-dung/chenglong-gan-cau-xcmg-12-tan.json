@@ -1,0 +1,329 @@
+{
+ "url": "/products/chenglong-gan-cau-xcmg-12-tan",
+ "type": "product",
+ "id": "1050995583",
+ "breadcrumb": [
+  [
+   "/pages/cau-tu-hanh-xcmg",
+   "Cẩu tự hành XCMG"
+  ],
+  "Chenglong 8×4 gắn cẩu SQS300-5"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu 12 tấn, thùng được chở 11,9 tấn: kiện nhấc lên gần như đều chở đi được",
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/chenglong_lz1310_gan_sqs300-5__1__c12abdcd3adc48dcb75861bd86d2222b.jpg",
+    "alt": "Chenglong 4 chân gắn cẩu XCMG SQS300-5 nhìn ngang chéo"
+   },
+   "so": [
+    [
+     "12",
+     "tấn",
+     "Sức nâng lớn nhất, sát trụ"
+    ],
+    [
+     "11,9",
+     "tấn",
+     "Hàng được chở"
+    ],
+    [
+     "8,26",
+     "m",
+     "Lòng thùng"
+    ],
+    [
+     "19,6",
+     "m",
+     "Bán kính xa nhất"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe tải 4 chân Chenglong 8×4 gắn cẩu XCMG SQS300-5 12 tấn</strong> (số loại WLW5310, nền LZ1310) hợp nhất với người có kiện nặng phải vừa nhấc vừa mang đi.",
+    "Mức 12.000 kg tính ở tầm sát trụ. Trước khi cọc, đề nghị xem bảng tải của cẩu để biết đúng mức đó cách trụ mấy mét và ở 6 m, 10 m còn bao nhiêu."
+   ],
+   "ten_hop": "Hợp",
+   "hop": [
+    "Rải cống ly tâm, bó vỉa, hộ lan dọc tuyến",
+    "Chở cột điện, trạm hợp bộ, cuộn cáp đi tỉnh",
+    "Dựng dầm thép cho nhà xưởng vừa"
+   ],
+   "ten_khong": "Không hợp",
+   "khong": [
+    "Đường hẹp cấm xe dài gần 12 m",
+    "Dựng kèo cao trên 23 m",
+    "Kiện trên 12 tấn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Chênh giữa sức cẩu và sức chở chỉ 100 kg",
+   "doan": [
+    "Nhiều xe cẩu 4 chân nhấc được món mà thùng không chở nổi. Bản 12 tấn này gần như không vướng chuyện đó:"
+   ],
+   "thanh": [
+    {
+     "so": 12000,
+     "nhan": "12.000 kg",
+     "chu": "cẩu nhấc lớn nhất"
+    },
+    {
+     "so": 11900,
+     "nhan": "11.900 kg",
+     "chu": "thùng được chở"
+    }
+   ],
+   "sau": [
+    "Một kiện 11 tấn đặt sát xe: nhấc lên thùng rồi chạy, không phải gọi thêm xe tải. Còn kiện 11 tấn nằm xa thì lại là chuyện khác, vì ra xa cẩu không còn giữ được mức ấy.",
+    "Để so: bản SQS350-5 cùng nền nhấc 15 tấn ở 2 m nhưng chở 11.000 kg, tức có 4 tấn chênh."
+   ],
+   "nguon": "Theo bảng thông số Chenglong WLW5310 gắn XCMG SQS300-5 và bản SQS350-5."
+  },
+  {
+   "loai": "anh",
+   "h2": "Chân chống và thùng xe",
+   "muc": [
+    {
+     "src": "https://product.hstatic.net/200000335365/product/chenglong_lz1310_gan_sqs300-5__9__56116973cf984a55b284ed2c1858a78a.jpg",
+     "alt": "Xe Chenglong gắn cẩu 12 tấn đã hạ chân chống",
+     "h3": "Chân chống đã hạ",
+     "doan": [
+      "Xe tự nặng gần 18 tấn, cộng kiện hàng là con số mà nền yếu không đỡ nổi. Kê tấm lót dưới từng đế."
+     ]
+    },
+    {
+     "src": "https://product.hstatic.net/200000335365/product/chenglong_lz1310_gan_sqs300-5__6__1187ed75c2aa4fc68a7079b8460ac872.jpg",
+     "alt": "Đuôi thùng xe Chenglong, cần cẩu gập gọn trên thùng",
+     "h3": "Cần thu gọn trên thùng",
+     "doan": [
+      "Khi chạy, cần nằm trên thùng và chiếm một phần khoảng không phía trên hàng. Xếp kiện cao phải chừa chỗ cho cần."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Liệt kê ba kiện nặng nhất kèm chỗ đặt, chúng tôi đối chiếu với bảng tải SQS300-5.",
+   "zalo": "Nhờ tra bảng tải"
+  },
+  {
+   "loai": "chu",
+   "h2": "Áp suất 28 MPa và thùng dầu 270 lít",
+   "doan": [
+    "Áp làm việc cao cho phép xi-lanh gọn mà vẫn đủ lực đẩy. Cây cẩu nặng 5.250 kg, gần ba phần mười khối lượng bản thân cả xe.",
+    "Thùng dầu 270 lít có nhiều dầu để tản nhiệt khi cẩu liên tục. Đi cùng là yêu cầu giữ dầu sạch: thay lọc đúng hạn, lau đầu nối trước khi tháo, không châm lẫn loại dầu.",
+    "Phía xe, máy Yuchai 330 HP chuẩn Euro 5 cần nhiên liệu đúng tiêu chuẩn và dung dịch xử lý khí thải bổ sung định kỳ."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số SQS300-5 và Chenglong 8×4",
+   "ten": "Chenglong WLW5310 · XCMG SQS300-5",
+   "nhom": [
+    [
+     "XE CHENGLONG 8×4",
+     [
+      [
+       "Dài × rộng × cao, chỗ ngồi",
+       "11.910 × 2.500 × 3.780 mm; 2 người"
+      ],
+      [
+       "Lọt lòng thùng",
+       "8.260 × 2.350 × 600 mm"
+      ],
+      [
+       "Cơ sở, sáng gầm",
+       "2.100 + 4.350 + 1.350 mm; 320 mm"
+      ],
+      [
+       "Khối lượng không tải",
+       "17.790 kg"
+      ],
+      [
+       "Tải được chở / toàn bộ",
+       "11.900 / 29.850 kg"
+      ],
+      [
+       "Động cơ",
+       "Yuchai YC6L330-50, 6 xi-lanh tăng áp, 8.424 cc, Euro 5"
+      ],
+      [
+       "Công suất, mô-men",
+       "243 kW (330 HP); 1.250 N·m tại 1.200 – 1.600 vòng/phút"
+      ],
+      [
+       "Hộp số, tỷ số cầu",
+       "FAST 9JS135T-B, 9 tiến 1 lùi; 4,444"
+      ],
+      [
+       "Cabin",
+       "Giảm chấn bóng hơi 4 điểm"
+      ]
+     ]
+    ],
+    [
+     "CẨU XCMG SQS300-5",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "12.000 kg, tầm sát trụ"
+      ],
+      [
+       "Cần",
+       "5 đốt, 5,8 – 19,6 m"
+      ],
+      [
+       "Bán kính, cao nâng",
+       "19,6 m; 21,0 m"
+      ],
+      [
+       "Áp suất, thùng dầu",
+       "28 MPa; 270 lít"
+      ],
+      [
+       "Chân chống",
+       "Thủy lực trước, chân phụ sau"
+      ],
+      [
+       "Trọng lượng cẩu",
+       "5.250 kg"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: bảng thông số Chenglong WLW5310 gắn XCMG SQS300-5 tại VietNhatCorp. Số cuối theo giấy chứng nhận của xe giao."
+  },
+  {
+   "loai": "chu",
+   "h2": "Đóng mới thì phần nào làm thêm vào xe nền?",
+   "doan": [
+    "Trên sắt xi Chenglong 8×4, xưởng gia cường khung vùng đặt cẩu, lắp bộ trích công suất cùng bơm thủy lực, rồi đóng thùng 8.260 × 2.350 × 600 mm. Đây là những hạng mục nên ghi rõ vật liệu trong hợp đồng, vì ảnh chụp bên ngoài không cho thấy khung được gia cường dày hay mỏng.",
+    "Với thi công dọc tuyến, xe tự mang cống, bó vỉa, hộ lan rồi hạ từng cụm. Mỗi điểm dừng phải ra chân, nên xếp hàng theo thứ tự dỡ để đỡ quay cần qua lại. Điện lực, viễn thông thì hay chở cột, cuộn cáp lớn đi tỉnh: chèn bánh cuộn và chằng cột ở ít nhất hai vị trí."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Những chỗ tài xế sẽ để ý",
+   "the": [
+    [
+     "Cabin giảm chấn",
+     "Bốn điểm bóng hơi giúp đỡ xóc trên đường mỏ, đường công trường."
+    ],
+    [
+     "Gầm cao 320 mm",
+     "Qua ổ gà, mô đất đỡ cạ hơn. Vẫn nên đi chậm khi chở hàng cao."
+    ],
+    [
+     "Hộp số 9 cấp",
+     "Mô-men 1.250 N·m có sẵn từ vòng tua thấp, đỡ phải dồn số liên tục."
+    ],
+    [
+     "Xe dài 11,91 m",
+     "Vào cua rộng, lùi vào kho cần người xi-nhan."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trả lời bốn câu rồi hãy chọn 12 tấn",
+   "cau": [
+    "Kiện nặng nhất có khi nào quá 12 tấn?",
+    "Phải đặt kiện nặng xa nhất bao nhiêu mét?",
+    "Chiều cao cần đưa hàng tới có dưới 21 m, gồm cả dây treo?",
+    "So giữa chở nhiều và nhấc khỏe, việc nào kiếm tiền hơn cho đội?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Tránh mấy việc này",
+   "muc": [
+    "Thấy thùng chở được gần bằng sức cẩu rồi nhấc 12 tấn ở bất cứ đâu.",
+    "Chở kiện cao đè lên chỗ cần phải nằm.",
+    "Quay hàng khi chân phụ sau còn treo lơ lửng.",
+    "Xả áp hoặc chỉnh van hạn chế tải để nhấc thêm."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem thêm quanh mức 12 tấn",
+   "link": [
+    [
+     "/products/chenglong-gan-xcmg-sqs350-5",
+     "Lên 15 tấn",
+     "Chenglong gắn XCMG SQS350-5"
+    ],
+    [
+     "/products/dongfeng-zton-atom-1205-12-tan",
+     "Cẩu Hàn 12 tấn",
+     "Dongfeng gắn Z-TON Atom1205"
+    ],
+    [
+     "/products/xe-tai-cau-8-tan-xcmg-sqs200-lap-chenglong",
+     "3 chân, 8 tấn",
+     "Chenglong H5 gắn SQS200-6"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-10-13-tan",
+     "Lọc theo tải",
+     "Xe tải gắn cẩu 10–13 tấn"
+    ],
+    [
+     "/pages/cau-tu-hanh-xcmg",
+     "Các model XCMG",
+     "Cẩu tự hành XCMG"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "Đặt hãng cạnh hãng",
+     "So sánh cẩu tự hành"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người hỏi mua 12 tấn hay thắc mắc",
+   "cau": [
+    [
+     "Xe chở được mấy tấn sau khi lắp cẩu?",
+     "11.900 kg, lòng thùng 8.260 × 2.350 × 600 mm."
+    ],
+    [
+     "Mức 12 tấn đo ở đâu?",
+     "Ở tầm sát trụ. Số mét cụ thể đọc trên bảng tải của cẩu, nên yêu cầu gửi trước."
+    ],
+    [
+     "Cẩu có mấy đốt?",
+     "5 đốt, dài 5,8 đến 19,6 m, cao nâng 21 m."
+    ],
+    [
+     "Sao giá thường mềm hơn cẩu Hàn cùng cỡ?",
+     "Xe nền và cẩu đều của hãng Trung Quốc nên vốn nhập thấp hơn. So giá phải so cùng tải, cùng tầm với và cùng thùng."
+    ],
+    [
+     "Đi đường xấu được không?",
+     "Sáng gầm 320 mm, tỷ số cầu 4,444. Đường lầy, dốc gắt vẫn phải khảo sát trước."
+    ],
+    [
+     "Bảo hành ở đâu?",
+     "Theo chính sách chính hãng toàn quốc. Ghi rõ số tháng cho xe và cho cẩu trong hợp đồng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Kiện của anh chị nặng gần 12 tấn?",
+   "phu": "Nhắn cân nặng và khoảng cách đặt, chúng tôi cho biết SQS300-5 nhận được hay phải lên cỡ.",
+   "ly_do": [
+    "Đối chiếu bảng tải theo từng kiện và khoảng cách anh chị đưa ra",
+    "Nói trước phần việc mà cấu hình không làm được",
+    "Gặp trực tiếp tại 40 Ngô Gia Tự, Long Biên, Hà Nội"
+   ],
+   "tags": "Chenglong gắn cẩu XCMG 12 tấn | XCMG SQS300-5 | WLW5310",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

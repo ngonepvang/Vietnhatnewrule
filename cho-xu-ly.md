@@ -203,3 +203,12 @@ Xe điện, xe cẩu nhẹ XCMG (28/12, đêm):
 - Ollin S720: slug ghi GSQS86TL-4, hồ sơ ghi SQS68TL-4, bài dùng SQS68TL-4.
 - Chenglong L3 GSQS84VN-5: ô giá 1.250.000.000 đ còn đúng không.
 - EX700S: 48.000 kg là của xe hay cả đoàn; giá tham khảo 3,2 tỷ còn đúng không. GK48EV: 480 triệu còn đúng không.
+
+Cẩu bánh lốp mới, xe gắn cẩu XCMG (28/12, đêm):
+- SQS400-5: bài cũ ghi 21,77 m là chiều cao nâng, thật ra là bán kính làm việc (đại lý ghi cao nâng 24 m). Đã sửa. Cần bảng tải của SQS300-5, SQS350-5, SQS400-5, GSQS125-5.
+- Dongfeng L315 gắn SQS400-5: 17.500 + 130 + 10.500 = 28.130 kg, thiếu 1.870 kg so với 30.000 kg. Cần giấy đăng kiểm.
+- Chenglong 8×4 SQS300-5: 17.790 + 130 + 11.900 = 29.820, lệch 30 kg so với 29.850. Bảo hành LZ1310: trang ghi 3 năm, trang ghi 2 năm hoặc 200.000 km.
+- HOWO GSQS500-6: tạm bỏ tên khách "Công ty Xây dựng Lộc Phát 68, Hà Nam"; khách thật thì báo. Giá "từ 3,5 tỷ" còn đúng không.
+- M3 200HP GSQS125-5: thiếu thùng, tự trọng, tải chở.
+- QY30K5C giá tham khảo 3,3 tỷ, QY30K5H ô giá 3,4 tỷ: còn đúng không. Cần catalogue đúng mã của hai xe này và của RT100 (link cũ là file XCA130, đã gỡ).
+- XCA2600: bảng trong catalogue ghi "500 t" và 50.960 kN.m, không khớp tên 2.600 tấn; bài không nêu bán kính của mức 2.600 tấn.

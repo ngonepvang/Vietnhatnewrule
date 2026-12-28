@@ -1,0 +1,358 @@
+{
+ "url": "/products/xe-cau-dia-hinh-xcmg-rt100",
+ "type": "product",
+ "id": "1070574537",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu địa hình 100 tấn XCMG RT100"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Gầm hở 568 mm, hạng 100 tấn mà quay đầu với bán kính 7,5 mét",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/c_u-d_a-h_nh-xcmg-xrt100-100-t_n_ef9f882455e74be0bb02108bb37e8aff.jpg",
+    "alt": "Cẩu địa hình XCMG RT100 tại công trường"
+   },
+   "so": [
+    [
+     "100",
+     "tấn",
+     "Ở bán kính 3 m"
+    ],
+    [
+     "48",
+     "m",
+     "Cần chính"
+    ],
+    [
+     "60",
+     "%",
+     "Leo dốc tối đa"
+    ],
+    [
+     "33",
+     "km/h",
+     "Tốc độ chạy"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe cẩu địa hình 100 tấn XCMG RT100</strong>, tên hãng XRT100, đi trên hai trục với lốp địa hình cỡ lớn. Máy làm việc quanh quẩn trong một công trường rộng: mỏ, thủy điện, nhà máy lọc dầu, bãi đóng tàu.",
+    "Nó không sinh ra để chạy quốc lộ. Đổi công trình xa thì chở bằng sơ mi rơ moóc lùn, còn trong bãi thì tự đi giữa đá hộc và nền gồ ghề."
+   ],
+   "ten_hop": "Hợp khi",
+   "hop": [
+    "Cẩu nằm một công trường nhiều tháng",
+    "Lối đi hẹp giữa bồn, ống công nghệ",
+    "Đường dốc, đất đá, xe tải cẩu khó vào"
+   ],
+   "ten_khong": "Không hợp khi",
+   "khong": [
+    "Mỗi tuần chuyển tỉnh vài lần",
+    "Cần cần chính dài 60 m: xem XCA100",
+    "Không có chỗ cho chân chống hơn 8 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Thu chân ngang lại, đất chiếm bớt hơn một phần tư",
+   "doan": [
+    "RT100 cho chọn hai mức mở ngang. Tính diện tích hình chữ nhật bốn chân, chiều còn lại giữ 8,4 m:"
+   ],
+   "thanh": [
+    {
+     "so": 68.9,
+     "nhan": "68,9 m²",
+     "chu": "mở ngang 8,2 m"
+    },
+    {
+     "so": 50.4,
+     "nhan": "50,4 m²",
+     "chu": "mở ngang 6,0 m"
+    }
+   ],
+   "sau": [
+    "Bớt được 18,5 m², khoảng 27%, đủ để lách vào hành lang rộng hơn 6 m. Đổi lại chân đế hẹp thì máy kém vững hơn và bảng tải cho phép ít hơn.",
+    "Ai cũng thích bản rộng trên giấy. Đi khảo sát bãi trước, đo bề ngang chỗ đứng thật rồi mới biết mình sẽ tra bảng nào."
+   ],
+   "nguon": "Khẩu độ chân chống theo tài liệu XRT100. Diện tích là phép nhân, chưa kể đế chân và tấm lót."
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu quyết định RT100 hay XCA100",
+   "cau": [
+    "Cẩu ở yên trong khu hay phải tự chạy trên quốc lộ?",
+    "Chỗ quay đầu hẹp nhất rộng bao nhiêu mét?",
+    "Món nặng nhất cần cần chính dài hơn 48 m không?",
+    "Có sẵn rơ moóc lùn và ai chịu phí chở khi đổi dự án?"
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi ảnh đường nội bộ, độ dốc và chỗ hẹp nhất. Chúng tôi xem máy địa hình hay máy chạy đường hợp hơn.",
+   "zalo": "Nhờ xem hiện trường"
+  },
+  {
+   "loai": "thanh",
+   "h2": "RT100 và XCA100: tốc độ, chiều dài cần",
+   "doan": "Cùng hạng 100 tấn, hai máy chia việc rất rõ. Cần chính dài nhất:",
+   "thanh": [
+    {
+     "so": 60,
+     "nhan": "60 m",
+     "chu": "XCA100, tự chạy 80 km/h"
+    },
+    {
+     "so": 48,
+     "nhan": "48 m",
+     "chu": "RT100, tự chạy 33 km/h"
+    }
+   ],
+   "sau": [
+    "Quãng 100 km, XCA100 chạy hết tốc độ mất 1 giờ 15 phút, RT100 mất hơn 3 giờ, chưa kể luật giao thông và lốp mòn. Bù lại RT100 vào được nơi thân xe dài không xoay nổi."
+   ],
+   "nguon": "Theo thông số XCMG của hai mẫu; thời gian là phép chia."
+  },
+  {
+   "loai": "anh",
+   "h2": "Khi máy đang làm việc",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xcmg-rt100-100-tan-1k__4__a7876d24194442c28414749a7e38ba84.jpg",
+     "alt": "XCMG RT100 đang cẩu cuộn thép",
+     "h3": "Cẩu cuộn thép",
+     "doan": [
+      "Cuộn thép trông nhỏ nhưng rất đặc. Lấy trọng lượng trên tem, cộng dầm treo, dây và móc rồi mới so với ô tải ở đúng tầm với. Móc càng ra xa, con số 100 tấn càng lùi xa."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xcmg-rt100-100-tan-1k__5__f391539bc721459b933fdfe8de322bf2.jpg",
+     "alt": "Cuộn thép dây và công nhân bên cẩu RT100",
+     "h3": "Người ở dưới, hàng ở trên",
+     "doan": [
+      "Phân rõ một người ra tín hiệu. Thợ tháo móc chỉ bước vào khi hàng đã nằm yên trên gối kê, không ai đứng dưới đường hàng đi."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số XCMG RT100 (XRT100)",
+   "ten": "Cẩu địa hình 100 tấn XCMG XRT100",
+   "nhom": [
+    [
+     "CẦN VÀ CHÂN",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "100 tấn tại 3 m"
+      ],
+      [
+       "Mô-men cần cơ bản",
+       "3.500 kN·m"
+      ],
+      [
+       "Cần chính",
+       "12,4 – 48 m"
+      ],
+      [
+       "Tổng cần kèm cần phụ",
+       "68,6 m"
+      ],
+      [
+       "Chân chống dọc × ngang",
+       "8,4 × 8,2 m, hoặc ngang 6,0 m"
+      ],
+      [
+       "Tời chính, phụ",
+       "125 m/phút không tải"
+      ],
+      [
+       "Quay toa",
+       "2,0 vòng/phút"
+      ],
+      [
+       "Nâng cần / thu cần",
+       "dưới 95 giây / dưới 150 giây"
+      ]
+     ]
+    ],
+    [
+     "KHUNG MÁY",
+     [
+      [
+       "Số trục",
+       "2"
+      ],
+      [
+       "Động cơ",
+       "Cummins QSL8.9, 224 kW tại 2.100 v/ph"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.369 N·m tại 1.500 v/ph"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "33 km/h"
+      ],
+      [
+       "Bán kính quay vòng nhỏ nhất",
+       "7,5 m"
+      ],
+      [
+       "Sáng gầm",
+       "568 mm"
+      ],
+      [
+       "Góc tiếp cận / thoát",
+       "21,1° / 17,3°"
+      ],
+      [
+       "Leo dốc",
+       "60%"
+      ],
+      [
+       "An toàn",
+       "Bộ giới hạn mô-men LMI cho cả hai tời"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Theo tài liệu kỹ thuật XCMG XRT100. Xin tài liệu kèm số máy trước khi lập biện pháp nâng.",
+   "sau": [
+    "Cân nặng cả máy và kích thước vận chuyển phải lấy theo đúng máy được chào, vì chúng quyết định loại rơ moóc và tuyến đường."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn công trường quen của cẩu địa hình",
+   "the": [
+    [
+     "Lọc hóa dầu, khí",
+     "Luồn giữa giá ống, quay đầu trong bán kính 7,5 m."
+    ],
+    [
+     "Thủy điện, mỏ",
+     "Leo đường dốc và nền đá nhờ gầm cao."
+    ],
+    [
+     "Đóng tàu",
+     "Lật block vỏ, đưa thiết bị lên boong trên bãi cát lu chặt."
+    ],
+    [
+     "Nhiệt điện",
+     "Lắp ống, bồn và bảo dưỡng định kỳ khắp mặt bằng."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Mua mới thì nhận được gì?",
+   "doan": [
+    "VietNhatCorp nhập theo đơn, kèm CO, CQ, hỗ trợ chở bằng rơ moóc lùn tới công trường, kiểm định an toàn, phụ tùng và kỹ thuật viên hỗ trợ. Động cơ QSL8.9 dùng rộng rãi trên máy công trình nên lọc và kim phun dễ tìm.",
+    "Giá phụ thuộc cấu hình cần phụ, móc và thời điểm. Hỏi báo giá tách từng khoản để so được với phương án máy Nhật đã qua sử dụng."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng để gầm cao làm mình chủ quan",
+   "muc": [
+    "Treo hàng chạy trên dốc khi bảng tải không cho phép.",
+    "Thu chân xuống 6,0 m mà vẫn tra số của 8,2 m.",
+    "Kê đế chân lên đất vừa mưa, không lót tấm.",
+    "Chạy đường công cộng như xe thường vì máy có bánh lốp."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Máy cùng cỡ và bài nên đọc",
+   "link": [
+    [
+     "/products/xe-cau-lop-xcmg-100-tan",
+     "Chạy đường 80 km/h",
+     "Cẩu 100 tấn XCA100"
+    ],
+    [
+     "/products/xe-cau-banh-lop-100-tan-tadano-gr-1000ex-4-cu-2022",
+     "Địa hình Nhật, đã qua dùng",
+     "Tadano GR-1000EX-4 2022"
+    ],
+    [
+     "/products/cau-30-tan-xcmg-xcr30h",
+     "Địa hình cỡ nhỏ",
+     "Cẩu địa hình 30 tấn XCR30H"
+    ],
+    [
+     "/pages/cau-cu-nhat-ban",
+     "Tìm máy cũ",
+     "Cẩu cũ Nhật Bản"
+    ],
+    [
+     "/pages/cau-banh-lop-cau-banh-xich",
+     "Chọn loại chân",
+     "Cẩu bánh lốp và cẩu bánh xích"
+    ],
+    [
+     "/collections/cau-lop",
+     "Mọi cỡ",
+     "Danh mục cẩu bánh lốp"
+    ],
+    [
+     "/blogs/news/phan-biet-cac-loai-cau-xcmg",
+     "QY, XCA khác nhau ra sao",
+     "Cách đọc mã cẩu XCMG"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp về RT100",
+   "cau": [
+    [
+     "XRT100 và RT100 có phải một máy?",
+     "Đúng, XRT100 là tên hãng dùng cho mẫu vẫn được gọi là RT100. Khi đặt hàng ghi cả hai."
+    ],
+    [
+     "Máy có chạy đường liên tỉnh được không?",
+     "Không nên. Tối đa 33 km/h, đi xa thì chở bằng rơ moóc lùn."
+    ],
+    [
+     "100 tấn đạt ở đâu?",
+     "Tại bán kính 3 m. Ở tầm khác phải tra bảng tải theo chiều dài cần và độ mở chân."
+    ],
+    [
+     "Cần dài nhất bao nhiêu?",
+     "Cần chính 48 m, kèm cần phụ đạt tổng 68,6 m."
+    ],
+    [
+     "Gầm 568 mm lợi gì?",
+     "Qua được mô đất, đá và rãnh mà xe cẩu đường trường bị vướng bụng, kết hợp góc tiếp cận 21,1 độ."
+    ],
+    [
+     "Bảo hành và phụ tùng ra sao?",
+     "Máy mới bảo hành theo tiêu chuẩn XCMG; VietNhatCorp cung cấp phụ tùng và kỹ thuật. Thời hạn ghi trong hợp đồng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Công trường của anh chị khó đi tới mức nào?",
+   "phu": "Kể đường vào, chỗ quay đầu và món nặng nhất. Chúng tôi nói rõ RT100 có đáng chọn hơn XCA100.",
+   "ly_do": [
+    "Xem hiện trường qua ảnh, video",
+    "So máy địa hình với máy chạy đường cùng hạng",
+    "Tra bảng tải theo đúng mức mở chân",
+    "Hỗ trợ chở máy và kiểm định khi nhận"
+   ],
+   "tags": "xe cẩu địa hình 100 tấn XCMG RT100 | XCMG XRT100 | cẩu địa hình 100 tấn | cẩu leo dốc 60%",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "url": "/products/chenglong-gan-xcmg-sqs350-5",
+ "type": "product",
+ "id": "1050957177",
+ "breadcrumb": [
+  [
+   "/pages/cau-tu-hanh-xcmg",
+   "Cẩu tự hành XCMG"
+  ],
+  "Chenglong LZ1310 gắn cẩu SQS350-5"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Sát xe 15 tấn, ra tới đầu cần còn 900 kg: đọc đúng con số trước khi gọi tên cẩu",
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/chenglong_lz1310_sqs350-5__3__88e648deee8448e3b0d5859e23cca9ba.jpg",
+    "alt": "Xe Chenglong LZ1310 gắn cẩu XCMG SQS350-5 đã ra chân chống"
+   },
+   "so": [
+    [
+     "15",
+     "tấn",
+     "Nâng ở bán kính 2 m"
+    ],
+    [
+     "900",
+     "kg",
+     "Nâng ở bán kính 19,6 m"
+    ],
+    [
+     "11",
+     "tấn",
+     "Tải chở trên thùng"
+    ],
+    [
+     "8,42",
+     "m",
+     "Chiều dài lòng thùng"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Chenglong LZ1310 gắn cẩu XCMG SQS350-5 15 tấn</strong> là xe 4 chân nghiêng về việc chở: thùng dài 8,42 m, hàng được chở 11.000 kg, cẩu 5 đốt đi cùng để tự bốc dỡ.",
+    "Mức 15.000 kg chỉ có khi kiện cách tâm trụ 2 m. Đi hết cần ra 19,6 m, đầu cần giữ 900 kg, tức 6% con số trong tên gọi."
+   ],
+   "ten_hop": "Hợp với chuyến hàng kiểu này",
+   "hop": [
+    "Thép cây, ống 8 m chạy liên tỉnh",
+    "Gạch, tấm đan, cấu kiện vừa tự hạ tại chỗ",
+    "Máy cơ khí, bồn bể cỡ vừa trong khu công nghiệp"
+   ],
+   "ten_khong": "Chưa hợp khi",
+   "khong": [
+    "Cần vươn quá 19,6 m",
+    "Phải đưa hàng lên mái cao trên 21 m",
+    "Đi nội đô trong giờ cấm tải"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Xa gấp gần 10 lần, sức nâng còn một phần mười bảy",
+   "doan": [
+    "Hai đầu của bảng thông số SQS350-5 đặt cạnh nhau:"
+   ],
+   "thanh": [
+    {
+     "so": 15000,
+     "nhan": "15.000 kg",
+     "chu": "cách trụ 2 m"
+    },
+    {
+     "so": 900,
+     "nhan": "900 kg",
+     "chu": "cách trụ 19,6 m"
+    }
+   ],
+   "sau": [
+    "19,6 : 2 = 9,8 lần khoảng cách, còn 15.000 : 900 ≈ 16,7 lần sức nâng. Sức nâng tụt nhanh hơn khoảng cách tăng, vì ở xa bản thân cần cũng nặng thêm về phía đầu.",
+    "Đừng lấy đường thẳng nối hai mốc để đoán ở 8 m hay 12 m. Những mốc giữa phải đọc trên bảng tải dán ở cẩu."
+   ],
+   "nguon": "Hai mốc theo hồ sơ thông số cẩu XCMG SQS350-5; phép chia do chúng tôi tính."
+  },
+  {
+   "loai": "goi",
+   "cau": "Món hàng của anh chị nằm ở 2 m hay 12 m? Nhắn khoảng cách để tra đúng dòng.",
+   "zalo": "Gửi bài toán cẩu"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Xe nặng 18,7 tấn khi chưa chở gì",
+   "doan": "Chia tổng tải 29.850 kg của xe đã lắp cẩu:",
+   "thanh": [
+    {
+     "so": 18720,
+     "nhan": "18.720 kg",
+     "chu": "khối lượng bản thân, có cẩu và thùng"
+    },
+    {
+     "so": 11000,
+     "nhan": "11.000 kg",
+     "chu": "hàng được chở"
+    },
+    {
+     "so": 5250,
+     "nhan": "5.250 kg",
+     "chu": "riêng cây cẩu, nằm trong khối lượng bản thân"
+    }
+   ],
+   "sau": "Thêm hai người ngồi tính 65 kg mỗi người là vừa đủ 29.850 kg. Xếp thêm hàng quá 11 tấn hay chở thêm đối trọng, vật kê trên thùng đều vào phần quá tải.",
+   "nguon": "Theo bảng thông số Chenglong LZ1310 gắn SQS350-5."
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng tra xe và cẩu 15 tấn",
+   "ten": "Chenglong LZ1310 · XCMG SQS350-5",
+   "nhom": [
+    [
+     "CHENGLONG LZ1310 (8×4)",
+     [
+      [
+       "Động cơ",
+       "Yuchai YC6L330-50, diesel 6 xi-lanh tăng áp, Euro 5"
+      ],
+      [
+       "Dung tích, đường kính × hành trình",
+       "8.424 cm³; 113 × 140 mm"
+      ],
+      [
+       "Công suất",
+       "243 kW (330 HP) tại 2.200 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.250 N·m tại 1.200 – 1.600 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "FAST 9JS135T-B, 9 tiến 1 lùi"
+      ],
+      [
+       "Ly hợp, tỷ số cầu",
+       "Ma sát khô trợ lực khí nén; 4,444"
+      ],
+      [
+       "Dài × rộng × cao",
+       "12.200 × 2.500 × 3.800 mm"
+      ],
+      [
+       "Lòng thùng",
+       "8.420 × 2.360 × 600 mm"
+      ],
+      [
+       "Cơ sở, vết trước / sau",
+       "2.100 + 4.350 + 1.350 mm; 2.080 / 1.860 mm"
+      ],
+      [
+       "Sáng gầm, chỗ ngồi",
+       "320 mm; 2 người"
+      ],
+      [
+       "Bản thân / hàng / toàn bộ",
+       "18.720 / 11.000 / 29.850 kg"
+      ]
+     ]
+    ],
+    [
+     "CẨU XCMG SQS350-5",
+     [
+      [
+       "Sức nâng",
+       "15.000 kg tại 2 m; 900 kg tại 19,6 m"
+      ],
+      [
+       "Mô-men nâng lớn nhất",
+       "360 kN·m"
+      ],
+      [
+       "Cần",
+       "5 đốt, 5,8 – 19,6 m"
+      ],
+      [
+       "Cao nâng",
+       "21 m"
+      ],
+      [
+       "Chân chống",
+       "Trước và sau dạng vuông, 2,6 – 6,1 m"
+      ],
+      [
+       "Quay",
+       "360° liên tục"
+      ],
+      [
+       "Thủy lực",
+       "63 + 40 L/phút, 28 MPa, bơm 54 kW, thùng dầu 270 L"
+      ],
+      [
+       "Trọng lượng cẩu",
+       "5.250 kg"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ thông số Chenglong LZ1310 và cẩu XCMG SQS350-5."
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn từ phía sau xe",
+   "muc": [
+    {
+     "src": "https://product.hstatic.net/200000335365/product/chenglong_lz1310_sqs350-5__5__fadf53c64b584833aba402218731726f.jpg",
+     "alt": "Cần cẩu XCMG SQS350-5 vươn cao nhìn từ sau xe Chenglong",
+     "h3": "Cần dựng cao",
+     "doan": [
+      "Cao nâng 21 m là lúc cần dựng và ra hết. Cổng kho, mái hiên, dây điện phải xem trước khi bấm."
+     ]
+    },
+    {
+     "src": "https://product.hstatic.net/200000335365/product/chenglong_lz1310_sqs350-5__2__cb74584cb12f4d7ebe2ae6f15ed583aa.jpg",
+     "alt": "Đuôi thùng và cản sau xe Chenglong LZ1310 gắn cẩu 15 tấn",
+     "h3": "Đuôi thùng dài 8,42 m",
+     "doan": [
+      "Bó thép 8 m nằm gọn trong lòng thùng, không phải để thò ra sau. Chằng buộc vẫn làm đủ, vì phanh gấp thì thép trượt về phía cẩu."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Máy 330 HP và hộp số 9 cấp kéo xe gần 30 tấn",
+   "doan": [
+    "Động cơ Yuchai YC6L330-50 dung tích 8.424 cm³ cho mô-men 1.250 N·m ngay từ 1.200 tới 1.600 vòng/phút. Đầy tải lên dốc, tài xế giữ vòng tua trong dải đó là máy kéo đều nhất. Hộp số FAST 9JS135T-B có 9 số tiến, 1 số lùi, ly hợp trợ lực khí nén.",
+    "Với khách chạy liên tỉnh, chiều cao 3,8 m và chiều dài 12,2 m là hai số cần đưa cho người lập tuyến. Gầm cao 320 mm đủ cho đường công trường đã san, còn ruộng lún thì không.",
+    "Khi xin báo giá, nói rõ hàng hay chở, chiều dài bó dài nhất và có cần gia cường sàn không. Ba điều đó đổi cách đóng thùng, mà thùng nặng thêm bao nhiêu thì tải chở trên giấy bớt đi chừng đó."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Trang bị đi theo cẩu và ý nghĩa",
+   "the": [
+    [
+     "Hạn vị mô-men",
+     "Cảnh báo, ngăn thao tác khi tải vượt mức ở bán kính đang làm. Không được đấu tắt."
+    ],
+    [
+     "Chống rối cáp",
+     "Giữ cáp cuộn đều lớp trên tang khi nâng hạ liên tục."
+    ],
+    [
+     "Két làm mát dầu",
+     "Giúp dầu thủy lực đỡ nóng khi làm nhiều lượt giữa trưa hè."
+    ],
+    [
+     "Ghế điều khiển trên cao",
+     "Đi cùng tay trang, ga liên động và đèn làm việc, nhìn được vào lòng thùng."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn điều kiểm trước khi chốt",
+   "cau": [
+    "Điểm đặt xa nhất có nằm trong 19,6 m không, và nặng bao nhiêu ở đó?",
+    "Chuyến nào cũng cần 10–11 tấn hàng, hay chỉ thỉnh thoảng?",
+    "Chỗ làm có đủ bề ngang để chân chống ra 6,1 m?",
+    "Cổng kho có cao hơn 3,8 m một khoảng an toàn không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng làm thế này",
+   "muc": [
+    "Ra chân một bên rồi quay hàng sang bên chưa chống.",
+    "Đoán tải ở tầm trung bằng cách chia đều giữa 15 tấn và 900 kg.",
+    "Chạy đường còn treo móc lủng lẳng hoặc cần chưa thu hết."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nếu cần khác đi một chút",
+   "link": [
+    [
+     "/products/chenglong-gan-16-tan-sqs400-5",
+     "Cần dài 21,2 m, 16 tấn",
+     "Chenglong LZ1310 gắn SQS400-5"
+    ],
+    [
+     "/products/chenglong-gan-cau-xcmg-12-tan",
+     "Chở tới 11.900 kg",
+     "Chenglong gắn XCMG SQS300-5"
+    ],
+    [
+     "/products/howo-8x4-cau-xcmg-gsqs500-6-20-tan",
+     "Tầm với 26,1 m",
+     "HOWO gắn XCMG GSQS500-6"
+    ],
+    [
+     "/pages/xe-tai-gan-cau-15-22-tan",
+     "Cách chọn phân khúc nặng",
+     "Cẩm nang cẩu 15–22 tấn"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Hồ sơ, kiểm định",
+     "Đăng kiểm xe tải gắn cẩu"
+    ],
+    [
+     "/collections/xcmg",
+     "Thiết bị cùng hãng",
+     "Danh mục XCMG"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Giải đáp về SQS350-5 trên xe Chenglong",
+   "cau": [
+    [
+     "SQS350-5 khác SQS400-5 chỗ nào?",
+     "Bản 350 nâng 15 tấn ở 2 m, cần 19,6 m. Bản 400 nâng 16 tấn ở 2,5 m, cần 21,2 m, tầm với 21,77 m."
+    ],
+    [
+     "Xe được chở bao nhiêu?",
+     "11.000 kg theo bảng thông số, lòng thùng 8.420 × 2.360 × 600 mm, tổng tải 29.850 kg."
+    ],
+    [
+     "Đưa hàng lên tầng mấy được?",
+     "Cao nâng lớn nhất 21 m. Trừ chiều cao kiện và dây treo, rồi tra sức nâng ở bán kính thực, đừng quy ra số tầng."
+    ],
+    [
+     "Bảo hành bao lâu?",
+     "2 năm hoặc 200.000 km tùy điều kiện, theo hệ thống bảo hành toàn quốc."
+    ],
+    [
+     "Phụ tùng máy và hộp số có khó tìm không?",
+     "Yuchai YC6L và hộp số FAST 9 cấp dùng trên nhiều xe tải ở Việt Nam. Khi mua lọc, phớt cứ đọc đúng mã trên tem."
+    ],
+    [
+     "Giá xe đi theo những gì?",
+     "Đợt nhập xe nền, quy cách gia cường thùng và phụ kiện chọn thêm. Gửi yêu cầu qua Zalo để có con số đúng cấu hình."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Chở nhiều hay với xa, việc của anh chị nghiêng bên nào?",
+   "phu": "Kể một chuyến điển hình: hàng gì, nặng bao nhiêu, hạ cách xe mấy mét.",
+   "ly_do": [
+    "Đối chiếu bảng tải theo từng kiện và khoảng cách anh chị đưa ra",
+    "Nói trước phần việc mà cấu hình không làm được",
+    "Gặp trực tiếp tại 40 Ngô Gia Tự, Long Biên, Hà Nội"
+   ],
+   "tags": "Chenglong gắn cẩu XCMG SQS350-5 | xe tải gắn cẩu 15 tấn | thùng 8,42 m",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

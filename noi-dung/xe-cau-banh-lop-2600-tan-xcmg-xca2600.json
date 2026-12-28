@@ -1,0 +1,433 @@
+{
+ "url": "/products/xe-cau-banh-lop-2600-tan-xcmg-xca2600",
+ "type": "product",
+ "id": "1070425925",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Siêu cẩu bánh lốp 2600 tấn XCMG XCA2600"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cao 173 mét, đẩy hết cần chính mất chừng nửa tiếng",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-2600-tan-xcmg__8__526e29b2769041a3b926d3a2098c791d.jpg",
+    "alt": "Siêu cẩu XCMG XCA2600 nhìn ngang trên nền trắng"
+   },
+   "so": [
+    [
+     "2.600",
+     "tấn",
+     "Hạng sức nâng"
+    ],
+    [
+     "173",
+     "m",
+     "Chiều cao nâng lớn nhất"
+    ],
+    [
+     "10",
+     "trục",
+     "Kessler treo độc lập"
+    ],
+    [
+     "340",
+     "tấn",
+     "Đối trọng của bảng tải điện gió"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Siêu cẩu bánh lốp 2600 tấn XCMG XCA2600</strong> là cẩu địa hình 10 trục sinh ra để lắp tuabin gió và khối thiết bị nặng ở rất cao. Cần chính 5 đốt dài 19,8 – 68,6 m, nối cần phụ điện gió từ 50 đến 110 m, có giàn siêu nâng hình chữ Y.",
+    "Một chiếc máy cỡ này là cả một dự án: chở đối trọng, chọn đường, gia cố nền, xếp lịch lắp. Phần dưới đây dùng số trong tài liệu hãng để hình dung khối việc đó."
+   ],
+   "ten_hop": "Đặt vấn đề khi",
+   "hop": [
+    "Lắp tuabin có trụ rất cao, cụm nacelle nặng",
+    "Đặt tháp phản ứng, bồn cầu, module nhà máy khí",
+    "Tổng thầu có đường công vụ và bãi lắp riêng"
+   ],
+   "ten_khong": "Không dành cho",
+   "khong": [
+    "Công trình chỉ cần thuê vài ca nhấc hàng",
+    "Bãi không đủ cho chân chống 15 × 15 m",
+    "Tiến độ gấp, chưa khảo sát đường và nền"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Tên 2600 tấn, lắp cần điện gió thì ô cao nhất là 275 tấn",
+   "doan": [
+    "Con số trên tên máy không đi theo lên đầu cần dài. Trong bảng tải cần phụ điện gió, mức lớn nhất của từng chiều dài cần phụ như sau:"
+   ],
+   "thanh": [
+    {
+     "so": 2600,
+     "nhan": "2.600 tấn",
+     "chu": "hạng sức nâng ghi trên tên máy"
+    },
+    {
+     "so": 275,
+     "nhan": "275 tấn",
+     "chu": "ô lớn nhất với cần phụ 50 m"
+    },
+    {
+     "so": 168.7,
+     "nhan": "168,7 tấn",
+     "chu": "ô lớn nhất với cần phụ 110 m"
+    }
+   ],
+   "sau": [
+    "275 chia 2.600 chỉ được khoảng 11%. Kéo cần phụ từ 50 lên 110 m, ô lớn nhất còn lại 61%.",
+    "Với việc điện gió, hãy hỏi thẳng tải ở đúng chiều cao trục tua và đúng bán kính lắp. Số hạng 2600 không trả lời được câu đó."
+   ],
+   "nguon": "Bảng tải cần phụ điện gió trong tài liệu XCMG XCA2600: cần chính 35,6 – 63,7 m, chân chống 15 × 15 m, đối trọng 340 tấn. Tỷ lệ là phép chia."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Cần phụ dài thêm 10 m thì bớt bao nhiêu?",
+   "doan": "Mỗi dòng là ô lớn nhất trong các bảng của chiều dài đó, chưa phải tải ở mọi bán kính.",
+   "ten": "Ô tải lớn nhất theo chiều dài cần phụ (tấn)",
+   "cot": [
+    "Cần phụ",
+    "Ô lớn nhất",
+    "Bán kính đầu bảng"
+   ],
+   "hang": [
+    [
+     "50 m",
+     "275",
+     "9 m"
+    ],
+    [
+     "60 m",
+     "260",
+     "10 m"
+    ],
+    [
+     "70 m",
+     "250",
+     "12 m"
+    ],
+    [
+     "80 m",
+     "235",
+     "12 m"
+    ],
+    [
+     "90 m",
+     "220",
+     "14 m"
+    ],
+    [
+     "100 m",
+     "201,7",
+     "16 m"
+    ],
+    [
+     "110 m",
+     "168,7",
+     "18 m"
+    ]
+   ],
+   "nguon": "Tài liệu XCMG XCA2600. Tải đã gồm móc và dây treo; làm việc theo sổ tải đi theo máy.",
+   "sau": [
+    "Riêng móc 240 tấn đã nặng khoảng 9 tấn, móc 300 tấn 9,8 tấn. Phải trừ ra trước khi nói tới hàng."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Cùng một xe, bốn cân nặng khi di chuyển",
+   "doan": "Muốn đi nhanh và leo dốc thì phải tháo bớt. Tài liệu chia bốn cấu hình chuyển bãi:",
+   "thanh": [
+    {
+     "so": 317,
+     "nhan": "317 tấn",
+     "chu": "T1: tối đa 10 km/h, dốc 20%"
+    },
+    {
+     "so": 192,
+     "nhan": "192 tấn",
+     "chu": "T2: 50 km/h, dốc 36%"
+    },
+    {
+     "so": 125,
+     "nhan": "125 tấn",
+     "chu": "T3: 80 km/h, dốc 60%"
+    },
+    {
+     "so": 75,
+     "nhan": "75 tấn",
+     "chu": "T4: 80 km/h, dốc 60%"
+    }
+   ],
+   "sau": [
+    "Từ T4 lên T1 xe nặng hơn bốn lần. Mỗi tấn tháo ra lại nằm trên một xe khác, nên kế hoạch vận chuyển phải tính cả đoàn chứ không riêng chiếc cẩu."
+   ],
+   "nguon": "Bảng cấu hình chuyển bãi, tài liệu XCMG XCA2600."
+  },
+  {
+   "loai": "anh",
+   "h2": "Dựng máy và đi đường",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-2600-tan-xcmg__5__4890eea67e7c45fa92c1407bd251c12d.jpg",
+     "alt": "XCA2600 dựng cần cùng giàn siêu nâng",
+     "h3": "Giàn chữ Y và chân chống chữ X",
+     "doan": [
+      "Giàn siêu nâng lắp ở đầu cần cơ sở, dùng dây bốn nhánh để đỡ cần dài. Bốn chân bung kiểu chữ X, khoảng mở 15 × 15 m, tức một ô vuông 225 m² phải phẳng và chịu được tải tập trung.",
+      "Gió tức thời từ 14,1 m/giây thì dừng. Máy có đồng hồ đo gió đầu cần."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-2600-tan-vietnhatcorp_d2176ce747af41f4b38d15509ec638c4.jpg",
+     "alt": "Minh họa siêu cẩu 10 trục chạy trên đường",
+     "h3": "Dài gần 27 m, quay vòng 37 m",
+     "doan": [
+      "Cấu hình đủ dài 26,9 m, rộng 3,5 m. Lái toàn bộ bánh, đường kính quay vòng tối thiểu 37 m, đuôi bàn quay quét bán kính 8,66 m. Đường cua trên núi phải đo trước theo các số này."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Cho biết chiều cao trụ, khối lượng cụm nặng nhất và địa hình đường vào. Chúng tôi cùng rà xem XCA2600 có cần thiết.",
+   "zalo": "Hỏi phương án điện gió"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số XCMG XCA2600",
+   "ten": "Cẩu địa hình 10 trục XCMG XCA2600",
+   "nhom": [
+    [
+     "CẦN VÀ TỜI",
+     [
+      [
+       "Cần chính",
+       "19,8 – 68,6 m, 5 đốt chữ U đáy bầu dục"
+      ],
+      [
+       "Cần phụ điện gió",
+       "50 / 60 / 70 / 80 / 90 / 100 / 110 m"
+      ],
+      [
+       "Chiều cao nâng tối đa",
+       "173 m"
+      ],
+      [
+       "Đối trọng",
+       "Ghép khối, tới 340 tấn"
+      ],
+      [
+       "Nâng cần 0 – 86°",
+       "khoảng 350 giây"
+      ],
+      [
+       "Đẩy hết cần chính",
+       "khoảng 1.800 giây"
+      ],
+      [
+       "Quay toa",
+       "tối đa 0,8 vòng/phút"
+      ],
+      [
+       "Cáp tời",
+       "28 mm × 1.850 m, hai tời, 180 kN mỗi nhánh"
+      ],
+      [
+       "Động cơ phần cẩu",
+       "Weichai WP17G770E302, V8, 566 kW"
+      ]
+     ]
+    ],
+    [
+     "KHUNG GẦM",
+     [
+      [
+       "Động cơ",
+       "Weichai WP17G770E304, V8, 566 kW tại 1.900 v/ph"
+      ],
+      [
+       "Mô-men xoắn",
+       "3.000 N·m"
+      ],
+      [
+       "Hộp số",
+       "ZF, 12 số tiến 2 số lùi, có biến mô và hãm"
+      ],
+      [
+       "Trục",
+       "Kessler Đức; 1, 2, 3, 5, 6, 7 dẫn động cơ khí, 8 và 9 thủy lực"
+      ],
+      [
+       "Treo",
+       "Thủy khí, tự cân bằng, chuyển mềm / cứng"
+      ],
+      [
+       "Lốp",
+       "505/95R25"
+      ],
+      [
+       "Chân chống",
+       "15 × 15 m"
+      ],
+      [
+       "Nhiên liệu",
+       "khoảng 110 lít / 100 km"
+      ],
+      [
+       "An toàn",
+       "Giới hạn mô-men có hộp đen, van cân bằng, chống cuốn cáp"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu kỹ thuật XCMG XCA2600. Máy đặt theo cấu hình dự án, chốt thông số trong hợp đồng."
+  },
+  {
+   "loai": "chu",
+   "h2": "Đối trọng 340 tấn gồm những miếng nào?",
+   "doan": [
+    "Một giá đỡ 20 tấn, hai giỏ 10 tấn và 30 tấm 10 tấn. Cộng lại đúng 340. Máy cho phép ghép bớt thành nhiều mức, từ 300 tấn xuống 20 tấn, mỗi mức có bảng tải riêng.",
+    "Riêng 30 tấm đã là hàng loạt chuyến xe chở và một cẩu phụ để dỡ, xếp. Đốt cần gốc ghép cùng đốt 2, 3 nặng 73 tấn một khối, bàn quay 65 tấn. Ba con số đó nên đưa vào khảo sát đường từ cảng ngay đầu dự án."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Chỗ máy được dùng đến",
+   "the": [
+    [
+     "Điện gió",
+     "Dựng đốt trụ, nacelle, cánh ở độ cao mà cỡ 1.200 – 1.600 tấn không tới."
+    ],
+    [
+     "Lọc hóa dầu, khí hóa lỏng",
+     "Đặt tháp nguyên khối và module trên bệ."
+    ],
+    [
+     "Nhiệt điện",
+     "Lắp bao hơi, kết cấu gian máy chính."
+    ],
+    [
+     "Cảng, cầu lớn",
+     "Nhấc đốt dầm khẩu độ lớn tại bãi tổ hợp."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn việc chốt trước khi đặt hàng",
+   "cau": [
+    "Chiều cao trục và bán kính lắp của tuabin đã cố định chưa?",
+    "Cần phụ dài mức nào trong bảy mức?",
+    "Đường công vụ và độ dốc hợp với cấu hình T3, T4 ra sao?",
+    "Lịch đặt máy của tổng thầu có đủ dài cho sản xuất và nhập khẩu không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Những cái bẫy của máy hạng rất lớn",
+   "muc": [
+    "Lấy 2.600 tấn đi lập biện pháp thi công.",
+    "Đặt chân lên nền chưa khảo sát địa chất, chưa lu lèn.",
+    "Chạy xe ở cấu hình nặng như thể đang ở cấu hình nhẹ.",
+    "Lắp đối trọng ít hơn mức của bảng đang tra."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So với các cỡ nhỏ hơn",
+   "link": [
+    [
+     "/products/xe-cau-banh-lop-1600-tan",
+     "Điện gió trên bờ",
+     "Cẩu 1600 tấn XCA1600"
+    ],
+    [
+     "/products/xe-cau-banh-lop-700-tan-xca700",
+     "Cơ động hơn",
+     "Cẩu 700 tấn XCA700"
+    ],
+    [
+     "/products/xe-cau-banh-lop-500-tan-xca500-xcmg",
+     "Công nghiệp, cầu đường",
+     "Cẩu 500 tấn XCA500"
+    ],
+    [
+     "/pages/cau-banh-lop-cau-banh-xich",
+     "Chọn loại chân",
+     "Cẩu bánh lốp và cẩu bánh xích"
+    ],
+    [
+     "/blogs/news/danh-sach-xe-cau-banh-lop-banh-xich-vietnhatcorp",
+     "Toàn bộ thiết bị",
+     "Danh sách cẩu lốp, cẩu xích"
+    ],
+    [
+     "/collections/cau-lop",
+     "Mọi cỡ",
+     "Cẩu bánh lốp"
+    ],
+    [
+     "/blogs/news/phan-biet-cac-loai-cau-xcmg",
+     "QY, XCA khác nhau ra sao",
+     "Cách đọc mã cẩu XCMG"
+    ],
+    [
+     "https://drive.google.com/open?id=1vKm70NWx4KwGCSwCZqRJ1XteOzk_e40a&usp=drive_fs",
+     "File PDF",
+     "Catalogue XCMG XCA2600"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi về XCA2600",
+   "cau": [
+    [
+     "XCA2600 nâng cao bao nhiêu?",
+     "Tổng chiều cao lớn nhất 173 m khi phối cần chính với cần phụ. Chỉ cần chính dài 68,6 m."
+    ],
+    [
+     "Xe mấy động cơ?",
+     "Hai máy Weichai V8 cùng 566 kW: một dưới khung để chạy, một trên bàn quay cho việc cẩu."
+    ],
+    [
+     "Có tự chạy tới công trường được không?",
+     "Tự chạy được, nhưng phải tách về cấu hình chuyển bãi, chở phụ kiện bằng rơ moóc và xin phép lưu hành đặc biệt."
+    ],
+    [
+     "Quay một vòng mất bao lâu?",
+     "Ít nhất 75 giây, vì tốc độ quay tối đa 0,8 vòng mỗi phút."
+    ],
+    [
+     "Mua máy này qua VietNhatCorp thế nào?",
+     "Chúng tôi làm đầu mối với kỹ sư nhà máy XCMG để rà bảng tải theo dự án, báo giá CIF hoặc DDP, làm thủ tục hải quan và bàn giao."
+    ],
+    [
+     "Tài liệu gốc xem ở đâu?",
+     "Bấm liên kết Catalogue XCMG XCA2600 ở mục so sánh phía trên, hoặc gọi 0918 666 480."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Dự án của anh chị cao bao nhiêu mét, nặng bao nhiêu tấn?",
+   "phu": "Gửi hai số đó kèm bản đồ đường vào. Chúng tôi trả lời nên xem 2600 tấn hay một cỡ nhỏ hơn.",
+   "ly_do": [
+    "Đối chiếu bảng tải theo chiều cao và bán kính dự án",
+    "So với XCA1600, XCA700 trước khi chọn",
+    "Liên hệ kỹ sư nhà máy XCMG khi cần hồ sơ sâu",
+    "Bàn cách chở và ráp máy từ sớm"
+   ],
+   "tags": "siêu cẩu bánh lốp 2600 tấn XCMG XCA2600 | XCA2600 | cẩu điện gió 173 m | cẩu địa hình 10 trục",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
