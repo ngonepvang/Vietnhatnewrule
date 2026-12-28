@@ -1,0 +1,431 @@
+{
+ "url": "/products/chenglong-m3-gan-cau-hlc-5014-5-tan",
+ "type": "product",
+ "id": "1050052913",
+ "breadcrumb": [
+  [
+   "/collections/xe-tai-gan-cau-hyundai-everdigm",
+   "Xe tải gắn cẩu Hyundai Everdigm"
+  ],
+  "Chenglong M3 gắn cẩu HLC-5014"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Xe 2 chân gắn cẩu mà chở được 7,5 tấn, vì cả xe chỉ nặng 8,3 tấn",
+   "anh": {
+    "src": "https://cdn.hstatic.net/files/200000335365/file/chenglong-m3-gan-hlc-5014-5-tan__2__master.jpg",
+    "alt": "Chenglong M3 cabin bạc gắn cẩu Hyundai Everdigm HLC-5014, chân chống bên phải đã mở"
+   },
+   "so": [
+    [
+     "7.500",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "6,7",
+     "m",
+     "Lòng thùng"
+    ],
+    [
+     "5",
+     "tấn",
+     "Sức nâng ở tầm 2,5 m"
+    ],
+    [
+     "1,6",
+     "tỷ",
+     "Giá tham khảo từ"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Sáu pallet gạch, mỗi cái 1,2 tấn, là 7,2 tấn. <strong>Chenglong M3 gắn cẩu Hyundai Everdigm HLC-5014 5 tấn</strong> chở hết trong một chuyến rồi tự hạ, trong khi các xe 2 chân cùng cẩu ở đây chỉ nhận năm.",
+    "Xe tổng tải 16 tấn, thùng dài 6,7 m, cabin ba người. Giá tham khảo từ 1,6 tỷ đồng, bằng Dongfeng B180 gắn cùng cây cẩu."
+   ],
+   "ten_hop": "Người nên lấy M3",
+   "hop": [
+    "Cửa hàng vật liệu giao gạch, xi măng, thép 6 m",
+    "Chuyến nào cũng gần đầy, đường bằng là chính",
+    "Cần chở theo hai người bốc xếp"
+   ],
+   "ten_khong": "Người nên xem xe khác",
+   "khong": [
+    "Đường đèo dốc liên tục: nên lấy máy 6 xi-lanh",
+    "Phải với quá 10,7 m",
+    "Mỗi chuyến trên 7,5 tấn: xem xe 3 chân"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Xe khác chở năm pallet, M3 chở sáu",
+   "doan": [
+    "Hàng đóng pallet không chở lẻ nửa cái được. Lấy pallet gạch 1,2 tấn làm ví dụ, ba xe 2 chân cùng gắn HLC-5014 chở được số pallet nguyên như sau:"
+   ],
+   "thanh": [
+    {
+     "so": 6,
+     "nhan": "6 pallet",
+     "chu": "Chenglong M3, tải 7.500 kg"
+    },
+    {
+     "so": 5,
+     "nhan": "5 pallet",
+     "chu": "Dongfeng B180, tải 6.600 kg"
+    },
+    {
+     "so": 5,
+     "nhan": "5 pallet",
+     "chu": "JAC N900, tải 6.550 kg"
+    }
+   ],
+   "sau": [
+    "Giao đơn 30 pallet thì M3 đi 5 chuyến, hai xe kia đi 6. Đường 40 km một chiều là bớt được 80 km xe chạy.",
+    "Pallet nặng 1,3 tấn thì lợi thế này biến mất, cả ba xe đều chỉ xếp được năm. Cân thử một pallet của nhà máy mình hay lấy trước khi tin vào phép tính."
+   ],
+   "nguon": "Tải chở theo hồ sơ ba xe tại VietNhatCorp. 7.500 : 1.200 = 6,25; 6.600 : 1.200 = 5,5; 6.550 : 1.200 ≈ 5,46, lấy phần nguyên."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Hạ pallet 1,2 tấn được xa tới đâu?",
+   "doan": "Cộng dây và càng móc khoảng 50 kg, tổng phải nhấc là 1.250 kg. Cột cuối là phần sức còn dư:",
+   "ten": "HLC-5014 với pallet gạch",
+   "cot": [
+    "Cách tâm trụ",
+    "Tải định mức",
+    "Còn dư"
+   ],
+   "hang": [
+    [
+     "2,5 m",
+     "5.000 kg",
+     "3.750 kg"
+    ],
+    [
+     "3,5 m",
+     "3.660 kg",
+     "2.410 kg"
+    ],
+    [
+     "5,9 m",
+     "1.990 kg",
+     "740 kg"
+    ],
+    [
+     "8,3 m",
+     "1.400 kg",
+     "150 kg"
+    ],
+    [
+     "10,7 m",
+     "990 kg",
+     "Không nhấc được"
+    ]
+   ],
+   "nguon": "Hai cột đầu theo biểu đồ tải HLC-5014 của Hyundai Everdigm, cột cuối do chúng tôi trừ. Đây là sức của cẩu, trên xe còn tùy nền đất, chân chống, hướng quay.",
+   "sau": [
+    "Trong vòng 8,3 m thì yên tâm, xa hơn phải tách pallet. Thùng dài 6,7 m nên pallet ở cuối thùng cách trụ chừng 7–7,5 m, vẫn tự bốc được mà chỉ dư ít.",
+    "Xe chỉ có hai chân chống ở phía trước. Quay hàng ra sau đuôi thì lốp sau gánh, làm chậm và đừng nhấc sát mức."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn quanh chiếc M3",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/chenglong-m3-gan-hlc-5014-5-tan__4__master.jpg",
+     "alt": "Phía sau xe Chenglong M3 gắn cẩu HLC-5014, thùng lửng trắng viền xanh",
+     "h3": "Phía sau không có chân chống",
+     "doan": "Đuôi xe trống, dễ cho xe nâng áp vào. Đổi lại phải nhớ xe tựa vào lốp sau khi cẩu về hướng này, bơm lốp đúng áp suất trước ca làm."
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/xe-tai-chenglong-m3-170hp-gan-cau-hyundai-everdigm-5014-5tan__5__79b59e5647b44eb1a650136447ff880b_grande.jpg",
+     "alt": "Khoang lái Chenglong M3, vô lăng, cần số sàn và bảng điều khiển giữa",
+     "h3": "Khoang lái số sàn, ngồi ba người",
+     "doan": "Giấy cho phép 3 người kể cả lái. Hai thợ đi cùng thì tới nơi có người móc hàng, có người đứng gác, không phải nhờ khách."
+    }
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Pallet nhà mình nặng bao nhiêu, mỗi ngày giao mấy điểm? Nhắn hai số, chúng tôi tính số chuyến cho M3.",
+   "zalo": "Tính số chuyến"
+  },
+  {
+   "loai": "bang",
+   "h2": "Tra thông số Chenglong M3 và cẩu",
+   "ten": "Chenglong LZ1161M3ABT/NPU-GC1 · HLC-5014",
+   "nhom": [
+    [
+     "CHENGLONG M3",
+     [
+      [
+       "Số loại",
+       "LZ1161M3ABT/NPU-GC1"
+      ],
+      [
+       "Trục, bánh",
+       "2 trục, 4×2; trước 2 lốp, sau 4 lốp"
+      ],
+      [
+       "Dài × rộng × cao",
+       "9.870 × 2.500 × 3.630 mm"
+      ],
+      [
+       "Trong lòng thùng",
+       "6.700 × 2.350 × 600 mm"
+      ],
+      [
+       "Cơ sở",
+       "6.100 mm"
+      ],
+      [
+       "Vết trước / sau",
+       "1.900 / 1.810 mm"
+      ],
+      [
+       "Khối lượng bản thân",
+       "8.305 kg (trước 4.715, sau 3.590)"
+      ],
+      [
+       "Khối lượng hàng",
+       "7.500 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "16.000 kg (trước 6.140, sau 9.860)"
+      ],
+      [
+       "Chỗ ngồi",
+       "3, tính cả lái xe"
+      ],
+      [
+       "Động cơ",
+       "Yuchai YC4S170-50, 4 xi-lanh thẳng hàng, tăng áp"
+      ],
+      [
+       "Dung tích",
+       "3.767 cm³"
+      ],
+      [
+       "Công suất",
+       "125 kW tại 2.600 vòng/phút"
+      ],
+      [
+       "Cỡ lốp",
+       "11R22.5 cả trước và sau"
+      ],
+      [
+       "Lái",
+       "Trục vít – ê cu bi có trợ lực thủy lực"
+      ],
+      [
+       "Phanh",
+       "Tang trống khí nén 2 trục, phanh đỗ ở trục 2"
+      ]
+     ]
+    ],
+    [
+     "CẨU EVERDIGM 5 TẤN",
+     [
+      [
+       "Nơi sản xuất",
+       "Hyundai Everdigm, Hàn Quốc"
+      ],
+      [
+       "Cần",
+       "4 đốt lục giác, 2 xi-lanh và 1 cáp"
+      ],
+      [
+       "Tải lớn nhất",
+       "5.000 kg cách trụ 2,5 m"
+      ],
+      [
+       "Với hết cần",
+       "10,7 m, giữ 990 kg"
+      ],
+      [
+       "Nâng cao",
+       "12,9 m"
+      ],
+      [
+       "Góc cần",
+       "0° – 76°"
+      ],
+      [
+       "Quay",
+       "Trục vít – bánh vít, phanh thủy lực, 360° liên tục, 2 vòng/phút"
+      ],
+      [
+       "Cáp",
+       "Φ10 mm × 75 m"
+      ],
+      [
+       "Bơm, thùng dầu",
+       "Pít-tông 47 L/phút tại 1.000 vòng/phút; 50 L"
+      ],
+      [
+       "Chân chống",
+       "2 chân trước, kéo ngang bằng tay, hạ bằng thủy lực"
+      ],
+      [
+       "Lái cẩu",
+       "Tay gạt bên hông xe"
+      ],
+      [
+       "Tự trọng cẩu",
+       "1.960 kg"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: giấy chứng nhận kiểu loại LZ1161M3ABT/NPU-GC1 và tài liệu kỹ thuật HLC-5014."
+  },
+  {
+   "loai": "chu",
+   "h2": "Máy 4 xi-lanh kéo 16 tấn, có ổn không?",
+   "doan": [
+    "Đây là điểm yếu nên nói trước. Máy 3.767 cm³, 125 kW, chia ra khoảng 7,8 kW cho mỗi tấn khi đầy tải. Chạy tỉnh lộ, khu công nghiệp thì vừa. Lên dốc dài phải về số sớm, đi chậm hơn xe máy lớn.",
+    "Đổi lại máy nhỏ thì nhẹ, góp phần để xe chỉ nặng 8.305 kg. Ai chạy Hà Giang, Lào Cai hằng tuần nên lái thử B180 cùng tải rồi so. Ai quanh năm ở đồng bằng thì phần tải thêm có ích hơn.",
+    "Hàng nặng nên dồn quá nửa về phía sau. Giấy cho trục sau tới 9.860 kg, còn trục trước 6.140 kg mà lúc không hàng đã gánh 4.715 kg."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Một chuyến chở gì cho đủ 7,5 tấn",
+   "the": [
+    [
+     "Gạch, ngói pallet",
+     "Sáu pallet 1,2 tấn xếp hai hàng dọc, còn dư 3 tạ cho vài bao vữa."
+    ],
+    [
+     "Xi măng bao 50 kg",
+     "Đúng 150 bao. Kê pallet gỗ, phủ bạt, và cẩu từng pallet xuống."
+    ],
+    [
+     "Thép 6 m",
+     "Nằm lọt thùng, dư 70 cm. Bó sẵn dưới 1,9 tấn để đặt xa được gần 6 m."
+    ],
+    [
+     "Cây công trình, chậu lớn",
+     "Hết chỗ trước khi hết tải. Tán cây cao thì che và chạy chậm qua dây điện."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn thứ nên thử khi xem xe M3",
+   "cau": [
+    "Chạy có hàng lên một đoạn dốc quen, máy có đuối không?",
+    "Kéo thử chân chống ra bằng tay, một người làm có nổi không?",
+    "Hộp số loại nào, mấy cấp? Giấy không ghi, hỏi kỹ thuật và xem tem.",
+    "Lốp 11R22.5 ở vùng mình có sẵn hàng thay không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Mấy thói quen nên bỏ",
+   "muc": [
+    "Kéo chân chống ra nửa chừng cho nhanh vì phải kéo tay. Ra hết rồi cài chốt mới được cẩu.",
+    "Thấy máy chịu được thì xếp thêm pallet thứ bảy. Lên 8,4 tấn là quá tải gần một tấn.",
+    "Đứng giữa trụ cẩu và cabin để gạt tay. Đứng bên ngoài, phía không có hàng treo."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem thêm trước khi chốt M3",
+   "link": [
+    [
+     "/products/dongfeng-b180-gan-cau-hlc-5014-5-tan",
+     "Cùng giá, máy 6 xi-lanh",
+     "Dongfeng B180 gắn HLC-5014"
+    ],
+    [
+     "/products/xe-tai-jac-9-tan-gan-cau-hyundai-5-tan-hlc5014",
+     "Từ 1,45 tỷ, chở 6.550 kg",
+     "JAC N900 gắn HLC-5014"
+    ],
+    [
+     "/products/chenglong-lz1250-gan-cau-hlc-5014-5-tan",
+     "3 chân, chở 11.500 kg",
+     "Chenglong LZ1250 gắn HLC-5014"
+    ],
+    [
+     "/products/xe-tai-chenglong-m3-gan-cau-kanglim-7-tan-ks1256g",
+     "Cùng M3, cẩu với 18,7 m",
+     "Chenglong M3 gắn KS1256G-II"
+    ],
+    [
+     "/blogs/news/cau-hyundai-everdigm-5-tan-hlc-5014",
+     "So các xe nền",
+     "HLC-5014 và những xe lắp được"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-5-tan",
+     "Nhiều hãng, cùng cỡ",
+     "Xe tải gắn cẩu 5 tấn"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-hyundai-everdigm",
+     "Cẩu Hàn Quốc",
+     "Xe gắn cẩu Everdigm"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Danh sách đầy đủ",
+     "Xe tải gắn cẩu"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-soosan-va-hyundai-everdigm",
+     "Có nên lấy Soosan",
+     "So hai hãng cẩu Hàn"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Quy định mới",
+     "Pháp lý đăng kiểm xe cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi về Chenglong M3 cẩu 5 tấn",
+   "cau": [
+    [
+     "Mua M3 gắn cẩu 5 tấn hết bao nhiêu tiền?",
+     "Giá xe, cẩu và thùng tiêu chuẩn từ 1,6 tỷ. Cộng thêm VAT nếu có, trước bạ, biển số, đăng kiểm, kiểm định cẩu. Nhắn tỉnh đăng ký để có bảng tính."
+    ],
+    [
+     "Sao xe này nhẹ hơn B180 tới 900 kg?",
+     "Hồ sơ ghi 8.305 kg so với 9.205 kg, cùng cẩu và thùng gần bằng nhau. M3 dùng máy nhỏ hơn, 3,8 lít so với 5,9 lít, đó là một phần lý do."
+    ],
+    [
+     "Lốp 11R22.5 có gì khác 10.00R20?",
+     "11R22.5 là lốp không săm, đi đường dài mát hơn, cán đinh thường xì chậm. 10.00R20 có săm, tiệm làng nào cũng vá được."
+    ],
+    [
+     "Chở thép cây 11,7 m được không?",
+     "Không. Thùng 6,7 m, phải cắt hoặc uốn trước. Thép 6 m thì đóng bửng bình thường."
+    ],
+    [
+     "Cẩu có ghế ngồi không?",
+     "Không, bản này gạt tay ở hông xe. Muốn ngồi trên cao thì xem cẩu lớn hơn."
+    ],
+    [
+     "Vay mua xe cần chuẩn bị bao nhiêu?",
+     "Vay được 70–80%, vậy vốn sẵn khoảng 320–480 triệu, chưa kể tiền ra biển. Trả trong tối đa 60 tháng, hồ sơ xe chúng tôi làm 7–15 ngày."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Mỗi chuyến thêm một pallet, tháng thêm bao nhiêu?",
+   "phu": "Cho biết loại hàng và quãng đường. Nếu tuyến nhiều dốc, chúng tôi nói thẳng nên lấy máy lớn hơn.",
+   "tags": "Chenglong M3 gắn cẩu HLC-5014 | Chenglong M3 gắn cẩu 5 tấn | LZ1161M3ABT | xe cẩu 2 chân chở 7,5 tấn",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

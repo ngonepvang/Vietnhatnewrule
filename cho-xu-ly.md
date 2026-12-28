@@ -76,6 +76,9 @@
 - Cẩu Z-TON Atom1506, Atom 1205: thiếu catalogue hãng, bảng tải Atom1506; '28 m' là tầm với hay chiều cao. Xe Chenglong đang bán là H5 hay H7, chuẩn khí thải, tự trọng.
 - Hyundai 110XL gắn TM-ZE365MH: giấy ghi toàn bộ 10.600 kg nhưng cộng ra 10.500 kg. Hino FC9 gắn TM-ZE306MH: xe đang bán đã có chân chống sau chưa (Tadano bắt buộc), công suất J05E-UA.
 - Cần ảnh thật: Chenglong gắn Atom1506, Dongfeng gắn Atom 1205, Hyundai 110XL gắn TM-ZE365MH, Hino FC9 gắn TM-ZE306MH.
+- Chủ web xác nhận: ảnh, biểu đồ tải có dấu 'Minh Hải Auto' có được dùng trên vietnhatcorp.net không (đang bỏ ở trang HLC-15026). Được thì thêm lại biểu đồ tải, bản vẽ.
+- Everdigm: Chenglong LZ1310 gắn HLC-12015 thiếu hộp số, khí thải, thùng dầu, độ mở chân; HLC-15026 cần giấy chứng nhận (tự trọng, tải) và ảnh xe thật; M3 và B180 gắn HLC-5014 thiếu hộp số.
+- Nên gỡ khỏi thư viện ảnh trong Haravan: ảnh AI ba người uống bia (B180 gắn HLC-7016), ba ảnh xe sai cabin hoặc lộ số (LZ1310 gắn HLC-15026), ảnh lộ số T16-198.89 và ảnh bảng tải đời cũ HKTC (B180 gắn HLC-5014).
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
