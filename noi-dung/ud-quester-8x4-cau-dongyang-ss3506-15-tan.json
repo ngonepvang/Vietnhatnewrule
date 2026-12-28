@@ -1,0 +1,483 @@
+{
+ "url": "/products/ud-quester-8x4-cau-dongyang-ss3506-15-tan",
+ "type": "product",
+ "id": "1049371538",
+ "breadcrumb": [
+  [
+   "/collections/dongyang",
+   "Xe tải gắn cẩu Dongyang"
+  ],
+  "UD Quester 8x4 gắn cẩu SS3506"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Khung xe UD tính cho hơn 39 tấn, ra đường chỉ chở tới 30 tấn",
+   "so": [
+    [
+     "39,4",
+     "tấn",
+     "Khung chịu theo thiết kế"
+    ],
+    [
+     "350",
+     "HP",
+     "Máy GH8E, Euro 5"
+    ],
+    [
+     "15",
+     "tấn",
+     "Cẩu nâng ở tầm 3 m"
+    ],
+    [
+     "4,1",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>UD Quester 8x4 gắn cẩu Dongyang SS3506 15 tấn 6 đoạn</strong> là xe đắt nhất trong bốn xe chúng tôi lắp cùng cây cẩu này, khoảng 4,1 tỷ đồng. Cẩu không hề khỏe hơn. Tiền thêm nằm trọn ở xe nền: thương hiệu Nhật, lắp ráp tại Thái Lan, nhập nguyên chiếc.",
+    "Vậy nên câu cần trả lời là anh chị giữ xe mấy năm và chạy bao nhiêu ca một năm. Trả lời xong hai số đó thì phần dưới sẽ cho biết 4,1 tỷ là đắt hay hợp lý."
+   ],
+   "ten_hop": "Trả thêm tiền có lý khi",
+   "hop": [
+    "Xe đi làm gần như ngày nào cũng có việc",
+    "Hợp đồng dài hạn với nhà máy, cảng, tổng thầu",
+    "Tính giữ xe từ 7 năm trở lên"
+   ],
+   "ten_khong": "Để dành tiền thì hơn khi",
+   "khong": [
+    "Mỗi tháng chỉ vài ca cẩu",
+    "Hai ba năm lại đổi xe",
+    "Chỗ làm hẹp, không mở nổi chân 7 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Khung còn dư 9,4 tấn sức chịu so với mức được chạy",
+   "doan": [
+    "Cẩu 15 tấn bắt khung xe làm việc cả lúc đứng yên. Vì thế nên nhìn hai con số cạnh nhau: khung được thiết kế chịu bao nhiêu, và luật cho xe 4 trục chạy bao nhiêu."
+   ],
+   "thanh": [
+    {
+     "so": 39.4,
+     "nhan": "39,4 tấn",
+     "chu": "khối lượng thiết kế của xe nền Quester 8×4"
+    },
+    {
+     "so": 30,
+     "nhan": "30 tấn",
+     "chu": "tổng tải xe 4 trục được chạy trên đường"
+    },
+    {
+     "so": 9.4,
+     "nhan": "9,4 tấn",
+     "chu": "phần khung còn dư",
+     "mau": "#f9a825"
+    }
+   ],
+   "sau": [
+    "Xe chở đúng luật thì khung mới dùng khoảng ba phần tư sức. Qua nhiều năm, phần dư ấy giúp dầm, nhíp, cầu lâu mỏi hơn.",
+    "Đây không phải tải được chở thêm. Lên cân, người ta đọc giấy xe, và giấy dừng ở 30 tấn."
+   ],
+   "nguon": "39.400 kg và mức 30.000 kg theo hồ sơ xe nền UD Quester CGE84R 08MS tại VietNhatCorp."
+  },
+  {
+   "loai": "thanh",
+   "h2": "750 triệu chênh lệch, chia ra mỗi ca còn bao nhiêu?",
+   "doan": "So với Dongfeng KL 340HP cùng cẩu giá khoảng 3,35 tỷ. Tính 200 ca một năm, phần tiền thêm rải ra mỗi ca như sau:",
+   "thanh": [
+    {
+     "so": 1250,
+     "nhan": "1.250.000 đồng/ca",
+     "chu": "giữ xe 3 năm"
+    },
+    {
+     "so": 750,
+     "nhan": "750.000 đồng/ca",
+     "chu": "giữ xe 5 năm"
+    },
+    {
+     "so": 536,
+     "nhan": "Khoảng 536.000 đồng/ca",
+     "chu": "giữ xe 7 năm"
+    },
+    {
+     "so": 375,
+     "nhan": "375.000 đồng/ca",
+     "chu": "giữ xe 10 năm"
+    }
+   ],
+   "sau": [
+    "Chạy 100 ca một năm thì nhân đôi các số trên. Đem số đó so với tiền mất trong một ngày xe nằm xưởng giữa hợp đồng, anh chị sẽ thấy mình thuộc nhóm nào.",
+    "Phép tính chưa kể lãi vay và tiền bán lại. Xe Nhật thường bán lại được giá hơn, nhưng chúng tôi không đưa ra con số vì tùy đời xe, giờ cẩu và sổ bảo dưỡng."
+   ],
+   "nguon": "Phép chia của chúng tôi: (4,1 tỷ − 3,35 tỷ) ÷ (số năm × 200 ca). Giá tham khảo, chưa gồm chi phí ra biển."
+  },
+  {
+   "loai": "goi",
+   "cau": "Một năm anh chị chạy bao nhiêu ca cẩu? Có số ca và số năm định giữ xe, chúng tôi tính lại bảng trên cho đúng.",
+   "zalo": "Tính tiền theo ca"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bốn xe cùng mang SS3506, đặt cạnh nhau",
+   "doan": "Cột cẩu giống hệt nên không cần liệt kê. Chỉ so phần xe:",
+   "ten": "Xe nền đang gắn Dongyang SS3506",
+   "cot": [
+    "Xe nền",
+    "Số trục",
+    "Tổng tải",
+    "Công suất",
+    "Giá tham khảo"
+   ],
+   "hang": [
+    [
+     "Dongfeng 315HP",
+     "4",
+     "30 tấn",
+     "315 HP",
+     "3,25 tỷ"
+    ],
+    [
+     "Dongfeng KL 340HP",
+     "4",
+     "30 tấn",
+     "340 PS",
+     "3,35 tỷ"
+    ],
+    [
+     "Chenglong 5 chân",
+     "5",
+     "34 tấn",
+     "350 PS",
+     "3,45 tỷ"
+    ],
+    [
+     "UD Quester 8x4",
+     "4",
+     "30 tấn",
+     "350 HP",
+     "4,1 tỷ"
+    ]
+   ],
+   "nguon": "Giá và cấu hình đang niêm yết tại VietNhatCorp, thay đổi theo thùng và thời điểm đặt xe.",
+   "sau": [
+    "UD không thắng ở tổng tải, cũng không thắng ở giá. Ai mua xe để chở được nhiều tấn thì đọc sang Chenglong 5 chân. UD dành cho người bán giờ làm việc của xe."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đứng cẩu cả ngày thì máy và hộp số có gì đáng nói?",
+   "doan": [
+    "Máy GH8E 7.698 cm³ đạt 1.200 N.m ngay từ 1.200 vòng/phút. Bơm của SS3506 là bơm kép, hút nhiều dầu, nên máy có sức ở vòng thấp sẽ đỡ phải thốc ga. Trong sân nhà máy, tiếng ồn và khói ít hơn là điều chủ đầu tư để ý.",
+    "Hộp số F9R11T có 9 số tiến, số 1 tỷ số 12,11 đi với cầu sau 4,63. Xe 30 tấn bò lên ram dốc hay lùi vào vị trí cẩu được chậm và đều, ít phải nhồi côn.",
+    "Khung chính hai lớp 8 + 5 mm dập nguội. Phần gia cường dưới bệ cẩu vẫn phải làm riêng theo hồ sơ duyệt, vì catalogue cẩu yêu cầu xe nền từ 15 tấn trở lên."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu xe UD Quester và cẩu SS3506",
+   "ten": "UD Quester CGE 350 8×4 · Dongyang SS3506",
+   "nhom": [
+    [
+     "XE NỀN UD QUESTER",
+     [
+      [
+       "Xe nền",
+       "UD Quester CGE 350, 4 trục, 8×4, nhập khẩu Thái Lan"
+      ],
+      [
+       "Khối lượng thiết kế của xe nền",
+       "39.400 kg"
+      ],
+      [
+       "Tổng tải khi chạy trên đường",
+       "30.000 kg"
+      ],
+      [
+       "Động cơ",
+       "GH8E 350, diesel 6 xi-lanh thẳng hàng, tăng áp, Euro 5"
+      ],
+      [
+       "Dung tích",
+       "7.698 cm³"
+      ],
+      [
+       "Công suất",
+       "350 HP (258 kW) tại 2.200 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.200 N.m tại 1.200 – 1.600 vòng/phút"
+      ],
+      [
+       "Hộp số / cầu sau",
+       "F9R11T, 9 số tiến, 1 số lùi / 4,63"
+      ],
+      [
+       "Khung xe",
+       "Hai lớp 8 + 5 mm"
+      ],
+      [
+       "Thùng hàng, gia cường",
+       "Thiết kế theo hồ sơ duyệt từng xe"
+      ]
+     ]
+    ],
+    [
+     "CẦN PHỤ, LẮP THÊM",
+     [
+      [
+       "Tầm với khi có cần phụ",
+       "29,2 m"
+      ],
+      [
+       "Chiều cao khi có cần phụ",
+       "32,6 m"
+      ]
+     ]
+    ],
+    [
+     "CẨU DONGYANG SS3506",
+     [
+      [
+       "Nâng lớn nhất",
+       "15.000 kg ở 3,0 m, mắc 6 đường cáp"
+      ],
+      [
+       "Nâng ở 6,0 / 9,9 / 13,7 m",
+       "7.500 / 4.000 / 2.500 kg"
+      ],
+      [
+       "Nâng ở 17,6 / 21,4 / 25,3 m",
+       "1.750 / 1.300 / 1.000 kg"
+      ],
+      [
+       "Mô-men nâng",
+       "45.000 kg.m (45 tấn.m)"
+      ],
+      [
+       "Tầm với, chiều cao làm việc",
+       "25,2 m, 28,7 m"
+      ],
+      [
+       "Cần",
+       "Hộp lục giác 6 đốt, 2 xi-lanh nâng"
+      ],
+      [
+       "Ra cần / nâng cần",
+       "19,2 m trong 48 giây / 80° trong 23 giây"
+      ],
+      [
+       "Cáp, tốc độ tời",
+       "Φ14 mm × 100 m, 7,5 m/phút khi mắc 4 đường"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 2,0 vòng/phút"
+      ],
+      [
+       "Bơm kép, áp suất",
+       "113,5 × 113,5 L/phút, 210 kgf/cm²"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "250 L"
+      ],
+      [
+       "Chân chống trước / sau",
+       "7,0 m / 5,36 m, thủy lực"
+      ],
+      [
+       "An toàn",
+       "Van giảm áp, van đối trọng, van một chiều ở chân chống, phanh tời tự động, khóa quay toa, bảng chỉ góc cần và tải"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe UD Quester CGE 350 tại VietNhatCorp, catalogue VIPEC – DY và <a href=\"https://drive.google.com/file/d/1btw_E_eYkU17EvwgOSsgwUuDKqCN7MKE/view?usp=sharing\" style=\"color:#1a3c6e;\">catalogue Dongyang Mechatronics</a>. Bảng tải là số của cẩu, lắp lên xe còn phụ thuộc chân chống, nền đứng và hướng quay cần. Lòng thùng, tự trọng, hàng được chở theo giấy của từng xe."
+  },
+  {
+   "loai": "chu",
+   "h2": "Cần phụ kéo được thêm 4 mét, có nên lắp?",
+   "doan": [
+    "Cần chính với 25,2 m. Gắn cần phụ thì tới 29,2 m, chiều cao từ 28,7 lên 32,6 m. Nghe hấp dẫn, nhưng ngay ở 25,3 m cẩu đã chỉ còn 1.000 kg. Ra thêm 4 m nữa thì chỉ hợp với tôn, quạt mái, đồ điện nhẹ.",
+    "Lắp cần phụ là thêm khối lượng treo ở phía trước xe, trừ thẳng vào hàng được chở. Mỗi năm dùng dăm lần thì thuê xe thang hoặc cẩu lớn cho hôm đó tiện hơn. Dùng hằng tuần thì đặt từ đầu để làm cùng hồ sơ."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Ai đang cần kiểu xe này",
+   "the": [
+    [
+     "Thầu cơ điện trong khu công nghiệp",
+     "Hạ chiller, máy phát 7 tấn ở tầm 6 m. Bảo vệ cổng thường kiểm giấy kiểm định cẩu, để sẵn trong cabin."
+    ],
+    [
+     "Bãi cảng, kho thiết bị",
+     "Bốc dỡ nhiều lượt trong ngày. Theo dõi nhiệt độ thùng dầu 250 lít, nóng quá thì cho cẩu nghỉ."
+    ],
+    [
+     "Điện gió, trạm biến áp",
+     "Đường vào dốc và dài, đi chậm bằng số 1. Trụ, thiết bị phải tra tải theo tầm trước khi xe lên tới nơi."
+    ],
+    [
+     "Cho thuê có thợ lái",
+     "Báo giá ca gồm khấu hao, dầu nổ máy, lương thợ. Xe nền tốt giúp giữ lịch, chưa chắc giúp nâng giá."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu trước khi chi 4,1 tỷ",
+   "cau": [
+    "Năm ngoái có bao nhiêu ngày phải thuê cẩu ngoài?",
+    "Khách hàng lớn nhất có đòi xe nền Nhật trong hồ sơ không, hay chỉ mình nghĩ vậy?",
+    "Trạm dịch vụ UD gần bãi xe nhất ở đâu, có xe cứu hộ lưu động không?",
+    "Thùng cần dài bao nhiêu mét, đã có bản vẽ kèm mức hàng được chở chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng để xe tốt hỏng vì thói quen xấu",
+   "muc": [
+    "Lấy số 39,4 tấn của khung ra làm cớ chở quá 30 tấn.",
+    "Dùng cần phụ để nhấc kiện nặng cho đỡ phải dời xe.",
+    "Kê chân sau 5,36 m lên mép bê tông hoặc nắp rãnh thoát nước trong nhà máy.",
+    "Tắt máy ngay khi vừa cẩu xong ca nặng, máy và dầu chưa kịp nguội."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Giải đáp về UD Quester 8x4 gắn SS3506",
+   "cau": [
+    [
+     "Quester là xe Nhật hay xe Thái?",
+     "UD Trucks là thương hiệu Nhật, dòng Quester bán ở Việt Nam lắp tại Thái Lan rồi nhập nguyên chiếc. Cẩu là hàng Hàn Quốc."
+    ],
+    [
+     "Xe 350 HP này dùng máy gì?",
+     "Máy GH8E của UD, 6 xi-lanh, 7.698 cm³, đạt 258 kW ở 2.200 vòng/phút, chuẩn Euro 5."
+    ],
+    [
+     "Bản 6 đoạn khác bản 4 đoạn chỗ nào?",
+     "Cùng nâng 15 tấn ở 3 m và cùng số ở các tầm gần. Bản 4 đoạn dừng ở khoảng 17 m, bản 6 đoạn đi tiếp tới 25,2 m."
+    ],
+    [
+     "Sao không ghi sẵn chiều dài thùng?",
+     "Thùng làm theo bản vẽ của từng xe, phụ thuộc khoảng cách trục và hồ sơ duyệt. Cho chúng tôi kích thước hàng, bản vẽ sẽ kèm luôn mức tải."
+    ],
+    [
+     "Chênh giá với Chenglong 5 chân là bao nhiêu?",
+     "Khoảng 650 triệu theo giá tham khảo. Chenglong có tổng tải 34 tấn, UD có xe nền Nhật và máy đạt sức kéo từ vòng thấp."
+    ],
+    [
+     "Vay mua xe 4,1 tỷ cần có sẵn bao nhiêu?",
+     "Mức vay 70–80% thì phần tự có khoảng 820 triệu tới 1,23 tỷ, trả trong tối đa 60 tháng. Đăng ký, đăng kiểm trọn gói 7–15 ngày."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xe khác đáng đặt lên bàn cân",
+   "link": [
+    [
+     "/products/dongfeng-kl-340hp-cau-dongyang-ss3506-15-tan",
+     "Bớt 750 triệu, cùng cẩu",
+     "Dongfeng KL 340HP gắn SS3506"
+    ],
+    [
+     "/products/chenglong-5-chan-cau-dongyang-ss3506-15-tan",
+     "Thêm trục, tổng tải 34 tấn",
+     "Chenglong 5 chân gắn SS3506"
+    ],
+    [
+     "/products/dongfeng-hoang-huy-315hp-cau-dongyang-ss3506-15-tan",
+     "Giá thấp nhất nhóm",
+     "Dongfeng 315HP gắn SS3506"
+    ],
+    [
+     "/products/ud-quester-3-chan-cau-dongyang-ss2036-8-tan",
+     "Vẫn UD, cẩu 8 tấn",
+     "UD Quester 3 chân gắn SS2036"
+    ],
+    [
+     "/products/xe-ud-quester-gan-kanglim-ks5206-15-tan",
+     "Vẫn UD, cẩu Kanglim 15 tấn",
+     "UD Quester gắn KS5206"
+    ],
+    [
+     "/blogs/news/cau-dongyang-ss3506-15-tan",
+     "Chi tiết cây cẩu",
+     "Cẩu Dongyang SS3506 15 tấn"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-15-tan-everdigm-kanglim-dy-soosan",
+     "So bốn hãng cùng cỡ",
+     "So sánh cẩu 15 tấn"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-15-tan",
+     "Tất cả xe cùng sức nâng",
+     "Xe tải gắn cẩu 15 tấn"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-10-13-tan",
+     "Hạ xuống một cỡ cẩu",
+     "Xe tải gắn cẩu 10–13 tấn"
+    ],
+    [
+     "/collections/dongyang",
+     "Danh mục theo hãng cẩu",
+     "Xe tải gắn cẩu Dongyang"
+    ],
+    [
+     "/pages/xe-tai-gan-cau-15-22-tan",
+     "Chọn xe nền cho cẩu nặng",
+     "Xe tải gắn cẩu 15–22 tấn"
+    ],
+    [
+     "/blogs/news/bieu-do-tai-cau-dongyang",
+     "Học cách tra tải",
+     "Biểu đồ tải cẩu Dongyang"
+    ],
+    [
+     "/blogs/news/cau-dongyang-co-tot-khong",
+     "Ưu, nhược của hãng",
+     "Cẩu Dongyang có tốt không"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-cau-dongyang-2026",
+     "So giá trong nhóm",
+     "Bảng giá xe cẩu Dongyang"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "So rộng hơn",
+     "So sánh cẩu tự hành"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Giấy kiểm định, đăng kiểm",
+     "Pháp lý, đăng kiểm xe cẩu"
+    ],
+    [
+     "/pages/xe-tai-gan-cau",
+     "Người mới nên đọc",
+     "Tổng quan xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Giữ xe mấy năm, chạy mấy ca mỗi năm?",
+   "phu": "Hai con số đó quyết định UD đáng tiền hay không. Nhắn cho chúng tôi, nếu Dongfeng là đủ thì chúng tôi nói Dongfeng.",
+   "tags": "UD Quester 8x4 gắn cẩu Dongyang | Dongyang SS3506 6 đoạn | UD Quester CGE 350 | xe tải gắn cẩu 15 tấn",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
