@@ -1,0 +1,512 @@
+{
+ "url": "/products/isuzu-fvm-cau-dongyang-ss2037-8-tan",
+ "type": "product",
+ "id": "1075988297",
+ "breadcrumb": [
+  [
+   "/collections/dongyang",
+   "Xe tải gắn cẩu Dongyang"
+  ],
+  "Isuzu FVM60WE5A gắn cẩu SS2037"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Xe cẩu Isuzu Euro 5 cho đội làm tuyến: đi xa, dỡ từng điểm, thùng 8,2 mét",
+   "anh": {
+    "src": "https://cdn.hstatic.net/files/200000335365/file/xe-isuzu-cau-dongyang-8-tan-7-dot__5__master.jpg",
+    "alt": "Isuzu FVM60WE5A gắn cẩu Dongyang SS2037 nhìn từ góc sau, thùng lửng bửng trắng"
+   },
+   "so": [
+    [
+     "9.990",
+     "kg",
+     "Hàng chở dự kiến"
+    ],
+    [
+     "8,2",
+     "m",
+     "Lòng thùng"
+    ],
+    [
+     "22,6",
+     "m",
+     "Tầm với xa nhất"
+    ],
+    [
+     "3,1",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Rải cột, tủ điện, ống dọc một con đường thì thời gian mất nhiều nhất không phải lúc nhấc hàng. Nó nằm ở việc thu chân, lái lên vài chục mét rồi lại mở chân. <strong>Isuzu FVM60WE5A gắn cẩu Dongyang SS2037 8 tấn 7 khúc</strong> bớt được số lần đó nhờ cần dài 22,6 m, và chở được gần 10 tấn hàng mỗi chuyến.",
+    "Xe đời 2026, 3 chân 6×2, máy 280 PS đạt Euro 5, hộp số ZF 9 cấp. Giá tham khảo khoảng 3,1 tỷ đồng tùy thùng. Chỉ một cầu kéo, vì thế chúng tôi không khuyên mua cho công trường đồi đất."
+   ],
+   "ten_hop": "Đúng việc",
+   "hop": [
+    "Đội điện, viễn thông, cấp nước chạy liên tỉnh",
+    "Nhà thầu vào khu công nghiệp đòi xe khí thải mới",
+    "Hàng dài tới 8 m, tổng dưới 10 tấn"
+   ],
+   "ten_khong": "Sai việc",
+   "khong": [
+    "Đường đất dốc, mưa là lầy: cần xe 6×4",
+    "Vốn eo hẹp, không ai hỏi tới Euro 5",
+    "Kiện trên 3,5 tấn phải đặt xa quá 4,7 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Kiện 1 tấn phải kê chân 105 lần mỗi cây số, kiện nửa tấn chỉ còn 63",
+   "doan": [
+    "Giả sử xe đỗ song song với tuyến, hàng đặt trên một vệt cách trụ cẩu 5 m. Chỉ tính phần từ ngang trụ cẩu về phía đuôi, vì quay cần qua đầu xe thường bị giảm tải. Số lần dừng để rải hết 1 km:"
+   ],
+   "thanh": [
+    {
+     "so": 105,
+     "nhan": "105 lần",
+     "chu": "kiện 1.000 kg, với tới 10,8 m"
+    },
+    {
+     "so": 78,
+     "nhan": "78 lần",
+     "chu": "kiện 750 kg, với tới 13,8 m"
+    },
+    {
+     "so": 63,
+     "nhan": "63 lần",
+     "chu": "kiện 530 kg, với tới 16,7 m",
+     "mau": "#f9a825"
+    }
+   ],
+   "sau": [
+    "Tách bó hàng từ 1.000 xuống 530 kg thì bớt được 42 lần kê chân, tức 40%. Mỗi lần thu chân, nhích xe, mở lại chừng 5 phút thì một cây số tiết kiệm khoảng 3 tiếng rưỡi.",
+    "Bù lại số lần móc hàng tăng lên. Hàng nguyên khối không tách được, hoặc tuyến chỉ vài trăm mét, thì lợi thế này gần như mất."
+   ],
+   "nguon": "Phép tính của chúng tôi từ bảng tải VIPEC – DY, làm tròn lên. 5 phút mỗi lần là mức giả định, hãy thay bằng số của đội mình."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Một lần dừng rải được bao nhiêu mét tuyến?",
+   "ten": "SS2037 khi hàng đặt cách trụ cẩu 5 m",
+   "cot": [
+    "Tầm với",
+    "Kiện nặng tối đa",
+    "Rải được về phía đuôi",
+    "Số lần dừng / km"
+   ],
+   "hang": [
+    [
+     "2,0 m",
+     "8.000 kg",
+     "chưa tới vệt đặt hàng",
+     "–"
+    ],
+    [
+     "4,7 m",
+     "3.500 kg",
+     "chưa tới vệt đặt hàng",
+     "–"
+    ],
+    [
+     "7,8 m",
+     "1.800 kg",
+     "6,0 m",
+     "168"
+    ],
+    [
+     "10,8 m",
+     "1.000 kg",
+     "9,6 m",
+     "105"
+    ],
+    [
+     "13,8 m",
+     "750 kg",
+     "12,9 m",
+     "78"
+    ],
+    [
+     "16,7 m",
+     "530 kg",
+     "15,9 m",
+     "63"
+    ],
+    [
+     "19,6 m",
+     "380 kg",
+     "19,0 m",
+     "53"
+    ],
+    [
+     "22,6 m",
+     "280 kg",
+     "22,0 m",
+     "46"
+    ]
+   ],
+   "nguon": "Hai cột đầu theo catalogue VIPEC – DY, mức 8.000 kg mắc 6 đường cáp, phía sau xe 8.100 kg. Ở 22,6 m catalogue Dongyang Mechatronics ghi 250 kg. Hai cột sau là phép tính hình học.",
+   "sau": [
+    "Kiện nặng 2 tấn thì phải cho xe áp sát vệt đặt hàng, hoặc chuyển qua cẩu lớn hơn. Ở đốt cuối, chọn hàng dưới 250 kg cho chắc. Số trong bảng là của cẩu đứng trên nền cứng, chân mở hết. Lề đường yếu hay phải thu bớt chân thì không dùng được các mức này."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Cấu hình Isuzu FVM60WE5A và cẩu SS2037",
+   "ten": "Isuzu FVM60WE5A 6×2 · Dongyang SS2037",
+   "nhom": [
+    [
+     "ISUZU FVM60WE5A",
+     [
+      [
+       "Xe nền",
+       "Isuzu FVM60WE5A, đời 2026, lắp ráp tại Isuzu Việt Nam"
+      ],
+      [
+       "Công thức bánh",
+       "6×2, 3 chân"
+      ],
+      [
+       "Động cơ",
+       "6NX1E5RC, 6 xi-lanh thẳng hàng, tăng áp, 7.790 cc, Euro 5"
+      ],
+      [
+       "Công suất",
+       "280 PS tại 2.400 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "820 Nm tại 1.450 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "ZF, 9 số tiến, 1 số lùi"
+      ],
+      [
+       "Lái",
+       "Trục vít ê-cu bi, trợ lực thủy lực"
+      ],
+      [
+       "Phanh",
+       "Tang trống, khí nén hoàn toàn"
+      ],
+      [
+       "Lốp",
+       "11.00R20"
+      ],
+      [
+       "Thùng nhiên liệu",
+       "200 lít"
+      ],
+      [
+       "Bán kính quay đầu",
+       "14,2 m"
+      ],
+      [
+       "Hệ thống điện",
+       "Máy phát 24V – 60A, 2 ắc quy 12V – 70AH"
+      ],
+      [
+       "Cabin",
+       "3 chỗ, có khoang nằm nghỉ"
+      ]
+     ]
+    ],
+    [
+     "THÙNG LỬNG",
+     [
+      [
+       "Lòng thùng",
+       "8.200 × 2.350 × 650 mm"
+      ],
+      [
+       "Hàng được chở",
+       "9.990 kg, dự kiến"
+      ],
+      [
+       "Vật liệu",
+       "Thép SS400"
+      ],
+      [
+       "Đà dọc / đà ngang",
+       "2 cây I150 đúc / 25 cây U100 đúc"
+      ],
+      [
+       "Sàn, biên",
+       "3 mm, sàn phẳng"
+      ],
+      [
+       "Trụ thùng",
+       "Dày 5 mm"
+      ],
+      [
+       "Gia cường đoạn gắn cẩu",
+       "Kẹp sát-xi thép U dập, dày 8 mm"
+      ],
+      [
+       "Đi kèm",
+       "Bộ trích công suất theo động cơ Isuzu, 35 lít nhớt thủy lực"
+      ]
+     ]
+    ],
+    [
+     "DONGYANG SS2037",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "8.000 kg ở 2,0 m, phía sau xe 8.100 kg"
+      ],
+      [
+       "Mô-men nâng",
+       "19.000 kg.m (19 tấn.m)"
+      ],
+      [
+       "Tầm với xa nhất",
+       "22,6 m, còn 280 kg (catalogue hãng: 250 kg)"
+      ],
+      [
+       "Chiều cao làm việc",
+       "25,6 m"
+      ],
+      [
+       "Cần",
+       "Hộp lục giác 7 đốt"
+      ],
+      [
+       "Ra cần",
+       "17,8 m trong 36 giây"
+      ],
+      [
+       "Góc cần",
+       "-17° đến 80°, nâng trong 19 giây"
+      ],
+      [
+       "Cáp, tốc độ tời",
+       "Φ10 mm × 100 m, 15 m/phút khi mắc 4 đường"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 2,5 vòng/phút"
+      ],
+      [
+       "Bơm dầu",
+       "78 L/phút, 210 kgf/cm²"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "170 L, có két làm mát"
+      ],
+      [
+       "Chân chống trước / sau",
+       "6,1 m / 4,4 m, thủy lực"
+      ],
+      [
+       "An toàn",
+       "Van giảm áp, van đối trọng, van một chiều ở chân chống, phanh tời tự động, khóa quay toa, bảng chỉ góc cần và tải"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Isuzu FVM60WE5A tại VietNhatCorp, catalogue VIPEC – DY và <a href=\"https://drive.google.com/file/d/1btw_E_eYkU17EvwgOSsgwUuDKqCN7MKE/view?usp=sharing\" style=\"color:#1a3c6e;\">catalogue Dongyang Mechatronics</a> (thời gian ra cần lấy theo hãng). Kích thước bao, tự trọng, tổng tải theo giấy chứng nhận của từng lô xe."
+  },
+  {
+   "loai": "goi",
+   "cau": "Tuyến dài mấy cây số, mỗi kiện mấy ký, mép đường cho đỗ chỗ nào? Có ba thứ đó là ước được số ngày làm.",
+   "zalo": "Nhờ ước số ngày làm"
+  },
+  {
+   "loai": "thanh",
+   "h2": "400 triệu chênh với Hino, tiền nằm ở đâu?",
+   "doan": "Hai xe cùng mang SS2037, cùng nâng, cùng với như nhau. Giá tham khảo:",
+   "thanh": [
+    {
+     "so": 3.1,
+     "nhan": "3,1 tỷ",
+     "chu": "Isuzu FVM60WE5A, 6×2, Euro 5, thùng 8,2 m"
+    },
+    {
+     "so": 2.7,
+     "nhan": "2,7 tỷ",
+     "chu": "Hino FM8JW7A, 6×4, Euro 4, thùng 8,1 m"
+    }
+   ],
+   "sau": [
+    "Tiền thêm mua lấy đời xe và chuẩn khí thải, không mua thêm sức cẩu. Chủ đầu tư, khu công nghiệp nào ghi Euro 5 trong điều kiện nhận xe thì khoản này là bắt buộc. Không ai hỏi tới thì <a href=\"/products/hino-fm8jw7a-cau-dongyang-ss2037-8-tan\">Hino FM8JW7A</a> vừa rẻ hơn vừa có hai cầu kéo."
+   ],
+   "nguon": "Giá tham khảo tại VietNhatCorp, đổi theo cấu hình thùng và thời điểm."
+  },
+  {
+   "loai": "chu",
+   "h2": "Chạy liên tỉnh bằng xe một cầu",
+   "doan": [
+    "Máy đạt 820 Nm ở 1.450 vòng/phút, tua khá thấp. Trên đường trường, tài xế để số cao và giữ kim quanh khoảng đó, xe đủ sức mà không phải rú ga. Hộp ZF có 9 số nên bước giữa các số ngắn, chở đầy lên dốc cầu cũng không hụt hơi.",
+    "Cụm sau chỉ một trục kéo, cấu tạo đơn giản và nhẹ hơn loại hai cầu. Mặt trái lộ ra khi đứng trên cỏ ướt: bánh kéo quay tít còn xe không nhích. Chở theo hai tấm chống lầy và đừng rời mặt nhựa khi thùng còn đầy.",
+    "Bán kính quay đầu 14,2 m nghĩa là vòng một mạch cần khoảng trống chừng 28,4 m. Quốc lộ hai làn không đủ, phải tìm ngã ba. Đi tuyến dài nên đánh dấu sẵn chỗ quay đầu từ hôm khảo sát."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn kiểu đơn hàng hợp chiếc FVM này",
+   "the": [
+    [
+     "Tuyến điện, cáp viễn thông",
+     "Chở cột nhẹ, xà, sứ, tủ. Hai người dưới đất giữ dây lái, một người cẩu, xe nhích dần theo tuyến."
+    ],
+    [
+     "Máy vào khu công nghiệp",
+     "Bảo vệ hỏi giấy khí thải thì có sẵn. Hỏi trước tải của nền nhà máy vì chân chống dồn lực xuống một điểm."
+    ],
+    [
+     "Tôn, xà gồ, dầm dài 8 m",
+     "Nằm lọt lòng thùng 8,2 m, vẫn đóng được bửng sau. Dầm nặng thì chia đều trái phải."
+    ],
+    [
+     "Bồn nước, bồn inox",
+     "Cồng kềnh mà nhẹ, hợp với cần dài. Buộc hai dây lái vì bồn rỗng bắt gió rất mạnh."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Hỏi mình bốn câu rồi hãy cọc 3,1 tỷ",
+   "cau": [
+    "Hợp đồng sắp tới có dòng nào bắt xe Euro 5 không?",
+    "Trong mười chuyến, mấy chuyến phải rời đường nhựa?",
+    "Kiện hay làm nhất nặng dưới 530 kg hay trên 1 tấn?",
+    "Con số 9.990 kg đã được ghi vào hợp đồng kèm sai số chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Làm tuyến ven đường, tránh mấy việc sau",
+   "muc": [
+    "Vừa treo hàng vừa cho xe nhích lên để khỏi thu chân.",
+    "Mở chân 6,1 m lấn sang làn xe chạy mà không đặt biển, cọc tiêu và người cảnh giới.",
+    "Quay cần ngang dưới đường dây có điện vì thấy còn cách một đoạn.",
+    "Chất hết 9.990 kg lên nửa sau thùng cho dễ dỡ. Trục lái nhẹ đi, xe khó đánh hướng."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp về Isuzu FVM60WE5A gắn SS2037",
+   "cau": [
+    [
+     "FVM 1500 với FVM60WE5A có phải một xe không?",
+     "FVM 1500 là tên thương mại dán trên cabin, FVM60WE5A là mã kiểu loại trong hồ sơ. Đặt phụ tùng thì đọc theo mã."
+    ],
+    [
+     "Vì sao ghi 9.990 kg là dự kiến?",
+     "Vì số chính thức chỉ có khi thiết kế được duyệt và xe được cân. Đổi độ dày sàn hay thêm đồ trên thùng là con số xê dịch."
+    ],
+    [
+     "Một bình dầu 200 lít có đủ đi xa?",
+     "Tùy tải và cung đường. Nhớ trừ phần dầu máy đốt lúc đứng quay bơm cẩu, làm tuyến cả ngày thì phần này không nhỏ."
+    ],
+    [
+     "Tài xế ngủ lại trên xe được không?",
+     "Cabin có khoang nằm phía sau ghế, đủ cho một người nghỉ giữa chặng."
+    ],
+    [
+     "Xe và cẩu bảo hành ở đâu?",
+     "Xe nền theo chính sách của Isuzu Việt Nam. Cẩu Dongyang do đơn vị lắp đặt bảo hành, có hỗ trợ kỹ thuật toàn quốc."
+    ],
+    [
+     "Giao xe gồm những gì?",
+     "Xe được thử tải trước khi giao, kèm hồ sơ thiết kế. Đăng ký, đăng kiểm trọn gói 7–15 ngày tùy địa bàn, vay được 70–80% trong tối đa 60 tháng."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So với xe khác rồi quay lại",
+   "link": [
+    [
+     "/products/hino-fm8jw7a-cau-dongyang-ss2037-8-tan",
+     "Cùng cẩu, hai cầu kéo",
+     "Hino FM8JW7A gắn SS2037"
+    ],
+    [
+     "/products/hino-fm8jw7a-cau-dongyang-ss2036-8-tan",
+     "Chở 10,2 tấn, thùng 8,68 m",
+     "Hino FM8JW7A gắn SS2036"
+    ],
+    [
+     "/products/ud-quester-3-chan-cau-dongyang-ss2036-8-tan",
+     "Euro 5, máy 350 HP, 6×4",
+     "UD Quester 3 chân gắn SS2036"
+    ],
+    [
+     "/products/isuzu-fvm-gan-cau-hlc-8016-8-tan",
+     "Cùng xe nền, cẩu Everdigm",
+     "Isuzu FVM gắn HLC-8016"
+    ],
+    [
+     "/products/isuzu-fvm-gan-cau-scs746l-8-tan",
+     "Cùng xe nền, cẩu Soosan",
+     "Isuzu FVM gắn SCS746L"
+    ],
+    [
+     "/blogs/news/cau-dongyang-ss2036-va-ss2037-8-tan",
+     "Tìm hiểu riêng cây cẩu",
+     "Cẩu Dongyang SS2036 và SS2037"
+    ],
+    [
+     "/collections/dongyang",
+     "Đủ các cỡ của Dongyang",
+     "Xe tải gắn cẩu Dongyang"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-7-8-tan",
+     "Tầm giá và cỡ gần nhau",
+     "Xe tải gắn cẩu 7–8 tấn"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-10-13-tan",
+     "Khi 8 tấn chưa đủ",
+     "Xe tải gắn cẩu 10–13 tấn"
+    ],
+    [
+     "/blogs/news/bieu-do-tai-cau-dongyang",
+     "Cách tra tầm và tải",
+     "Biểu đồ tải cẩu Dongyang"
+    ],
+    [
+     "/blogs/news/cau-dongyang-co-tot-khong",
+     "Người dùng nói gì về hãng",
+     "Cẩu Dongyang có tốt không"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-cau-dongyang-2026",
+     "Giá theo từng xe nền",
+     "Bảng giá xe cẩu Dongyang"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "Cân nhắc hãng cẩu khác",
+     "So sánh cẩu tự hành"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Quy định khi lắp cẩu",
+     "Pháp lý, đăng kiểm xe cẩu"
+    ],
+    [
+     "/pages/xe-tai-gan-cau",
+     "Kiến thức nền",
+     "Tổng quan xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Làm tuyến dài thì tính theo số lần dừng",
+   "phu": "Đưa chiều dài tuyến và cân nặng từng kiện. Chúng tôi tính ra số lần kê chân cho cẩu 6 đốt, 7 đốt để anh chị so.",
+   "tags": "Isuzu FVM60WE5A gắn cẩu Dongyang | Dongyang SS2037 | xe cẩu Isuzu 3 chân | cẩu 7 khúc | xe tải gắn cẩu 8 tấn",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
