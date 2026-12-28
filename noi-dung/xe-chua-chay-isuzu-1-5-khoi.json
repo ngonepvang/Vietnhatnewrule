@@ -1,0 +1,469 @@
+{
+ "url": "/products/xe-chua-chay-isuzu-1-5-khoi",
+ "type": "product",
+ "id": "1077994983",
+ "breadcrumb": [
+  [
+   "/collections/xe-chua-chay-cuu-hoa",
+   "Xe chữa cháy cứu hỏa"
+  ],
+  "Isuzu 1,5 khối cabin đôi"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Đủ tải mới 6.800 kg: người có bằng C1 là ngồi vào lái được",
+   "so": [
+    [
+     "1.500",
+     "lít",
+     "Nước, thêm 150 lít foam"
+    ],
+    [
+     "1,96",
+     "m",
+     "Bề ngang, chưa tính gương"
+    ],
+    [
+     "20",
+     "lít/giây",
+     "Bơm CB10/20"
+    ],
+    [
+     "5",
+     "chỗ",
+     "Cabin đôi 4 cửa"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-chua-chay-isuzu-1500-150-2_dbf82e6503fc43e2b59900cd889c4294.jpg",
+    "alt": "Xe chữa cháy Isuzu 1,5 khối cabin đôi nhìn ngang, hai cửa cuốn bên hông và thang sau đuôi"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe chữa cháy Isuzu 1,5 khối cabin đôi</strong> đóng trên nền Isuzu QL1070BUHWY của Qingling, chở 1.500 lít nước, 150 lít foam và 5 người. Đây là xe nhỏ nhất trong các mẫu chúng tôi bán: dài 6,15 m, rộng 1,96 m, cao 2,95 m.",
+    "Mua xe này là mua cái tới được. Ngõ chợ, khu tập thể, lối sau khách sạn, nơi xe 4–6 khối đứng ngoài đường lớn chịu. Bồn thì nhỏ thật, mở hết bơm được 75 giây, nên phải có nước tại chỗ để nối tiếp."
+   ],
+   "ten_hop": "Sinh ra cho",
+   "ten_khong": "Không gánh nổi",
+   "hop": [
+    "Phường, chợ, khu dân cư có ngõ xe tải con vào được",
+    "Resort, bệnh viện, kho nhỏ cần xe trực gọn",
+    "Cơ sở khó tuyển lái xe bằng C trực đêm"
+   ],
+   "khong": [
+    "Kho rộng, chất cao, hãy lên <a href=\"/products/xe-chua-chay-dongfeng-5-khoi\" style=\"color:#1a3c6e;font-weight:bold;\">Dongfeng 5 khối</a>",
+    "Nơi không trụ, không bể, không ao hồ",
+    "Cháy bồn xăng dầu, dung môi nhiều khối"
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Ngõ nhà mình lọt được xe nào?",
+   "doan": "Bề ngang dưới đây là thân xe. Hai gương chìa ra thêm, nên cộng khoảng 20–30 cm mỗi bên rồi hãy so với chỗ hẹp nhất:",
+   "ten": "Kích thước năm xe cabin đôi",
+   "cot": [
+    "Xe",
+    "Rộng",
+    "Dài",
+    "Cao"
+   ],
+   "hang": [
+    [
+     "Isuzu 1,5 khối",
+     "1,96 m",
+     "6,15 m",
+     "2,95 m"
+    ],
+    [
+     "Dongfeng 2,5 khối",
+     "2,03 m",
+     "6,23 m",
+     "2,90 m"
+    ],
+    [
+     "Isuzu 2,8 khối",
+     "2,20 m",
+     "6,31 m",
+     "2,92 m"
+    ],
+    [
+     "Isuzu 4,4 khối",
+     "2,30 m",
+     "7,41 m",
+     "3,05 m"
+    ],
+    [
+     "Dongfeng 5 khối",
+     "2,35 m",
+     "7,08 m",
+     "2,97 m"
+    ]
+   ],
+   "nguon": "Theo hồ sơ từng xe, làm tròn tới cm.",
+   "sau": [
+    "Chỉ hẹp hơn Dongfeng 2,5 khối 7 cm. Nếu lý do duy nhất là đường hẹp thì hai xe gần như nhau, lúc đó so tiếp nước, foam và tên hãng. Chiều dài cơ sở của Isuzu là 3.360 mm, ngắn nên bẻ lái ở ngã ba nhỏ đỡ phải lùi.",
+    "Nhớ đo cả dây điện, mái tôn chìa, biển quảng cáo ở độ cao 3 m. Cách đo từng đoạn có trong bài <a href=\"/blogs/news/xe-cuu-hoa-chua-chay-do-thi\" style=\"color:#1a3c6e;font-weight:bold;\">kích thước xe cứu hỏa cho ngõ nhỏ</a>."
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Ba giờ sáng, ai có bằng để lái?",
+   "doan": [
+    "Cơ sở nhỏ hay mua xe xong mới biết ca đêm không ai đủ bằng. Bằng C1 lái xe tải có khối lượng toàn bộ thiết kế tới 7.500 kg. Trên mức đó phải có bằng C:"
+   ],
+   "thanh": [
+    {
+     "so": 6800,
+     "nhan": "6.800 kg",
+     "chu": "Isuzu 1,5 khối: bằng C1 đủ"
+    },
+    {
+     "so": 8500,
+     "nhan": "8.500 kg",
+     "chu": "Isuzu 2,8 khối, theo thiết kế: phải bằng C"
+    },
+    {
+     "so": 11100,
+     "nhan": "11.100 kg",
+     "chu": "Isuzu 4,4 khối: phải bằng C"
+    },
+    {
+     "so": 11210,
+     "nhan": "11.210 kg",
+     "chu": "Dongfeng 5 khối: phải bằng C"
+    }
+   ],
+   "sau": [
+    "Bằng C cũng lái được xe này, còn bằng B chỉ tới 3.500 kg nên không dùng được. Hãy lập danh sách bảo vệ, thợ điện, lái xe của cơ sở và ghi hạng bằng từng người. Ca nào trống thì cho đi học C1 trước khi xe về.",
+    "Có bằng rồi vẫn phải tập. Xe đầy nước phanh khác xe chở hàng khô, và người lái còn kiêm chạy bơm."
+   ],
+   "nguon": "Khối lượng theo hồ sơ từng xe. Hạng bằng theo Luật Trật tự, an toàn giao thông đường bộ 2024."
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp giúp khúc ngõ hẹp nhất kèm số đo, chúng tôi trả lời xe 1,96 m vào được tới đâu.",
+   "zalo": "Gửi ảnh ngõ"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Còn 500 kg cho đồ nghề, nhiều hơn hẳn xe lớn",
+   "doan": "Nghe ngược đời, nhưng xe nhỏ này lại dư chỗ cho dụng cụ. Cộng từng phần cho đủ 6.800 kg:",
+   "thanh": [
+    {
+     "so": 4325,
+     "nhan": "4.325 kg",
+     "chu": "xe, bồn, bơm"
+    },
+    {
+     "so": 1650,
+     "nhan": "1.650 kg",
+     "chu": "nước và foam, tính 1 kg mỗi lít"
+    },
+    {
+     "so": 325,
+     "nhan": "325 kg",
+     "chu": "5 người, 65 kg mỗi người"
+    },
+    {
+     "so": 500,
+     "nhan": "500 kg",
+     "chu": "còn lại cho vòi, thang, máy móc"
+    }
+   ],
+   "sau": [
+    "Cùng cách tính, Isuzu 4,4 khối còn 40 kg, Dongfeng 5 khối không còn ký nào. 500 kg chở được máy bơm khiêng tay, máy phát nhỏ, quạt hút khói. Cơ sở trong ngõ sâu nên lấy máy bơm khiêng tay trước, vì nó đi được chỗ xe dừng."
+   ],
+   "nguon": "Khối lượng theo hồ sơ xe QL1070BUHWY. Đồ nghề giao sẵn theo xe cũng trừ vào 500 kg nếu chưa nằm trong 4.325 kg."
+  },
+  {
+   "loai": "chu",
+   "h2": "75 giây nước, 50 giây chờ mồi",
+   "doan": [
+    "Hai con số này đi cùng nhau. Mở hết bơm thì bồn cạn sau 75 giây. Thả ống xuống bể sâu 7 m, bơm mồi cần tới 50 giây mới có nước. Người nối ống chỉ được chậm chưa tới nửa phút.",
+    "Nên khi tới nơi, thả ống hút trước, kéo vòi sau. Hoặc chỉ mở một lăng tay cỡ 475 lít/phút, khi đó 1.500 lít kéo được hơn 3 phút, đủ cho người phía sau làm xong việc.",
+    "Bơm 1.200 lít/phút nuôi hai lăng tay là vừa. Mở lăng nóc cỡ 20 lít/giây thì coi như bơm đã dùng hết, đừng mong hai vòi dưới đất còn khỏe."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Isuzu QL1070BUHWY chữa cháy",
+   "ten": "Xe chữa cháy Isuzu 1.500 lít nước, 150 lít foam",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Mã xe nền",
+       "Isuzu QL1070BUHWY (Qingling), nhập khẩu"
+      ],
+      [
+       "Công thức bánh xe",
+       "4×2"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "6.150 × 1.960 × 2.950 mm"
+      ],
+      [
+       "Chiều dài cơ sở",
+       "3.360 mm"
+      ],
+      [
+       "Khối lượng bản thân / toàn bộ",
+       "4.325 / 6.800 kg"
+      ],
+      [
+       "Khối lượng cho phép chở",
+       "2.345 kg"
+      ],
+      [
+       "Cabin",
+       "Cabin đôi 4 cửa, 5 chỗ (2 trước, 3 sau)"
+      ],
+      [
+       "Tiện nghi",
+       "Điều hòa 2 chiều, kính điện, khóa trung tâm, radio"
+      ]
+     ]
+    ],
+    [
+     "MÁY, PHANH",
+     [
+      [
+       "Động cơ",
+       "4KH1CN6LB, 4 xi lanh thẳng hàng, tăng áp, Euro 6"
+      ],
+      [
+       "Dung tích, công suất",
+       "2.999 cm³, 88 kW (120 HP) tại 2.900 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "5 tiến 1 lùi"
+      ],
+      [
+       "Phanh",
+       "Thủy lực, trợ lực chân không, có ABS"
+      ]
+     ]
+    ],
+    [
+     "BỒN, BƠM, LĂNG",
+     [
+      [
+       "Bồn",
+       "Inox SUS304 dày 3–4 mm, có vách chắn sóng"
+      ],
+      [
+       "Đi kèm bồn",
+       "Đèn LED báo mức, cửa thăm, van xả đáy DN40"
+      ],
+      [
+       "Bơm chữa cháy",
+       "CB10/20, 20 lít/giây (1.200 lít/phút) ở 1,0 MPa"
+      ],
+      [
+       "Áp suất lớn nhất",
+       "1,3 MPa"
+      ],
+      [
+       "Hút sâu, mồi nước",
+       "Từ 7 m, không quá 50 giây"
+      ],
+      [
+       "Lăng giá nóc",
+       "PL20, xoay 360°, nâng −30° tới 70°"
+      ],
+      [
+       "Tầm phun",
+       "Nước từ 45 m, foam từ 40 m"
+      ],
+      [
+       "Trộn foam",
+       "PH64, chỉnh 3% tới 6%"
+      ],
+      [
+       "Họng hút / họng xả",
+       "1 họng DN100 phía sau / 2 họng DN65 hai bên"
+      ]
+     ]
+    ],
+    [
+     "THEO XE",
+     [
+      [
+       "Lấy nước",
+       "4 ống hút Ø100 dài 2 m, giỏ lọc DN100"
+      ],
+      [
+       "Vòi",
+       "6 cuộn Ø65 và 2 cuộn Ø80, mỗi cuộn 20 m, Ø65 chịu 16 bar"
+      ],
+      [
+       "Lăng",
+       "2 lăng đa tác dụng, 1 lăng bọt nở thấp"
+      ],
+      [
+       "Bình bột",
+       "2 bình ABC xách tay"
+      ],
+      [
+       "Phá dỡ, tín hiệu",
+       "Kìm cộng lực, búa tạ 5 kg, rìu, xà beng, cuốc chim, câu liêm, đèn còi có micro"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: catalogue và hồ sơ xe chữa cháy Isuzu QL1070BUHWY. Khớp nối theo TCVN 5739.",
+   "sau": [
+    "6 cuộn Ø65 nối lại được 120 m. Ngõ sâu hơn thì mua thêm vòi, chỗ 500 kg còn dư cho phép làm việc đó."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Xe trực ở đâu thì có ích?",
+   "the": [
+    [
+     "Chợ dân sinh",
+     "Chợ họp kín lối vào buổi sáng. Vạch sẵn một làn cho xe, tiểu thương ký cam kết, mỗi tháng chạy thử một lần đúng giờ đông."
+    ],
+    [
+     "Khu tập thể cũ",
+     "Xe vào tới sân, vòi lên cầu thang. Buộc vòi vào lan can mỗi tầng để khỏi tuột."
+    ],
+    [
+     "Resort, bệnh viện",
+     "Đỗ trong nhà để xe thường được vì cao 2,95 m, vẫn nên đo cửa. Tập ban ngày, báo trước cho khách."
+    ],
+    [
+     "Trạm biến áp, kho nhỏ",
+     "Cắt điện xong mới phun. 150 lít foam hợp vũng dầu nhỏ, không dành cho bồn chứa."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "150 lít foam pha được bao nhiêu?",
+   "doan": [
+    "Pha 6% thì được khoảng 2.500 lít dung dịch, cần 2.350 lít nước. Bồn trên xe chỉ có 1.500 lít, nên phải tiếp nước một lần mới dùng hết foam. Pha 3% thì tới 5.000 lít dung dịch.",
+    "Bộ trộn PH64 chỉnh được từ 3% tới 6%, đổ foam loại nào thì vặn núm về đúng số đó. Foam để trong bồn inox ít lo gỉ, nhưng vẫn phải xem hạn ghi trên can và rửa đường ống sau mỗi lần phun bọt."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn việc làm được trong một buổi sáng",
+   "cau": [
+    "Lấy xe tải con rộng cỡ 2 m chạy thử từ cổng tới điểm xa nhất, chỗ nào phải lùi thì đánh dấu.",
+    "Xả trụ nước gần nhất vào thùng 200 lít, bấm giờ. Đầy trong 10 giây là khoảng 20 lít/giây.",
+    "Đếm người có bằng C1 hoặc C ở từng ca, kể cả ngày lễ.",
+    "Hỏi cơ quan công an nơi đặt xe: loại cơ sở của mình phải có xe bao nhiêu nước, bơm cỡ nào?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng để xe nhỏ thành xe hỏng việc",
+   "muc": [
+    "Mở lăng nóc ngay khi tới nơi mà chưa ai lo nguồn nước, hơn một phút sau chỉ còn tiếng máy.",
+    "Lùi vào ngõ cụt không có người cảnh giới. Cháy lan thì xe kẹt cùng người.",
+    "Chở thêm người đứng bậc sau vì cabin hết chỗ.",
+    "Dùng xe trực đi mua vật tư. Đúng lúc báo cháy thì xe ở ngoài đường."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Hồ sơ khi nhận xe",
+   "doan": [
+    "Xe giao kèm CO/CQ và giấy chứng nhận chất lượng theo Thông tư 54/2024/TT-BGTVT để đăng ký biển số. Xe có sẵn thường xong đăng kiểm, bàn giao trong 7–15 ngày làm việc. Xe đặt nhập thì theo lịch hàng về.",
+    "Phần kê khai lưu thông trong Nghị định 347/2026/NĐ-CP không cùng mốc hiệu lực với cả văn bản, xem khoản 2 Điều 41 hoặc hỏi công an địa phương. Yêu cầu về nước và bơm cho từng loại cơ sở nằm trong <a href=\"/blogs/news/quy-dinh-trang-bi-xe-chua-chay-qcvn-10-2025\" style=\"color:#1a3c6e;font-weight:bold;\">quy định trang bị theo QCVN 10:2025/BCA</a>."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Rộng đường hơn thì xem các xe này",
+   "link": [
+    [
+     "/products/xe-chua-chay-dongfeng-2-5-khoi",
+     "Rộng hơn 7 cm, foam 500 lít",
+     "Xe chữa cháy Dongfeng 2,5 khối"
+    ],
+    [
+     "/products/xe-chua-chay-isuzu-2800l",
+     "Thêm 1.000 lít nước, lăng phun xa hơn",
+     "Xe chữa cháy Isuzu KV100 2,8 khối"
+    ],
+    [
+     "/products/xe-chua-chay-isuzu-4-khoi",
+     "4.000 lít nước, bơm gấp đôi",
+     "Xe chữa cháy Isuzu 4,4 khối"
+    ],
+    [
+     "/products/xe-chua-chay-dongfeng-5-khoi",
+     "Đường 5 m trở lên, 1,535 tỷ",
+     "Xe chữa cháy Dongfeng 5 khối"
+    ],
+    [
+     "/blogs/news/xe-cuu-hoa-chua-chay-do-thi",
+     "Đo ngõ, đo góc cua",
+     "Kích thước xe cứu hỏa cho ngõ nhỏ"
+    ],
+    [
+     "/pages/xe-cuu-hoa-chua-chay",
+     "Bơm, lăng, bồn làm việc ra sao",
+     "Cẩm nang xe cứu hỏa chữa cháy"
+    ],
+    [
+     "/collections/xe-chua-chay-cuu-hoa",
+     "Xem cả nhóm",
+     "Danh mục xe chữa cháy cứu hỏa"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Isuzu 1,5 khối: những câu khách gọi hỏi",
+   "cau": [
+    [
+     "Bằng B có lái được không?",
+     "Không. Bằng B chỉ tới 3.500 kg, xe này 6.800 kg. Cần C1 hoặc C."
+    ],
+    [
+     "1.500 lít có dập nổi một đám cháy nhà không?",
+     "Dập được lúc lửa còn trong một phòng, và nếu vào đúng gốc lửa. Cháy đã lên mái thì xe này giữ cho khỏi lan, chờ xe lớn tới."
+    ],
+    [
+     "Hút nước giếng, ao được không?",
+     "Được nếu mặt nước thấp hơn bơm không quá 7 m. Ống theo xe tổng cộng 8 m, trừ đoạn nằm ngang ra."
+    ],
+    [
+     "Xe lắp ở Nhật hay Trung Quốc?",
+     "Qingling lắp tại Trung Quốc, dùng máy Isuzu 4KH1. Cần xe nền lắp ở Việt Nam thì hỏi bản Hino."
+    ],
+    [
+     "Phụ tùng bơm CB10/20 kiếm có khó không?",
+     "Phớt, gioăng, khớp DN65, DN100 là loại phổ thông. Gửi mã trên nhãn bơm, chúng tôi báo hàng có sẵn hay phải đặt."
+    ],
+    [
+     "Trả trước bao nhiêu thì lấy được xe?",
+     "Thường 20–30%, phần còn lại ngân hàng hoặc thuê tài chính cho vay, tùy hồ sơ. Giá theo cấu hình, gọi 0918 666 480."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Ngõ hẹp nhất rộng mấy mét, ca đêm mấy người có bằng?",
+   "phu": "Trả lời được hai câu đó là biết xe này có hợp hay không. Phần còn lại để chúng tôi tính.",
+   "ly_do": [
+    "CO/CQ, chứng nhận chất lượng giao cùng xe",
+    "Xem đường vào qua ảnh, bản đồ trước khi báo giá",
+    "Bảo hành xe nền và hệ bơm theo hãng",
+    "Hỗ trợ vay 70–80%, tùy hồ sơ",
+    "Tập cho lái xe chạy bơm, mồi nước tại nơi đặt xe"
+   ],
+   "tags": "xe chữa cháy Isuzu 1,5 khối cabin đôi | Isuzu QL1070BUHWY | xe chữa cháy 1500 lít | bơm CB10/20",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

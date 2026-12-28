@@ -1,0 +1,452 @@
+{
+ "url": "/products/xe-chua-chay-hino-5-5-khoi",
+ "type": "product",
+ "id": "1071292520",
+ "breadcrumb": [
+  [
+   "/collections/xe-chua-chay-cuu-hoa",
+   "Xe chữa cháy cứu hỏa"
+  ],
+  "Hino 500 FG 5,5 khối"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Bơm Ebara 4.000 lít/phút, nuôi được tám lăng tay nếu có nguồn nước đi kèm",
+   "so": [
+    [
+     "5.000",
+     "lít",
+     "Nước, thêm 500 lít foam"
+    ],
+    [
+     "4.000",
+     "lít/phút",
+     "Bơm Ebara ở 10 bar"
+    ],
+    [
+     "191",
+     "kW",
+     "Máy Hino 6 xi lanh"
+    ],
+    [
+     "7,98",
+     "m",
+     "Dài toàn xe"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe chữa cháy Hino 500 FG 5,5 khối</strong> đóng trên xe nền Hino FG8JJ7A-A, chở 5.000 lít nước và 500 lít foam. Bơm Ebara làm ở Indonesia, bộ trích công suất Kozmaksan của Thổ Nhĩ Kỳ, lăng nóc và bộ trộn bọt Shilla của Hàn Quốc.",
+    "Đọc số bơm rồi nhìn sang số bồn sẽ thấy xe này được làm để đứng cạnh trụ nước hay bể ngầm. Bơm khỏe, bồn vừa. Khu chưa có nguồn nước nào mà tiền có hạn thì <a href=\"/products/xe-cuu-hoa-6-khoi-dongfeng\" style=\"color:#1a3c6e;font-weight:bold;\">Dongfeng 6,5 khối</a> chở thêm 1.000 lít, bơm nhỏ hơn nên cũng lâu cạn hơn."
+   ],
+   "ten_hop": "Hino FG xứng tiền khi",
+   "ten_khong": "Khoan chọn Hino nếu",
+   "hop": [
+    "Hồ sơ mời thầu yêu cầu xe nền Nhật",
+    "Nhà máy có bể ngầm, trụ nước, đội chữa cháy đông người",
+    "Đội xe đang chạy Hino, thợ quen máy"
+   ],
+   "khong": [
+    "Ngân sách là điều kiện đầu tiên, xem <a href=\"/products/xe-chua-chay-dongfeng-5-khoi\" style=\"color:#1a3c6e;font-weight:bold;\">Dongfeng 5 khối</a>",
+    "Lối vào là ngõ nhỏ, cua gắt",
+    "Kho dung môi cần 1.000 lít foam trên xe"
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Mỗi tấn xe được bao nhiêu kW?",
+   "doan": "Xe chữa cháy lúc nào cũng chạy đầy nước, nên so mã lực trần thì chưa đủ. Chia công suất cho tổng khối lượng, trong nhóm bồn từ 5.000 lít trở lên Hino đứng đầu:",
+   "thanh": [
+    {
+     "so": 12.8,
+     "nhan": "12,8 kW/tấn",
+     "chu": "Hino FG, 191 kW kéo 14.885 kg"
+    },
+    {
+     "so": 11.3,
+     "nhan": "khoảng 11,3 kW/tấn",
+     "chu": "Isuzu FVR34, 177 kW, tính ở 15.710 kg"
+    },
+    {
+     "so": 11.2,
+     "nhan": "11,2 kW/tấn",
+     "chu": "Dongfeng 8000 lít, 228 kW kéo 20.365 kg"
+    },
+    {
+     "so": 10.7,
+     "nhan": "10,7 kW/tấn",
+     "chu": "Dongfeng 6,5 khối, 169 kW kéo 15.755 kg"
+    }
+   ],
+   "sau": [
+    "Hơn nhau một hai kW mỗi tấn thì chạy trong khu bằng phẳng khó nhận ra. Lên cầu vượt, chạy đường đồi hoặc phải tăng tốc lại sau mỗi ngã tư mới thấy. Tốc độ lớn nhất ghi trong hồ sơ là 85 km/h, nên cái lợi nằm ở lúc lấy đà."
+   ],
+   "nguon": "Công suất và khối lượng toàn bộ theo hồ sơ từng xe. Phép chia làm tròn."
+  },
+  {
+   "loai": "tim",
+   "h2": "Tám lăng tay từ một chiếc xe",
+   "doan": [
+    "Một lăng B cỡ thường gặp lấy khoảng 475 lít mỗi phút. Lấy lưu lượng bơm chia ra, bỏ phần lẻ, sẽ biết xe nuôi được mấy người cầm lăng:"
+   ],
+   "thanh": [
+    {
+     "so": 8,
+     "nhan": "8 lăng",
+     "chu": "Hino FG, bơm 4.000 lít/phút"
+    },
+    {
+     "so": 7,
+     "nhan": "7 lăng",
+     "chu": "Isuzu FVR34, bơm 3.785 lít/phút"
+    },
+    {
+     "so": 5,
+     "nhan": "5 lăng",
+     "chu": "Dongfeng 6,5 khối, bơm 2.400 lít/phút"
+    },
+    {
+     "so": 3,
+     "nhan": "3 lăng",
+     "chu": "Dongfeng 5 khối, bơm 1.800 lít/phút"
+    }
+   ],
+   "sau": [
+    "Tám lăng nghĩa là vây được bốn mặt một dãy xưởng, mỗi mặt hai người phun. Nhưng ở mức đó 5.000 lít trên xe chỉ được 75 giây. Phần còn lại phải từ trụ, bể hay hồ mà ra.",
+    "Vậy nên trước khi trả thêm tiền cho bơm Ebara, hãy hỏi đường ống trong khu cấp nổi bao nhiêu lít mỗi phút. Trụ chỉ ra 1.200 lít/phút thì hết nước bồn, bơm 4.000 hay 2.400 cũng phun ra bấy nhiêu."
+   ],
+   "nguon": "Lăng B 475 lít/phút là loại đi theo xe Isuzu 4,4 khối, dùng làm mốc chung. Vòi dài, lăng cao thì số lăng dùng được ít hơn."
+  },
+  {
+   "loai": "goi",
+   "cau": "Khu anh chị có bể ngầm bao nhiêu khối, mấy trụ nước? Nhắn qua, chúng tôi xem bơm cỡ này có dùng hết không.",
+   "zalo": "Gửi thông tin bể, trụ"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Hino 5,5 khối bên cạnh Isuzu FVR34",
+   "ten": "Hai xe nền thương hiệu Nhật, cỡ 15–16 tấn",
+   "cot": [
+    "Mục",
+    "Hino FG",
+    "Isuzu FVR34"
+   ],
+   "hang": [
+    [
+     "Nước",
+     "5.000 lít",
+     "6.000 lít"
+    ],
+    [
+     "Foam",
+     "500 lít",
+     "600 lít"
+    ],
+    [
+     "Bơm",
+     "Ebara, 4.000 lít/phút",
+     "Darley, 3.785 lít/phút"
+    ],
+    [
+     "Lăng nóc",
+     "Shilla",
+     "Shilla SL-23NB"
+    ],
+    [
+     "Máy",
+     "191 kW, Euro 4",
+     "177 kW, Euro 4 hoặc 5"
+    ],
+    [
+     "Khối lượng toàn bộ",
+     "14.885 kg",
+     "15.200–15.710 kg"
+    ],
+    [
+     "Dài xe",
+     "7,98 m",
+     "khoảng 7,91 m"
+    ],
+    [
+     "Cao xe",
+     "3,65 m",
+     "khoảng 3,20 m"
+    ]
+   ],
+   "nguon": "Số liệu theo hồ sơ kỹ thuật từng xe.",
+   "sau": [
+    "Hino hơn máy và bơm một chút, nhẹ hơn vài trăm ký. <a href=\"/products/xe-chua-chay-isuzu-fvr34-6-khoi\" style=\"color:#1a3c6e;font-weight:bold;\">Isuzu FVR34</a> hơn 1.000 lít nước, thấp hơn khoảng 45 cm, thân khung nhôm và hồ sơ ghi rõ thời gian mồi nước khi hút hồ. Cổng thấp hoặc phải hút hồ nhiều thì nghiêng về Isuzu. Còn lại, chọn hãng nào có trạm sửa gần anh chị hơn."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Hồ sơ kỹ thuật Hino FG8JJ7A-A",
+   "ten": "Xe chữa cháy Hino 500 FG, 5.000 lít nước và 500 lít foam",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Loại xe",
+       "Xe ô tô chữa cháy nước và foam"
+      ],
+      [
+       "Xe nền",
+       "Hino FG8JJ7A-A, dòng Hino 500, lắp ráp tại Việt Nam"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "7.980 × 2.490 × 3.650 mm"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "14.885 kg"
+      ]
+     ]
+    ],
+    [
+     "MÁY, HỘP SỐ",
+     [
+      [
+       "Động cơ",
+       "Diesel 4 kỳ, 6 xi lanh thẳng hàng, Euro 4"
+      ],
+      [
+       "Công suất lớn nhất",
+       "191 kW (khoảng 260 PS) tại 2.500 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "Cơ khí, 6 tiến 1 lùi"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "85 km/h"
+      ]
+     ]
+    ],
+    [
+     "BỒN, BƠM, LĂNG",
+     [
+      [
+       "Bồn nước",
+       "5.000 lít"
+      ],
+      [
+       "Bồn foam",
+       "500 lít"
+      ],
+      [
+       "Bơm chữa cháy",
+       "Ebara 125x100FSJA, sản xuất tại Indonesia"
+      ],
+      [
+       "Lưu lượng lớn nhất",
+       "4.000 lít/phút ở 10 bar"
+      ],
+      [
+       "Trích công suất (PTO)",
+       "Kozmaksan, Thổ Nhĩ Kỳ"
+      ],
+      [
+       "Lăng nóc, bộ trộn bọt",
+       "Shilla, Hàn Quốc"
+      ]
+     ]
+    ],
+    [
+     "THEO XE",
+     [
+      [
+       "Vòi, ống hút",
+       "Vòi đẩy áp lực cao, ống hút, giỏ lọc"
+      ],
+      [
+       "Lăng",
+       "Lăng cầm tay đa tác dụng, lăng phun bọt"
+      ],
+      [
+       "Phá dỡ, leo cao",
+       "Thang, kìm cộng lực, rìu, xà beng, búa tạ"
+      ],
+      [
+       "Đèn, còi",
+       "Đèn còi ưu tiên, đèn chiếu sáng khoang bơm"
+      ],
+      [
+       "Giấy tờ",
+       "CO/CQ xe nền và thiết bị chuyên dùng"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ kỹ thuật xe chữa cháy Hino FG8JJ7A-A 5,5 khối. Số cuộn vòi, số lăng chốt trong phụ lục hợp đồng.",
+   "sau": [
+    "Lấy 14.885 kg trừ 5.500 kg nước và foam, còn 9.385 kg cho xe, người và đồ nghề. Khi nhận xe, đem số này so với khối lượng bản thân trên giấy chứng nhận để biết còn chở thêm được bao nhiêu."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Đứng sau đuôi xe nhìn lên",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/xe-chua-chay-cuu-hoa-5-5-khoi-hino-4-hd_1024x1024.jpg",
+     "alt": "Minh họa đuôi xe chữa cháy Hino 5,5 khối với cửa cuốn, thang leo nóc và họng nối nước",
+     "h3": "Thang, cửa cuốn, họng nối nằm cùng một phía",
+     "doan": [
+      "Cửa cuốn sau mở ra cụm bơm. Họng nối đặt thấp phía dưới, thang lên nóc ở bên phải. Người leo lên lăng và người nối ống dễ vướng nhau ở đúng chỗ này, nên phân trước ai lên, ai ở dưới.",
+      "Bậc thang ướt rất trơn. Dán thêm băng nhám là việc rẻ mà đáng làm ngay tuần đầu."
+     ],
+     "chu_thich": "Ảnh minh họa. Vị trí thang, họng nối theo cấu hình đặt."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Bốn nước góp vào một chiếc xe, sửa ở đâu?",
+   "doan": [
+    "Phần xe nền dễ nhất. Hino 500 chạy khắp nơi, lọc, má phanh, phụ tùng máy và gầm có ở nhiều tỉnh, thợ xe tải nào cũng từng mở ra.",
+    "Phần chuyên dùng thì phải lo trước. Phớt bơm Ebara, bạc đạn PTO Kozmaksan, gioăng lăng Shilla không nằm sẵn ở tiệm phụ tùng đầu đường. Nên mua kèm một bộ phớt, gioăng dự phòng ngay khi ký, cất chung với sổ xe và ghi mã từng món.",
+    "PTO lấy lực từ hộp số sang bơm. Gài khi máy còn quay nhanh thì răng kêu, lâu ngày mẻ. Tập cho lái xe thói quen: xe đứng hẳn, đạp côn, chờ một nhịp rồi mới gài."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Dùng bơm lớn cho đúng chỗ",
+   "the": [
+    [
+     "Nhà máy vốn Nhật, Hàn",
+     "Chủ đầu tư thường hỏi tên xe nền và CO/CQ từng thiết bị. Bộ này có tên tuổi để khai từng mục."
+    ],
+    [
+     "Kho vận, cảng cạn",
+     "Kho dài cần nhiều vòi ở nhiều cửa. Chia nước ra bốn năm đường, mỗi đường một tổ."
+    ],
+    [
+     "Cơ sở có dầu, hóa chất",
+     "500 lít foam pha 6% được khoảng 8.300 lít dung dịch. Bồn chứa ngoài trời lớn hơn thì cần xe nhiều foam hơn."
+    ],
+    [
+     "Làm xe tiếp nước",
+     "Đỗ ở bể, bơm đẩy sang xe khác đang phun. Bơm 4.000 lít/phút nuôi được cả xe có bơm 40 lít/giây."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Đọc lại hợp đồng, tìm bốn dòng này",
+   "cau": [
+    "Lăng Shilla mã nào, bao nhiêu lít mỗi phút, phun xa mấy mét? Hồ sơ chung chỉ ghi tên hãng.",
+    "Hút nước hồ sâu tối đa mấy mét, bơm mồi loại gì, bao nhiêu giây có nước?",
+    "Xe nền Euro 4 sản xuất năm nào, đăng ký mới có vướng gì không? Hỏi bằng văn bản trước khi đặt cọc.",
+    "Cabin chở mấy người? Đội năm sáu người mà xe hai cửa thì phải có xe thứ hai đi cùng."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bơm khỏe cũng dễ gây tai nạn",
+   "muc": [
+    "Đang phun mà đóng van lăng thật nhanh. Nước dội ngược, vòi giật, khớp nối bung.",
+    "Một người ôm lăng lớn khi bơm chạy 10 bar. Sức đẩy ngược đủ hất ngã người.",
+    "Hút trụ bằng bơm 4.000 lít/phút khi ống nhỏ, ống cấp có thể bẹp và nước đục kéo vào bơm.",
+    "Chạy dưới giàn ống mà quên xe cao 3,65 m, chưa kể đồ buộc trên nóc."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giấy tờ và người trực",
+   "doan": [
+    "Đăng ký xe cần giấy chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường theo Thông tư 54/2024/TT-BGTVT. Bộ hồ sơ giao kèm có CO/CQ xe nền, bơm, lăng.",
+    "Khu công nghiệp từ 75 ha trở lên phải có người lái xe chữa cháy trực ngay chỗ để xe, theo Nghị định 347/2026/NĐ-CP. Cũng nghị định này, phần kê khai thông tin lưu thông xe chữa cháy có mốc hiệu lực riêng ở khoản 2 Điều 41, hỏi cơ quan công an nơi đặt xe trước khi nộp. Cách tính số xe nằm ở <a href=\"/blogs/news/quy-dinh-trang-bi-xe-chua-chay-qcvn-10-2025\" style=\"color:#1a3c6e;font-weight:bold;\">bài về QCVN 10:2025/BCA</a>."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đặt thêm vài xe lên bàn cân",
+   "link": [
+    [
+     "/products/xe-chua-chay-isuzu-fvr34-6-khoi",
+     "Cũng xe nền Nhật, 6.000 lít nước",
+     "Xe chữa cháy Isuzu FVR34 6 khối"
+    ],
+    [
+     "/products/xe-cuu-hoa-6-khoi-dongfeng",
+     "Thêm 1.000 lít nước, giá 2,50 tỷ",
+     "Xe chữa cháy Dongfeng 6,5 khối"
+    ],
+    [
+     "/products/xe-chua-chay-dongfeng-5-khoi",
+     "Gấp đôi foam, giá 1,535 tỷ",
+     "Xe chữa cháy Dongfeng 5 khối"
+    ],
+    [
+     "/products/xe-chua-chay-isuzu-4-khoi",
+     "Nhẹ hơn 3,8 tấn, cabin 6 người",
+     "Xe chữa cháy Isuzu 4,4 khối"
+    ],
+    [
+     "/blogs/news/xe-chua-chay-danh-cho-khu-cong-nghiep",
+     "Bố trí xe trong khu",
+     "Xe chữa cháy cho khu công nghiệp"
+    ],
+    [
+     "/pages/xe-cuu-hoa-chua-chay",
+     "Các loại xe và cách gọi tên",
+     "Cẩm nang xe cứu hỏa chữa cháy"
+    ],
+    [
+     "/collections/xe-chua-chay-cuu-hoa",
+     "Mọi cỡ từ 1,5 tới 8 khối",
+     "Danh mục xe chữa cháy cứu hỏa"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp về Hino FG chữa cháy",
+   "cau": [
+    [
+     "Bơm Ebara này là hàng Nhật à?",
+     "Thương hiệu Nhật, máy bơm sản xuất tại Indonesia. Hồ sơ thầu ghi xuất xứ thì phải ghi Indonesia, ghi Nhật là sai."
+    ],
+    [
+     "Mở một lăng tay thì 5.000 lít dùng được mấy phút?",
+     "Khoảng 10 phút rưỡi với lăng B 475 lít/phút. Hai lăng thì hơn 5 phút."
+    ],
+    [
+     "Xe Nhật mà sao ghi lắp ráp tại Việt Nam?",
+     "Hino lắp xe tải tại Việt Nam từ bộ linh kiện của hãng. Phần bồn, bơm, khoang đồ do đơn vị đóng xe chuyên dùng làm tiếp."
+    ],
+    [
+     "Có chạy được đường hẹp 5 m không?",
+     "Chạy thẳng được, xe rộng 2,49 m. Chỗ cua thì phải thử, thân gần 8 m cần khoảng trống ở góc. Đem một xe tải cùng cỡ chạy thử là biết."
+    ],
+    [
+     "Sao trang này không ghi giá?",
+     "Giá đổi theo đời xe nền, mã lăng và danh mục đồ nghề. Gửi cấu hình qua 0918 666 480, chúng tôi báo từng khoản."
+    ],
+    [
+     "Bảo hành, vay vốn thế nào?",
+     "Xe nền bảo hành theo hãng Hino. Doanh nghiệp thường vay được 70–80% giá trị, tới 60 tháng, ngân hàng duyệt theo hồ sơ."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đội chữa cháy của anh chị có mấy người cầm lăng?",
+   "phu": "Hai ba người thì bơm nhỏ hơn đã đủ. Đông hơn và có nguồn nước, Hino FG mới phát huy.",
+   "ly_do": [
+    "CO/CQ riêng cho xe nền Hino, bơm Ebara, PTO, lăng Shilla",
+    "So cấu hình Hino với Isuzu, Dongfeng trên cùng một bảng",
+    "Hỗ trợ đăng ký, đăng kiểm",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Hướng dẫn gài PTO, chạy bơm, trộn bọt tận nơi"
+   ],
+   "tags": "xe chữa cháy Hino 500 FG 5,5 khối | Hino FG8JJ7A-A | bơm Ebara 125x100FSJA | lăng Shilla",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
