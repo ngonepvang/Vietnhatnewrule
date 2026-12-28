@@ -25,7 +25,7 @@
 - HOWO 4 chân nâng đầu: hộp số, mô-men, có tời không, bảo hành. Khách Công ty Hà Quy (Lào Cai) trong bài cũ: có thật thì gửi số lượng, năm giao để thêm lại.
 - Dongfeng L315 nâng đầu: số giấy chứng nhận, bảo hành. Bài nói rõ mô tơ tời là đồ Nhật bãi, xem có muốn giữ không.
 - Hino XZU720 cứu hộ: ảnh thật, góc sàn, sức kéo tời, số giấy chứng nhận.
-- Đầu kéo GX450: giá 1,20–1,28 tỷ là số từ 2024, cập nhật nếu đổi; năm sản xuất, bảo hành. Thư viện ảnh còn logo CDVN.
+- Đầu kéo GX450: giá 1,20–1,28 tỷ là số từ 2024, cập nhật nếu đổi; năm sản xuất, bảo hành.
 - Xe nâng người XCMG 15 m: chưa viết vì thiếu số có nguồn. Cần catalogue hoặc tem GKS15 bản ô tô.
 - GKS28 bản ô tô: xác nhận cần hợp kim nhôm, giỏ xoay 360°, Euro 5 hay Euro 6; biểu đồ tầm với, tự trọng, chân chống. Ảnh đầu thư viện là infographic AI, nên thay.
 - GKS18: biểu đồ tầm với, tự trọng, ảnh thật không có logo khác.
@@ -51,7 +51,7 @@
 - Dongyang: LZ1310 cần giấy chứng nhận (thùng 8.360 mm, tải 11.300 kg là dự kiến); HD320 cần giá, đời xe; Hino FM8JW7A cần tự trọng, giấy. Giá L315 2,9 tỷ, LZ1310 2,96 tỷ, 315HP 3,25 tỷ được chia theo tấn ở trang L315: đổi giá thì sửa phép chia.
 - Thaco Ollin gắn UR-V344: hồ sơ tự mâu thuẫn (5.900 + 3.950 vượt tổng tải 9.250 kg; thùng 6.260 mm không vừa xe 8.300 mm). Cần giấy chứng nhận.
 - Isuzu FRR gắn URV375K: xác nhận đời FRR90NE5. Hyundai W11XL gắn UR-V375, Dongfeng D8 gắn URV555: cần tải, tự trọng trên giấy.
-- Thư viện ảnh nhóm Dongyang và Ollin còn ảnh có logo CDVN, Hải Âu, lộ biển số: nên thay khi cập nhật ảnh.
+- Nhóm Dongyang, Ollin, Kanglim, Everdigm, Unic viết sáng 28/12: thêm lại ảnh thật có dấu CDVN đã bỏ nhầm (trừ ảnh lộ biển số).
 - Xe chữa cháy: giấy chứng nhận Dongfeng 2,5 khối (động cơ, khối lượng), Dongfeng 5 khối (121 hay 125 kW), Isuzu FVR34 (tự trọng, số chỗ, lăng điều khiển từ xa hay tay). Isuzu FVR34 vừa chạy vừa phun được không: hỏi xưởng.
 - Kanglim KS2056T-S: chưa có catalogue và biểu đồ tải đúng mã (tài liệu trên mạng là KS2056 thường). Bộ ngắt quá tải có sẵn hay đặt thêm?
 - Dongfeng N270 gắn KS2056T-S: tự trọng 15.070 hay 15.370 kg, tải 8.500 hay 8.800 kg. Chenglong 3 chân: giấy ghi 6×4 hay 6×2. Isuzu FVZ: giấy ghi 24 hay 25 tấn, chiều dài thùng.
