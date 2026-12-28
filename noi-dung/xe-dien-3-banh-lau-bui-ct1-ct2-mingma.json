@@ -1,0 +1,319 @@
+{
+ "url": "/products/xe-dien-3-banh-lau-bui-ct1-ct2-mingma",
+ "type": "product",
+ "id": "1078302363",
+ "breadcrumb": [
+  [
+   "/collections/xe-thu-gom-rac-dien",
+   "Xe thu gom rác điện"
+  ],
+  "Xe điện 3 bánh lau bụi CT1/CT2"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Ngồi lái thay vì đẩy cây lau: khổ 90 hoặc 110 cm, xe nặng 55–58 kg",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-dien-3-banh-lau-bui-ct1-mingma_520256552ec549a09fff95c92ffae496.jpg",
+    "alt": "Xe điện ba bánh lau bụi công nghiệp CT1 Mingma"
+   },
+   "so": [
+    [
+     "8.000",
+     "m²/giờ",
+     "Hiệu suất hãng ghi"
+    ],
+    [
+     "90/110",
+     "cm",
+     "Bề rộng làm việc"
+    ],
+    [
+     "3–5",
+     "giờ",
+     "Chạy liên tục"
+    ],
+    [
+     "55",
+     "kg",
+     "Bản CT1; CT2 nặng 58 kg"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe điện 3 bánh lau bụi công nghiệp CT1/CT2 Mingma</strong> đẩy bụi trên sàn phẳng ở nhà xưởng, bệnh viện, nhà ga, sân bay, trung tâm thương mại và quảng trường đi bộ. Một người ngồi lái, khổ lau đặt phía xe.",
+    "Đây là máy lau bụi cho mặt nền phẳng. Nó không hút rác, không chở rác, không đi được đường đất hay bùn."
+   ],
+   "ten_hop": "Nên dùng khi",
+   "hop": [
+    "Sàn epoxy, đá, gạch phẳng diện tích lớn",
+    "Hành lang dài, sảnh rộng",
+    "Cần làm sạch êm khi còn người qua lại"
+   ],
+   "ten_khong": "Không dùng khi",
+   "khong": [
+    "Nền gồ ghề, nhiều khe và rãnh hở",
+    "Rác to, bùn, nước đọng",
+    "Phòng nhỏ nhiều bàn ghế"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Sảnh 4.000 m²: khổ 110 cm xong sớm hơn khổ 90 cm gần 10 phút",
+   "doan": [
+    "Lấy tốc độ thấp nhất của xe, 5 km/h, nhân với bề rộng làm việc, ra thời gian đi kín sảnh 4.000 m²:"
+   ],
+   "thanh": [
+    {
+     "so": 53,
+     "nhan": "khoảng 53 phút",
+     "chu": "khổ 90 cm, 4.500 m² mỗi giờ"
+    },
+    {
+     "so": 44,
+     "nhan": "khoảng 44 phút",
+     "chu": "khổ 110 cm, 5.500 m² mỗi giờ"
+    }
+   ],
+   "sau": [
+    "Con số 8.000 m²/giờ của hãng ứng với tốc độ quanh 7–9 km/h, không chồng vệt, không vướng vật cản. Hành lang đông người hiếm khi chạy được vậy, nên tính ca theo mức 5 km/h rồi cộng thời gian quay đầu và giũ bụi."
+   ],
+   "nguon": "Phép tính: diện tích : (bề rộng × 5.000 m/giờ)."
+  },
+  {
+   "loai": "anh",
+   "h2": "CT1 và CT2 nhìn gần",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-dien-3-banh-lau-bui-ct1-dau-xe_19e71c53e4d340cabb8102ea5045aeef.jpg",
+     "alt": "Tay lái, giỏ và ghế của xe lau bụi CT1",
+     "h3": "CT1: tay lái, giỏ trước, ghế",
+     "doan": "Bản CT1 nặng 55 kg, cao 1.030 mm, leo dốc tối đa 18°. Đủ cho sàn phẳng và ram dốc thoải."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-dien-3-banh-lau-bui-ct2-mingma_fc26f70e42f041fa88a65776033e7455.jpg",
+     "alt": "Xe lau bụi CT2 Mingma",
+     "h3": "CT2 cho chỗ có ram dốc",
+     "doan": "CT2 nặng 58 kg, cao 1.000 mm, hãng ghi leo dốc tới 30°. Chọn khi phải đi giữa các sàn bằng đường dốc."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-dien-3-banh-lau-bui-ct2-goc-sau_47eeaa2bed114d099d5c20a99901fc20.jpg",
+     "alt": "Phía sau xe lau bụi CT2",
+     "h3": "Phía sau CT2",
+     "doan": "Đèn hậu LED và cảnh báo lùi giọng nói giúp người đi bộ nhận ra xe. Phanh hỗ trợ điện tử giữ xe khi nhả ga."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Qua thang máy và cửa hẹp",
+   "doan": [
+    "Xe dài 1.740 mm, rộng 900 mm. Trọng lượng nhẹ nên thang chở hàng chịu dễ, nhưng lòng thang phải đủ sâu cho chiều dài đó. Đo thang trước, đừng tin cảm giác xe nhỏ.",
+    "Khi mở khổ lau 110 cm, phần làm việc rộng hơn thân xe mỗi bên khoảng 10 cm. Cửa một mét thì thân xe lọt mà khổ lau không lọt.",
+    "Pin, ghế, đèn cảnh báo và logo có thể đặt theo yêu cầu của đơn vị."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi diện tích sàn, độ dốc ram và kích thước thang, chúng tôi nói nên lấy CT1 hay CT2.",
+   "zalo": "CT1 hay CT2?"
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng số hai bản",
+   "ten": "Xe lau bụi Mingma CT1 / CT2",
+   "nhom": [
+    [
+     "THÂN XE",
+     [
+      [
+       "Dài × Rộng",
+       "1.740 × 900 mm"
+      ],
+      [
+       "Cao",
+       "1.030 mm (CT1), 1.000 mm (CT2)"
+      ],
+      [
+       "Khối lượng tịnh",
+       "55 kg (CT1), 58 kg (CT2)"
+      ],
+      [
+       "Bề rộng làm việc",
+       "90 / 110 cm"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ VÀ VẬN HÀNH",
+     [
+      [
+       "Mô tơ",
+       "500W không chổi than, vi sai, điều khiển vectơ sóng sin"
+      ],
+      [
+       "Bộ điều khiển",
+       "12 ống, báo lùi giọng nói"
+      ],
+      [
+       "Tốc độ",
+       "5–15 km/h"
+      ],
+      [
+       "Leo dốc",
+       "18° (CT1), không quá 30° (CT2)"
+      ],
+      [
+       "Một lần sạc",
+       "3–5 giờ liên tục"
+      ],
+      [
+       "Năng suất hãng ghi",
+       "8.000 m²/giờ"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Mingma tại VietNhatCorp."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn mặt sàn, bốn cách chạy",
+   "the": [
+    [
+     "Nhà xưởng, kho",
+     "Bụi mịn trên bê tông, epoxy. Chạy theo làn giữa hai dãy kệ lúc xe nâng nghỉ."
+    ],
+    [
+     "Bệnh viện",
+     "Hành lang dài, chạy chậm, tránh giờ thăm khám đông."
+    ],
+    [
+     "Sân bay, nhà ga, siêu thị",
+     "Người đi lại nhiều, giữ tốc độ thấp và để đèn bật."
+    ],
+    [
+     "Trường học, quảng trường",
+     "Làm sạch sảnh và sân gạch trước giờ đón người."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Xe nhẹ nhưng vẫn là xe chạy điện",
+   "muc": [
+    "Chạy 15 km/h trong sảnh có trẻ em, người bệnh.",
+    "Lau qua vệt dầu, nước rồi kéo lem ra cả sàn.",
+    "Để khăn lau đầy bụi mà vẫn chạy tiếp.",
+    "Xuống ram dốc khi chưa thử phanh."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Đo trước khi đặt",
+   "cau": [
+    "Sàn là epoxy, đá hay đường nội bộ nhám?",
+    "Diện tích mỗi ca bao nhiêu mét vuông?",
+    "Ram dốc nhất bao nhiêu độ, có vượt 18° không?",
+    "Có cần logo, loại pin hay đèn riêng không?"
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Một ca lau sàn nên xếp thế nào",
+   "doan": [
+    "Dọn vật to trước: mảnh pallet, dây đai, đinh vít không phải thứ để khăn lau kéo đi. Sau đó chia sàn thành các làn thẳng, làn sau đè lên mép làn trước chừng một gang tay để khỏi sót.",
+    "Bắt đầu từ góc sạch nhất và đi dần về phía cửa hoặc khu bẩn, bụi không bị kéo ngược lại. Thấy khăn lau kéo vệt là dừng, giũ hoặc thay ngay.",
+    "Xe có đèn pha LED thấu kính, đèn hậu LED và đồng hồ LCD, làm được ca tối khi xưởng đã tắt bớt đèn. Đồng hồ pin là thứ cần nhìn trước khi đi sang khu xa chỗ sạc. Cuối ca thì tháo khăn đem giặt, lau cụm đèn rồi cắm sạc.",
+    "Đơn vị đang lau tay thì nên đo thử một buổi: mấy người, mấy giờ, được bao nhiêu mét vuông. Có số đó mới so được công trước và sau khi dùng xe, thay vì lấy con số 8.000 m²/giờ làm căn cứ."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Việc khác ngoài lau bụi",
+   "link": [
+    [
+     "/products/xe-thu-gom-rac-chay-dien-500kg",
+     "Gom rác ngõ hẹp",
+     "Xe thu gom rác điện 500L"
+    ],
+    [
+     "/products/xe-rua-ap-luc-cao-dien-m2-m3",
+     "Rửa vết bám cứng",
+     "Xe phun nước áp lực cao M2/M3"
+    ],
+    [
+     "/products/xe-thu-gom-ve-sinh-dien-800l",
+     "Chở rác 800 lít",
+     "Xe điện 3 bánh 800L"
+    ],
+    [
+     "/blogs/news/so-sanh-xe-thu-gom-rac-dien-va-xang-nen-mua-gi-2026",
+     "Tính tiền vận hành",
+     "So sánh xe thu gom rác điện và xe xăng"
+    ],
+    [
+     "/blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong",
+     "Giấy tờ lưu hành",
+     "Xe điện thu gom rác có cần đăng ký biển số không?"
+    ],
+    [
+     "/pages/xe-dien-3-banh",
+     "Đọc tổng quan",
+     "Xe điện 3 bánh Mingma"
+    ],
+    [
+     "/collections/xe-thu-gom-rac-dien",
+     "Cả nhóm xe",
+     "Xe thu gom rác chạy điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Quản lý tòa nhà hay hỏi",
+   "cau": [
+    [
+     "CT1 khác CT2 chỗ nào?",
+     "Chiều cao, cân nặng và khả năng leo dốc. Khổ làm việc và năng suất công bố giống nhau."
+    ],
+    [
+     "Một ca cần sạc mấy lần?",
+     "Xe chạy 3–5 giờ. Ca tám tiếng liên tục thì phải sạc giữa ca hoặc chia hai đợt."
+    ],
+    [
+     "Có ướt sàn không?",
+     "Đây là xe lau bụi. Cần rửa hay lau ướt thì dùng máy khác."
+    ],
+    [
+     "Ồn không?",
+     "Mô tơ không chổi than điều khiển sóng sin chạy êm; hồ sơ không ghi số đề-xi-ben."
+    ],
+    [
+     "Chạy ra đường ngoài được không?",
+     "Không. Xe làm cho mặt sàn phẳng trong khuôn viên, chuyển địa điểm thì chở bằng xe tải nhỏ."
+    ],
+    [
+     "Xem xe ở đâu?",
+     "Gọi hoặc nhắn Zalo 0918 666 480, hoặc tới 40 Ngô Gia Tự, Long Biên, Hà Nội."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Sàn của anh chị mấy nghìn mét vuông?",
+   "phu": "Cho biết loại sàn, giờ được làm và chỗ sạc, chúng tôi tính số giờ máy mỗi ngày.",
+   "ly_do": [
+    "Hai bản CT1 và CT2",
+    "Tùy chỉnh logo, pin, ghế, đèn",
+    "CO/CQ theo đơn hàng",
+    "Hướng dẫn vận hành tại công trình",
+    "Bảo hành chính hãng, có phụ tùng"
+   ],
+   "tags": "xe điện lau bụi ct1 | xe điện lau bụi ct2 | xe lau sàn nhà xưởng mingma | xe điện vệ sinh 8000m2 | xe 3 bánh lau bụi",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

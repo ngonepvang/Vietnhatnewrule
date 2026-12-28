@@ -1,0 +1,436 @@
+{
+ "url": "/products/bua-dong-coc-thuy-luc-starke-hhp4-hhp14",
+ "type": "product",
+ "id": "1078819604",
+ "breadcrumb": [
+  [
+   "/pages/bua-dong-coc-starke",
+   "Búa đóng cọc STARKE"
+  ],
+  [
+   "/collections/bua-dong-coc-thuy-luc",
+   "Búa đóng cọc thủy lực"
+  ],
+  "Búa đóng cọc thủy lực STARKE HHP4 – HHP14"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Búa thủy lực cỡ nhẹ, chạy được bằng trạm diesel hoặc trạm điện",
+   "so": [
+    [
+     "4–14",
+     "tấn",
+     "Quả đập"
+    ],
+    [
+     "210",
+     "kN.m",
+     "Năng lượng lớn nhất"
+    ],
+    [
+     "6,6–20",
+     "tấn",
+     "Thân búa, chưa mũ cọc"
+    ],
+    [
+     "94",
+     "%",
+     "Hiệu suất truyền tối đa"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/starke-hhp14-coc-xien-indonesia_b6f21cac7c0241ab8455f7ac2ea10831.jpg",
+    "alt": "Búa thủy lực STARKE HHP14 đóng cọc xiên tại công trình cảng ở Indonesia"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Búa đóng cọc thủy lực STARKE HHP4</strong>, HHP5, HHP8, HHP10, HHP12 và HHP14 là phần hạng nhẹ và trung của dòng HHP, do Guangdong Liyuan (STARKE) chế tạo trên nền hợp tác kỹ thuật với ICE USA. Năng lượng từ 48 đến 210 kN.m.",
+    "Búa lắp được trên giàn bánh xích LH65, LH85, LH86, LH90, giàn chân bước JB120B, JB160F hoặc treo cẩu xích 50 đến 100 tấn, đóng cọc PHC, cọc vuông, cọc ống thép và cọc H cho nhà xưởng, cầu cảng nhỏ, đường sắt."
+   ],
+   "hop": [
+    "Công trình phải hạn chế khói dầu và tiếng nổ",
+    "Đất có lớp bùn yếu nằm trên lớp cát chặt",
+    "Cọc xiên ở bến nội thủy, trụ cầu, kè"
+   ],
+   "khong": [
+    "Ống thép trên 1.500 mm hoặc đất siêu cứng",
+    "Cọc đơn điện gió ngoài khơi cần quả đập 30 tấn trở lên",
+    "Mặt bằng không còn chỗ cho trạm nguồn"
+   ],
+   "ten_hop": "Hợp khi",
+   "ten_khong": "Chọn cỡ khác khi"
+  },
+  {
+   "loai": "tim",
+   "h2": "Từ HHP5 lên HHP8, quả đập thêm 60% mà năng lượng gấp đôi",
+   "doan": [
+    "Phần tăng thêm đến từ hành trình: HHP4, HHP5 rơi 1.200 mm, từ HHP8 rơi 1.500 mm."
+   ],
+   "thanh": [
+    {
+     "so": 120,
+     "nhan": "HHP8: 120 kN.m",
+     "chu": "quả đập 8 tấn, hành trình 1,5 m"
+    },
+    {
+     "so": 60,
+     "nhan": "HHP5: 60 kN.m",
+     "chu": "quả đập 5 tấn, hành trình 1,2 m"
+    }
+   ],
+   "sau": [
+    "Đổi lại thân búa đi từ 7.605 lên 12.255 kg, thêm hơn 4,6 tấn, và trạm nguồn lên một cỡ: P325 hoặc EP300 thay cho P260 hoặc EP100.",
+    "Cọc nhỏ, giàn nhỏ thì HHP5 gọn và nhẹ tiền vận hành. Nếu tính đóng cọc cho thấy HHP5 phải đập hết nấc liên tục mới xuống được, lên HHP8 và chạy hành trình ngắn là an toàn hơn cho búa."
+   ],
+   "nguon": "Tính từ quả đập, hành trình, năng lượng trong STARKE Catalog 2026."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng sáu mã búa nhẹ và trung",
+   "ten": "STARKE HHP4 – HHP14",
+   "cot": [
+    "Mã",
+    "Năng lượng (kN.m)",
+    "Hành trình (mm)",
+    "Nhịp (nhát/ph)",
+    "Quả đập (kg)",
+    "Thân búa (kg)",
+    "Trạm"
+   ],
+   "hang": [
+    [
+     "HHP4",
+     "48",
+     "1.200",
+     "80 / 36",
+     "4.000",
+     "6.595",
+     "P260 / EP100"
+    ],
+    [
+     "HHP5",
+     "60",
+     "1.200",
+     "80 / 36",
+     "5.000",
+     "7.605",
+     "P260 / EP100"
+    ],
+    [
+     "HHP8",
+     "120",
+     "1.500",
+     "80 / 30",
+     "8.000",
+     "12.255",
+     "P325 / EP300"
+    ],
+    [
+     "HHP10",
+     "150",
+     "1.500",
+     "80 / 36",
+     "10.000",
+     "16.420",
+     "P325 / EP300"
+    ],
+    [
+     "HHP12",
+     "180",
+     "1.500",
+     "80 / 36",
+     "12.000",
+     "17.600",
+     "P325 / EP300"
+    ],
+    [
+     "HHP14",
+     "210",
+     "1.500",
+     "80 / 32",
+     "14.000",
+     "20.000",
+     "P325 / EP300"
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Product Manual / Catalog 2026. Thân búa chưa gồm mũ chụp cọc.",
+   "doan": [
+    "Khi chọn cẩu treo, cộng thêm cho mũ chụp và hệ số động khoảng 15 đến 25% trọng lượng búa, rồi đối chiếu biểu đồ tải."
+   ],
+   "sau": [
+    "Hành trình và nhịp chỉnh được theo địa chất, trong dải 30 đến 80 nhát một phút."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Cọc tiết diện nào, địa tầng ra sao, đang có giàn hay cẩu? Gửi để chúng tôi chọn mã.",
+   "zalo": "Gửi trụ địa chất"
+  },
+  {
+   "loai": "bang",
+   "h2": "Trạm nguồn diesel và điện",
+   "ten": "P260, P325, EP100, EP300",
+   "nhom": [
+    [
+     "P260 (diesel)",
+     [
+      [
+       "Động cơ",
+       "Cummins C260, 194 kW ở 2.000 v/ph"
+      ],
+      [
+       "Lưu lượng",
+       "260 lít/phút"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "1.850 lít"
+      ],
+      [
+       "Trọng lượng, kích thước",
+       "5.250 kg; 4.100 × 1.750 × 2.200 mm"
+      ]
+     ]
+    ],
+    [
+     "P325 (diesel)",
+     [
+      [
+       "Động cơ",
+       "Cummins C325, 239 kW ở 1.800 v/ph"
+      ],
+      [
+       "Lưu lượng",
+       "380 lít/phút"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "1.850 lít"
+      ],
+      [
+       "Trọng lượng, kích thước",
+       "5.250 kg; 4.100 × 1.750 × 2.200 mm"
+      ]
+     ]
+    ],
+    [
+     "EP100 (điện)",
+     [
+      [
+       "Công suất",
+       "75 kW ở 1.480 v/ph"
+      ],
+      [
+       "Lưu lượng",
+       "203 lít/phút"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "850 lít"
+      ],
+      [
+       "Trọng lượng, kích thước",
+       "3.000 kg; 2.460 × 1.360 × 2.030 mm"
+      ]
+     ]
+    ],
+    [
+     "EP300 (điện)",
+     [
+      [
+       "Công suất",
+       "90 + 90 kW"
+      ],
+      [
+       "Lưu lượng",
+       "493 lít/phút"
+      ],
+      [
+       "Thùng dầu thủy lực",
+       "1.260 lít"
+      ],
+      [
+       "Trọng lượng, kích thước",
+       "3.930 kg; 3.110 × 1.570 × 1.960 mm"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: STARKE Product Manual / Catalog 2026. Áp suất làm việc 26 MPa.",
+   "sau": [
+    "Nhà ga, xưởng, khu đô thị có sẵn trạm biến áp đủ tải thì trạm EP bớt được tiền dầu và tiếng động cơ. Công trường chưa có điện thì dùng trạm P."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Búa đã làm việc ở đâu",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-hhp12-hong-kong_6eac26e5233b4da9b70d7398b8f1b1e8.jpg",
+     "alt": "Búa thủy lực STARKE HHP12 đóng cọc công trình hạ tầng tại Hồng Kông",
+     "h3": "HHP12 ở Hồng Kông",
+     "doan": [
+      "HHP12 ghép giàn LH130 thi công hạ tầng tại Hồng Kông và Nga. Mỗi nhát 180 kN.m."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-hhp8-cang-chile_663b9524fcf345418800b8a05ad8a6f6.jpg",
+     "alt": "Búa thủy lực STARKE HHP8 trong dự án tại Chile",
+     "h3": "HHP8 ở Chile",
+     "doan": [
+      "Dự án tại Santiago, Chile năm 2015. Riêng tại dự án đường sắt tốc độ cao Moscow – St. Petersburg, HHP8 lắp trên 5 giàn LH85 (2026)."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/starke-hhp-cau-lap-dat_a4c1dd029f5f42fbacc4386ae7b1408d.jpg",
+     "alt": "Cẩu nâng búa thủy lực STARKE có mũ chụp cọc màu vàng khi lắp đặt",
+     "h3": "Lắp và căn búa bằng cẩu",
+     "doan": [
+      "Khi dựng búa, kiểm độ thẳng của búa với cọc trước nhát đầu. HHP14 từng đóng cọc xiên tại cảng ở Indonesia năm 2015."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Hai tầng đệm giữ đầu cọc",
+   "doan": [
+    "Đệm va chạm phía trên hấp thụ xung dội từ đe về quả đập. Đệm vòng nằm trong mũ chụp làm giảm ứng suất kéo nén cục bộ trên cọc PHC D400 đến D800. Xi lanh tác động kép và bình tích áp giữ nhát đập đều.",
+    "Mỗi búa được chạy thử có tải trên hai bệ thử tại nhà máy Phật Sơn, trong đó một bệ dùng ống thép đường kính 2.000 mm, dày 50 mm, dài 46 m. STARKE công bố tuổi thọ chi tiết chịu va đập tăng tới 50% trong catalogue 2026, kèm ISO 9001 và CE."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Ghép búa với giàn",
+   "the": [
+    [
+     "LH65, LH85",
+     "Lắp tối đa tới HHP8."
+    ],
+    [
+     "LH86, LH90",
+     "Lắp được tới HHP14."
+    ],
+    [
+     "Giàn chân bước",
+     "JB120B, JB160F, đóng cọc vuông và PHC D400 đến D700."
+    ],
+    [
+     "Treo cẩu",
+     "Cẩu xích 50 đến 100 tấn, dùng lồng dẫn hướng khi đóng xiên."
+    ]
+   ],
+   "doan": "Theo catalogue 2026 của STARKE."
+  },
+  {
+   "loai": "chu",
+   "h2": "So với búa diesel cùng cỡ cọc",
+   "doan": [
+    "Búa diesel để piston rơi tự do cao khoảng 3,5 đến 4 m và lực phụ thuộc đất. Búa HHP giữ hành trình không quá 1,5 m, người vận hành chủ động hạ thấp khi cọc qua bùn, nhờ vậy ít nứt đầu cọc hơn.",
+    "Cái giá là phải có trạm nguồn rời, hoặc trích đủ công suất từ hệ thủy lực của giàn, và thêm mặt bằng đặt trạm cùng đường ống."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn thông tin cần có",
+   "cau": [
+    "Cọc vuông 300 đến 500, PHC D400 đến D800 hay ống thép D500 đến D1000, dài bao nhiêu?",
+    "Thi công bằng giàn bánh xích, giàn chân bước hay cẩu treo?",
+    "Có lớp cát chặt hoặc đá phong hóa cần tăng lực ở cuối cọc không?",
+    "Khu vực có đòi trạm điện để giảm ồn, khói không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng làm khi vận hành búa nhẹ",
+   "muc": [
+    "Chọn cẩu chỉ theo trọng lượng búa mà quên mũ chụp.",
+    "Dùng mũ chụp sai tiết diện cọc.",
+    "Để đệm đã cháy, chai mà vẫn đóng.",
+    "Kéo căng hoặc để ống cao áp cọ vào giá búa."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi về búa HHP cỡ nhẹ",
+   "cau": [
+    [
+     "Đóng được những loại cọc nào?",
+     "Cọc ly tâm PHC, cọc vuông bê tông cốt thép, cọc ống thép, cọc H, thay mũ chụp theo tiết diện."
+    ],
+    [
+     "Trạm EP khác trạm P chỗ nào?",
+     "Trạm P chạy diesel Cummins 194 đến 239 kW, đi đâu cũng làm được. Trạm EP dùng mô tơ điện 75 đến 180 kW, cần nguồn điện tại chỗ."
+    ],
+    [
+     "Búa nào cho giàn LH85?",
+     "Tối đa HHP8. Muốn HHP10 đến HHP14 thì cần LH86 hoặc LH90."
+    ],
+    [
+     "Có hỗ trợ chọn mã theo địa chất không?",
+     "Có. Gửi kích thước cọc, độ sâu thiết kế và trụ địa chất SPT qua Zalo 0918 666 480."
+    ],
+    [
+     "Phụ tùng gồm gì?",
+     "Đệm giảm chấn, gioăng phớt xi lanh, mũ chụp cọc đặt theo đơn. Thiết bị nhập chính hãng kèm CO/CQ."
+    ],
+    [
+     "Có thể lấy nguồn từ giàn đóng cọc không?",
+     "Được nếu hệ thủy lực của giàn đủ lưu lượng và áp. Lưu lượng cần theo trạm tương ứng, từ 203 đến 493 lít/phút."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cỡ lớn hơn và giàn đi cùng",
+   "link": [
+    [
+     "/products/bua-dong-coc-thuy-luc-starke-hhp16-hhp35",
+     "Trên 210 kN.m",
+     "Búa thủy lực STARKE HHP16 – HHP35"
+    ],
+    [
+     "/products/gian-dong-coc-banh-xich-starke-lh65-lh145",
+     "Giàn mang búa",
+     "Giàn bánh xích STARKE LH65 – LH145"
+    ],
+    [
+     "/products/bua-dong-coc-diesel-starke-d8-d72",
+     "Không muốn trạm nguồn",
+     "Búa diesel STARKE D8 – D72"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-chon-bua-dong-coc-starke-theo-duong-kinh-coc",
+     "Theo đường kính cọc",
+     "Cách chọn búa STARKE"
+    ],
+    [
+     "/blogs/news/so-sanh-bua-dong-coc-thuy-luc-va-bua-diesel-starke",
+     "Hai loại búa",
+     "Búa thủy lực hay búa diesel"
+    ],
+    [
+     "/collections/bua-dong-coc-thuy-luc",
+     "Cả nhóm",
+     "Búa đóng cọc thủy lực"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Lô cọc của anh chị tiết diện bao nhiêu và đóng qua lớp đất nào?",
+   "phu": "Gửi bản vẽ cọc, trụ địa chất và thiết bị đang có. Chúng tôi đề xuất mã HHP cùng trạm nguồn.",
+   "ly_do": [
+    "STARKE chính hãng, có CO/CQ",
+    "Đối chiếu năng lượng búa với địa chất trước khi chốt",
+    "Gia công mũ chụp theo đúng cọc",
+    "Cung ứng đệm, gioăng phớt, hỗ trợ lắp đặt"
+   ],
+   "tags": "búa đóng cọc thủy lực HHP4 | HHP8 | HHP14 | trạm nguồn EP300 | cọc PHC",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

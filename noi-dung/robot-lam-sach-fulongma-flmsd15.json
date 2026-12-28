@@ -1,0 +1,335 @@
+{
+ "url": "/products/robot-lam-sach-fulongma-flmsd15",
+ "type": "product",
+ "id": "1074113521",
+ "breadcrumb": [
+  [
+   "/collections/xe-thu-gom-rac-dien",
+   "Xe thu gom rác điện"
+  ],
+  "Robot làm sạch Fulongma FLMSD15"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Máy quét hút không người lái, mức tự hành L4 theo hãng, pin LFP 11 kWh",
+   "so": [
+    [
+     "1.600",
+     "mm",
+     "Chiều rộng làm sạch"
+    ],
+    [
+     "6–8",
+     "giờ",
+     "Làm việc mỗi lần sạc"
+    ],
+    [
+     "180",
+     "lít",
+     "Thùng rác, kèm 160L nước"
+    ],
+    [
+     "1.000",
+     "kg",
+     "Khối lượng tối đa"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Robot làm sạch Fulongma FLMSD15</strong> quét và hút bụi, lá cây, giấy vụn, lon nhôm theo tuyến đã lập bản đồ, không cần người ngồi lái. Camera độ nét cao, LiDAR và radar giúp nó nhận người và vật cản.",
+    "Mức tự hành L4 là công bố của hãng. Robot chạy được tới đâu trên mặt bằng cụ thể phải khảo sát và chạy thử: dốc, rãnh, vật cản, sóng định vị và người qua lại đều ảnh hưởng."
+   ],
+   "ten_hop": "Đáng khảo sát khi",
+   "hop": [
+    "Quảng trường, đường nội bộ, công viên mặt phẳng",
+    "Tuyến quét lặp lại theo lịch, kể cả ban đêm",
+    "Có người giám sát và chỗ sạc"
+   ],
+   "ten_khong": "Chưa nên khi",
+   "khong": [
+    "Mặt đường hỏng, gồ ghề nặng",
+    "Hay ngập, mưa bão lớn",
+    "Lối chật, vật cản đổi vị trí liên tục"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Muốn chỉ đổ rác một lần mỗi ca, mỗi giờ thùng được nhận 22–30 lít",
+   "doan": [
+    "Thùng rác 180 lít, pin cho 6–8 giờ. Chia thùng cho số giờ:"
+   ],
+   "thanh": [
+    {
+     "so": 30,
+     "nhan": "30 lít mỗi giờ",
+     "chu": "ca 6 giờ"
+    },
+    {
+     "so": 22.5,
+     "nhan": "22,5 lít mỗi giờ",
+     "chu": "ca 8 giờ"
+    }
+   ],
+   "sau": [
+    "Khu có cây rụng lá nhiều có thể đầy thùng sau một hai tiếng, lúc đó chính điểm đổ rác chứ không phải pin quyết định lịch chạy. Trước khi đặt, gom thử lá và rác trên một đoạn tuyến rồi đo bằng bao đã biết dung tích."
+   ],
+   "nguon": "180 lít chia 6 và 8 giờ; chưa tính rác được nén hay rời."
+  },
+  {
+   "loai": "anh",
+   "h2": "Hình dáng máy",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0004-1k-minhhai_3ec983c2ed9f40939358e9f0a41a4f35.jpg",
+     "alt": "Robot làm sạch Fulongma FLMSD15 trong công viên, ảnh minh họa",
+     "h3": "Không có ghế lái",
+     "doan": "Khung gầm dạng ván trượt, thấp và gọn, dài 2,6 m, rộng 1,36 m. Người phụ trách theo dõi từ xa và can thiệp khi robot gặp tình huống lạ.",
+     "chu_thich": "Ảnh minh họa"
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0002-1k-minhhai__5__ae20a2168c4149da9b451a6fc3b04396.jpg",
+     "alt": "Nhìn ngang robot FLMSD15 với chổi quét trước, ảnh minh họa",
+     "h3": "Chổi gom, miệng hút",
+     "doan": "Chổi hai mặt đưa rác vào giữa, hút chân không đưa lên thùng. Vệt làm sạch 1,6 m rộng hơn thân máy, nên đo lối đi theo vệt chổi.",
+     "chu_thich": "Ảnh minh họa"
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Ba loại cảm biến làm gì",
+   "doan": [
+    "Camera nhìn hình, LiDAR đo khoảng cách bằng tia laser, radar dùng sóng vô tuyến. Radar và LiDAR bù cho camera khi chói nắng, sương nhẹ hay thiếu sáng.",
+    "Robot tự giảm tốc và dừng khi có người đi bộ. Cảm biến bám bụi thì nhìn kém, nên lau sạch trước mỗi ca. Vẫn cần người giám sát; không nên coi máy là an toàn tuyệt đối.",
+    "Tuyến quét phải lập bản đồ lần đầu. Đội kỹ thuật VietNhatCorp hỗ trợ cài đặt bản đồ và đào tạo người vận hành."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số FLMSD15",
+   "ten": "Fulongma FLMSD15",
+   "nhom": [
+    [
+     "THÂN MÁY",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "2.600 × 1.360 × 1.390 mm"
+      ],
+      [
+       "Khối lượng tối đa",
+       "1.000 kg"
+      ],
+      [
+       "Bán kính quay tối thiểu",
+       "2.000 mm"
+      ],
+      [
+       "Khung gầm",
+       "Dạng ván trượt"
+      ]
+     ]
+    ],
+    [
+     "PIN VÀ LÀM SẠCH",
+     [
+      [
+       "Pin",
+       "Lithium sắt photphat (LFP), 11 kWh"
+      ],
+      [
+       "Làm việc / sạc",
+       "6–8 giờ / 4–6 giờ"
+      ],
+      [
+       "Chiều rộng làm sạch",
+       "1.600 mm"
+      ],
+      [
+       "Tốc độ làm sạch",
+       "0–6 km/h"
+      ],
+      [
+       "Thùng rác / bình nước",
+       "180 lít / 160 lít"
+      ]
+     ]
+    ],
+    [
+     "TỰ HÀNH",
+     [
+      [
+       "Cấp độ",
+       "L4 theo hãng"
+      ],
+      [
+       "Cảm biến",
+       "Camera độ nét cao, LiDAR, radar"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Fulongma FLMSD15 tại VietNhatCorp. Số làm việc thực tế phụ thuộc mặt bằng."
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi sơ đồ khu cần quét. Chúng tôi hẹn khảo sát trước khi nói robot chạy được hay không.",
+   "zalo": "Đặt lịch khảo sát"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Một ngày đêm chia cho quét và sạc",
+   "doan": "Ca ngắn nhất ghi trong hồ sơ là 6 giờ, sạc 4–6 giờ:",
+   "thanh": [
+    {
+     "so": 8,
+     "nhan": "tới 8 giờ",
+     "chu": "quét một ca đầy pin"
+    },
+    {
+     "so": 6,
+     "nhan": "tới 6 giờ",
+     "chu": "sạc lâu nhất"
+    }
+   ],
+   "sau": [
+    "Một ca cộng một lần sạc hết khoảng 10 đến 14 giờ, nên lịch ngày và đêm có thể xếp được hai ca nếu chỗ sạc sẵn sàng và có người trực. Đổ 180 lít rác, châm 160 lít nước cũng cần người."
+   ],
+   "nguon": "Cộng từ thời gian làm việc và thời gian sạc công bố."
+  },
+  {
+   "loai": "the",
+   "h2": "Nơi robot có thể vào ca",
+   "the": [
+    [
+     "Quảng trường, phố đi bộ",
+     "Chạy lúc vắng, dừng khi người tới gần. Ban quản lý chọn khung giờ."
+    ],
+    [
+     "Nhà máy, kho vận",
+     "Trục đường nội bộ sạch, ít đổi bố cục là điều kiện thuận."
+    ],
+    [
+     "Bệnh viện, trường học",
+     "Chạy điện, không khói; cần tránh giờ tan tầm đông người."
+    ],
+    [
+     "Khu đô thị, resort",
+     "Quét đường dạo ban đêm, sáng ra đã sạch."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Máy tự lái không tự lo hết",
+   "muc": [
+    "Để robot chạy khi không ai trực để xử lý tình huống.",
+    "Đưa vào chỗ ngập, mưa lớn.",
+    "Cho hút dây, vải, gạch đá.",
+    "Đổi rào chắn, bãi đỗ trên tuyến mà không cập nhật bản đồ."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu trước khi khảo sát",
+   "cau": [
+    "Mặt bằng có phẳng, ổn định để lập bản đồ không?",
+    "Rác chủ yếu là bụi, lá, vỏ lon hay thứ lớn hơn 180 lít không gánh nổi?",
+    "Ai giám sát, ai đổ rác, trạm sạc đặt đâu?",
+    "Khu đó cho phép máy không người lái chạy lúc nào?"
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Lộ trình đưa robot vào một khu",
+   "doan": [
+    "Bước đầu là đi khảo sát: mặt đường, độ dốc, rãnh thoát, chỗ người hay tụ lại, chỗ đặt trạm sạc và thùng đổ rác. Đoạn nào không hợp thì khoanh ra để người quét tay.",
+    "Tiếp theo là lập bản đồ và chạy thử có người đi kèm, vào giờ vắng trước rồi mới tới giờ đông. Ghi lại số lần robot phải nhờ người can thiệp và số lần đầy thùng, đó là hai con số cho biết nó đỡ được bao nhiêu công.",
+    "Sau khi chạy chính thức, giao rõ một người phụ trách mỗi ca: lau camera và cảm biến, đổ 180 lít rác, châm nước vào bình 160 lít, cắm sạc. Máy không người lái vẫn cần người chủ."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Máy và xe điện khác",
+   "link": [
+    [
+     "/products/may-quet-duong-mini-fulongma-flmsd22c",
+     "Có người lái",
+     "Máy quét đường mini FLMSD22C"
+    ],
+    [
+     "/products/xe-van-dien-kim-long-gk48ev",
+     "Xe giao nhận điện",
+     "Xe van điện Kim Long GK48EV"
+    ],
+    [
+     "/products/may-xuc-dao-dien-xcmg-xe215ev",
+     "Máy công trường điện",
+     "Máy xúc đào điện XCMG XE215EV"
+    ],
+    [
+     "/pages/xe-tai-dien",
+     "Đọc về pin",
+     "Xe tải điện là gì"
+    ],
+    [
+     "/collections/xe-tai-dien-viet-nam",
+     "Danh mục",
+     "Xe tải điện VietNhatCorp"
+    ],
+    [
+     "/collections/xe-thu-gom-rac-dien",
+     "Cả nhóm xe",
+     "Xe thu gom rác chạy điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi về robot FLMSD15",
+   "cau": [
+    [
+     "Có cần người lái không?",
+     "Không có người ngồi lái. Vẫn cần nhân sự giám sát, đổ rác, sạc và vệ sinh cảm biến."
+    ],
+    [
+     "Quét được bao lâu một lần sạc?",
+     "6–8 giờ, sạc lại mất 4–6 giờ."
+    ],
+    [
+     "Thu được những gì?",
+     "Bụi mịn, lá cây, giấy vụn, lon nhôm và rác nhỏ trên mặt đường."
+    ],
+    [
+     "Mưa có chạy được không?",
+     "Hoạt động tốt nhất khi khô hoặc ẩm nhẹ; tránh mưa bão và ngập."
+    ],
+    [
+     "Quay đầu ở lối hẹp được không?",
+     "Bán kính quay tối thiểu 2 m, tức vòng quay rộng khoảng 4 m. Lối hẹp hơn cần khảo sát cách robot xử lý."
+    ],
+    [
+     "Được chạy trên đường công cộng không?",
+     "Đây là máy cho khu khép kín hoặc khu được cho phép. Muốn cho chạy ở phố đi bộ hay đường công cộng thì phải có văn bản cho phép của địa phương."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Khu anh chị muốn máy tự quét rộng bao nhiêu?",
+   "phu": "Sơ đồ, ảnh mặt đường và giờ được chạy là ba thứ cần cho buổi khảo sát.",
+   "ly_do": [
+    "Khảo sát mặt bằng trước khi báo cấu hình",
+    "Cài bản đồ và đào tạo người vận hành",
+    "CO/CQ theo đơn hàng",
+    "Hỗ trợ kỹ thuật, bảo dưỡng",
+    "Bảo hành chính hãng"
+   ],
+   "tags": "robot làm sạch fulongma flmsd15 | fulongma flmsd15 | robot quét đường tự động | robot vệ sinh đô thị | VietNhatCorp",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

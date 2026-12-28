@@ -1,0 +1,353 @@
+{
+ "url": "/products/xe-phun-rua-cao-ap-day-tay-va-m1",
+ "type": "product",
+ "id": "1078304282",
+ "breadcrumb": [
+  [
+   "/collections/xe-thu-gom-rac-dien",
+   "Xe thu gom rác điện"
+  ],
+  "Xe phun rửa cao áp đẩy tay 300L và M1 500L"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Hai cỡ xe rửa điện: đẩy tay 300 lít luồn lối nhỏ, ba bánh M1 500 lít chạy đoạn dài",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-rua-cao-ap-day-tay-300l-mingma_d99295f327ea43cf8aea5a34fe600bb4.jpg",
+    "alt": "Xe phun rửa cao áp đẩy tay 300L Mingma"
+   },
+   "so": [
+    [
+     "300",
+     "lít",
+     "Bồn bản đẩy tay"
+    ],
+    [
+     "500",
+     "lít",
+     "Bồn bản M1 ba bánh"
+    ],
+    [
+     "160",
+     "kg",
+     "Áp phun với bơm điện 3.000W"
+    ],
+    [
+     "80",
+     "mesh",
+     "Lưới lọc trước bơm"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe phun rửa cao áp đẩy tay 300L &amp; M1 500L Mingma</strong> là hai máy khác nhau chung một trang. Bản đẩy tay chở 300 lít, rộng 690 mm, mô tơ 500W đỡ sức khi di chuyển. Bản M1 là xe ba bánh có tay lái, chở 500 lít, mô tơ 1.200W.",
+    "Cả hai mang theo nước và cuộn ống, nên công nhân không phải kéo dây từ nhà ra vỉa hè. Chọn máy theo lối đi trước, rồi mới tới lượng nước."
+   ],
+   "ten_hop": "Nên xem khi",
+   "hop": [
+    "Rửa vỉa hè, khu chợ, trạm tập kết rác",
+    "Tẩy rêu mốc sân vườn, lối lát đá",
+    "Rửa máy móc, bãi xe trong nhà xưởng"
+   ],
+   "ten_khong": "Chọn máy khác khi",
+   "khong": [
+    "Cần bồn 800 lít hoặc bơm tới 5.500W",
+    "Phải rửa đường dài suốt ngày",
+    "Nguồn nước còn lẫn rác thô chưa lọc"
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Đẩy tay hay M1: đặt cạnh nhau",
+   "ten": "Hai máy, hai bộ số",
+   "cot": [
+    "Mục",
+    "Đẩy tay",
+    "M1 ba bánh"
+   ],
+   "hang": [
+    [
+     "Bồn nước",
+     "300 lít",
+     "500 lít"
+    ],
+    [
+     "Dài",
+     "1.400 mm",
+     "2.850 mm"
+    ],
+    [
+     "Rộng",
+     "690 mm",
+     "1.000 mm"
+    ],
+    [
+     "Cao",
+     "1.150 mm",
+     "1.440 mm"
+    ],
+    [
+     "Mô tơ di chuyển",
+     "500W",
+     "1.200W"
+    ],
+    [
+     "Bơm điện",
+     "1.500W / 3.000W",
+     "1.500 / 3.000 / 4.000W"
+    ],
+    [
+     "Ống tự thu",
+     "10 m",
+     "10 hoặc 15 m"
+    ],
+    [
+     "Lốp",
+     "2.5-0.4 / 4.1*3.5",
+     "Trước 3.75-12, sau 4.00-12"
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Mingma tại VietNhatCorp. M1 còn có tùy chọn bơm chạy máy xăng Honda 390 hoặc Lifan.",
+   "sau": "Bản đẩy tay chỉ dài bằng khoảng nửa M1 và hẹp hơn 31 cm. Đổi lại, nó chứa ít hơn 200 lít và phải lấy nước dày hơn."
+  },
+  {
+   "loai": "tim",
+   "h2": "Ống dài thêm 5 mét, vòng với tới rộng gấp 2,25 lần",
+   "doan": [
+    "Đỗ xe một chỗ, công nhân kéo ống đi quanh. Diện tích nằm trong tầm ống, tính theo hình tròn:"
+   ],
+   "thanh": [
+    {
+     "so": 707,
+     "nhan": "khoảng 707 m²",
+     "chu": "ống 15 m, có ở bản M1"
+    },
+    {
+     "so": 314,
+     "nhan": "khoảng 314 m²",
+     "chu": "ống 10 m, bản đẩy tay hoặc M1"
+    }
+   ],
+   "sau": [
+    "Đây là số trên giấy. Tường, gốc cây, xe đỗ sẽ cắt bớt vòng tròn, và 300–500 lít nước có thể hết trước khi rửa kín chừng đó mặt sân. Nhưng nếu khu rửa rộng mà khó đánh xe vào, hãy chọn ống 15 m ngay từ lúc đặt."
+   ],
+   "nguon": "Diện tích = 3,14 × chiều dài ống bình phương."
+  },
+  {
+   "loai": "anh",
+   "h2": "Bản M1 ngoài thực tế",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-rua-cao-ap-3-banh-m1-500l_a37d979e3ce44cc3a156f48c879f8e2c.jpg",
+     "alt": "Xe phun rửa cao áp ba bánh M1 500L Mingma",
+     "h3": "Ba bánh, có tay lái",
+     "doan": "Người vận hành lái tới điểm rửa rồi xuống cầm súng. Vòi phun đối xứng phía trước dùng khi muốn làm ướt, đẩy bụi trên mặt đường."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-rua-cao-ap-m1-500l-goc-nghieng_595e10f34a7944ce9682ae16a553e2b9.jpg",
+     "alt": "M1 500L nhìn góc nghiêng thấy bồn và cuộn ống",
+     "h3": "Bồn, cuộn ống và các cửa nước",
+     "doan": "Bồn bản M1 có cửa cấp, cửa xả, cửa tràn và cửa xem mực nước. Cuộn ống loại tải nặng có hai tay đỡ để thu dây."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Lấy nước và giữ đầu bơm",
+   "doan": [
+    "Xe có đầu nối trụ cứu hỏa D65, ngoài cửa cấp lớn trên bồn. Khu nào có họng nước gần tuyến rửa thì một ca đỡ mất nhiều phút đứng chờ.",
+    "Bộ lọc 80 mesh để lộ ra ngoài, nhìn là biết có cặn, tháo rửa được. Cặn lọt vào đầu bơm làm mòn phớt, nên rửa lọc cần thành việc hằng ngày.",
+    "Súng phun có các góc 0°, 15°, 25° và 40°. Vết dầu khô, rêu bám thì dùng góc hẹp. Sơn tường, biển báo thì mở góc rộng và lùi xa."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Cho chúng tôi biết lối hẹp nhất và chỗ lấy nước, sẽ rõ nên lấy bản đẩy tay hay M1.",
+   "zalo": "Hỏi cỡ bồn phù hợp"
+  },
+  {
+   "loai": "bang",
+   "h2": "Phần dùng chung và giới hạn kỹ thuật",
+   "ten": "Xe phun rửa Mingma 300L và M1",
+   "nhom": [
+    [
+     "PHUN RỬA",
+     [
+      [
+       "Áp phun",
+       "130 kg (bơm 1.500W), 160 kg (bơm 3.000W)"
+      ],
+      [
+       "Góc súng",
+       "0°, 15°, 25°, 40°"
+      ],
+      [
+       "Vòi trước",
+       "Phun đối xứng"
+      ],
+      [
+       "Lọc nước",
+       "80 mesh"
+      ],
+      [
+       "Tiếp nước",
+       "Cửa trên bồn, đầu nối trụ D65"
+      ]
+     ]
+    ],
+    [
+     "VẬN HÀNH",
+     [
+      [
+       "Leo dốc",
+       "Tối đa 15°"
+      ],
+      [
+       "Thời gian làm việc",
+       "Tối đa 3–4 giờ mỗi lần sạc"
+      ],
+      [
+       "Vỏ",
+       "Thép mạ kẽm, sơn sấy nhiệt"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Mingma tại VietNhatCorp."
+  },
+  {
+   "loai": "the",
+   "h2": "Máy nào cho khu nào",
+   "the": [
+    [
+     "Chợ dân sinh, trạm rác",
+     "Xịt nước rỉ rác trên nền bê tông cuối buổi. Lối giữa sạp hẹp thì lấy bản đẩy tay."
+    ],
+    [
+     "Vỉa hè, quảng trường",
+     "Tẩy bùn đất, rêu. Đoạn dài nên dùng M1 để khỏi đẩy bộ."
+    ],
+    [
+     "Nhà xưởng, bãi xe",
+     "Rửa dầu mỡ sàn sản xuất, rửa máy. Phải có rãnh thoát nước."
+    ],
+    [
+     "Công viên, khu du lịch",
+     "Lối lát đá, ghế công cộng. Hạ áp và mở góc để không bong mạch vữa."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Tia 160 kg không phải vòi tưới",
+   "muc": [
+    "Không chĩa súng vào người, con vật, tủ điện hay ổ cắm.",
+    "Đừng để bơm chạy khi bồn đã cạn.",
+    "Không đổ nước còn lẫn rác thô vào bồn.",
+    "Nền trơn sau rửa phải có người báo cho người đi bộ."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu trước khi chọn máy",
+   "cau": [
+    "Lối hẹp nhất có đủ cho máy rộng 690 mm hay 1.000 mm?",
+    "Cần bơm điện, hay bơm máy xăng Honda 390 chạy độc lập?",
+    "Gần khu rửa có trụ D65 hoặc vòi cấp lớn không?",
+    "Nước rửa xong sẽ chảy đi đâu?"
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Hết ca thì làm gì với máy",
+   "doan": [
+    "Xả hết nước còn trong bồn qua cửa xả, nhất là khi vừa lấy nước ao, nước giếng. Nước đọng nhiều ngày sinh cặn và rong, buổi sau cặn đó đi thẳng vào lưới lọc.",
+    "Thu ống về cuộn khi ống đã hết áp, bóp súng một lần cho xả hết nước trong dây. Nhìn dọc ống tìm chỗ phồng, chỗ cạ mòn trước khi cất.",
+    "Sạc ngay sau ca. Máy chỉ chạy tối đa 3–4 giờ một lần sạc, nên để bình cạn qua đêm thì sáng hôm sau mất buổi rửa. Xe dùng bơm máy xăng thì bơm chạy bằng xăng, còn phần di chuyển vẫn phải lo sạc điện."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xe rửa cỡ khác và bài nên đọc",
+   "link": [
+    [
+     "/products/xe-rua-ap-luc-cao-dien-m2-m3",
+     "Bồn 500 hoặc 800 lít",
+     "Xe phun rửa cao áp M2/M3"
+    ],
+    [
+     "/products/xe-dien-bon-banh-phun-rua-cao-ap",
+     "Bốn bánh, có cabin",
+     "Xe điện 4 bánh phun rửa cao áp"
+    ],
+    [
+     "/blogs/news/so-sanh-xe-thu-gom-rac-dien-va-xang-nen-mua-gi-2026",
+     "Tính tiền vận hành",
+     "So sánh xe thu gom rác điện và xe xăng"
+    ],
+    [
+     "/blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong",
+     "Giấy tờ lưu hành",
+     "Xe điện thu gom rác có cần đăng ký biển số không?"
+    ],
+    [
+     "/pages/xe-dien-3-banh",
+     "Đọc tổng quan",
+     "Xe điện 3 bánh Mingma"
+    ],
+    [
+     "/collections/xe-thu-gom-rac-dien",
+     "Cả nhóm xe",
+     "Xe thu gom rác chạy điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi về hai máy rửa này",
+   "cau": [
+    [
+     "Bản đẩy tay có phải đẩy bằng sức người hoàn toàn?",
+     "Không hẳn. Máy có mô tơ 500W hỗ trợ di chuyển, người vẫn đi bộ điều khiển, dốc tối đa 15°."
+    ],
+    [
+     "M1 lắp bơm gì?",
+     "Có lựa chọn bơm AR đi với động cơ Honda 390, hoặc bơm Trung Quốc với máy Lifan; bơm điện từ 1.500 đến 4.000W."
+    ],
+    [
+     "Một lần sạc rửa được bao lâu?",
+     "Tối đa 3–4 giờ. Ca dài hơn thì phải tính giờ sạc bù."
+    ],
+    [
+     "Ống dài bao nhiêu?",
+     "Bản đẩy tay dùng cuộn 10 m. M1 chọn 10 hoặc 15 m."
+    ],
+    [
+     "Đưa ra đường phố được không?",
+     "Đẩy ra vỉa hè để rửa thì xin phép phường. M1 có tay lái và chạy bằng mô tơ, muốn đi chung làn với xe cộ phải hỏi cơ quan đăng ký xe trước khi mua."
+    ],
+    [
+     "Bảo hành thế nào?",
+     "Bảo hành chính hãng, có phụ tùng thay thế. Thời hạn từng hạng mục ghi trong báo giá."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Khu cần rửa rộng bao nhiêu, lối vào hẹp nhất mấy mét?",
+   "phu": "Gửi ảnh mặt nền và chỗ lấy nước, chúng tôi đề xuất cỡ bồn, bơm và độ dài ống.",
+   "ly_do": [
+    "Hai cỡ: đẩy tay 300 lít, M1 500 lít",
+    "Chọn bơm điện hoặc bơm máy xăng",
+    "CO/CQ theo đơn hàng",
+    "Hướng dẫn vận hành, bảo dưỡng tận nơi",
+    "Bảo hành chính hãng, có phụ tùng"
+   ],
+   "tags": "xe phun rửa cao áp đẩy tay | xe phun rửa m1 500l | xe điện rửa đường mingma | xe xịt rửa vỉa hè | xe cao áp 300l",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

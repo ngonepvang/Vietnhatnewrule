@@ -185,3 +185,15 @@ Cẩu cũ, lô 64 (28/12, tối), cần chủ web:
 - RK250-2 đời 1991: thiếu chiều dài cần, kích thước, bảng tải. RK450: tem ghi RK450 hay RK450-2.
 - Maeda LC785: giá 650 triệu còn đúng không, bề ngang thật (catalogue 2,35 m, bài cũ 2,84 m).
 - Nên gỡ khỏi thư viện ZAT2000: ảnh đuôi __3__ là xe ZAT4000V 6 trục.
+
+Nâng người, STARKE nhỏ, xe điện vệ sinh, phụ tùng, cẩu tháp (28/12, đêm):
+- Staria cứu thương: bài cũ ghi máy xăng 3.5 là 240 HP, 32 kg.m, bình 85 lít. Bản xăng hãng công bố 272 HP, 331 Nm. Bộ số cũ giống bản chạy LPG. Cần hồ sơ xe để chốt, bài mới đã soạn trong noi-dung/.
+- Xe hút tro bay: trang đang ẩn. Bài mới đã soạn. Hiện lại hay bỏ hẳn? Bài cũ có giá "từ 1,2 tỷ" của mẫu giả, đã bỏ.
+- Tạm bỏ tên khách chưa xác nhận: Thủy điện Thác Mơ (xe nâng người 20m Socage), Công ty TNHH Thương Mại An Phú, Nghệ An (rọ thép). Khách thật thì báo để đưa lại.
+- XCMG nâng người 15m: thiếu mã xe, bán kính, biểu đồ tầm với; 15 m là chiều cao sàn hay chiều cao làm việc.
+- Socage 14m: ảnh ghép trông như cần gấp khúc, bài cũ ghi cần ống lồng.
+- Xe điện chở 6–8 thùng: tải tối đa của bửng. Xe tự đổ 1800L: tải trọng cho phép. Xe 500L: lòng thùng tính ra 768 lít.
+- Bơm Hyva, PTO Hino: bảng giá PTO theo USD (500–1.500) là của bài cũ, còn đúng không. PTO: mã MYY5S trên bảng ảnh cần xác nhận.
+- Phụ tùng Soosan: ô giá đang 18.000.000 và 40.000.000 đ, có để "Liên hệ" không.
+- Rọ thép: giá tham khảo khoảng 25.000.000 đ giữ theo bài cũ.
+- Cẩu tháp D800-42: slug ghi d800-43, bảng tốc độ nâng của bài cũ ghi nhãn chế độ lặp.
