@@ -33,6 +33,7 @@ Ghép: BASE + tên file. Tên file phải khớp tuyệt đối, sai 1 ký tự 
 | `mrtu-v6.5-dongyang.md` | Bản con 6.5 — cụm xe tải gắn cẩu Dongyang: site map · slug · mã model · registry | `~~6.5` |
 | `mrtu-v6.6-cau-cu.md` | Bản con 6.6 — cụm cẩu cũ (cẩu bánh lốp · cẩu địa hình · cẩu bánh xích đã qua sử dụng): site map · slug · mã model · registry | `~~6.6` |
 | `SKILL_Xe_Cuu_Hoa_Sitemap.md` | Sitemap cụm xe cứu hoả | `—` |
+| `SKILL_May_Xuc_LiuGong_Sitemap.md` | Sitemap cụm máy xúc đào LiuGong (22–81 tấn), tách khỏi cụm cẩu lốp LiuGong | `—` |
 
 Tất cả file markdown đều mang đuôi `.md`; `phan-vai-url.csv`, `bo_tu_khoa_xe_tai_gan_cau.csv`, `mau-product.html` và `kiem_tra.py` giữ đúng đuôi của mình. Không tự suy ra tên file ngoài bảng này.
 
