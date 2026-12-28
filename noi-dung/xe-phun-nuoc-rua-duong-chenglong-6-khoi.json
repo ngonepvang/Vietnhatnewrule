@@ -1,0 +1,402 @@
+{
+ "url": "/products/xe-phun-nuoc-rua-duong-chenglong-6-khoi",
+ "type": "product",
+ "id": "1078634216",
+ "breadcrumb": [
+  [
+   "/collections/xe-mt",
+   "Xe môi trường"
+  ],
+  [
+   "/collections/xe-phun-nuoc-rua-duong",
+   "Xe phun nước rửa đường"
+  ],
+  "Chenglong 6 khối L3 WLW5080GSSLZ"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-nuoc-rua-duong-chenglong-6-khoi-2_17a7122c924c459da6d983c479fda284.jpg",
+    "alt": "Đuôi xe phun nước rửa đường Chenglong 6 khối L3 với sàn đứng, súng phun và cản sau phản quang"
+   },
+   "cau": "Số 1 bò khoảng 6 km/h mà máy vẫn đủ lực quay bơm",
+   "so": [
+    [
+     "6.100",
+     "lít",
+     "Nước được chở"
+    ],
+    [
+     "8",
+     "số tiến",
+     "Hộp số 8JS75TC, 2 tầng"
+    ],
+    [
+     "550",
+     "Nm",
+     "Từ 1.300 vòng/phút"
+    ],
+    [
+     "7,18",
+     "m",
+     "Dài toàn xe"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe phun nước rửa đường Chenglong 6 khối L3</strong> có mã WLW5080GSSLZ, bồn 6,1 m³, máy Yuchai 160HP Euro 5. Howo 5,5 khối và Isuzu 5 khối dùng hộp 6 số, chiếc này có 8 số chia hai tầng.",
+    "Với xe chở hàng, thêm hai số không quan trọng lắm. Với xe rửa đường thì khác, vì phần lớn thời gian xe đi chậm hơn người chạy bộ mà bơm vẫn phải quay đủ vòng."
+   ],
+   "ten_hop": "Mua là dùng hết",
+   "ten_khong": "Mua là thiếu hoặc thừa",
+   "hop": [
+    "Rửa đường bẩn, bùn khô, phải đi thật chậm",
+    "Đường huyện, đường khu công nghiệp có dốc ngắn",
+    "Đội xe đang dùng Chenglong, chung phụ tùng"
+   ],
+   "khong": [
+    "Công trường lớn cần 14 khối trở lên",
+    "Ca lái dài cả ngày: ghế cố định, cabin lật bằng tay",
+    "Chỉ tưới bồn hoa quanh cơ quan, xe nhỏ hơn là đủ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Số thấp nhất và số cao nhất cách nhau hơn 9 lần",
+   "doan": [
+    "Máy mạnh nhất về lực kéo từ 1.300 tới 1.800 vòng/phút. Giữ ga ở 1.300 vòng, xe đi nhanh hay chậm là do số đang gài:"
+   ],
+   "thanh": [
+    {
+     "so": 55.5,
+     "nhan": "khoảng 55 km/h",
+     "chu": "số cao nhất, tỷ số 0,79"
+    },
+    {
+     "so": 6,
+     "nhan": "khoảng 6 km/h",
+     "chu": "số 1, tỷ số 7,34"
+    }
+   ],
+   "sau": [
+    "6 km/h là tốc độ đi bộ nhanh. Lái nhả hẳn côn, đặt chân lên sàn, xe tự bò đều và bơm giữ một áp. Xe thiếu số thấp thì phải đạp nửa côn, lá côn nóng và mòn sớm.",
+    "Cuối ca, lên tầng nhanh để về bãi. Cùng một mức ga, xe chạy nhanh gấp chín lần."
+   ],
+   "nguon": "Tính từ tốc độ lớn nhất 111 km/h, giả định ở 2.600 vòng/phút, số cao nhất: 111 × 1.300 ÷ 2.600 = 55,5; nhân 0,79 ÷ 7,34 = 6,0. Số ước lượng, thực tế đổi theo cỡ lốp và độ mòn."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Đi chậm lại thì mỗi mét đường được bao nhiêu nước?",
+   "doan": "Bơm đẩy 40 m³/h, tức 667 lít mỗi phút. Rửa một làn rộng 3,5 m, lượng nước rải xuống đổi theo tốc độ:",
+   "ten": "Lượng nước theo tốc độ xe, bơm 40 m³/h",
+   "cot": [
+    "Tốc độ",
+    "Mỗi mét dài",
+    "Mỗi mét vuông",
+    "Dùng khi"
+   ],
+   "hang": [
+    [
+     "6 km/h",
+     "6,7 lít",
+     "1,9 lít",
+     "Bùn khô bám cứng"
+    ],
+    [
+     "8 km/h",
+     "5,0 lít",
+     "1,4 lít",
+     "Đất cát rơi vãi"
+    ],
+    [
+     "10 km/h",
+     "4,0 lít",
+     "1,1 lít",
+     "Bụi mặt đường"
+    ],
+    [
+     "12 km/h",
+     "3,3 lít",
+     "1,0 lít",
+     "Làm ẩm, giảm nóng"
+    ]
+   ],
+   "nguon": "Phép chia: 40.000 lít mỗi giờ cho quãng đường mỗi giờ, làn 3,5 m. Tính khi bơm chạy đủ lưu lượng và nước không văng ra ngoài làn.",
+   "sau": [
+    "Cột cuối chỉ là gợi ý để bắt đầu. Ngày đầu nhận xe, lấy một đoạn đường 200 m chạy thử hai tốc độ rồi so vết bẩn còn lại, sẽ ra tốc độ hợp với tuyến mình. Ở mức 6 km/h, bồn 6.100 lít cạn sau khoảng 9 phút, đi được chừng 900 m."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Đường bẩn vì bùn hay vì bụi? Gửi một tấm ảnh mặt đường, chúng tôi gợi ý tốc độ và số bồn mỗi ca.",
+   "zalo": "Gửi ảnh mặt đường"
+  },
+  {
+   "loai": "chu",
+   "h2": "Phanh hơi trên xe 11 tấn",
+   "doan": [
+    "Isuzu 5 khối dùng phanh dầu trợ lực. Chiếc này dùng khí nén hai dòng và có lốc kê: mất hơi thì lò xo tự ép phanh bánh sau lại, xe đứng yên.",
+    "Đánh đổi là phải chờ đủ hơi mới chạy được, sáng ra nổ máy vài phút. Nước đọng trong bình hơi cũng phải xả thường xuyên, nhất là xe làm việc quanh năm với nước.",
+    "Khung thang dập nguội 231 mm, thép 6 mm, nhíp lá loại 9+5, góc ổn định ngang 35,5°. Con số góc này đo trên bàn nghiêng, ra đường có gió và nước dồn thì đừng thử tới gần."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số chi tiết WLW5080GSSLZ",
+   "ten": "Chenglong L3 bồn 6,1 m³, 4×2, Euro 5",
+   "nhom": [
+    [
+     "MÁY VÀ TRUYỀN ĐỘNG",
+     [
+      [
+       "Động cơ",
+       "Yuchai YC4S160-50, 4 xi lanh thẳng hàng, phun dầu điện tử Bosch, SCR"
+      ],
+      [
+       "Dung tích, tỷ số nén",
+       "3.767 cm³; 17,5:1"
+      ],
+      [
+       "Công suất",
+       "160HP (118 kW) tại 2.600 vòng/phút"
+      ],
+      [
+       "Mô-men",
+       "550 Nm tại 1.300–1.800 vòng/phút"
+      ],
+      [
+       "Ly hợp",
+       "Đĩa đơn khô φ350"
+      ],
+      [
+       "Hộp số",
+       "8JS75TC, 8 số tiến, 2 số lùi, đồng tốc, tỷ số 7,34 tới 0,79"
+      ],
+      [
+       "Cầu trước / sau",
+       "LQ30, 5 tấn / LQ24, 10 tấn, tỷ số 4,875"
+      ],
+      [
+       "Phanh",
+       "Tang trống, khí nén 2 dòng, lốc kê"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG, KÍCH THƯỚC",
+     [
+      [
+       "Khối lượng bản thân",
+       "4.810 kg"
+      ],
+      [
+       "Tải cho phép",
+       "6.100 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "11.200 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "7.180 × 2.300 × 2.700 mm"
+      ],
+      [
+       "Chiều dài cơ sở",
+       "3.800 mm"
+      ],
+      [
+       "Vết bánh trước / sau",
+       "1.794 / 1.804 mm"
+      ],
+      [
+       "Khoảng sáng gầm",
+       "200 mm"
+      ],
+      [
+       "Lốp",
+       "8.25R16LT-18PR"
+      ],
+      [
+       "Tốc độ, leo dốc lớn nhất",
+       "111 km/h; 29%"
+      ],
+      [
+       "Bình dầu, ắc quy",
+       "120 lít; 2 × 12V 90Ah"
+      ]
+     ]
+    ],
+    [
+     "BỒN VÀ BƠM",
+     [
+      [
+       "Dung tích",
+       "6,1 m³"
+      ],
+      [
+       "Kích thước bồn",
+       "4.050 × 1.800 × 1.080 mm"
+      ],
+      [
+       "Vật liệu",
+       "Thép dày 5 mm, 1 khoang có vách ngăn hở"
+      ],
+      [
+       "Bơm",
+       "9,25 kW, 40 m³/h, 0,6 MPa, cột áp 50 m, 1.450 vòng/phút, tự mồi"
+      ],
+      [
+       "Đầu phun",
+       "2 súng trước chỉnh góc, 4 bép sau, 1 súng cao áp trên sàn đứng"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: bảng Specification WLW5080GSSLZ và hồ sơ Chenglong L3 Euro 5.",
+   "sau": [
+    "Cộng xe, nước và ba người: 4.810 + 6.100 + 195 = 11.105 kg, còn dư 95 kg so với 11.200 kg. Phần dư đủ cho vòi, chõ lọc và bộ đồ nghề."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn kiểu đường, bốn cách gài số",
+   "the": [
+    [
+     "Phố có xe rơi đất",
+     "Tầng chậm, số 1 hoặc 2. Hai súng trước chúc thấp, đẩy bùn về một phía mép đường."
+    ],
+    [
+     "Đường liên huyện",
+     "Chạy tầng nhanh giữa hai xã, tới đoạn cần rửa mới đổi tầng và mở bơm."
+    ],
+    [
+     "Sân bãi vật liệu",
+     "Phun đầu ca, trước khi xe xúc vào. Mở bốn bép sau, xe lùi dần ra cổng."
+    ],
+    [
+     "Công viên, cây xanh",
+     "Súng trên sàn tưới tán. Xe đứng yên thì về số không, giữ ga đều cho bơm."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn phép thử cho hộp số và bơm",
+   "cau": [
+    "Gài số 1 tầng chậm, nhả côn, bỏ chân ga: xe có tự bò đều hay giật cục?",
+    "Đồng hồ áp nước có tụt khi chuyển từ số 1 sang số 2 không?",
+    "Mở riêng 2 súng trước, rồi riêng 4 bép sau: nước có ra đều các bên không?",
+    "Tắt máy, đạp phanh mấy lần: kim áp suất hơi xuống nhanh hay chậm?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Cách làm hỏng một hộp số tốt",
+   "muc": [
+    "Gạt cần đổi tầng khi xe đang chạy nhanh. Bộ đồng tốc mòn trước tiên.",
+    "Rà côn để đi chậm trong khi còn số thấp chưa dùng.",
+    "Đóng PTO khi côn chưa cắt hết. Răng va nhau, nghe tiếng rít là đã mẻ.",
+    "Để lốp 8.25R16 non hơi khi chở đầy. Lốp nóng, nổ ở mặt đường xấu."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chenglong 6 khối: hỏi gì đáp nấy",
+   "cau": [
+    [
+     "Tên gọi 6 khối, thật ra bao nhiêu?",
+     "6,1 khối, tức 6.100 lít. Tải cho phép trên hồ sơ là 6.100 kg."
+    ],
+    [
+     "Đường hẹp thì lấy bản 6 hay bản 8 khối?",
+     "Bản 6 khối. Xe rộng 2,3 m và dài 7,18 m, còn bản 8 khối rộng 2,5 m và dài 8,95 m."
+    ],
+    [
+     "Xe tự hút nước ao được không?",
+     "Được, bơm tự mồi và hút lẫn đẩy. Hút đầy bồn khoảng 9 phút khi bơm đủ 40 m³/h. Nhớ có chõ lọc ở đầu ống."
+    ],
+    [
+     "Euro 5 thì có phải châm AdBlue không?",
+     "Có. Máy dùng SCR nên cần dung dịch này, bỏ quên là xe báo lỗi khí thải."
+    ],
+    [
+     "Chạy ca tám tiếng có mệt không?",
+     "Ghế lái cố định và cabin lật cơ, không êm bằng dòng H5. Ca ngắn thì ổn, ca dài nên bố trí hai lái thay nhau."
+    ],
+    [
+     "Bằng lái, vay vốn, đăng ký thế nào?",
+     "Lái cần bằng C vì tổng tải 11,2 tấn. Khoản vay thường 70–80% giá xe, trả trong tối đa 60 tháng, tùy hồ sơ. Làm biển và đăng kiểm trọn gói mất chừng 7–15 ngày. Hỏi giá qua 0918 666 480."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Lên cỡ hoặc đọc thêm",
+   "link": [
+    [
+     "/products/xe-phun-nuoc-rua-duong-chenglong-8-khoi",
+     "Cùng máy, thêm 1.900 lít",
+     "Xe phun nước Chenglong 8 khối L3"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-chenglong-9-khoi",
+     "Máy 6 xi lanh",
+     "Xe phun nước Chenglong 9 khối M3"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-chenglong-14-khoi",
+     "Cabin H5, 3 chân",
+     "Xe phun nước Chenglong 14 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-17-khoi-chenglong",
+     "Đại lộ, cao tốc",
+     "Xe phun nước Chenglong 17 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-howo-5-5-khoi",
+     "Thấp hơn, có ABS",
+     "Xe phun nước Howo 5,5 khối"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-tuoi-nuoc-rua-duong-va-kinh-nghiem-chon",
+     "Chọn theo việc",
+     "Kinh nghiệm chọn xe tưới nước"
+    ],
+    [
+     "/blogs/news/cau-tao-bom-nuoc-bep-phun-sung-phun-xe-rua-duong",
+     "Chăm bơm và bép",
+     "Cấu tạo bơm, bép phun, súng phun"
+    ],
+    [
+     "/pages/xe-tuoi-nuoc-rua-duong",
+     "Kiến thức chung",
+     "Cẩm nang xe tưới nước rửa đường"
+    ],
+    [
+     "/collections/xe-phun-nuoc-rua-duong",
+     "Mọi dung tích",
+     "Danh mục xe phun nước rửa đường"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Anh chị rửa bùn hay chỉ dập bụi?",
+   "phu": "Nói loại đường và số cây số mỗi ca. Chúng tôi tính tốc độ, số bồn, rồi mới bàn cỡ xe.",
+   "ly_do": [
+    "Gửi bảng thông số gốc và giấy chứng nhận trước khi ký",
+    "CO/CQ, hồ sơ đăng kiểm đầy đủ",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Kèm lái tập đổi tầng số, đóng PTO khi bàn giao"
+   ],
+   "tags": "xe phun nước rửa đường Chenglong 6 khối L3 | WLW5080GSSLZ | hộp số 8JS75TC | xe tưới nước 6,1 khối",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

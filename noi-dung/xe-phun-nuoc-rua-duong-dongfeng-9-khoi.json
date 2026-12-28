@@ -1,0 +1,404 @@
+{
+ "url": "/products/xe-phun-nuoc-rua-duong-dongfeng-9-khoi",
+ "type": "product",
+ "id": "1078634144",
+ "breadcrumb": [
+  [
+   "/collections/xe-mt",
+   "Xe môi trường"
+  ],
+  [
+   "/collections/xe-phun-nuoc-rua-duong",
+   "Xe phun nước rửa đường"
+  ],
+  "Dongfeng 9 khối 260HP YFY5182GPSE6"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-nuoc-rua-duong-dongfeng-9-khoi-2_4914fd46be424085bceb9eff652721a4.jpg",
+    "alt": "Xe phun nước rửa đường Dongfeng 9 khối nhìn từ phía sau, bồn trắng xanh, sàn đứng và súng phun"
+   },
+   "cau": "Bơm chạy hết công suất, máy vẫn còn 168 kW để kéo xe",
+   "so": [
+    [
+     "260",
+     "HP",
+     "Máy 4,75 lít, Euro VI"
+    ],
+    [
+     "9.000",
+     "lít",
+     "Nước theo giấy chứng nhận"
+    ],
+    [
+     "90",
+     "m",
+     "Cột áp của bơm"
+    ],
+    [
+     "8,09",
+     "m",
+     "Dài toàn xe"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe phun nước rửa đường Dongfeng 9 khối 260HP</strong> tên thương mại YFY5182GPSE6, sản xuất 2026, máy DDi47E260-60 Euro VI. Đây là xe 2 chân mạnh nhất trong nhóm 9 khối chúng tôi bán.",
+    "Mua xe này là mua sức kéo và áp nước. Bồn vẫn 9.000 lít như các xe cùng cỡ, đừng mong chở được thêm."
+   ],
+   "ten_hop": "Tiền bỏ ra có ích",
+   "ten_khong": "Tiền bỏ ra thừa",
+   "hop": [
+    "Tuyến nhiều cầu vượt, dốc dài, phải vừa đi vừa phun",
+    "Bùn đất khô cứng cần tia nước mạnh",
+    "Hồ sơ thầu đòi đủ 9 m³ và Euro VI"
+   ],
+   "khong": [
+    "Đường bằng, chỉ tưới cây và làm ẩm",
+    "Nơi khó mua dầu sạch, AdBlue",
+    "Muốn đóng mở van bằng nút trong cabin"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Vừa phun vừa leo dốc, còn lại bao nhiêu sức?",
+   "doan": [
+    "Máy xe phun nước nuôi hai việc cùng lúc: quay bơm và kéo bánh. Đặt bản 260HP đang bơm hết cỡ cạnh bản Dongfeng Captain 180HP chưa bật bơm:"
+   ],
+   "thanh": [
+    {
+     "so": 168.5,
+     "nhan": "168,5 kW",
+     "chu": "bản 260HP, đã trừ 22,5 kW cho bơm"
+    },
+    {
+     "so": 132,
+     "nhan": "132 kW",
+     "chu": "Captain 180HP, bơm đang tắt"
+    }
+   ],
+   "sau": [
+    "Đang phun hết cỡ, xe này vẫn dư sức hơn Captain lúc không phun. Nhờ vậy rửa dốc cầu vượt không phải tắt nước giữa chừng để lấy đà.",
+    "Tuyến bằng phẳng thì phần dư đó nằm không. Khi ấy Captain đủ dùng, máy 6 xi lanh, và anh chị nên hỏi giá cả hai rồi hãy quyết."
+   ],
+   "nguon": "191 − 22,5 = 168,5 kW, công suất theo giấy chứng nhận và bảng cấu hình bơm. Chưa trừ hao hụt ở hộp số, cầu và bộ trích công suất."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Cột áp 90 m khác 50 m ra sao ở đầu bép",
+   "doan": "Xe nhỏ hơn thường lắp bơm 40 m³/h, cột áp 50 m. Đặt hai loại cạnh nhau, tính cho bồn 9.000 lít:",
+   "ten": "Bơm trên xe này và bơm cỡ nhỏ",
+   "cot": [
+    "Mục",
+    "60 m³/h, 90 m",
+    "40 m³/h, 50 m"
+   ],
+   "hang": [
+    [
+     "Mỗi phút",
+     "1.000 lít",
+     "667 lít"
+    ],
+    [
+     "Hút đầy hoặc xả hết",
+     "9 phút",
+     "13,5 phút"
+    ],
+    [
+     "Vận tốc tia, lý thuyết",
+     "khoảng 42 m/s",
+     "khoảng 31 m/s"
+    ],
+    [
+     "Công suất nước nhận",
+     "khoảng 14,7 kW",
+     "khoảng 5,5 kW"
+    ]
+   ],
+   "nguon": "Tính từ lưu lượng và cột áp: v = √(2 × 9,81 × H); công suất = Q × H × 9,81. Chưa trừ hao trong ống và bép, tia thật chậm hơn.",
+   "sau": [
+    "Tia ra nhanh hơn khoảng một phần ba, lại nhiều nước hơn, nên bùn khô bong ra sau một lượt thay vì hai. Cái giá là bồn cạn cũng nhanh hơn. Tưới bồn hoa thì phải khép bớt van, tia này đủ làm trôi đất."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi độ dài dốc và loại bùn đất trên tuyến. Chúng tôi nói rõ có cần tới 260HP hay không.",
+   "zalo": "Hỏi có cần 260HP"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Mạnh hơn nhưng không được chở thêm",
+   "doan": "Sức máy dư không đổi thành tải. Khối lượng toàn bộ vẫn là 16.000 kg, và đã kín:",
+   "thanh": [
+    {
+     "so": 9000,
+     "nhan": "9.000 kg",
+     "chu": "nước"
+    },
+    {
+     "so": 6870,
+     "nhan": "6.870 kg",
+     "chu": "xe, bồn, bơm"
+    },
+    {
+     "so": 130,
+     "nhan": "130 kg",
+     "chu": "lái xe và một người phụ"
+    }
+   ],
+   "sau": [
+    "Tổng ba dòng đúng 16.000 kg. Cầu, khung và phanh được duyệt cho mức đó. Thấy máy khỏe mà cơi bồn là tự chuốc rắc rối ở trạm cân và lúc đăng kiểm."
+   ],
+   "nguon": "Theo giấy chứng nhận 26KOT/265516, mỗi người tính 65 kg."
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Dongfeng YFY5182GPSE6",
+   "ten": "Dongfeng 9 khối, 4×2, sản xuất 2026",
+   "nhom": [
+    [
+     "XE VÀ MÁY",
+     [
+      [
+       "Tên thương mại",
+       "DONGFENG YFY5182GPSE6, nhập khẩu"
+      ],
+      [
+       "Giấy chứng nhận",
+       "26KOT/265516, cấp 15/04/2026"
+      ],
+      [
+       "Động cơ",
+       "DDi47E260-60, diesel 4 kỳ, 4 xi lanh thẳng hàng, tăng áp"
+      ],
+      [
+       "Thể tích làm việc",
+       "4.750 cm³"
+      ],
+      [
+       "Công suất lớn nhất",
+       "191 kW (260HP) tại 2.300 vòng/phút"
+      ],
+      [
+       "Khí thải",
+       "Euro VI"
+      ],
+      [
+       "Số người",
+       "2, gồm lái xe và 1 người ngồi cùng"
+      ],
+      [
+       "Cabin",
+       "Điều hòa, radio, màn hình cảm ứng, nội thất đen nâu"
+      ],
+      [
+       "Lốp",
+       "10.00R20: 2 lốp trước, 4 lốp sau"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG, KÍCH THƯỚC",
+     [
+      [
+       "Khối lượng bản thân",
+       "6.870 kg"
+      ],
+      [
+       "Tải thiết kế / cho phép",
+       "9.000 / 9.000 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "16.000 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "8.090 × 2.460 × 2.900 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "4.500 mm"
+      ],
+      [
+       "Vết bánh trước / sau",
+       "1.934 / 1.820 mm"
+      ]
+     ]
+    ],
+    [
+     "BỒN VÀ BƠM",
+     [
+      [
+       "Dung tích",
+       "9.000 lít, 1 khoang có vách ngăn hở"
+      ],
+      [
+       "Kích thước ngoài bồn",
+       "4.580/4.320 × 2.100 × 1.250 mm"
+      ],
+      [
+       "Bơm",
+       "22,5 kW, 60 m³/h, 0,8 MPa, cột áp 90 m, 1.180 vòng/phút"
+      ],
+      [
+       "Đầu phun",
+       "2 bép trước, 4 bép sau, 1 súng tầm xa trên bệ đứng"
+      ],
+      [
+       "Van nước",
+       "Đóng mở cơ khí"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: giấy chứng nhận 26KOT/265516 và bảng cấu hình xe của Đông Phong Việt Nam."
+  },
+  {
+   "loai": "chu",
+   "h2": "Van cơ khí: phiền hơn, nhưng dễ sửa",
+   "doan": [
+    "Muốn đổi từ bép trước sang súng, phải có người xuống gạt van ở cụm van hoặc sàn sau. Không có nút hơi trong cabin. Đi một mình thì mở sẵn đúng nhánh trước khi vào tuyến.",
+    "Bù lại, van tay không có dây điện, không có cuộn hút để ẩm rồi chập. Kẹt thì tháo ra lau và tra mỡ tại bãi. Đơn vị ở xa xưởng dịch vụ sẽ thấy tiện.",
+    "Trong ảnh đầu trang, súng nằm trên trụ giữa sàn, hai ống cong hai bên là vòi tưới phía sau. Hai mũi tên đèn gắn trên lưng bồn để báo hướng cho xe đi sau."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Chỗ cần sức máy, chỗ cần áp nước",
+   "the": [
+    [
+     "Cầu vượt, đường dẫn dốc",
+     "Phun từ trên xuống để nước tự cuốn bùn. Giữ số thấp, đừng đổi số giữa dốc."
+    ],
+    [
+     "Đường xe ben ra vào mỏ",
+     "Đất bám thành mảng. Đi một lượt làm mềm, năm phút sau quay lại xịt mạnh."
+    ],
+    [
+     "Kè đá, biển báo, tường chắn",
+     "Đứng trên bệ cầm súng, giữ khoảng cách đủ xa. Tia gần quá làm bong sơn biển."
+    ],
+    [
+     "Tiếp nước cho nhà máy",
+     "Bơm 1.000 lít mỗi phút, đỡ được đội chữa cháy cơ sở. Xe này không thay xe chữa cháy."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Thử tại chỗ, đừng chỉ nghe nổ máy",
+   "cau": [
+    "Tìm một đoạn dốc, chở đầy, mở hết bép: vòng tua máy có tụt không?",
+    "Chỉ mở súng sau, giữ ga đều: kim đồng hồ áp nằm ở mức nào, có rung không?",
+    "Gạt thử từng van tay: có van nào phải dùng hai tay mới nhúc nhích không?",
+    "Máy DDi47 lấy lọc, kim phun ở đâu, tỉnh mình có xưởng nào nhận sửa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Áp cao và máy khỏe cũng gây tai nạn",
+   "muc": [
+    "Chĩa súng vào người, xe máy, kính xe. Tia này đủ xô ngã người lớn.",
+    "Khóa van đột ngột khi bơm chạy hết cỡ. Nước dội ngược, bung khớp ống.",
+    "Phóng nhanh xuống dốc vì lên dốc thấy nhẹ. Phanh vẫn chỉ là phanh xe 16 tấn.",
+    "Châm dung dịch khí thải không rõ nguồn. Máy Euro VI báo lỗi là nằm bãi."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Thắc mắc về bản 260HP",
+   "cau": [
+    [
+     "Máy 4 xi lanh mà 260HP có bền không?",
+     "Máy nhỏ công suất lớn thì cần dầu bôi trơn đúng loại và thay đúng hạn. Chăm đúng lịch thì dùng tốt, bỏ bê thì hỏng sớm hơn máy to."
+    ],
+    [
+     "Khác Dongfeng Captain ở những gì?",
+     "Hơn 80 mã lực, đạt Euro VI, dài hơn 38 cm. Captain dùng máy Cummins 6 xi lanh, chạy đường bằng là hợp."
+    ],
+    [
+     "Súng bắn xa được 90 m à?",
+     "Không. 90 m là cột áp, tức sức đẩy của bơm. Tầm súng ngắn hơn nhiều, nên xem bắn thử rồi đo bằng bước chân."
+    ],
+    [
+     "Đường rộng bao nhiêu thì xe vào được?",
+     "Xe rộng 2,46 m, đường dưới 3,5 m là khó đi và không ai tránh được. Vòng cua thì nên thử thực tế."
+    ],
+    [
+     "Bảo hành thế nào?",
+     "12 tháng hoặc 20.000 km theo chính sách của nhà sản xuất, tùy điều kiện nào đến trước. Giữ sổ và hóa đơn thay dầu để khỏi tranh cãi."
+    ],
+    [
+     "Bằng gì, mua trả góp ra sao?",
+     "Bằng C. Vay ngân hàng 70–80%, tối đa 60 tháng, tùy hồ sơ. Thủ tục ra biển, đăng kiểm trọn gói mất 7–15 ngày. Giá từng đợt hỏi 0918 666 480."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nếu không cần tới 260 mã lực",
+   "link": [
+    [
+     "/products/xe-phun-nuoc-rua-duong-dongfeng-captain-9-khoi",
+     "Cùng hãng, 180HP",
+     "Xe phun nước Dongfeng Captain 9 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-howo-9-2-khoi",
+     "Gầm cao, có ABS",
+     "Xe phun nước Howo 9,2 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-foton-8-8-khoi",
+     "Chạy quốc lộ, thân dài",
+     "Xe phun nước Foton 8,8 khối"
+    ],
+    [
+     "/products/xe-phun-nuoc-rua-duong-howo-12-5-khoi",
+     "Cần thêm nước, 3 chân",
+     "Xe phun nước Howo 12,5 khối"
+    ],
+    [
+     "/blogs/news/so-sanh-xe-phun-nuoc-9-khoi-chenglong-howo-dongfeng-foton",
+     "Năm mẫu trên một trang",
+     "So sánh các xe phun nước 9 khối"
+    ],
+    [
+     "/blogs/news/cau-tao-bom-nuoc-bep-phun-sung-phun-xe-rua-duong",
+     "Cột áp, lưu lượng là gì",
+     "Cấu tạo bơm, bép phun, súng phun"
+    ],
+    [
+     "/pages/xe-tuoi-nuoc-rua-duong",
+     "Người mới nên đọc",
+     "Cẩm nang xe tưới nước rửa đường"
+    ],
+    [
+     "/collections/xe-phun-nuoc-rua-duong",
+     "Từ 2 tới 21 khối",
+     "Danh mục xe phun nước rửa đường"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Dốc nào trên tuyến làm xe cũ của anh chị ì máy?",
+   "phu": "Cho biết dốc dài mấy trăm mét, có phải vừa đi vừa phun không. Captain làm được thì chúng tôi báo giá Captain.",
+   "ly_do": [
+    "Có giấy chứng nhận 26KOT/265516 để đối chiếu",
+    "Xe nhập khẩu 2026, CO/CQ đầy đủ",
+    "Bảo hành 12 tháng hoặc 20.000 km",
+    "Hỗ trợ vay 70–80% tới 60 tháng, tùy hồ sơ",
+    "Đăng ký–đăng kiểm trọn gói 7–15 ngày",
+    "Hướng dẫn dùng bơm, van tay và súng phun tận nơi"
+   ],
+   "tags": "xe phun nước rửa đường Dongfeng 9 khối 260HP | YFY5182GPSE6 | DDi47E260-60 | bơm 60 m³/h cột áp 90 m",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
