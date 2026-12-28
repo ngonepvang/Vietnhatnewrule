@@ -220,3 +220,11 @@ Cẩu bánh lốp mới, xe gắn cẩu XCMG (28/12, đêm):
 - Shacman S6000 gắn K268: cần bảng tải K268, tự trọng, tải mâm, tải kéo.
 - Giá đang ghi: Daewoo CL4TF 3 tỷ, FAW J6P 2,39 tỷ. Còn đúng không.
 - Bỏ tên "Môi trường Bình Dương" khỏi trang Isuzu Giga; khách thật thì báo.
+
+Cẩu cũ, 23 trang (28/12, đêm), cần chủ web hoặc xem máy:
+- ZCT300V đời 2021: máy đã qua sử dụng hay máy mới đặt hàng? Bản V432 hay V532? Giá 1,86 tỷ còn đúng không.
+- Giá đang ghi: ZTC800V 2,8 tỷ, GR500N-1 3,5 tỷ, CKE2500-2 14,3 tỷ, QY35V 1,5–2,0 tỷ. Còn đúng không.
+- CKE900G: hồ sơ ghi cả 90 tấn ở 3,9 m và 100 tấn ở 3,6 m. SC1500-2: 1.327 giờ thấp bất thường. ZTC800V: móc chính 60 tấn cho máy 80 tấn.
+- SC800: động cơ 6D22 ghi 9.145 cc, có thể sai. CC1485G-1: 13,6 tấn nặng bất thường so với mini 4,9 tấn, chưa có đời máy.
+- Thiếu tầm với của mức tải lớn nhất: CCH800, SC1500-2, ZTC800V, GR-1000EX-4. Thiếu năm, giờ máy: TX160, GR-160N-3, MK500.
+- RK500-2: chỉ có ảnh minh họa, cần ảnh thật; chân chống 7,4 m tính giữa đâu với đâu.

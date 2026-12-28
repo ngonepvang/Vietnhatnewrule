@@ -1,0 +1,363 @@
+{
+ "url": "/products/cau-banh-xich-kobelco-cke2500-2-250-tan-doi-2008",
+ "type": "product",
+ "id": "1074837340",
+ "breadcrumb": [
+  [
+   "/collections/cau-cu",
+   "Xe cẩu cũ"
+  ],
+  [
+   "/collections/cau-xich-cu",
+   "Cẩu bánh xích cũ"
+  ],
+  "Kobelco CKE2500-2 đời 2008"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu xích 250 tấn đã qua sử dụng, đời 2008, cấu hình cần 73 m nối cần phụ cố định 30 m",
+   "so": [
+    [
+     "250",
+     "tấn",
+     "Ở tầm với 4,6 m"
+    ],
+    [
+     "73 + 30",
+     "m",
+     "Cần chính và jib theo máy"
+    ],
+    [
+     "14,3",
+     "tỷ",
+     "Giá tham khảo"
+    ],
+    [
+     "30",
+     "ngày",
+     "Đặt trước khoảng"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-xich-kobelco-cke2500-2-250-tan-doi-2008-1k__2__0197cdcd83b64d26ad750d58e0f1adf6.jpg",
+    "alt": "Cẩu bánh xích 250 tấn Kobelco CKE2500-2 đời 2008 đã qua sử dụng nhìn chéo ở cảng"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh xích 250 tấn Kobelco CKE2500-2 đời 2008</strong> là máy Nhật đã qua sử dụng, nhập nguyên chiếc. Giá tham khảo 14,3 tỷ đồng, đặt trước khoảng 30 ngày. Cấu hình ghi trong hồ sơ gồm cần chính 73 m và fixed jib 30 m, tổng chiều dài 103 m.",
+    "103 m là chiều dài hai đoạn cần cộng lại, không phải tầm với ngang. Cỡ máy này dành cho gói thủy điện, nhiệt điện, cầu dây văng, lọc hóa dầu và phụ trợ điện gió."
+   ],
+   "ten_hop": "Đúng người",
+   "hop": [
+    "Tổng thầu có mã thiết bị 80–200 tấn",
+    "Lắp đặt trên cao 70 m",
+    "Dự án dài, giá trị lớn"
+   ],
+   "ten_khong": "Không đúng",
+   "khong": [
+    "Công trình dân dụng nhỏ",
+    "Cần máy tới trong tuần",
+    "Nền chưa có biện pháp chịu tải"
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Một chiếc máy, năm kiểu lắp, năm sức khỏe khác nhau",
+   "doan": "Đem tải nhân tầm với ở điểm tiêu biểu của từng cấu hình để thấy kiểu nào còn khỏe (đơn vị t.m):",
+   "thanh": [
+    {
+     "so": 1150,
+     "nhan": "Cần chính tiêu chuẩn",
+     "chu": "250 tấn × 4,6 m = 1.150"
+    },
+    {
+     "so": 1050,
+     "nhan": "Cần lật (luffing boom)",
+     "chu": "150 tấn × 7,0 m = 1.050"
+    },
+    {
+     "so": 784,
+     "nhan": "Cần phụ lật (luffing jib)",
+     "chu": "80 tấn × 9,8 m = 784"
+    },
+    {
+     "so": 603,
+     "nhan": "Cần dài (long boom)",
+     "chu": "47,1 tấn × 12,8 m ≈ 603"
+    },
+    {
+     "so": 281,
+     "nhan": "Fixed jib",
+     "chu": "27 tấn × 10,4 m ≈ 281"
+    }
+   ],
+   "sau": [
+    "Cấu hình đang ghi cho chiếc này dùng fixed jib. Theo catalogue, mức tiêu biểu trên fixed jib là 27 tấn ở 10,4 m, cách xa con số 250 tấn. Đừng lấy 250 tấn để lập biện pháp cho một nhịp nâng ở đầu jib."
+   ],
+   "nguon": "Tải và tầm với theo catalogue dòng CKE2500-2; phép nhân do chúng tôi tính."
+  },
+  {
+   "loai": "anh",
+   "h2": "Máy trên bãi",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-xich-kobelco-cke2500-2-250-tan-doi-2008-1k__5__0a6ef21cbd6747e699f233a947445eba.jpg",
+     "alt": "Hai dải xích và đối trọng Kobelco CKE2500-2",
+     "h3": "Hai dải xích, đối trọng",
+     "doan": "Dòng này có cơ cấu tự lắp: tự hạ chân đế, kéo dải xích và lắp đối trọng bằng xi lanh. Xin chạy thử đủ các xi lanh ấy, vì hỏng một chiếc là phải gọi cẩu lớn."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-xich-kobelco-cke2500-2-250-tan-doi-2008-1k__1__89c533243f9f4666bfaba9317abc008c.jpg",
+     "alt": "Toàn cảnh cẩu Kobelco CKE2500-2 lúc chiều",
+     "h3": "Toàn máy",
+     "doan": "Nhìn tổng thể rồi mới tới từng cụm: thân toa, cột chống, cáp giằng cần."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Hồ sơ máy và giới hạn dòng máy",
+   "ten": "Kobelco CKE2500-2, đã qua sử dụng",
+   "nhom": [
+    [
+     "CHIẾC ĐỜI 2008 THEO HỒ SƠ",
+     [
+      [
+       "Sức nâng tối đa",
+       "250 tấn tại 4,6 m"
+      ],
+      [
+       "Cần chính",
+       "73 m"
+      ],
+      [
+       "Fixed jib",
+       "30 m"
+      ],
+      [
+       "Tổng chiều dài",
+       "103 m"
+      ],
+      [
+       "Giá tham khảo",
+       "14,3 tỷ đồng"
+      ],
+      [
+       "Thời gian đặt",
+       "Khoảng 30 ngày"
+      ]
+     ]
+    ],
+    [
+     "CATALOGUE DÒNG CKE2500-2",
+     [
+      [
+       "Cần chính dài nhất",
+       "91,4 m"
+      ],
+      [
+       "Luffing boom",
+       "150 tấn @ 7,0 m, tới 61,0 m"
+      ],
+      [
+       "Long boom",
+       "47,1 tấn @ 12,8 m"
+      ],
+      [
+       "Fixed jib",
+       "27 tấn @ 10,4 m, dài 30,5 m; tổ hợp tới 76,2 + 30,5 m"
+      ],
+      [
+       "Luffing jib",
+       "80 tấn @ 9,8 m, 21,3 – 61,0 m, góc 63° – 88°; tới 61 + 61 m"
+      ],
+      [
+       "Thủy lực",
+       "3 mạch độc lập, có hệ tự lắp ráp"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: catalogue Kobelco Construction Machinery và cấu hình máy đời 2008 tại VietNhatCorp."
+  },
+  {
+   "loai": "chu",
+   "h2": "14,3 tỷ đã gồm những gì?",
+   "doan": [
+    "Giá gắn với cấu hình 73 m + 30 m. Trước khi ký, yêu cầu bảng kê: từng đốt cần và jib, móc chính, móc phụ, số tấn đối trọng, chi phí đưa về tới đâu, thuế và kiểm định ai trả. Mục nào không ghi thì hỏi lại bằng văn bản.",
+    "Máy 250 tấn mua mới có thể lên tới vài chục tỷ, nên máy đã dùng giúp dòng tiền nhẹ hơn nhiều. Thời gian 30 ngày tính từ lúc xác nhận đơn và hoàn tất thủ tục nhập về cảng Việt Nam. Mặt bằng giá các cỡ khác có ở <a href=\"/pages/bang-gia-xe-cau-cu-cap-nhat\" style=\"color:#1a3c6e;font-weight:bold;\">bảng giá xe cẩu cũ</a>."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Thiết bị nặng nhất của dự án bao nhiêu tấn, đặt ở cao độ nào? Gửi bản vẽ để đối chiếu với cấu hình 73 + 30 m.",
+   "zalo": "Gửi bản vẽ lắp đặt"
+  },
+  {
+   "loai": "so",
+   "h2": "Kiểm trước khi nhận một chiếc 250 tấn",
+   "cau": [
+    "Đối số từng đốt trong bộ 73 m và jib 30 m với bảng kê hợp đồng.",
+    "Chạy trọn chu trình tự lắp, đo áp cả ba mạch thủy lực.",
+    "Đọc màn hình LMI và xin sổ bảo dưỡng từ phía Nhật.",
+    "Lập phương án chở, có thể khoảng chục chuyến mooc, kèm khảo sát cầu và đường."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Ba ràng buộc của cỡ siêu trọng",
+   "muc": [
+    "<strong>Nền.</strong> Phải có biện pháp gia cố, tính áp lực dưới xích, duyệt trước khi máy vào vị trí.",
+    "<strong>Tiến độ.</strong> Đặt trước 30 ngày, cộng thời gian lắp và kiểm định. Chốt sớm với ban quản lý dự án.",
+    "<strong>Chi phí huy động.</strong> Tháo lắp và chở nhiều chuyến rất lớn, việc ngắn không gánh nổi."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Cấu hình nào cho việc nào?",
+   "the": [
+    [
+     "Lắp tháp, nhà máy điện",
+     "Cần dài và jib để đạt cao độ, tải theo ô tương ứng."
+    ],
+    [
+     "Thiết bị nặng ở gần",
+     "Cần chính ngắn, đủ đối trọng, móc đúng tải."
+    ],
+    [
+     "Vươn qua công trình sẵn có",
+     "Luffing jib, cần thêm bộ đốt và cáp riêng theo catalogue."
+    ],
+    [
+     "Cảng, đóng tàu",
+     "Lắp cẩu giàn, tổng đoạn. Phối hợp gió, thủy triều."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đặt cạnh Sany SCC2000 đời 2017",
+   "doan": [
+    "Cần 250 tấn và cao hơn 70 m thì CKE2500-2. Mã dưới 200 tấn, muốn máy trẻ hơn 9 năm và vốn gọn hơn thì <a href=\"/products/cau-banh-xich-sany-scc2000-200-tan-cu-2017\" style=\"color:#1a3c6e;font-weight:bold;\">SCC2000</a>. So với các dòng cẩu Mỹ đã cũ như Manitowoc, dòng Kobelco CKE phổ biến hơn ở châu Á nên tìm thợ và đồ dễ hơn."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Ba mạch thủy lực dùng để làm gì?",
+   "doan": [
+    "Khi nâng thiết bị 100–200 tấn, người lái thường phải vừa rà tời vừa nhích quay toa. Ba mạch độc lập giúp mỗi chuyển động có nguồn dầu riêng, thao tác phối hợp không giành lưu lượng của nhau, hạ hàng vào bu lông chờ được êm. Trên máy đã làm nhiều năm, điều này chỉ còn đúng nếu bơm và van còn kín.",
+    "Thử bằng cách kéo đồng thời hai chuyển động với tải đã biết, theo dõi áp và tốc độ. Lấy mẫu dầu gửi phân tích, xem mạt kim loại. Bảo dưỡng theo mốc 250–500 giờ, riêng cáp và phanh kiểm đầu ca. Cách đọc độ mòn phần gầm xem bài <a href=\"/blogs/news/bao-duong-va-kiem-tra-gam-xich-cau-banh-xich-cu\" style=\"color:#1a3c6e;font-weight:bold;\">kiểm tra gầm xích</a>."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đường từ cọc tiền tới nhịp nâng đầu tiên",
+   "doan": [
+    "Đặt cọc đi kèm biên bản cấu hình. Trong khoảng 30 ngày chờ, phía công trường làm đường vào, gia cố bãi đứng và thuê cẩu phụ nếu cần. Máy về tới nơi thì kiểm đếm, lắp, chạy không tải, thử tải rồi mới nhận việc. Người lái nên là người đã làm với máy cấp trên 150 tấn."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cỡ máy liền kề",
+   "link": [
+    [
+     "/products/cau-banh-xich-sany-scc2000-200-tan-cu-2017",
+     "200 tấn đời 2017",
+     "Sany SCC2000"
+    ],
+    [
+     "/products/cau-banh-xich-sumitomo-sc1500-2-150-tan-cu-doi-1997",
+     "150 tấn",
+     "Sumitomo SC1500-2"
+    ],
+    [
+     "/products/cau-xich-130-tan-xcmg-xgc130-i-2016",
+     "130 tấn, cần 76 m",
+     "XCMG XGC130-I"
+    ],
+    [
+     "/products/cau-lop-200-tan-cu-zoomlion-zat2000-doi-2019",
+     "Cần tự chạy",
+     "Zoomlion ZAT2000 bánh lốp"
+    ],
+    [
+     "/pages/cau-cu-nhat-ban",
+     "Máy Nhật",
+     "Cẩu cũ Nhật Bản"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-kiem-tra-cau-cu-truoc-khi-mua",
+     "Xem máy",
+     "Kiểm tra cẩu cũ"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+     "Giấy tờ",
+     "Kiểm định xe cẩu"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-cu-nhat-ban-va-trung-quoc",
+     "Xuất xứ",
+     "Nhật hay Trung Quốc"
+    ],
+    [
+     "/collections/cau-xich",
+     "Danh mục",
+     "Cẩu bánh xích"
+    ],
+    [
+     "/collections/cau-cu",
+     "Máy cũ",
+     "Xe cẩu cũ"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp CKE2500-2",
+   "cau": [
+    [
+     "Máy đã qua sử dụng hay mới?",
+     "Đã qua sử dụng, đời 2008."
+    ],
+    [
+     "Giá 14,3 tỷ đi với cần nào?",
+     "Boom 73 m và fixed jib 30 m. Gọi 0918 666 480 để xác nhận giá và tiến độ."
+    ],
+    [
+     "Có tự tháo lắp xích và đối trọng không?",
+     "Có, dòng CKE2500-2 có hệ tự lắp ráp, đỡ phụ thuộc cẩu lớn."
+    ],
+    [
+     "Cần chính tối đa bao nhiêu?",
+     "91,4 m theo catalogue; chiếc trong hồ sơ ghi 73 m."
+    ],
+    [
+     "Ở 4,6 m nâng 250 tấn bằng cấu hình đang ghi được không?",
+     "Phải tra bảng theo đúng chiều dài cần và đối trọng. Mức 250 tấn là tối đa của máy, không tự động áp cho cần 73 m."
+    ],
+    [
+     "Kỹ thuật có theo tới công trường không?",
+     "Có. Từ thông quan, dựng cần lần đầu tới thử tải cấp tem."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Hỏi Kobelco CKE2500-2 đời 2008 đã qua sử dụng",
+   "phu": "Cho biết mốc cần máy trên công trường để tính ngược lịch đặt.",
+   "ly_do": [
+    "Bảng kê cần, jib, móc, đối trọng theo hợp đồng",
+    "Đối chiếu chứng từ nhập từ Nhật",
+    "Hỗ trợ dựng cần lần đầu",
+    "Phối hợp thử tải, cấp tem kiểm định",
+    "Vay 70–80% tới 60 tháng khi đủ điều kiện"
+   ],
+   "tags": "Kobelco CKE2500-2 | cẩu bánh xích 250 tấn cũ | Kobelco 250 tấn đời 2008 | cẩu siêu trọng",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
