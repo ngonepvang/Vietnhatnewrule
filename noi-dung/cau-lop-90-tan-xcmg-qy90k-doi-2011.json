@@ -1,0 +1,366 @@
+{
+ "url": "/products/cau-lop-90-tan-xcmg-qy90k-doi-2011",
+ "type": "product",
+ "id": "1071673422",
+ "breadcrumb": [
+  [
+   "/collections/cau-cu",
+   "Xe cẩu cũ"
+  ],
+  [
+   "/collections/cau-lop-cu",
+   "Cẩu bánh lốp cũ"
+  ],
+  "XCMG QY90K đời 2011"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu 90 tấn đã qua sử dụng đời 2011: năm trục, hai động cơ",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xcmg-rt100-100-tan-1k__11__6231e0bf6de14fbebb34165ab6fec261.jpg",
+    "alt": "Thân sau và cabin toa cẩu XCMG QY90K năm trục đã qua sử dụng"
+   },
+   "so": [
+    [
+     "90",
+     "tấn",
+     "Sức nâng định mức lớn nhất"
+    ],
+    [
+     "315",
+     "kW",
+     "Máy Mercedes-Benz kéo xe"
+    ],
+    [
+     "174",
+     "kW",
+     "Máy Volvo làm cẩu"
+    ],
+    [
+     "7,5×7,1",
+     "m",
+     "Chân chống, dọc × ngang"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh lốp 90 tấn XCMG QY90K đời 2011</strong> là cẩu nền xe tải năm trục đã qua sử dụng. Xe chạy đường bằng máy Mercedes-Benz, làm cẩu bằng máy Volvo đặt trên toa.",
+    "Hộp số ZF 12 số tiến 2 số lùi, công thức 10×6×6. Giá để liên hệ."
+   ],
+   "hop": [
+    "Hạ máy biến áp, kèo thép nặng",
+    "Đội cẩu tự chạy giữa các công trường",
+    "Cần cỡ 90 tấn mà chưa đủ vốn mua đời 2020 trở đi"
+   ],
+   "khong": [
+    "Chủ đầu tư đòi máy sau 2015",
+    "Đường vào ngoắt ngoéo, không lùi được",
+    "Không có ngân sách bảo dưỡng hai động cơ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Một xe, hai tuổi máy",
+   "doan": [
+    "Máy dưới gầm 315 kW chỉ kéo xe đi. Máy trên toa 174 kW, bằng khoảng 55% máy gầm, mới là máy làm ra tiền khi cẩu. Hai máy mòn theo hai cách khác nhau:"
+   ],
+   "thanh": [
+    {
+     "so": 315,
+     "nhan": "315 kW",
+     "chu": "Mercedes-Benz OM457LA, Euro III: mòn theo số km"
+    },
+    {
+     "so": 174,
+     "nhan": "174 kW",
+     "chu": "Volvo TAD720VE: mòn theo số giờ cẩu"
+    }
+   ],
+   "sau": [
+    "Xem cả đồng hồ km lẫn đồng hồ giờ. Ít km mà nhiều giờ là xe đứng cẩu nhiều, phải soi bơm, tời, quay toa. Nhiều km mà ít giờ thì soi hộp số, cầu, lốp.",
+    "Tính tiền lọc dầu cũng phải tính hai bộ."
+   ],
+   "nguon": "Mã máy và công suất theo hồ sơ XCMG QY90K đời 2011 tại VietNhatCorp."
+  },
+  {
+   "loai": "so",
+   "h2": "Thử gầm trước hay toa trước?",
+   "doan": "Đi từ gầm lên, mỗi máy thử riêng:",
+   "cau": [
+    "Nổ máy Mercedes lúc nguội, chạy đủ các số, thử cả hai số lùi.",
+    "Đánh hết lái hai phía trên bãi rộng. Đo vòng cua thật rồi so với đường vào công trường.",
+    "Nổ máy Volvo, cho dầu chạy 45 phút rồi đo áp bơm và xem màn hình báo tải.",
+    "Mở bốn chân chống, kích xe rời đất, quay toa đủ một vòng và nhìn giọt nước thăng bằng."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Xe nhìn từ sau và từ trước",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xcmg-rt100-100-tan-1k__10__7f082cdf4ed04ed9999416a7411b0efa.jpg",
+     "alt": "Toàn xe cẩu XCMG QY90K nhìn từ phía trước",
+     "h3": "Đầu xe năm trục",
+     "doan": "Năm trục thì chi phí lốp không nhỏ. Kiểm từng lốp, ghi mã năm sản xuất lốp vào biên bản.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Hồ sơ máy gầm, máy toa",
+   "ten": "XCMG QY90K đời 2011, đã qua sử dụng",
+   "nhom": [
+    [
+     "PHẦN XE",
+     [
+      [
+       "Cấu hình",
+       "5 trục, 10×6×6 (3 cầu chủ động, 3 cầu lái)"
+      ],
+      [
+       "Động cơ",
+       "Mercedes-Benz OM457LA.III/9, 315 kW, Euro III"
+      ],
+      [
+       "Hộp số",
+       "ZF 12 số tiến, 2 số lùi"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "14.700 × 2.800 × 3.900 mm"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "53.000 kg"
+      ],
+      [
+       "Tải từng trục",
+       "9 / 9 / 13 / 13 / 9 tấn"
+      ]
+     ]
+    ],
+    [
+     "PHẦN CẨU",
+     [
+      [
+       "Sức nâng định mức lớn nhất",
+       "90 tấn"
+      ],
+      [
+       "Cần chính",
+       "Tiết diện chữ U"
+      ],
+      [
+       "Động cơ",
+       "Volvo TAD720VE, 174 kW"
+      ],
+      [
+       "Thủy lực",
+       "Bosch Rexroth, có tự chẩn đoán lỗi điện"
+      ],
+      [
+       "Chân chống",
+       "Dọc 7,5 m × ngang 7,1 m"
+      ],
+      [
+       "Quay 360°",
+       "Không cần chân chống thứ năm"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ XCMG QY90K đời 2011 tại VietNhatCorp; kích thước, khối lượng, tải trục theo công bố xe QY90K của XCMG, có thể lệch theo đợt, đối chiếu đăng kiểm. Chiều dài cần và bảng tải lấy theo sổ tải của đúng xe."
+  },
+  {
+   "loai": "thanh",
+   "h2": "53 tấn chia ra năm trục",
+   "doan": "Đường và cầu tạm chịu theo từng trục, không theo tổng cân nặng. Trục nặng nhất nằm ở giữa xe:",
+   "thanh": [
+    {
+     "nhan": "13 tấn",
+     "so": 13,
+     "chu": "trục 3 và trục 4, mỗi trục"
+    },
+    {
+     "nhan": "9 tấn",
+     "so": 9,
+     "chu": "trục 1, 2 và 5, mỗi trục"
+    }
+   ],
+   "sau": "Xe cao 3,9 m, dài 14,7 m. Trước khi nhận việc, đi thử tuyến bằng xe con, đo chỗ thấp nhất và ghi lại từng biển hạn chế tải trọng.",
+   "nguon": "Theo công bố xe QY90K của XCMG, xem lại trên đăng kiểm của đúng xe."
+  },
+  {
+   "loai": "goi",
+   "cau": "Món nặng nhất bao nhiêu tấn, đặt cách tâm xe mấy mét? Trả lời được hai câu đó mới biết 90 tấn đủ hay thiếu.",
+   "zalo": "Hỏi theo tầm với"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Chỗ đứng cần rộng cỡ nào?",
+   "doan": "Chân chống mở hết chiếm một khoảng gần vuông. Đế lót còn lấn thêm.",
+   "thanh": [
+    {
+     "so": 7.5,
+     "nhan": "7,5 m",
+     "chu": "chiều dọc thân xe"
+    },
+    {
+     "so": 7.1,
+     "nhan": "7,1 m",
+     "chu": "chiều ngang"
+    }
+   ],
+   "sau": "Diện tích giữa bốn chân khoảng 53 m². Đường một làn không đủ cho bề ngang 7,1 m, phải tính chiếm thêm lề hoặc đổi chỗ đứng."
+  },
+  {
+   "loai": "the",
+   "h2": "Việc đáng để gọi xe 90 tấn",
+   "the": [
+    [
+     "Dầm cầu",
+     "Thường nâng đôi hai cẩu. Phải có biện pháp thi công, không ước bằng mắt."
+    ],
+    [
+     "Máy biến áp",
+     "Cân hàng theo hồ sơ hãng máy, cộng quang treo và móc."
+    ],
+    [
+     "Kèo thép khẩu độ lớn",
+     "Gió làm kèo dài lắc mạnh. Có dây lái ở hai đầu."
+    ],
+    [
+     "Tháo lắp máy công trình",
+     "Tâm nặng lệch, thử nhấc cách đất một gang rồi mới đi tiếp."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đời 2011, đừng bỏ qua",
+   "muc": [
+    "Đèn báo lỗi bị rút bóng, màn hình báo tải bị tắt.",
+    "Mối hàn ở hộp chân chống và chân đế toa. Sơn mới đúng chỗ đó thì hỏi.",
+    "Không có sổ tải đúng số xe.",
+    "Tiêu chuẩn Euro III và năm 2011 có thể bị tổng thầu từ chối. Hỏi trước khi mua."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đăng kiểm và đường đi",
+   "doan": [
+    "Xe năm trục qua cầu yếu, đường cấm tải phải tính từ trước. Hỏi khối lượng ghi trên đăng kiểm của đúng xe.",
+    "Giấy cần có: hải quan, đăng ký, đăng kiểm và <a href=\"/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung\" style=\"color:#1a3c6e;font-weight:bold;\">kiểm định thiết bị nâng</a>. Giá tham khảo ở <a href=\"/pages/bang-gia-xe-cau-cu-cap-nhat\" style=\"color:#1a3c6e;font-weight:bold;\">bảng giá xe cẩu cũ</a>."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Xin trước những ảnh nào?",
+   "doan": [
+    "Đề nghị người bán chụp: đồng hồ km, đồng hồ giờ, tem hai động cơ, sổ tải, bốn hộp chân chống đã kéo ra và mặt lốp của cả năm trục. Ảnh có ngày chụp càng tốt.",
+    "Đối chiếu tem máy với giấy tờ. Máy đã thay khác mã thì hỏi giấy thay và hỏi đơn vị đăng kiểm xem có vướng gì không, trước khi đặt cọc."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cỡ 80–130 tấn đang có",
+   "link": [
+    [
+     "/products/cau-lop-80-tan-sany-stc800-2019-cu",
+     "80 tấn, đời 2019",
+     "Sany STC800"
+    ],
+    [
+     "/products/cau-lop-80-tan-zoomlion-doi-2018-2022",
+     "80 tấn, đời 2018",
+     "Zoomlion ZTC800V532-1"
+    ],
+    [
+     "/products/cau-lop-xcmg-xct130-xca130-130-tan-doi-2023",
+     "Lên 130 tấn",
+     "XCMG XCT130G8-1 đời 2023"
+    ],
+    [
+     "/products/xe-cau-lop-xcmg-55-tan-cu",
+     "Xuống 55 tấn",
+     "XCMG XCT55L6 đời 2018"
+    ],
+    [
+     "/pages/cau-cu-trung-quoc",
+     "Đánh giá máy",
+     "Cẩu cũ Trung Quốc"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-cu-nhat-ban-va-trung-quoc",
+     "So hai nguồn",
+     "Nhật bãi hay Trung Quốc"
+    ],
+    [
+     "/collections/cau-lop-cu",
+     "Cả nhóm",
+     "Cẩu bánh lốp cũ"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-kiem-tra-cau-cu-truoc-khi-mua",
+     "Trước ngày đi xem",
+     "Checklist kiểm tra cẩu cũ"
+    ],
+    [
+     "/collections/cau-lop",
+     "Cả máy mới",
+     "Cẩu bánh lốp"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người mua QY90K cần biết",
+   "cau": [
+    [
+     "Xe còn mới không?",
+     "Đã qua sử dụng, sản xuất năm 2011."
+    ],
+    [
+     "Vì sao có hai động cơ?",
+     "Một máy cho xe chạy, một máy riêng cho cẩu. Cẩu không phải nổ máy lớn dưới gầm."
+    ],
+    [
+     "Có phải hạ chân thứ năm không?",
+     "Hồ sơ ghi quay 360° không cần. Vẫn đối chiếu bảng tải của đúng xe trước khi nâng phía đầu cabin."
+    ],
+    [
+     "Phụ tùng Mercedes, Volvo thì sao?",
+     "Hai dòng máy này phổ biến. Lọc và gioăng dễ hơn hộp điều khiển, nên hỏi giá hộp trước."
+    ],
+    [
+     "Giá xe bao nhiêu?",
+     "Để liên hệ. Gọi 0918 666 480, cho biết cần đăng kiểm lưu hành hay chỉ làm trong công trường."
+    ],
+    [
+     "Giao tới công trường được không?",
+     "Được. Xe tự chạy hoặc chở mooc tùy đường và giấy tờ."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Xem XCMG QY90K đời 2011 đã qua sử dụng",
+   "phu": "Xin ảnh hai đồng hồ, sổ tải và đăng kiểm của chiếc đang chào.",
+   "ly_do": [
+    "Thử riêng hai động cơ trước mặt khách",
+    "Đối chiếu chứng từ hải quan, số khung",
+    "Máy tại bãi hoặc đặt tìm đúng đời",
+    "Vay 70–80% tới 60 tháng cho xe đủ pháp lý",
+    "Đăng ký, đăng kiểm, kiểm định 7–15 ngày",
+    "Hướng dẫn vận hành khi bàn giao",
+    "Hỗ trợ kỹ thuật toàn quốc"
+   ],
+   "tags": "cẩu bánh lốp 90 tấn XCMG QY90K đời 2011 | XCMG 90 tấn đã qua sử dụng | QY90K cũ",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "url": "/products/cau-lop-25-tan-kato-kr-25h-v6-cu-2007",
+ "type": "product",
+ "id": "1071941750",
+ "breadcrumb": [
+  [
+   "/collections/cau-cu",
+   "Xe cẩu cũ"
+  ],
+  [
+   "/collections/cau-lop-cu",
+   "Cẩu bánh lốp cũ"
+  ],
+  "Kato KR-25H-V6 đời 2007"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu Kato đã qua sử dụng, sản xuất 01/2007, hồ sơ ghi rõ giờ máy và số km",
+   "so": [
+    [
+     "26",
+     "tấn",
+     "Ở tầm 3,3 m, cần 9,5 m"
+    ],
+    [
+     "32.559",
+     "giờ",
+     "Giờ máy trong bảng kiểm"
+    ],
+    [
+     "44,8",
+     "m",
+     "Cao nhất khi có Power Jib"
+    ],
+    [
+     "4,9",
+     "m",
+     "Bán kính quay khi lái 4 bánh"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh lốp 25 tấn Kato KR-25H-V6 đời 2007</strong> là cẩu bánh béo Nhật đã qua sử dụng. Mức nâng lớn nhất thực ghi là 26.000 kg, cao hơn tên nhóm một tấn.",
+    "Bảng kiểm ghi 32.559 giờ máy và 54.040 km. Đó là số của chiếc trong hồ sơ, giá để liên hệ."
+   ],
+   "ten_hop": "Nên mua để",
+   "hop": [
+    "Cho thuê ca trong khu công nghiệp",
+    "Lắp máy trong sân xưởng phải quay đầu gấp",
+    "Đưa vật tư lên cao tới hơn 40 m"
+   ],
+   "ten_khong": "Cân nhắc lại nếu",
+   "khong": [
+    "Chạy cao tốc hàng trăm km thường xuyên",
+    "Muốn máy ít giờ",
+    "Không có thợ quen cần phụ thủy lực và lái bốn bánh"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "54.040 km chia 32.559 giờ: chưa tới 2 km mỗi giờ",
+   "doan": [
+    "Lấy số km chia số giờ được khoảng 1,66. Xe chạy 20 km/h thì 54.040 km chỉ hết chừng 2.700 giờ. Phần còn lại, gần 29.900 giờ, là máy nổ khi xe đứng:"
+   ],
+   "thanh": [
+    {
+     "so": 2700,
+     "nhan": "Khoảng 2.700 giờ",
+     "chu": "ước tính lăn bánh ở 20 km/h"
+    },
+    {
+     "so": 29859,
+     "nhan": "Khoảng 29.900 giờ",
+     "chu": "cẩu hoặc nổ chờ"
+    }
+   ],
+   "sau": [
+    "Nghĩa là chỗ mòn nằm nhiều ở bơm, tời, mâm quay và bạc trượt cần hơn là ở hộp số. Đi xem máy thì dành phần lớn thời gian cho phần cẩu.",
+    "Tính theo năm, từ 2007 tới 2026 là khoảng 1.700 giờ mỗi năm, tức làm việc đều tay."
+   ],
+   "nguon": "Giờ máy, số km theo bảng kiểm tại VietNhatCorp. Tốc độ 20 km/h là giả định để ước tính."
+  },
+  {
+   "loai": "anh",
+   "h2": "Cần, chân chống, toàn xe",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ban-cau-lop-25-tan-kato-kr-25h-v6-doi-2007-cu-nhap-nhat-1k__4__d72e51d3cc8a4ce99f62561752c9e99a.jpg",
+     "alt": "Đầu xe, cần thu gọn và móc cẩu Kato KR-25H-V6 cũ",
+     "h3": "Cần thu gọn và móc",
+     "doan": "Lắc móc, xem vòng bi còn quay êm không. Đầu cần móp hay đắp lại thì hỏi rõ chuyện gì đã xảy ra."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ban-cau-lop-25-tan-kato-kr-25h-v6-doi-2007-cu-nhap-nhat-1k_d774804e144d4e50b2352cc23de6c681.jpg",
+     "alt": "Đuôi cẩu Kato KR-25H-V6 đã qua sử dụng mở hết chân chống",
+     "h3": "Chân chống ra hết",
+     "doan": "Sau 32 nghìn giờ, hộp và đế chân là chỗ phải nhìn kỹ. Kích lên, chờ, đo xem piston có tụt."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ban-cau-lop-25-tan-kato-kr-25h-v6-doi-2007-cu-nhap-nhat-1k__5__06007161ef404f4d8449121c1a6c19e7.jpg",
+     "alt": "Cẩu bánh lốp Kato KR-25H-V6 ở công trường",
+     "h3": "Dáng xe khi làm việc",
+     "doan": "Thân bánh béo một cabin. Nền đất vẫn phải lót đế, không trông vào lốp.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng kiểm KR-25H-V6",
+   "ten": "Kato KR-25H-V6 tháng 01/2007, đã qua sử dụng",
+   "nhom": [
+    [
+     "TÌNH TRẠNG GHI NHẬN",
+     [
+      [
+       "Sản xuất",
+       "Tháng 01/2007, nhập Nhật"
+      ],
+      [
+       "Giờ máy",
+       "32.559 giờ"
+      ],
+      [
+       "Số km",
+       "54.040 km"
+      ]
+     ]
+    ],
+    [
+     "CẨU",
+     [
+      [
+       "Tải lớn nhất",
+       "26.000 kg ở 3,3 m (cần 9,5 m)"
+      ],
+      [
+       "Cần chính",
+       "9,5 – 30,5 m, 4 đoạn"
+      ],
+      [
+       "Power Jib",
+       "7,9 – 13,0 m, 2 đoạn thủy lực"
+      ],
+      [
+       "Chiều cao nâng",
+       "31,2 m; có Jib 44,8 m"
+      ],
+      [
+       "Quay toa",
+       "3,0 vòng/phút"
+      ],
+      [
+       "Tời chính",
+       "118 m/phút, lớp cáp 4"
+      ]
+     ]
+    ],
+    [
+     "DI CHUYỂN",
+     [
+      [
+       "Động cơ",
+       "Mitsubishi 6D16-TLE2B, 165 kW (225 PS) ở 2.700 vòng/phút"
+      ],
+      [
+       "Mô-men",
+       "700 Nm ở 1.300 vòng/phút"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "49 km/h"
+      ],
+      [
+       "Leo dốc",
+       "0,60 (tanθ)"
+      ],
+      [
+       "Bán kính quay",
+       "4,9 m (4 bánh); 8,2 m (2 bánh)"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: bảng kiểm máy Kato KR-25H-V6 đời 01/2007 tại VietNhatCorp. Động cơ và tời theo tài liệu Kato KR-25H-V6. Kích thước thân xe đo theo giấy tờ."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bốn mốc tải để nhớ trong đầu",
+   "ten": "KR-25H-V6, theo chiều dài cần",
+   "cot": [
+    "Cần dài",
+    "Tầm với",
+    "Nâng được"
+   ],
+   "hang": [
+    [
+     "9,5 m",
+     "3,3 m",
+     "26 tấn"
+    ],
+    [
+     "16,5 m",
+     "4,5 m",
+     "18 tấn"
+    ],
+    [
+     "23,5 m",
+     "5,0 m",
+     "12,5 tấn"
+    ],
+    [
+     "30,5 m",
+     "8,0 m",
+     "7 tấn"
+    ]
+   ],
+   "nguon": "Tài liệu Kato KR-25H-V6, số lúc máy mới. Trừ móc và cáp buộc; làm việc theo bảng tải dán trong cabin.",
+   "sau": "Ra hết cần mà còn 7 tấn ở 8 m là khỏe với cỡ này. Khi thử máy, chọn một mốc trong bảng để treo tải thật, rồi xem đồng hồ báo tải có đúng không."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Lái bốn bánh bớt được 3,3 mét vòng cua",
+   "doan": "Cùng một xe, khác nhau ở nút chọn chế độ lái:",
+   "thanh": [
+    {
+     "so": 8.2,
+     "nhan": "8,2 m",
+     "chu": "lái hai bánh"
+    },
+    {
+     "so": 4.9,
+     "nhan": "4,9 m",
+     "chu": "lái bốn bánh"
+    }
+   ],
+   "sau": "Vì thế cầu sau phải thử kỹ. Cầu sau không lái được thì xe mất đúng ưu điểm này."
+  },
+  {
+   "loai": "goi",
+   "cau": "Cần video thử Power Jib và lái bốn bánh của chiếc này? Nhắn qua Zalo, hẹn lịch quay.",
+   "zalo": "Xin video thử máy"
+  },
+  {
+   "loai": "the",
+   "h2": "Số nào dùng cho việc nào?",
+   "the": [
+    [
+     "26 tấn ở 3,3 m",
+     "Hạ hàng sát xe, cần ngắn. Ra xa một chút là phải tra bảng lại."
+    ],
+    [
+     "Cao 44,8 m",
+     "Đưa hàng nhẹ lên tầng cao bằng Power Jib. Gió lớn thì dừng."
+    ],
+    [
+     "Quay 3,0 vòng/phút",
+     "Nhanh tay, nhưng treo hàng phải gạt êm để khỏi văng."
+    ],
+    [
+     "Leo dốc 0,60",
+     "Số lúc mới, không tải. Đường đất trơn không đạt được."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Máy nhiều giờ thì thử gì?",
+   "cau": [
+    "Đo áp bơm khi dầu nóng 45 phút, ghi số từng mạch.",
+    "Ra và hạ góc Power Jib hết hành trình, lau khô khớp ống rồi chạy lại xem rỉ dầu chỗ nào.",
+    "Quay toa chậm một vòng có tải nhẹ. Giật cục là mâm quay hoặc hộp giảm tốc.",
+    "Thử nâng tải đã cân, đối chiếu màn hình ACS."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng mua theo cảm giác",
+   "muc": [
+    "Sơn đẹp không trừ được giờ máy. Hỏi lần đại tu và xem hóa đơn.",
+    "Má phanh tời, bạc trượt cần, phớt thủy lực là ba khoản hay phải thay.",
+    "Lỗi cảm biến Power Jib hoặc cầu lái sau cần thợ quen dòng Kato. Hỏi trước ai sửa.",
+    "Đồng hồ giờ của chiếc khác không dùng được cho chiếc này."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giấy tờ và đường đi",
+   "doan": [
+    "Đối chiếu hải quan với số khung, làm đăng ký xe máy chuyên dùng và <a href=\"/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung\" style=\"color:#1a3c6e;font-weight:bold;\">kiểm định thiết bị nâng</a>.",
+    "Tốc độ 49 km/h hợp chạy quanh tỉnh. Đi xa thuê mooc sàn. Giá đối chiếu tại <a href=\"/pages/bang-gia-xe-cau-cu-cap-nhat\" style=\"color:#1a3c6e;font-weight:bold;\">bảng giá xe cẩu cũ</a>."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Ghi gì vào hợp đồng?",
+   "doan": [
+    "Ghi số khung, số máy, giờ máy và số km đọc tại lúc giao, chiều dài cần, tình trạng Power Jib và danh sách móc, đế chân đi kèm. Số lúc giao có thể lớn hơn bảng kiểm, cứ ghi số thật.",
+    "Lỗi đã thấy khi thử thì ghi rõ bên nào sửa và hạn sửa. Nói miệng thì về sau khó đòi."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đặt KR-25H-V6 cạnh máy khác",
+   "link": [
+    [
+     "/products/cau-dia-hinh-kato-25-tan-kr-25h-v2-doi-2005",
+     "Đời V2, 2005",
+     "Kato KR-25H-V2"
+    ],
+    [
+     "/products/xe-cau-kobelco-rk250-7-25-tan-2013",
+     "Đời 2013",
+     "Kobelco RK250-7"
+    ],
+    [
+     "/products/cau-lop-25-tan-cu-kobelco-rk250-8-doi-2013-nhap-nhat",
+     "Trẻ hơn",
+     "Kobelco RK250-8 đời 2013"
+    ],
+    [
+     "/products/cau-banh-lop-13-tan-kato-krm13h-2-cu-2009",
+     "Việc nhỏ hơn",
+     "Kato KRM13H-2 đời 2009"
+    ],
+    [
+     "/blogs/news/tong-quan-cac-doi-xe-cau-kato-25-tan",
+     "Cả dòng",
+     "Các đời xe cẩu Kato 25 tấn"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-kiem-tra-cau-cu-truoc-khi-mua",
+     "Đi xem máy",
+     "Kiểm tra cẩu cũ"
+    ],
+    [
+     "/collections/cau-lop-cu",
+     "Cả nhóm",
+     "Cẩu bánh lốp cũ"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-cu-nhat-ban-va-trung-quoc",
+     "Chọn nguồn máy",
+     "So cẩu cũ Nhật và Trung Quốc"
+    ],
+    [
+     "/collections/cau-lop",
+     "Cả máy mới",
+     "Cẩu bánh lốp"
+    ],
+    [
+     "/pages/cau-cu-nhat-ban",
+     "Đời máy bãi",
+     "Cẩu cũ Nhật Bản"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi về chiếc Kato đời 2007",
+   "cau": [
+    [
+     "Xe đã qua sử dụng nhiều chưa?",
+     "Đã qua sử dụng, bảng kiểm ghi 32.559 giờ và 54.040 km. Thuộc loại làm nhiều."
+    ],
+    [
+     "25 tấn hay 26 tấn?",
+     "Hồ sơ ghi lớn nhất 26.000 kg ở 3,3 m. Thị trường vẫn gọi là cẩu 25 tấn."
+    ],
+    [
+     "Power Jib dài mấy mét?",
+     "Hai đoạn, 7,9 tới 13,0 m."
+    ],
+    [
+     "4,9 m là bán kính kiểu lái nào?",
+     "Lái bốn bánh. Lái hai bánh là 8,2 m."
+    ],
+    [
+     "Giá bao nhiêu?",
+     "Để liên hệ. Gọi 0918 666 480, chúng tôi báo kèm tình trạng máy lúc xem."
+    ],
+    [
+     "Có chắc đồng hồ giờ đúng không?",
+     "Không ai cam đoan chỉ bằng đồng hồ. So với độ mòn pedal, chốt cần, sổ bảo dưỡng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Kiểm Kato KR-25H-V6 đời 2007 đã qua sử dụng",
+   "phu": "Đem theo bảng 32.559 giờ này tới bãi và đối chiếu từng mục.",
+   "ly_do": [
+    "Cho xem đồng hồ giờ, số km tại chỗ",
+    "Đo thủy lực khi dầu nóng",
+    "Hồ sơ hải quan, CO/CQ xem trước",
+    "Vay 70–80% tới 60 tháng tùy hồ sơ",
+    "Thử tải, kiểm định, đăng ký 7–15 ngày",
+    "Chở mooc sàn khi đi xa",
+    "Hỗ trợ phụ tùng và sửa chữa toàn quốc"
+   ],
+   "tags": "cẩu bánh lốp 25 tấn Kato KR-25H-V6 đời 2007 | Kato KR-25H-V6 cũ | cẩu bánh béo 25 tấn đã qua sử dụng",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
