@@ -1,0 +1,455 @@
+{
+ "url": "/products/isuzu-fvm-gan-cau-scs746l-8-tan",
+ "type": "product",
+ "id": "1070518965",
+ "breadcrumb": [
+  [
+   "/collections/xe-tai-gan-cau-7-8-tan",
+   "Xe tải gắn cẩu 7–8 tấn"
+  ],
+  [
+   "/collections/cau-soosan",
+   "Xe tải gắn cẩu Soosan"
+  ],
+  "Isuzu FVM60WE5 gắn SCS746L"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Máy kéo đều từ 1.450 tới 2.400 vòng, đi quốc lộ đỡ phải sang số",
+   "so": [
+    [
+     "280",
+     "PS",
+     "Công suất máy Isuzu"
+    ],
+    [
+     "820",
+     "N.m",
+     "Mô-men xoắn"
+    ],
+    [
+     "7.265",
+     "kg",
+     "Sát-xi trần"
+    ],
+    [
+     "19,6",
+     "m",
+     "Tầm với của cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Có một con số người bán ít khi nhắc: Isuzu công bố xe này chạy tối đa 74 km/h. <strong>Isuzu FVM60WE5 gắn cẩu Soosan SCS746L 8 tấn 6×2</strong> không phải xe để đuổi giờ trên cao tốc. Nó hợp với kiểu chạy quốc lộ đều ga, chở vật tư từ kho đi các tỉnh rồi tự hạ hàng.",
+    "Xe ba chân, một cầu kéo, máy 6NX1E5RC 7.790 cm³ đạt Euro 5, cabin 3 người. Giá báo theo thùng và đợt xe, gọi để nhận bản tính cụ thể."
+   ],
+   "ten_hop": "Tuyến hợp với FVM",
+   "hop": [
+    "Quốc lộ, tỉnh lộ trải nhựa, chạy đều",
+    "Kho thép, kho ống giao đi nhiều tỉnh",
+    "Đội quen bảo dưỡng ở trạm Isuzu"
+   ],
+   "ten_khong": "Tuyến nên tránh",
+   "khong": [
+    "Bãi lầy, đường đất: xem Hino FM hai cầu",
+    "Dốc dài trên 20% khi đầy tải",
+    "Đường cụt không có chỗ quay rộng 21 m"
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "24 tấn trên giấy, sát-xi và cẩu lấy đi bao nhiêu?",
+   "doan": "Các xe 3 chân gắn cẩu trong nhóm này thường được ghi khối lượng toàn bộ 24.000 kg, dù Isuzu thiết kế sát-xi chịu 25.000 kg. Tính theo mức 24 tấn:",
+   "thanh": [
+    {
+     "so": 7265,
+     "nhan": "7.265 kg",
+     "chu": "sát-xi Isuzu FVM60WE5"
+    },
+    {
+     "so": 4118,
+     "nhan": "4.118 kg",
+     "chu": "cẩu SCS746L, cả chân sau"
+    },
+    {
+     "so": 12617,
+     "nhan": "12.617 kg",
+     "chu": "chia cho thùng, khung phụ, người và hàng"
+    }
+   ],
+   "sau": [
+    "Thùng và khung phụ làm nhẹ được chừng nào thì hàng thêm chừng đó. Vì vậy khi so báo giá, hãy hỏi thùng nặng bao nhiêu kg, đừng chỉ hỏi dày mấy ly.",
+    "Tải chở cuối cùng nằm trên giấy chứng nhận của đúng xe đã gắn cẩu. Xin bản chụp giấy đó trước khi đặt cọc."
+   ],
+   "nguon": "Sát-xi theo trang FVM60WE5 của Isuzu Việt Nam, cẩu theo Spec Sheet Soosan 27/09/2022. 24.000 − 7.265 − 4.118 = 12.617 kg."
+  },
+  {
+   "loai": "tim",
+   "h2": "Dải kéo rộng 950 vòng, gấp hơn hai lần máy Yuchai",
+   "doan": [
+    "Máy nào cũng có một khoảng vòng tua cho lực xoắn lớn nhất. Khoảng đó càng rộng, xe càng giữ được số khi gặp dốc nhẹ hay xe phía trước chậm lại."
+   ],
+   "thanh": [
+    {
+     "so": 950,
+     "nhan": "950 vòng/phút",
+     "chu": "Isuzu 6NX1E5RC, từ 1.450 tới 2.400"
+    },
+    {
+     "so": 400,
+     "nhan": "400 vòng/phút",
+     "chu": "Yuchai YC6A270-50 trên Chenglong, từ 1.200 tới 1.600"
+    }
+   ],
+   "sau": [
+    "Đổi lại, lực xoắn của máy Isuzu thấp hơn: 820 N.m so với 1.100 N.m. Khởi hành giữa dốc hoặc bò trong công trường, máy Yuchai kéo khỏe hơn từ vòng tua thấp.",
+    "Nói gọn, FVM lợi khi xe đã lăn đều, Chenglong lợi khi phải ì ra kéo. Nhìn nhật trình xem xe mình ở trạng thái nào nhiều hơn."
+   ],
+   "nguon": "Mô-men và dải vòng tua theo Isuzu Việt Nam và hồ sơ xe Chenglong LZ1250M5DBT."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Dỡ ống thép ở kho tỉnh: mỗi lần được mấy cây?",
+   "doan": "Ví dụ với ống thép phi 114, dày 4,5 mm, cây dài 6 m, nặng khoảng 73 kg:",
+   "ten": "SCS746L và ống phi 114 dài 6 m",
+   "cot": [
+    "Đặt cách trụ",
+    "Tải cho phép",
+    "Số cây tối đa"
+   ],
+   "hang": [
+    [
+     "2,0 m",
+     "8.000 kg",
+     "109 cây"
+    ],
+    [
+     "4,5 m",
+     "3.800 kg",
+     "51 cây"
+    ],
+    [
+     "7,5 m",
+     "2.050 kg",
+     "28 cây"
+    ],
+    [
+     "10,6 m",
+     "1.200 kg",
+     "16 cây"
+    ],
+    [
+     "13,6 m",
+     "800 kg",
+     "10 cây"
+    ],
+    [
+     "16,6 m",
+     "550 kg",
+     "7 cây"
+    ],
+    [
+     "19,6 m",
+     "400 kg",
+     "5 cây"
+    ]
+   ],
+   "nguon": "Theo catalogue Soosan dành cho thị trường Việt Nam. Đây là sức của cẩu; lắp lên xe còn tùy nền xe, chân chống và hướng quay, khi làm việc theo bảng dán trên máy. Cân nặng ống tính theo thép 7,85 tấn/m³, số cây làm tròn xuống, chưa trừ móc và cáp.",
+   "sau": "Đóng bó 25 cây ngay tại kho thì tới nơi hạ được ra 7,5 m mà không phải tách bó. Bó to hơn chỉ tiện lúc lên hàng."
+  },
+  {
+   "loai": "goi",
+   "cau": "Tuyến chạy qua những tỉnh nào, mỗi chuyến mấy tấn? Kể ra, chúng tôi nói FVM có hợp không.",
+   "zalo": "Kể tuyến hay chạy"
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu Isuzu FVM60WE5 và cẩu 6 đốt",
+   "ten": "Isuzu FVM60WE5 6×2 · Soosan SCS746L",
+   "nhom": [
+    [
+     "SÁT-XI ISUZU",
+     [
+      [
+       "Công thức bánh",
+       "6×2, 3 trục, một cầu kéo"
+      ],
+      [
+       "Tổng tải thiết kế",
+       "25.000 kg"
+      ],
+      [
+       "Khối lượng sát-xi",
+       "7.265 kg"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "11.510 × 2.485 × 3.010 mm, là số của sát-xi"
+      ],
+      [
+       "Khoảng cách trục",
+       "5.825 + 1.370 mm"
+      ],
+      [
+       "Khoảng sáng gầm",
+       "280 mm"
+      ],
+      [
+       "Số chỗ",
+       "3"
+      ],
+      [
+       "Bình nhiên liệu",
+       "200 lít"
+      ],
+      [
+       "Lốp",
+       "11.00R20"
+      ],
+      [
+       "Phanh",
+       "Tang trống, khí nén hai dòng"
+      ]
+     ]
+    ],
+    [
+     "MÁY, VẬN HÀNH",
+     [
+      [
+       "Động cơ",
+       "6NX1E5RC, phun Common Rail, tăng áp, làm mát khí nạp, Euro 5"
+      ],
+      [
+       "Dung tích",
+       "7.790 cm³"
+      ],
+      [
+       "Công suất",
+       "280 PS (206 kW) tại 2.400 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "820 N.m tại 1.450 – 2.400 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "ES11109, 9 số tiến, 1 số lùi"
+      ],
+      [
+       "Tốc độ lớn nhất",
+       "74 km/h"
+      ],
+      [
+       "Leo dốc",
+       "24%"
+      ],
+      [
+       "Bán kính quay vòng nhỏ nhất",
+       "10,4 m"
+      ]
+     ]
+    ],
+    [
+     "CẨU SOOSAN SCS746L",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "8.000 kg ở tầm 2,0 m"
+      ],
+      [
+       "Mô-men nâng",
+       "17,5 tấn.m"
+      ],
+      [
+       "Tầm với",
+       "0,5 – 19,6 m, lắp cần phụ tới 24,6 m"
+      ],
+      [
+       "Chiều cao",
+       "Móc lên 21,8 m, đầu cần 22,6 m"
+      ],
+      [
+       "Cần",
+       "Lục giác 6 đốt, thu 4,77 m, ra hết 19,90 m"
+      ],
+      [
+       "Ra cần / nâng cần",
+       "15,1 m trong 33 giây / 1° – 80° trong 12 giây"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 2 vòng/phút"
+      ],
+      [
+       "Tời, cáp",
+       "Kéo đơn 1.500 kgf, 14 m/phút khi mắc 4 đường; cáp Ø10 mm × 120 m"
+      ],
+      [
+       "Chân chống trước / sau",
+       "2,25 – 5,56 m / 2,08 – 4,22 m"
+      ],
+      [
+       "Thủy lực",
+       "65 lít/phút, 200 kgf/cm², thùng dầu 120 lít"
+      ],
+      [
+       "Cẩu nặng",
+       "4.118 kg có chân sau, 3.136 kg chỉ có chân trước"
+      ],
+      [
+       "An toàn",
+       "Van giảm áp, van đối trọng, van một chiều ở chân đứng, phanh tời tự động, khóa quay toa, kim chỉ góc cần và tải"
+      ],
+      [
+       "Lắp thêm",
+       "Cần phụ, tời phụ, giỏ nâng 2 người, điều khiển từ xa, bộ chống quá tải AML"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: trang FVM60WE5 của Isuzu Việt Nam, số của xe sát-xi; catalogue Soosan cho thị trường Việt Nam; chiều dài cần, chân chống, trọng lượng cẩu theo Spec Sheet Soosan 27/09/2022."
+  },
+  {
+   "loai": "the",
+   "h2": "Xếp việc cho FVM trong một tuần",
+   "the": [
+    [
+     "Giao thép, ống liên tỉnh",
+     "Đi sớm, giữ ga đều, tới nơi tự hạ. Tận dụng được dải kéo rộng nhất ở việc này."
+    ],
+    [
+     "Lắp máy khu công nghiệp",
+     "Đường trong khu cứng và rộng, một cầu kéo là đủ. Xin sơ đồ cổng trước để tính chỗ quay."
+    ],
+    [
+     "Cuộn cáp, tủ điện, trụ đèn",
+     "Hạ dọc đường nhựa. Cuộn cáp phải chèn hai phía và chằng qua lõi."
+    ],
+    [
+     "Nhận cuốc thuê ngoài",
+     "Nhận việc trong bán kính gần thì hợp. Việc cách trăm cây số nhớ cộng thời gian chạy vào giá."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Chạy 74 km/h thì lên cao tốc được không?",
+   "doan": [
+    "Được, nếu tuyến đó cho xe tải nặng chạy và tốc độ tối thiểu thấp hơn mức xe giữ nổi. Nhiều cao tốc đặt tối thiểu 60 km/h. Đầy tải mà lên dốc dài thì xe dễ tụt dưới mức này. Tuyến nào nhiều dốc, chọn quốc lộ cho yên tâm.",
+    "Lập lịch giao hàng thì đừng lấy tốc độ xe con ra tính. Tuyến 200 km có tải, tính 4 tiếng trở lên là thực tế, chưa kể thời gian ra chân và hạ hàng.",
+    "Bình dầu 200 lít cũng cần để ý. Vừa chạy xa vừa nổ máy cẩu cả buổi chiều thì đổ thêm trước khi quay về."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Kiểm nhanh bằng bốn câu về đường đi",
+   "cau": [
+    "Tuyến chính có dốc nào trên 20% không?",
+    "Bãi giao có chỗ quay đầu rộng cỡ 21 m không?",
+    "Giấy của xe gắn cẩu ghi chở bao nhiêu kg?",
+    "Chân chống trước trên xe này ra bằng thủy lực hay kéo tay?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Làm vậy thì xe Nhật cũng nhanh hỏng",
+   "muc": [
+    "Ép máy trên 2.400 vòng để cố nhanh thêm. Tốn dầu mà mô-men đã tụt.",
+    "Lùi xe một cầu vào bãi vừa mưa, hàng còn đầy thùng.",
+    "Nhận bốc kiện 8 tấn mà không hỏi chỗ đặt. Mức 8.000 kg chỉ có ở tầm 2,0 m.",
+    "Bỏ qua cặn nước ở lọc dầu. Phun Common Rail áp suất cao, chút nước là hỏng kim."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Mẫu nên so với FVM",
+   "link": [
+    [
+     "/products/hino-fl8jw-gan-cau-scs746l-8-tan",
+     "Cũng một cầu kéo",
+     "Hino FL8JW gắn SCS746L"
+    ],
+    [
+     "/products/hino-fm8jw8a-gan-cau-scs746l-8-tan",
+     "Hai cầu, vào công trường",
+     "Hino FM8JW8A gắn SCS746L"
+    ],
+    [
+     "/products/kl270-gan-cau-scs746l-8-tan",
+     "Vốn thấp hơn",
+     "Dongfeng KL270 gắn SCS746L"
+    ],
+    [
+     "/blogs/news/cau-soosan-scs746l-8-tan",
+     "Bài về cây cẩu",
+     "Tìm hiểu Soosan SCS746L"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Tải trọng, giấy tờ",
+     "Đăng kiểm xe cẩu tự hành"
+    ],
+    [
+     "/pages/cau-soosan",
+     "Các cỡ 3–15 tấn",
+     "Cẩm nang cẩu Soosan"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-7-8-tan",
+     "Xem cả nhóm",
+     "Xe cẩu cỡ 7–8 tấn"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-soosan-va-hyundai-everdigm",
+     "Khác Everdigm ra sao",
+     "Soosan so với Everdigm"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-soosan-va-kanglim",
+     "Khác Kanglim ra sao",
+     "Soosan so với Kanglim"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người chạy tuyến hỏi về Isuzu FVM",
+   "cau": [
+    [
+     "FVM và FVZ khác nhau chỗ nào?",
+     "Đều ba chân. FVM một cầu kéo, khung dài hơn. FVZ hai cầu kéo, khung ngắn, leo dốc và vào bãi đất tốt hơn."
+    ],
+    [
+     "Chọn FVM hay Hino FL8JW?",
+     "Cùng kiểu 6×2, cùng cẩu. Hino có sẵn hồ sơ chở 9.800 kg với thùng 8,2 m, còn FVM có dải kéo rộng. Trạm dịch vụ gần nhà cũng là lý do đáng kể."
+    ],
+    [
+     "Máy 280 PS chạy bơm cẩu có đuối không?",
+     "Không. Bơm 65 lít/phút ở 200 kgf/cm² cần khoảng 21 kW, chưa tới một phần chín công suất máy."
+    ],
+    [
+     "Với xa hơn 19,6 m thì làm thế nào?",
+     "Lắp cần phụ, catalogue ghi tới 24,6 m. Chỉ dùng cho đồ rất nhẹ và phải đăng ký phụ kiện vào hồ sơ cẩu."
+    ],
+    [
+     "Đóng thùng mui bạt được không?",
+     "Đóng được nhưng khung mui cản đường quay của cần. Phần lớn khách chọn thùng lửng, phủ bạt rời khi mưa."
+    ],
+    [
+     "Mất bao lâu thì nhận xe, có trả góp không?",
+     "Hồ sơ đăng kiểm trọn gói 7–15 ngày làm việc sau khi xe hoàn thiện. Vay 70–80% giá trị, thời hạn tới 60 tháng, có buổi hướng dẫn thợ tại nơi giao."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Một tháng xe chạy bao nhiêu cây số có tải?",
+   "phu": "Gửi tuyến và loại hàng, chúng tôi tính thùng, tải còn lại rồi báo giá Isuzu FVM gắn SCS746L.",
+   "tags": "Isuzu FVM60WE5 gắn cẩu Soosan SCS746L | xe cẩu Isuzu 8 tấn | Isuzu 3 chân gắn cẩu | Soosan SCS746L",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

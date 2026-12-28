@@ -1,0 +1,434 @@
+{
+ "url": "/products/hino-fm8jw8a-gan-cau-scs746l-8-tan",
+ "type": "product",
+ "id": "1070671983",
+ "breadcrumb": [
+  [
+   "/collections/xe-tai-gan-cau-7-8-tan",
+   "Xe tải gắn cẩu 7–8 tấn"
+  ],
+  [
+   "/collections/cau-soosan",
+   "Xe tải gắn cẩu Soosan"
+  ],
+  "Hino FM8JW8A gắn SCS746L"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Hino hai cầu, thùng 8,32 mét: chở khoảng 9,56 tấn vào tận công trường đất",
+   "so": [
+    [
+     "9.560",
+     "kg",
+     "Hàng dự kiến"
+    ],
+    [
+     "8,32",
+     "m",
+     "Lòng thùng"
+    ],
+    [
+     "883",
+     "N.m",
+     "Mô-men máy"
+    ],
+    [
+     "9",
+     "số",
+     "Hộp số M009DD"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Hợp đồng ghi chở 9.560 kg, tới lúc cân xe lại lệch vài trăm ký thì ai chịu? Với <strong>Hino FM8JW8A 6×4 gắn cẩu Soosan SCS746L 8 tấn</strong>, câu này nên hỏi trước khi đóng thùng, vì tải của xe đang ở mức dự kiến.",
+    "Xe ba chân, hai cầu sau cùng kéo, máy J08E-WA 280 PS đạt Euro 5. Thùng lửng dài 8,32 m, tổng tải 24 tấn. Giá báo theo bản vẽ thùng."
+   ],
+   "ten_hop": "Đáng tiền khi",
+   "hop": [
+    "Hàng tuần đều phải vào đường đất, dốc",
+    "Cần thùng trên 8 m mà vẫn hai cầu Hino",
+    "Định dùng xe 7–10 năm"
+   ],
+   "ten_khong": "Phí tiền khi",
+   "khong": [
+    "Chỉ đi đường nhựa: Hino FL8JW đủ và chở hơn",
+    "Cần chắc chắn trên 10 tấn mỗi chuyến",
+    "Vốn eo hẹp: KL270 có từ 2,265 tỷ"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Xe nặng thêm 300 kg, hàng phải bớt đúng 300 kg",
+   "doan": [
+    "Hồ sơ ghi xe hoàn thiện nặng 14.245 kg, cộng trừ 300 kg. Tổng 24.000 kg không đổi, nên sai số đó rơi hết vào phần hàng:"
+   ],
+   "thanh": [
+    {
+     "so": 9860,
+     "nhan": "9.860 kg",
+     "chu": "nếu xe nhẹ hơn dự kiến 300 kg",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 9560,
+     "nhan": "9.560 kg",
+     "chu": "đúng mức dự kiến",
+     "mau": "#7c3aed"
+    },
+    {
+     "so": 9260,
+     "nhan": "9.260 kg",
+     "chu": "nếu xe nặng hơn dự kiến 300 kg",
+     "mau": "#f9a825"
+    }
+   ],
+   "sau": [
+    "Hai đầu cách nhau 600 kg mỗi chuyến. Chạy 20 chuyến đầy một tháng là 12 tấn hàng, đáng để ngồi lại với xưởng một buổi.",
+    "Chỗ quyết định là độ dày sàn, đà ngang, giá kê và phụ kiện treo gầm. Ghi vào hợp đồng mức nặng tối đa của xe hoàn thiện, rồi cùng ra trạm cân trước khi làm giấy."
+   ],
+   "nguon": "Hồ sơ kỹ thuật Hino FM8JW8A gắn SCS746L: 14.245 ± 300 kg. 14.245 + 9.560 + 195 (ba người) = 24.000 kg."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Cũng FM8JW8A, đổi cẩu mà thùng dài thêm 42 phân",
+   "doan": "Một chiếc Hino FM8JW8A lắp hai loại cẩu 8 tấn khác nhau. Lòng thùng còn lại:",
+   "thanh": [
+    {
+     "so": 8.32,
+     "nhan": "8,32 m",
+     "chu": "lắp Soosan SCS746L"
+    },
+    {
+     "so": 7.9,
+     "nhan": "7,90 m",
+     "chu": "lắp Kanglim KS2056T/S"
+    }
+   ],
+   "sau": [
+    "Cọc, thép, ống cắt 8 m nằm lọt bản Soosan và còn hở 32 cm. Bản Kanglim phải hạ bửng, bù lại với xa hơn 70 cm và chở nhỉnh hơn 90 kg.",
+    "Vậy hàng dài là chính thì lấy SCS746L. Hay phải với ra hết cần thì nên xem <a href=\"/products/hino-fm8jw7a-gan-cau-ks2056t-s-8-tan\">Hino FM gắn KS2056T-S</a>."
+   ],
+   "nguon": "Kích thước thùng và tải theo hồ sơ hai xe tại VietNhatCorp; bản SCS746L là số dự kiến."
+  },
+  {
+   "loai": "goi",
+   "cau": "Hàng dài mấy mét, nặng mấy tấn? Chúng tôi phác thùng cho FM8JW8A rồi tính lại số cân còn chở được.",
+   "zalo": "Nhờ tính thùng Hino"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Cấu kiện bê tông cỡ nào thì cẩu này đặt được?",
+   "doan": "Công trình hạ tầng ít khi có cân. Đo khối rồi nhân 2,5 tấn là ra cân nặng của bê tông cốt thép. Bảng này làm ngược lại cho anh chị:",
+   "ten": "SCS746L tính theo mét khối bê tông",
+   "cot": [
+    "Tầm với",
+    "Tải cho phép",
+    "Khối bê tông"
+   ],
+   "hang": [
+    [
+     "2,0 m",
+     "8.000 kg",
+     "3,2 m³"
+    ],
+    [
+     "4,5 m",
+     "3.800 kg",
+     "1,52 m³"
+    ],
+    [
+     "7,5 m",
+     "2.050 kg",
+     "0,82 m³"
+    ],
+    [
+     "10,6 m",
+     "1.200 kg",
+     "0,48 m³"
+    ],
+    [
+     "13,6 m",
+     "800 kg",
+     "0,32 m³"
+    ],
+    [
+     "16,6 m",
+     "550 kg",
+     "0,22 m³"
+    ],
+    [
+     "19,6 m",
+     "400 kg",
+     "0,16 m³"
+    ]
+   ],
+   "nguon": "Theo catalogue Soosan dành cho thị trường Việt Nam. Đây là sức của cẩu; lắp lên xe còn tùy nền xe, chân chống và hướng quay, khi làm việc theo bảng dán trên máy. Bê tông cốt thép lấy 2,5 tấn/m³, chưa trừ móc và cáp.",
+   "sau": "Tấm đan 2 × 1 × 0,2 m là 0,4 m³, khoảng một tấn, đặt được ra 10,6 m. Dải phân cách một mét khối thì phải đỗ trong vòng 4,5 m."
+  },
+  {
+   "loai": "bang",
+   "h2": "Hino FM8JW8A trên hồ sơ, gồm cả cẩu",
+   "ten": "Hino FM8JW8A 6×4 · Soosan SCS746L",
+   "nhom": [
+    [
+     "MÁY VÀ TRUYỀN ĐỘNG",
+     [
+      [
+       "Công thức bánh",
+       "6×4, hai cầu sau chủ động"
+      ],
+      [
+       "Động cơ",
+       "Hino J08E-WA, 6 xi-lanh thẳng hàng, tăng áp, Euro 5"
+      ],
+      [
+       "Dung tích",
+       "7.684 cm³"
+      ],
+      [
+       "Công suất",
+       "206 kW (280 PS) tại 2.500 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "883 N.m tại 1.500 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "M009DD, 9 số tiến, 1 số lùi"
+      ],
+      [
+       "Bình nhiên liệu",
+       "200 lít"
+      ]
+     ]
+    ],
+    [
+     "THÙNG VÀ KHỐI LƯỢNG",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "11.650 × 2.510 × 3.775 mm"
+      ],
+      [
+       "Lòng thùng",
+       "8.320 × 2.385 × 650 mm"
+      ],
+      [
+       "Khối lượng bản thân, dự kiến",
+       "14.245 ± 300 kg"
+      ],
+      [
+       "Hàng được chở, dự kiến",
+       "9.560 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "24.000 kg"
+      ]
+     ]
+    ],
+    [
+     "CẨU SOOSAN SCS746L",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "8.000 kg ở tầm 2,0 m"
+      ],
+      [
+       "Mô-men nâng",
+       "17,5 tấn.m"
+      ],
+      [
+       "Tầm với",
+       "0,5 – 19,6 m, lắp cần phụ tới 24,6 m"
+      ],
+      [
+       "Chiều cao",
+       "Móc lên 21,8 m, đầu cần 22,6 m"
+      ],
+      [
+       "Cần",
+       "Lục giác 6 đốt, thu 4,77 m, ra hết 19,90 m"
+      ],
+      [
+       "Ra cần / nâng cần",
+       "15,1 m trong 33 giây / 1° – 80° trong 12 giây"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 2 vòng/phút"
+      ],
+      [
+       "Tời, cáp",
+       "Kéo đơn 1.500 kgf, 14 m/phút khi mắc 4 đường; cáp Ø10 mm × 120 m"
+      ],
+      [
+       "Chân chống trước / sau",
+       "2,25 – 5,56 m / 2,08 – 4,22 m"
+      ],
+      [
+       "Thủy lực",
+       "65 lít/phút, 200 kgf/cm², thùng dầu 120 lít"
+      ],
+      [
+       "Cẩu nặng",
+       "4.118 kg có chân sau, 3.136 kg chỉ có chân trước"
+      ],
+      [
+       "An toàn",
+       "Van giảm áp, van đối trọng, van một chiều ở chân đứng, phanh tời tự động, khóa quay toa, kim chỉ góc cần và tải"
+      ],
+      [
+       "Lắp thêm",
+       "Cần phụ, tời phụ, giỏ nâng 2 người, điều khiển từ xa, bộ chống quá tải AML"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ kỹ thuật Hino FM8JW8A gắn SCS746L; catalogue Soosan cho thị trường Việt Nam; chiều dài cần, chân chống, trọng lượng cẩu theo Spec Sheet Soosan 27/09/2022."
+  },
+  {
+   "loai": "chu",
+   "h2": "Vào công trường đất: chạy, dừng, rồi mới cẩu",
+   "doan": [
+    "Hai cầu kéo giúp xe đi qua chỗ mềm, nhưng không giúp chỗ mềm đỡ được chân chống. Lúc nâng, một chân có thể gánh gần nửa sức nặng của xe và hàng. Đế chân nhỏ đè lên đất đắp là lún ngay.",
+    "Cách làm là cho xe đi vào bằng số thấp, giữ ga đều, không dừng giữa vũng. Tới chỗ cứng nhất mới ra chân, kê gỗ hoặc tấm thép dưới cả bốn đế. Nhấc hàng khỏi sàn chừng 10 cm, chờ một lúc xem đế nào lún thì hạ xuống kê lại.",
+    "Hộp số 9 cấp có ích ở đoạn này: về số thấp trước khi xuống dốc, để máy ghìm xe thay cho phanh tang trống."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Hai cầu Hino đáng dùng nhất ở bốn nơi",
+   "the": [
+    [
+     "Đường mới mở",
+     "Rải cống, bó vỉa, dải phân cách dọc tuyến. Xe tự đi trên nền đã lu, không cần máy ủi dắt."
+    ],
+    [
+     "Trạm điện trên đồi",
+     "Chở máy biến áp lên dốc. Máy nặng 2 tấn đặt được cách trụ cẩu 7,5 m."
+    ],
+    [
+     "Hồ, đập, trạm bơm",
+     "Hạ van, máy bơm xuống hố. Cáp 120 m mắc 4 đường thì móc xuống sâu được, nhớ chừa vài vòng trên tang."
+    ],
+    [
+     "Xưởng đang xây dở",
+     "Sân chưa đổ bê tông mà đã phải lắp kèo. Mưa xong đợi nền ráo mới cẩu."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng để hai cầu làm mình chủ quan",
+   "muc": [
+    "Rú ga khi bánh đã quay tại chỗ. Xe chỉ lún sâu thêm, dừng lại lót đá, gỗ rồi mới đi.",
+    "Đi vào vũng chưa biết sâu bao nhiêu vì nghĩ xe 6×4 qua được hết.",
+    "Ký nhận 9.560 kg khi chưa cân xe hoàn thiện.",
+    "Dựng cần dưới đường dây điện. Xe cao 3,775 m, đầu cần thì tới 22,6 m."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Đem bốn câu này hỏi xưởng đóng thùng",
+   "cau": [
+    "Xe hoàn thiện cam kết không nặng quá bao nhiêu kg?",
+    "Sàn dày mấy ly, đà ngang cách nhau bao nhiêu?",
+    "Khung phụ chạy liền hay nối ở sau trụ cẩu?",
+    "Lòng thùng 8.320 mm đo tới mép trong của bửng chưa?"
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đổi xe nền, giữ cây cẩu",
+   "link": [
+    [
+     "/products/hino-fl8jw-gan-cau-scs746l-8-tan",
+     "Một cầu kéo, chở 9,8 tấn",
+     "Hino FL8JW gắn SCS746L"
+    ],
+    [
+     "/products/kl270-gan-cau-scs746l-8-tan",
+     "Hai cầu, giá từ 2,265 tỷ",
+     "Dongfeng KL270 gắn SCS746L"
+    ],
+    [
+     "/products/ud-quester-cge350-gan-cau-scs746l-8-tan",
+     "4 chân, chở 13,3 tấn",
+     "UD Quester 4 chân, cùng cẩu"
+    ],
+    [
+     "/blogs/news/chon-xe-tai-gan-cau-theo-so-chan-6x2-6x4-8x4",
+     "Chọn số cầu, số chân",
+     "6×2, 6×4 và 8×4 khác gì"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Trước khi làm giấy",
+     "Quy định đăng kiểm xe cẩu"
+    ],
+    [
+     "/pages/cau-soosan",
+     "Về hãng cẩu",
+     "Cẩu Soosan và mã SCS"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-7-8-tan",
+     "Các xe cùng cỡ",
+     "Danh mục xe cẩu 7–8 tấn"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-soosan-va-hyundai-everdigm",
+     "Phân vân cẩu Everdigm",
+     "Đối chiếu Soosan, Everdigm"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-soosan-va-kanglim",
+     "Phân vân cẩu Kanglim",
+     "Đối chiếu Soosan, Kanglim"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Sáu câu trước khi chọn Hino hai cầu",
+   "cau": [
+    [
+     "FM8JW8A hơn FL8JW ở điểm nào?",
+     "Hơn một cầu kéo nên bám đất tốt hơn. Kém ở tải: 9.560 kg dự kiến so với 9.800 kg, và tốn dầu hơn khi chạy đường nhựa."
+    ],
+    [
+     "Sao gọi là số dự kiến, có tin được không?",
+     "Đó là số tính trước khi đóng thùng. Số chính thức có sau khi cân xe hoàn thiện và ghi trên giấy chứng nhận."
+    ],
+    [
+     "Xe có mấy số lùi?",
+     "Một số lùi và chín số tiến. Lùi vào bãi dốc thì cho người đứng sau ra hiệu, đừng dựa vào gương."
+    ],
+    [
+     "Cẩu 6 đốt ra hết cần mất bao lâu?",
+     "Khoảng 33 giây cho 15,1 m theo catalogue. Dầu nguội buổi sáng thì chậm hơn, chạy không tải vài lượt cho ấm."
+    ],
+    [
+     "Muốn chở thép 11,7 m thì sao?",
+     "Xe này không hợp vì thùng 8,32 m. Đặt cắt tại nhà máy hoặc dùng xe đầu kéo với sơ mi rơ moóc."
+    ],
+    [
+     "Có bảo hành và cho vay không?",
+     "Xe và cẩu bảo hành theo chính sách của từng hãng. Vay ngân hàng 70–80% tới 60 tháng, đăng kiểm trọn gói 7–15 ngày làm việc."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Thùng dài bao nhiêu thì tải còn đủ?",
+   "phu": "Gửi quy cách hàng và ảnh đường vào, chúng tôi tính khối lượng xe hoàn thiện trước khi báo giá.",
+   "tags": "Hino FM8JW8A gắn cẩu Soosan SCS746L | Hino 3 chân 2 cầu gắn cẩu | xe cẩu Hino 6x4 8 tấn | Soosan SCS746L",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

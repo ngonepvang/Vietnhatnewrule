@@ -1,0 +1,485 @@
+{
+ "url": "/products/xe-dongfeng-5-chan-cau-kanglim-12-tan",
+ "type": "product",
+ "id": "1074015245",
+ "breadcrumb": [
+  [
+   "/collections/kanglim",
+   "Xe tải gắn cẩu Kanglim"
+  ],
+  "Dongfeng 5 chân gắn cẩu KS2825 12 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Có cẩu 12 tấn trên lưng, Dongfeng 5 chân vẫn chở tới 14,6 tấn hàng",
+   "anh": {
+    "src": "https://cdn.hstatic.net/files/200000335365/file/fa27e5f1da477d19245638jpg_2738680255_1024x1024.jpg",
+    "alt": "Dongfeng 5 chân DFH1340A1 gắn cẩu Kanglim KS2825 12 tấn, thùng lửng 8,6 m"
+   },
+   "so": [
+    [
+     "14.600",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "8,6",
+     "m",
+     "Lòng thùng"
+    ],
+    [
+     "360",
+     "HP",
+     "Máy Cummins"
+    ],
+    [
+     "3,4",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Đội nào đang chạy xe 4 chân gắn cẩu mà tháng nào cũng phải tách đơn hàng 13–14 tấn làm hai chuyến thì nên xem <strong>Dongfeng 5 chân gắn cẩu Kanglim KS2825 12 tấn</strong>. Trục thứ năm nâng tổng tải lên 34 tấn, và gần như toàn bộ phần tăng đó dành cho hàng.",
+    "Xe nền là DFH1340A1 10×4, giá tham khảo 3.400.000.000 đồng. Trước khi thích, nhớ xem đường: có tuyến, có cầu mà xe 34 tấn không được qua, dù xe chạy đúng tải."
+   ],
+   "ten_hop": "Đáng thêm một trục khi",
+   "hop": [
+    "Đơn hàng thường 12–14,5 tấn",
+    "Chạy liên tỉnh, bãi rộng hai đầu",
+    "Chở cấu kiện dài tới 8,5 m"
+   ],
+   "ten_khong": "Bốn trục là đủ khi",
+   "khong": [
+    "Hàng hiếm khi quá 11 tấn",
+    "Tuyến có cầu, đường hạn chế tải",
+    "Giao trong phố, ngõ, khu dân cư"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Một tấn xe cõng được bao nhiêu hàng?",
+   "doan": [
+    "Xe tự nặng thì dầu, lốp vẫn tốn dù chạy không. Lấy số hàng được chở chia cho tự trọng của xe đã lắp cẩu:"
+   ],
+   "thanh": [
+    {
+     "so": 758,
+     "nhan": "758 kg hàng",
+     "chu": "Dongfeng 5 chân: xe 19.270 kg, chở 14.600 kg"
+    },
+    {
+     "so": 626,
+     "nhan": "626 kg hàng",
+     "chu": "Dongfeng L315: xe khoảng 18.370 kg, chở 11.500 kg"
+    },
+    {
+     "so": 459,
+     "nhan": "459 kg hàng",
+     "chu": "UD CGE 350: xe 20.470 kg, chở 9.400 kg"
+    }
+   ],
+   "sau": [
+    "Chiếc 5 chân chỉ nặng hơn L315 khoảng 900 kg mà chở thêm 3.100 kg. Giá chênh 300 triệu đồng, tức là chừng 97 triệu cho mỗi tấn hàng tăng thêm mỗi chuyến.",
+    "Phép tính này chỉ đúng khi xe đi đầy. Chở 8 tấn trên xe 5 chân thì anh chị đang nuôi một trục cho không."
+   ],
+   "nguon": "Hồ sơ ba xe gắn KS2825 tại VietNhatCorp. Tự trọng L315 suy ra từ tổng tải trừ hàng và hai người. Phép chia của chúng tôi."
+  },
+  {
+   "loai": "thanh",
+   "h2": "34 tấn gồm những gì?",
+   "doan": "Cộng ba phần theo hồ sơ xe thì vừa khít tổng tải cho phép, không còn chỗ cho “thêm một ít”:",
+   "thanh": [
+    {
+     "so": 19270,
+     "nhan": "19.270 kg",
+     "chu": "xe, cẩu và thùng"
+    },
+    {
+     "so": 14600,
+     "nhan": "14.600 kg",
+     "chu": "hàng"
+    },
+    {
+     "so": 130,
+     "nhan": "130 kg",
+     "chu": "hai người trong cabin"
+    }
+   ],
+   "sau": [
+    "Dây cáp, tấm kê, xích buộc, thùng đồ nghề đều nằm trong phần 14.600 kg. Bộ đồ nghề của đội cẩu thường vài trăm ký, nên nhận hàng tới 14,2 tấn là vừa."
+   ],
+   "nguon": "19.270 + 14.600 + 130 = 34.000 kg, theo hồ sơ xe DFH1340A1 gắn KS2825."
+  },
+  {
+   "loai": "bang",
+   "h2": "Hồ sơ kỹ thuật xe 5 chân và cẩu",
+   "ten": "Dongfeng DFH1340A1 10×4 · Kanglim KS2825",
+   "nhom": [
+    [
+     "XE DONGFENG 5 CHÂN",
+     [
+      [
+       "Mã xe",
+       "DFH1340A1, ô tô tải có gắn cẩu"
+      ],
+      [
+       "Công thức bánh",
+       "10×4, 5 trục"
+      ],
+      [
+       "Dài × Rộng × Cao",
+       "12.045 × 2.500 × 3.950 mm"
+      ],
+      [
+       "Lòng thùng",
+       "8.600 × 2.360 × 650 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "1.850 + 3.800 + 1.350 + 1.350 mm"
+      ],
+      [
+       "Tự trọng",
+       "19.270 kg"
+      ],
+      [
+       "Hàng được chở",
+       "14.600 kg"
+      ],
+      [
+       "Tổng tải",
+       "34.000 kg"
+      ],
+      [
+       "Lốp trước / sau",
+       "12R22.5 / 12R22.5, không săm"
+      ]
+     ]
+    ],
+    [
+     "MÁY, LÁI, PHANH",
+     [
+      [
+       "Máy",
+       "Cummins ISL9.5-360E51A, diesel 6 xi-lanh thẳng hàng, tăng áp"
+      ],
+      [
+       "Dung tích",
+       "9.460 cm³"
+      ],
+      [
+       "Công suất",
+       "268 kW tại 1.900 vòng/phút, khoảng 360 mã lực"
+      ],
+      [
+       "Lái",
+       "Trục vít ê-cu bi, trợ lực thủy lực"
+      ],
+      [
+       "Phanh",
+       "Tang trống, khí nén"
+      ],
+      [
+       "Giá tham khảo",
+       "3.400.000.000 đồng"
+      ]
+     ]
+    ],
+    [
+     "CẨU KANGLIM KS2825, HÀN QUỐC",
+     [
+      [
+       "Cần",
+       "Lục giác, 5 đốt"
+      ],
+      [
+       "Nâng lớn nhất",
+       "12.000 kg ở tầm 2,0 m"
+      ],
+      [
+       "Tầm với xa nhất",
+       "20,3 m, có cần phụ 25,5 m"
+      ],
+      [
+       "Chiều cao làm việc",
+       "22,5 m, có cần phụ 27,7 m"
+      ],
+      [
+       "Ra cần",
+       "14,6 m trong 37 giây"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 2,0 vòng/phút"
+      ],
+      [
+       "Bơm dầu, áp suất",
+       "82 + 82 lít/phút, 240 kg/cm²"
+      ],
+      [
+       "Thùng dầu",
+       "200 lít"
+      ],
+      [
+       "Tời",
+       "2 tốc độ, cáp Ø14 mm × 100 m, nhanh nhất 75 m/phút"
+      ],
+      [
+       "Chân chống",
+       "Thủy lực, mở 5,7 m"
+      ],
+      [
+       "An toàn",
+       "Kim báo góc cần, van an toàn, van cân bằng, phanh tời và phanh toa tự động, khóa mỏ cẩu, chốt khóa toa"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Dongfeng DFH1340A1 gắn KS2825 tại VietNhatCorp, tầm với có cần phụ theo catalogue KS2825. Khi nhận xe, đối chiếu bơm và áp suất với tem trên cẩu. Giá chưa gồm trước bạ, biển số, đăng kiểm và kiểm định cẩu."
+  },
+  {
+   "loai": "goi",
+   "cau": "Kể tên các cầu, đoạn đường xe hay đi qua. Chúng tôi cùng anh chị rà xem xe 34 tấn chạy được tuyến nào.",
+   "zalo": "Rà tuyến cho xe 5 chân"
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn cụm ba trục sau",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/3e776bbd540bf355aa1a39jpg_1134787626_1024x1024.jpg",
+     "alt": "Đuôi xe Dongfeng 5 chân gắn cẩu KS2825, cụm ba trục sau và chân chống",
+     "h3": "Trục giữa dùng bánh đơn, hai trục cuối bánh đôi",
+     "doan": [
+      "Ba trục sau cách nhau đều 1.350 mm nên hàng được chia ra nhiều bánh hơn. Khi vào cua gắt, cả cụm bị kéo lết ngang, lốp mòn vẹt nhanh ở mép.",
+      "Tập cho tài xế cua rộng, đừng đánh hết lái lúc xe đứng yên. Đảo lốp theo lịch, đo gai cả phía trong chứ đừng chỉ nhìn bên ngoài."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "KS2825 khi dùng cần chính và khi nối cần phụ",
+   "doan": "Cần phụ là món đặt thêm. Dòng cuối cho thấy nó dùng để làm gì và không dùng để làm gì.",
+   "ten": "Sức nâng KS2825 (kg)",
+   "cot": [
+    "Tầm với",
+    "Nâng được",
+    "Dùng cho"
+   ],
+   "hang": [
+    [
+     "2,0 m",
+     "12.000",
+     "Khối máy sát hông xe"
+    ],
+    [
+     "5,0 m",
+     "5.550",
+     "Cột kèo, bồn nhỏ"
+    ],
+    [
+     "9,2 m",
+     "2.850",
+     "Bó thép, tấm bê tông"
+    ],
+    [
+     "12,9 m",
+     "1.900",
+     "Dầm phụ, ống gang"
+    ],
+    [
+     "16,6 m",
+     "1.350",
+     "Bó xà gồ"
+    ],
+    [
+     "20,3 m",
+     "1.000",
+     "Tôn, lan can"
+    ],
+    [
+     "25,5 m, cần phụ",
+     "350",
+     "Đèn, máng xối, đồ điện"
+    ]
+   ],
+   "nguon": "Hồ sơ xe tại VietNhatCorp và sơ đồ cần trong catalogue KS2825. Đây là tải của cẩu; lắp trên xe còn tùy chân chống, nền và hướng quay cần.",
+   "sau": [
+    "Nối cần phụ được thêm 5,2 m nhưng chỉ còn 350 kg, đã gồm cả dây. Xe chở 14,6 tấn không làm cẩu khỏe hơn: kiện 6 tấn vẫn phải nhấc trong vòng 5 m, và sát hơn nữa thì càng tốt."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Đơn hàng nào lấp đầy được 14,6 tấn?",
+   "the": [
+    [
+     "Cừ Larsen, ống gang",
+     "Xếp thấp mà đã đủ cân. Cừ dài hơn 8,6 m thì không vừa, phải hỏi quy cách trước khi nhận."
+    ],
+    [
+     "Cấu kiện bê tông đúc sẵn",
+     "Mười tấm 1,4 tấn đi một chuyến. Mỗi tấm hạ được ở khoảng 12–16 m tùy trọng lượng thật."
+    ],
+    [
+     "Kết cấu thép cho nhà xưởng",
+     "Chở trọn một gian gồm cột, kèo, giằng, đỡ cảnh thợ ngồi chờ chuyến hai."
+    ],
+    [
+     "Gom hàng nhiều điểm",
+     "Xếp ngược thứ tự giao: điểm cuối vào trước. Sau mỗi điểm, chia lại hàng cho đều các trục."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Chạy xe 34 tấn cần để ý gì trên đường?",
+   "doan": [
+    "Biển hạn chế tổng tải tính cả xe lẫn hàng. Gặp biển 30 tấn, chiếc này chở đầy là không được qua, còn xe 4 chân cùng cẩu thì qua được. Với tuyến lạ, tra trước cầu yếu và đường tránh.",
+    "Còn có biển giới hạn tải từng trục. Đủ 34 tấn mà hàng dồn về đuôi thì cụm trục sau vẫn vượt. Kiện nặng nên nằm quanh khoảng phía trước trục thứ ba, rồi mới rải phần nhẹ ra hai đầu.",
+    "Thân xe dài 12.045 mm, cua rộng hơn xe 4 chân một nhịp. Máy 360 mã lực kéo 34 tấn thì vừa sức, đừng mong vọt như lúc chạy không."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Phanh tự động trên cẩu và thói quen của thợ",
+   "doan": [
+    "Tời và toa quay đều có phanh tự động: buông tay điều khiển là hàng dừng. Nhờ vậy thợ có thể nhích từng chút khi đặt cột vào bu-lông móng. Dù thế, đừng để hàng treo lơ lửng rồi xuống xe đi chỗ khác.",
+    "Ra hết cần mất 37 giây cho 14,6 m. Cáp phải được nhả theo cùng lúc ra cần, quên là móc bị kéo sát lên mỏ. Khóa mỏ cẩu là lớp bảo vệ cuối, đừng dùng nó làm chỗ dừng hằng ngày.",
+    "Trước khi chạy đường, gài chốt khóa toa. Cẩu nằm trên xe 34 tấn mà toa xoay lệch vài độ lúc vào cua là cần thò ra ngoài thành thùng."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Rà lại nhu cầu trong bốn câu",
+   "cau": [
+    "Trong mười chuyến gần nhất, mấy chuyến hàng nặng hơn 11,5 tấn?",
+    "Tuyến chính có cầu hoặc đường cắm biển dưới 34 tấn không?",
+    "Điểm giao có chỗ cho xe 12 m vào ra và mở chân 5,7 m không?",
+    "Có thật cần cần phụ, hay chỉ cần đỗ xe gần hơn?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Những việc xe 5 chân không tha thứ",
+   "muc": [
+    "Chở 16–17 tấn vì thấy xe nhiều bánh.",
+    "Đi theo xe 4 chân qua cầu mà không đọc biển.",
+    "Hạ hàng về một phía rồi chạy tiếp khi tải đang lệch.",
+    "Treo 500 kg ở đầu cần phụ. Ở 25,5 m chỉ được 350 kg."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Bớt trục, đổi cẩu hoặc đọc thêm",
+   "link": [
+    [
+     "/products/xe-cau-tu-hanh-12-tan-l315-lap-ks2825",
+     "4 chân, rẻ hơn 300 triệu",
+     "Dongfeng L315 gắn KS2825"
+    ],
+    [
+     "/products/xe-tai-gan-cau-chenglong-kanglim-12-tan-ks2825",
+     "4 chân, thùng 8,4 m",
+     "Chenglong LZ1310M5 gắn KS2825"
+    ],
+    [
+     "/products/ud-truck-4-chan-lap-cau-kanglim",
+     "Ngắn nhất nhóm",
+     "UD 4 chân gắn KS2825"
+    ],
+    [
+     "/products/dongfeng-4-chan-cau-he-ks3105-13-tan",
+     "Với xa 22,5 m",
+     "Dongfeng 4 chân gắn KS3105"
+    ],
+    [
+     "/products/xe-cau-15-tan-chenglong-gan-kanglim-ks5206",
+     "5 chân, cẩu 15 tấn",
+     "Chenglong LZ1340 gắn KS5206"
+    ],
+    [
+     "/blogs/news/cau-kanglim-ks2825-12-tan",
+     "Hiểu rõ cây cẩu",
+     "Cẩu Kanglim KS2825 12 tấn"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-kanglim-ks2825-va-ks5206",
+     "Chọn cỡ cẩu",
+     "So sánh KS2825 với KS5206"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-soosan-va-kanglim",
+     "Chọn hãng cẩu",
+     "Cẩu Soosan và Kanglim"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-10-13-tan",
+     "Nhóm 10–13 tấn",
+     "Xe tải gắn cẩu 10–13 tấn"
+    ],
+    [
+     "/collections/kanglim",
+     "Mọi xe lắp Kanglim",
+     "Xe tải gắn cẩu Kanglim"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-tai-gan-cau-kanglim",
+     "Đối chiếu giá",
+     "Bảng giá xe gắn cẩu Kanglim"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Giấy tờ xe cẩu",
+     "Quy định đăng kiểm"
+    ],
+    [
+     "/pages/cau-kanglim",
+     "Cách đọc mã",
+     "Tổng quan cẩu Kanglim"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Thắc mắc về xe 5 chân gắn cẩu 12 tấn",
+   "cau": [
+    [
+     "10×4 nghĩa là gì?",
+     "Xe có mười đầu bánh, trong đó bốn đầu bánh kéo. Dễ nhớ hơn: năm trục, hai trục chủ động."
+    ],
+    [
+     "Sao không lắp cẩu to hơn cho xe 5 chân?",
+     "Lắp được, như bản Chenglong gắn KS5206. Cẩu to thì nặng hơn nên bớt hàng được chở. Chiếc này chọn cẩu 12 tấn để giữ thùng chở 14,6 tấn."
+    ],
+    [
+     "Trả góp 3,4 tỷ thì phần mình bỏ ra bao nhiêu?",
+     "Vay 70–80% thì còn khoảng 680 triệu tới 1,02 tỷ đồng, trả tối đa 60 tháng. Lấy số chuyến đầy tải mỗi tháng ra tính trước khi ký vay."
+    ],
+    [
+     "Giá 3,4 tỷ có kèm cần phụ, tời phụ không?",
+     "Mức đó cho cấu hình tiêu chuẩn gồm xe, cẩu, thùng. Cần phụ và tời phụ tính riêng, giá cũng đổi theo thời điểm nhập xe."
+    ],
+    [
+     "Lốp 12R22.5 thủng thì tự vá dọc đường được không?",
+     "Lốp không săm nên lỗ đinh nhỏ có thể dùi vá tạm từ ngoài. Rách hông hoặc cán vật lớn thì phải thay, xe tải nặng đừng chạy cố."
+    ],
+    [
+     "Giấy tờ xe 5 chân có lâu hơn xe 4 chân?",
+     "Quy trình như nhau: hồ sơ thiết kế, kiểm định cẩu, đăng ký, đăng kiểm. Làm trọn gói thường 7–15 ngày, giao xe có hướng dẫn vận hành."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Mỗi tháng anh chị có bao nhiêu chuyến trên 11,5 tấn?",
+   "phu": "Đếm giúp con số đó rồi gọi, chúng tôi tính xem 300 triệu cho trục thứ năm bao lâu thì về lại.",
+   "tags": "Dongfeng 5 chân gắn cẩu Kanglim KS2825 | Dongfeng DFH1340A1 gắn cẩu 12 tấn | xe tải cẩu 5 chân | Kanglim KS2825",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
