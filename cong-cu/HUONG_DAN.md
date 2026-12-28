@@ -76,6 +76,11 @@ Tiêu đề, câu hỏi, câu dẫn không chép giữa các trang. Đổi thứ
 - **Thứ tự:** xe tải gắn cẩu (xtgc) theo `hien_thi_90n` từ cao xuống, xe chữa cháy, cẩu cũ, cẩu gập, phun nước, mâm quay và phụ tùng, xe điện, rác điện, nền móng, bê tông, nâng người, rồi cẩu XCMG. Trang mạnh sau cùng.
 - Xe tải gắn cẩu gom theo hãng cẩu để dùng chung một bảng tải đúng mã. Các trang chung mã cẩu phải khác Purple Cow, khác câu, khác FAQ: khai thác phần xe nền (tải còn lại, chiều dài thùng, trục, đường đi được).
 
+## Ảnh có chữ CDVN là ảnh của công ty (28/12/2026)
+
+- Dấu mờ "CDVN" kèm hình chữ thập là logo Chuyên dùng Việt Nhật, trùng logo đầu trang web. Ảnh thật có dấu này được dùng bình thường, kể cả làm ảnh đầu bài. Các lượt trước loại nhầm.
+- Tem nhà phân phối xe nền trên cabin (Hải Âu, Hoàng Huy) trong ảnh thật có dấu CDVN không phải lý do để bỏ ảnh. Vẫn bỏ ảnh lộ biển số, số tạm, biển hiệu nơi khác, HTCM, ảnh AI giả ảnh thật.
+
 ## Danh sách chờ đăng (làm đầu tiên)
 
 `cho-dang.csv` là các bài đã soạn và đã soát, chưa đăng vì máy chủ web tắt. Đầu mỗi lượt:
