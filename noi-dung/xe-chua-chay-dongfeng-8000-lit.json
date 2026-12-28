@@ -34,7 +34,12 @@
      "tỷ",
      "Giá tham khảo"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-chua-chay-dongfeng-8000-lit_5e653a2e71864b67afd8f3395db2689c.jpg",
+    "alt": "Xe chữa cháy Dongfeng 8000 lít 6×4, xe ba chân sơn đỏ, nhìn chéo từ đầu xe"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "mo",
@@ -113,7 +118,12 @@
     "Nắp cống, nắp mương, mặt đường bê tông chịu từng bánh xe, nên xe 3 chân có lợi. Cầu và sàn hầm thì khác: cả chiếc xe đứng lên một lúc, phải tính đủ 20,4 tấn. Hai trục sau cách nhau 1,35 m cũng dồn tải vào một chỗ.",
     "Vì vậy đừng loại xe này chỉ vì chữ nặng. Hỏi đơn vị thiết kế hai con số riêng: tải một trục cho đường và nắp mương, tổng tải cho cầu."
    ],
-   "nguon": "Số trung bình để so sánh. Thực tế trục sau nặng hơn trục trước, số từng trục xem trên giấy chứng nhận."
+   "nguon": "Số trung bình để so sánh. Thực tế trục sau nặng hơn trục trước, số từng trục xem trên giấy chứng nhận.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-chua-chay-dongfeng-8000-lit__1__193e3f57d4114fd79671bf949685f923.jpg",
+    "alt": "Xe chữa cháy Dongfeng 8000 lít 6×4, nhìn ngang, khoang cửa cuốn bên hông"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "goi",

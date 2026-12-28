@@ -114,3 +114,17 @@
 - `/blogs/news/cau-hyundai-everdigm-hlc-12015-12-tan`: ảnh AI chưa ghi "Ảnh minh họa".
 
 Lượt chạy: làm mục "Lượt sau làm sớm" trước, xong thì xoá dòng đó.
+
+## Cần chủ web xử lý, ghi 28/12/2026 (chiều)
+
+- /products/xe-cau-lop-xcmg-100-tan: bài viết về XCA100 nhưng thư viện chỉ có ảnh XCT100 và QY100K. Cần ảnh XCA100, trang đang để trống ảnh.
+- /products/xe-chua-chay-isuzu-2800l: đang dùng ảnh minh họa. Tải 4 ảnh xe thật đã gửi lên Haravan rồi thay.
+- /products/faw-jh6-gan-cau-scs1516s-15-tan: hồ sơ ghi tổng tải 31.000 kg, Thông tư 39/2024 cho xe 4 trục tối đa 30 tấn. Cần giấy chứng nhận, mã động cơ, hộp số.
+- /products/dongfeng-l315-gan-cau-scs1015ls-12-tan: 11.500 kg là bản có hay không có chân sau, kích thước thùng.
+- /products/chenglong-lz1310-gan-cau-scs1215ls-13-tan: 11.300 kg và thùng 8.360 mm còn là dự kiến; cần giấy chứng nhận, giá, bảng tải SCS1215LS. Trong mô tả cũ có ảnh in tên công ty khác (đuôi __7__, __8__), bài mới đã bỏ.
+- /products/dongfeng-b180-gan-cau-kanglim-ks1256g-ii-7-tan: giá, giấy chứng nhận. Ảnh có chữ "TUPA" ở hông xe, hỏi là gì.
+
+Lượt sau làm sớm:
+- /blogs/news/so-sanh-cau-soosan-scs1015ls-va-scs1215ls: ghi L315 là 3 chân 6×4 (đúng 4 chân 8×4), SCS1516S 45 tấn.m (đúng 47), tác giả "Hải" đổi thành Cao Hà.
+- Trang LZ1340: đoạn so tải trục JH6 theo 31 tấn, xem lại theo 30 tấn.
+- B180 gắn KS1056 ghi máy 2.300 vòng/phút, các trang B180 khác ghi 2.500.

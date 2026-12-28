@@ -34,7 +34,12 @@
      "kW",
      "Công suất máy Isuzu"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/isuzu-frr90ne5-gan-cau-unic-urv343-1k__1__dc49fefb35624031805b64e402c70f59.jpg",
+    "alt": "Isuzu FRR90NE5 gắn cẩu Unic URV343 3 tấn, cabin trắng, chân chống hạ"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "mo",
@@ -77,7 +82,12 @@
     "Xe rỗng của bản 3 đốt là 5.855 kg, bản 5 đốt 6.505 kg, lệch nhau 650 kg do cẩu, chân chống và cách đóng thùng. Mỗi ngày hai chuyến đầy, 250 kg chênh lệch thành nửa tấn hàng.",
     "Muốn với xa thì vẫn phải lấy 5 đốt. Còn nếu hai năm nay chưa lần nào kéo cần quá 7 m thì đang chở không công mấy trăm ký thép."
    ],
-   "nguon": "Khối lượng theo hồ sơ hai xe tại VietNhatCorp. Tỷ lệ là phép chia của chúng tôi."
+   "nguon": "Khối lượng theo hồ sơ hai xe tại VietNhatCorp. Tỷ lệ là phép chia của chúng tôi.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/isuzu-frr90ne5-gan-cau-unic-urv343-1k__2__7f75222587954a30b17443ec1f9c26db.jpg",
+    "alt": "Isuzu FRR90NE5 gắn cẩu Unic URV343 3 tấn, cần đang vươn, nhìn từ đuôi xe"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "thanh",

@@ -34,7 +34,12 @@
      "PS",
      "Máy Isuzu, Euro 5"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-isuzu-fvz-c_u-palfinger-pk18500__1__94df4e8c22df4054be7c16e69a820be8.jpg",
+    "alt": "Isuzu FVZ gắn cẩu gập Palfinger PK18500, cabin vàng, cẩu gập đỏ"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "mo",
@@ -77,7 +82,12 @@
     "Chạy 20 chuyến đầy tải một tháng thì chênh khoảng 44 tấn hàng. Thùng nhẹ, xe FVZ cẩu gập có thể lên gần 13 tấn.",
     "Không phải chuyến nào cũng lấy được phần lời này. Hàng cồng kềnh, thùng đầy trước khi đủ cân thì hai xe như nhau. Hai xe cũng dùng bản sát-xi FVZ khác nhau, nên lấy số trên giấy của từng chiếc để so lần cuối."
    ],
-   "nguon": "Tải hàng dự kiến theo hồ sơ hai xe tại VietNhatCorp, thay đổi theo quy cách thùng."
+   "nguon": "Tải hàng dự kiến theo hồ sơ hai xe tại VietNhatCorp, thay đổi theo quy cách thùng.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-isuzu-fvz-g_n-c_u-g_p-palfinger-pk18500__3__1933d749d9ca443aa4c530234798e5fa.jpg",
+    "alt": "Isuzu FVZ gắn cẩu gập Palfinger PK18500, cần gập đang mở"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "chu",

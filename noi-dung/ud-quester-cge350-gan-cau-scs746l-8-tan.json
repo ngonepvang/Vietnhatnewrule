@@ -34,7 +34,12 @@
      "tấn",
      "Sức nâng ở tầm 2 m"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-c_u-soosan-8-t_n-ud-quester-8x4__3__04b25ef7a8cb4a45b1865923c9e0a9a7.jpg",
+    "alt": "UD Quester CGE350 8×4 gắn cẩu Soosan SCS746L 8 tấn, cabin trắng, chân chống hạ"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "mo",
@@ -210,7 +215,12 @@
     "Bộ trục ngắn giúp xe vào cua gọn hơn so với cái thùng nó mang. Cái giá là đuôi xe nhô ra sau trục cuối nhiều, khi đánh lái đuôi văng rộng về phía ngoài.",
     "Xếp hàng cũng phải khác: kiện nặng đặt trước trục 3 và trên hai trục sau, đừng gom ở nửa mét cuối. Tải chở hai xe gần bằng nhau, 13.300 và 13.400 kg, nên lý do chọn UD là chiều dài thùng."
    ],
-   "nguon": "UD: 1.995 + 4.505 + 1.370 = 7.870 mm. Dongfeng gắn cẩu 8 tấn: 1.850 + 5.150 + 1.350 = 8.350 mm, theo hồ sơ xe tại VietNhatCorp."
+   "nguon": "UD: 1.995 + 4.505 + 1.370 = 7.870 mm. Dongfeng gắn cẩu 8 tấn: 1.850 + 5.150 + 1.350 = 8.350 mm, theo hồ sơ xe tại VietNhatCorp.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-c_u-soosan-8-t_n-ud-quester-8x4__1__2e81786300b543948fe2f7299b0f74b3.jpg",
+    "alt": "UD Quester CGE350 8×4 gắn cẩu Soosan SCS746L 8 tấn, nhìn ngang, thùng lửng bốn chân"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "luoi",

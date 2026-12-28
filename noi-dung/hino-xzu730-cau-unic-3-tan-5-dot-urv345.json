@@ -34,7 +34,12 @@
      "PS",
      "Máy Hino, Euro 5"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/hino-xzu730-gan-cau-unic-3-tan-5-dot-urv345-1_db94f22b711f4a8b9754a5f14480ab56.jpg",
+    "alt": "Hino XZU730 gắn cẩu Unic UR-V345 3T có giỏ, cabin trắng, cẩu Unic đỏ"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "mo",
@@ -82,7 +87,12 @@
     "Thợ to người, mặc đồ mùa đông, đeo túi đầy khóa thì 70 kg đó còn khoảng 50. Bộ đèn đường, cuộn cáp hay cưa máy đều phải tính vào.",
     "Mẹo của các đội làm lâu: vật nặng không đưa lên cùng giỏ. Tháo giỏ, dùng móc cẩu vật tư lên giá trước, rồi mới gắn giỏ đưa người lên bắt ốc."
    ],
-   "nguon": "Tải giỏ theo hồ sơ xe tại VietNhatCorp. Mức 65 kg mỗi người là số quy ước, nên cân thật."
+   "nguon": "Tải giỏ theo hồ sơ xe tại VietNhatCorp. Mức 65 kg mỗi người là số quy ước, nên cân thật.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/hino-xzu730-gan-cau-unic-3-tan-5-dot-urv345-6_7aa9a04cecf84a90b971b852163a47f3.jpg",
+    "alt": "Hino XZU730 gắn cẩu Unic UR-V345 3T có giỏ, cần đưa giỏ ra phía sau xe"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "chu",

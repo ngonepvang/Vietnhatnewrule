@@ -34,7 +34,11 @@
      "tỷ",
      "Giá tham khảo từ"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/chenglong-lz1250-gan-cau-hlc-8016-8-tan__4__cce12526fb084b37bf442b3651ed7bf9.jpg",
+    "alt": "Chenglong 6x4 gắn cẩu Hyundai Everdigm HLC-8016, nhìn chéo từ đầu xe, bên lái"
+   }
   },
   {
    "loai": "mo",
@@ -77,7 +81,11 @@
     "Nghe nửa tấn thì ít. Chạy 300 chuyến đầy trong năm là 150 tấn hàng, tương đương gần 16 chuyến xe không phải chạy. Lấy tiền cước một chuyến của anh chị nhân với 16, đem so với 50 triệu là ra đáp án.",
     "Còn nếu xe toàn chạy vơi tải thì khoản này không thu về được gì. Lúc đó nên chọn theo cabin, máy và chỗ bảo dưỡng gần nhà."
    ],
-   "nguon": "Khối lượng theo hồ sơ kiểu loại từng xe. 150 tấn = 0,5 tấn × 300 chuyến; 150 : 9,5 ≈ 15,8 chuyến."
+   "nguon": "Khối lượng theo hồ sơ kiểu loại từng xe. 150 tấn = 0,5 tấn × 300 chuyến; 150 : 9,5 ≈ 15,8 chuyến.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/chenglong-lz1250-gan-cau-hlc-8016-8-tan__1__a10ddf723b5e4ab8b1fbb17cf3eb9f53.jpg",
+    "alt": "Chenglong 6x4 gắn cẩu Hyundai Everdigm HLC-8016, thùng lửng nhìn từ đuôi xe"
+   }
   },
   {
    "loai": "bang",

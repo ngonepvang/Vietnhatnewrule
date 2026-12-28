@@ -38,7 +38,11 @@
      "m",
      "Dài toàn xe"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-nuoc-rua-duong-foton-8-8-khoi_1236ed31d90d4c38b8013e3370d5d00e.jpg",
+    "alt": "Xe phun nước rửa đường Foton 8,8 khối, cabin trắng, nhìn chéo từ đầu xe"
+   }
   },
   {
    "loai": "mo",
@@ -81,7 +85,11 @@
     "Chỗ nào Dongfeng quay một lần là xong, Foton có thể phải lùi thêm một nhịp. Đổi lại, trục xa nhau thì khi phanh, đầu xe chúi ít hơn và xe giữ hướng tốt hơn lúc chạy nhanh.",
     "Muốn biết chắc, hãy hẹn chạy thử ngay tại ngã rẽ hẹp nhất trên tuyến. Nhìn bánh sau phía trong cua, nó cắt góc sâu hơn xe ngắn và dễ leo lên vỉa."
    ],
-   "nguon": "5.750 ÷ 4.500 = 1,28. Ước lượng hình học với cùng góc bánh lái, góc lái thật của mỗi xe khác nhau nên cần chạy thử."
+   "nguon": "5.750 ÷ 4.500 = 1,28. Ước lượng hình học với cùng góc bánh lái, góc lái thật của mỗi xe khác nhau nên cần chạy thử.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-nuoc-rua-duong-foton-8-8-khoi-2_1ba464b272c1458bb6aee7126c219626.jpg",
+    "alt": "Xe phun nước rửa đường Foton 8,8 khối, bục phun ở đuôi xe"
+   }
   },
   {
    "loai": "luoi",

@@ -34,7 +34,12 @@
      "kg",
      "Nâng tối đa, tới 2,4 m"
     ]
-   ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-cau-tu-hanh-3-tan-unic-urv-375__4__cbd38067b68743eea6f31c6fac3e79b1.jpg",
+    "alt": "Hyundai W11XL gắn cẩu Unic UR-V375 3 tấn, cabin trắng, cẩu Unic đỏ"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "mo",
@@ -82,7 +87,12 @@
     "Hãng ghi rõ tải trong bảng là theo sức bền của cẩu, lên xe phải giảm theo cân nặng xe và hàng đang chở. Xe tải nhẹ thường nghiêng trước khi cần cẩu quá sức, nhất là lúc quay ngang hông. Chân rộng thêm 35 cm mỗi bên là phần bù cho chuyện đó.",
     "Cẩu dọc về phía đuôi xe thì khác biệt này ít thấy hơn."
    ],
-   "nguon": "Bề rộng chân chống theo catalogue Furukawa Unic UR-V340 và UR-V370."
+   "nguon": "Bề rộng chân chống theo catalogue Furukawa Unic UR-V340 và UR-V370.",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-cau-tu-hanh-3-tan-unic-urv-375__6__5fc339c3c6434253a042d6a1aabb3e7f.jpg",
+    "alt": "Hyundai W11XL gắn cẩu Unic UR-V375 3 tấn, cabin xanh, nhìn chéo từ đầu xe"
+   },
+   "chu_thich": "Ảnh minh họa."
   },
   {
    "loai": "chu",
