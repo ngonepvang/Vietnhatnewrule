@@ -1,0 +1,364 @@
+{
+ "url": "/products/xe-bom-be-tong-zoomlion-40x-5rz",
+ "type": "product",
+ "id": "1078581005",
+ "breadcrumb": [
+  [
+   "/collections/xe-bom-be-tong-zoomlion",
+   "Xe bơm bê tông Zoomlion"
+  ],
+  "Zoomlion 40X-5RZ"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Trần cao hơn 8,1 m là đã bung được cần bơm gần 40 m",
+   "so": [
+    [
+     "39,5",
+     "m",
+     "Chiều cao bơm"
+    ],
+    [
+     "35,2",
+     "m",
+     "Tầm với ngang"
+    ],
+    [
+     "8,1",
+     "m",
+     "Chiều cao mở cần tối thiểu"
+    ],
+    [
+     "3",
+     "trục",
+     "Xe nền Howo, dài 11 m"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/zoomlion-40x-5rz-1_d3efe58b20284152a00a719fd0ae8aac.jpg",
+    "alt": "Xe bơm bê tông Zoomlion 40X-5RZ ba trục nhìn ngang tại bãi"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe bơm bê tông Zoomlion 40X-5RZ (cần 40m)</strong> là cỡ cho phố và xưởng: cần 5 đốt gấp kiểu RZ, xe 3 trục dài 11.000 mm, mở cần chỉ cần 8,1 m khoảng trống phía trên.",
+    "Trạm nào chủ yếu đổ nhà phố, chung cư mini, trường học, nhà xưởng thấp tầng thì cỡ này đủ việc. Đổ tháp trên chục tầng thì đừng cố, xem cỡ lớn hơn."
+   ],
+   "ten_hop": "Cỡ 40 m hợp với",
+   "ten_khong": "Nên đổi cỡ hoặc đổi cách khi",
+   "hop": [
+    "Nhà phố, biệt thự, chung cư mini trong khu dân cư",
+    "Xưởng đã dựng kèo nhưng trần còn trên 8,1 m",
+    "Móng, hầm, cống hộp nằm thấp hơn chỗ xe đứng",
+    "Đội bơm thuê chạy nhiều ca nhỏ trong ngày"
+   ],
+   "khong": [
+    "Sàn cao từ tầng 12 trở lên",
+    "Vị trí đổ xa chân xe quá 35 m",
+    "Trần hoặc dây điện thấp hơn 8,1 m",
+    "Đường vào cấm xe tổng tải trên 30 tấn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Mở cần cần bao nhiêu khoảng trống? 40 m thấp nhất dải",
+   "doan": [
+    "Xe đỗ vừa sân chưa chắc đã bơm được. Lúc nhấc cần khỏi giá, đốt cần dựng lên cao rồi mới duỗi ra. Vướng mái tôn, dầm hay dây điện đúng ở nhịp đó.",
+    "40X-5RZ cần 8,1 m (biểu đồ ghi 8.130 mm). Bản 47 m cần 9,7 m. Hai cỡ 4 trục cần gần 16 m."
+   ],
+   "thanh": [
+    {
+     "so": 8.1,
+     "nhan": "40X-5RZ",
+     "chu": "8,1 m"
+    },
+    {
+     "so": 9.7,
+     "nhan": "47X-5RZ",
+     "chu": "9,7 m"
+    },
+    {
+     "so": 15.8,
+     "nhan": "56X-6RZ",
+     "chu": "15,8 m"
+    },
+    {
+     "so": 15.84,
+     "nhan": "62X-6RZ",
+     "chu": "15,84 m"
+    }
+   ],
+   "sau": [
+    "Mang thước laser ra công trường trước khi nhận ca. Đo từ mặt đất nơi đặt chân chống lên vật thấp nhất phía trên. Gần đường điện thì phải cộng thêm khoảng cách an toàn theo cấp điện áp, 8,1 m không tính phần đó."
+   ],
+   "nguon": "Chiều cao mở cần tối thiểu theo hồ sơ từng mẫu."
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi ảnh cổng vào, sân đỗ và chiều cao trần. Chúng tôi xem giúp xe 40 m có bung cần được không.",
+   "zalo": "Gửi ảnh mặt bằng"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Một sàn nhà phố 24 khối bơm mất bao lâu?",
+   "doan": "Lấy sàn 200 m², dày 12 cm, tức 24 m³. Xi-lanh Φ230 × 2.100 mm cho lưu lượng lý thuyết 160 m³/h ở áp 70 bar.",
+   "thanh": [
+    {
+     "so": 36,
+     "nhan": "Bơm thực 40 m³/h",
+     "chu": "khoảng 36 phút"
+    },
+    {
+     "so": 24,
+     "nhan": "Bơm thực 60 m³/h",
+     "chu": "khoảng 24 phút"
+    },
+    {
+     "so": 9,
+     "nhan": "Lý thuyết 160 m³/h",
+     "chu": "9 phút, không tính chờ và đầm"
+    }
+   ],
+   "sau": [
+    "Công trường nhà phố hiếm khi chạy sát lý thuyết. Thợ san, đầm không kịp và xe bồn kẹt ngoài ngõ. Nghĩa là cỡ bơm này dư sức, chỗ nghẽn nằm ở khâu cấp bê tông và đội đổ."
+   ],
+   "nguon": "Lấy 24 m³ chia lưu lượng. Mức 40–60 m³/h là ước lượng thông thường, không phải số của hãng."
+  },
+  {
+   "loai": "anh",
+   "h2": "Xem xe từ bốn phía",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/zoomlion-40x-5rz-2_36f48b98b37d41eb8decc7d8b1997c98.jpg",
+     "alt": "Zoomlion 40X-5RZ nhìn ngang, cần 5 đốt gấp trên nóc",
+     "h3": "Cần gấp RZ, mâm quay ±270°",
+     "doan": [
+      "Năm đốt cần xếp chồng nên xe không dài quá cabin và phễu nhiều. Mâm quay ±270°, tức không xoay trọn vòng. Chọn hướng đầu xe trước khi ra chân chống."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/zoomlion-40x-5rz-3_4d2b5e2d04fd4e2f9bd895507bb08289.jpg",
+     "alt": "Khung xe và tem mã sản phẩm Zoomlion 40X-5RZ",
+     "h3": "Đọc tem trước, nghe giới thiệu sau",
+     "doan": [
+      "Tem ghi 39,5 m, 160/100 m³/h, 297 kW và tầm ngang 35,15 m. Đối chiếu tem với giấy tờ xe. Lệch mã hay lệch năm thì hỏi cho ra."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/zoomlion-40x-5rz-4_b9e57e392b944e4ea72680a801e876ca.jpg",
+     "alt": "Biểu đồ tầm với của cần bơm 40X-5RZ",
+     "h3": "Biểu đồ tầm với",
+     "doan": [
+      "Đầu cần lên cao 39,5 m, vươn ngang 35,2 m, xuống sâu 23,2 m. Ba số này không đạt cùng lúc. Muốn biết với tới một điểm, đặt điểm đó lên biểu đồ theo cả chiều cao và khoảng cách."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đường hẹp: chống một bên thì được gì, mất gì",
+   "doan": [
+    "Xe có chế độ chống chân một bên. Bên sát tường hay rãnh không cần ra hết chân, hệ thống khóa góc quay về phía đó.",
+    "Được là vẫn đỗ được trong ngõ. Mất là vùng làm việc hẹp lại: chỉ đổ về phía chân đã mở. Điểm đổ nằm bên kia đường thì phải quay đầu xe. Nền dưới chân vẫn phải cứng, kê tấm lót đủ rộng, không đặt chân lên nắp cống."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Zoomlion 40X-5RZ",
+   "ten": "Zoomlion 40X-5RZ trên xe Howo 3 trục",
+   "nhom": [
+    [
+     "CẦN BƠM",
+     [
+      [
+       "Kiểu cần",
+       "5 đốt RZ, quay ±270°"
+      ],
+      [
+       "Cao / ngang / sâu",
+       "39,5 / 35,2 / 23,2 m"
+      ],
+      [
+       "Mở cần tối thiểu",
+       "8,1 m"
+      ],
+      [
+       "Ống bơm",
+       "Ø125 mm"
+      ]
+     ]
+    ],
+    [
+     "BƠM BÊ TÔNG",
+     [
+      [
+       "Lưu lượng lý thuyết",
+       "160 / 100 m³/h"
+      ],
+      [
+       "Áp suất bê tông",
+       "70 / 110 bar (7 / 11 MPa)"
+      ],
+      [
+       "Xi-lanh × hành trình",
+       "Φ230 × 2.100 mm"
+      ],
+      [
+       "Thủy lực",
+       "Mạch hở, phân phối công suất biến đổi"
+      ]
+     ]
+    ],
+    [
+     "XE NỀN",
+     [
+      [
+       "Chassis",
+       "Howo Sinotruk ZZ5357TXFV404ME1, 3 trục"
+      ],
+      [
+       "Động cơ",
+       "MC11.40-50, 284–297 kW, 1.900 v/ph, Euro 5"
+      ],
+      [
+       "Dài × rộng × cao",
+       "11.000 × 2.550 × 3.950 mm"
+      ],
+      [
+       "Khối lượng bản thân / toàn bộ",
+       "30.000 / 30.530 kg"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Theo tem và tài liệu kỹ thuật của xe. Cấu hình trên chassis khác có thể khác số."
+  },
+  {
+   "loai": "chu",
+   "h2": "160 và 100 m³/h không đi cùng một áp",
+   "doan": [
+    "Ở 70 bar xe đẩy được tối đa 160 m³/h. Chuyển sang 110 bar để đẩy xa, đẩy cao thì còn 100 m³/h. Báo giá ca bơm đừng lấy 160 ra hứa.",
+    "Mạch hở có đường dầu và van đơn giản hơn mạch kín, dễ thay dầu, bớt nhạy với dầu bẩn. Đổi lại cú đảo piston không êm bằng mạch kín ở cỡ lớn. Trạm ở tỉnh, thợ tự bảo dưỡng thì đây là điểm cộng. Hãng nêu tuổi thọ thiết kế của cần là 8 năm hoặc 400.000 m³ bê tông."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn ca đổ quen của cỡ 40 m",
+   "the": [
+    [
+     "Sàn tầng 8 nhà trong phố",
+     "Làm được. Thường vẫn ổn tới khoảng tầng 9–10, nhưng phải cộng cả khoảng lùi từ xe tới công trình."
+    ],
+    [
+     "Nền xưởng đã lợp mái",
+     "Được nếu chỗ mở cần thông trên 8,1 m. Lúc di chuyển đầu cần, cử một người chỉ canh kèo."
+    ],
+    [
+     "Đài móng, hố sâu 6–8 m",
+     "Thoải mái, cần xuống sâu tới 23,2 m. Đỗ xe lùi khỏi mép hố, đất mép hố không đỡ nổi chân chống."
+    ],
+    [
+     "Tháp 18 tầng",
+     "Không. Phải dùng cỡ cần lớn cho tầng thấp rồi chuyển bơm tĩnh, hoặc bơm tĩnh từ đầu."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi đặt cọc xe 40 m, trả lời bốn câu",
+   "cau": [
+    "Trong 20 công trình gần nhất, bao nhiêu cái cao quá tầng 10?",
+    "Tuyến đường hay chạy có cầu, ngõ nào chặn xe hơn 30 tấn?",
+    "Trạm cấp được mỗi giờ mấy xe bồn cho một điểm đổ?",
+    "Ai rửa ống, sửa bơm khi xe nằm ở công trường xa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng làm với cần bơm",
+   "muc": [
+    "Dùng cần để cẩu cốp pha, thép hay bất cứ vật gì.",
+    "Nối thêm ống dài vào đầu cần ngoài cấu hình của hãng.",
+    "Quay cần sang bên chưa ra chân chống.",
+    "Đứng dưới ống mềm lúc bắt đầu bơm hoặc lúc thổi thông tắc.",
+    "Bơm khi dông, sét hoặc gió vượt mức ghi trong sổ máy."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách hỏi về xe 40 m",
+   "cau": [
+    [
+     "Xe dùng nền gì, mấy trục?",
+     "Howo Sinotruk 3 trục, động cơ Euro 5 khoảng 284–297 kW. Chiều dài cả xe 11.000 mm."
+    ],
+    [
+     "Bơm cao được tầng mấy?",
+     "Cần lên 39,5 m, cộng ống mềm rủ đầu cần. Công trình dân dụng thường tính tới khoảng tầng 9–10."
+    ],
+    [
+     "Đá và độ sụt nào chạy được?",
+     "Ống Ø125 mm hợp bê tông thương phẩm thông dụng. Cấp phối đặc biệt thì hỏi trước cỡ đá, độ sụt và cho bơm thử."
+    ],
+    [
+     "Xe nặng 30,5 tấn có đi đâu cũng được không?",
+     "Không. Kiểm biển hạn chế tải trên cầu, đường và hỏi đăng kiểm về điều kiện lưu hành trước khi nhận việc xa."
+    ],
+    [
+     "Có đăng ký, đăng kiểm và vay ngân hàng không?",
+     "Chúng tôi làm trọn gói đăng ký, đăng kiểm và hỗ trợ hồ sơ vay tới 70–80% giá trị xe. Mức duyệt do ngân hàng quyết."
+    ],
+    [
+     "Giá bao nhiêu?",
+     "Giá liên hệ. Báo giá đi theo chassis, năm sản xuất và trang bị, nên cho chúng tôi biết anh chị cần giao lúc nào."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Công trình khác cỡ thì xem tiếp",
+   "link": [
+    [
+     "/products/xe-bom-be-tong-zoomlion-47x-5rz",
+     "Vẫn 3 trục, cao thêm gần 8 m",
+     "Zoomlion 47X-5RZ"
+    ],
+    [
+     "/collections/xe-bom-be-tong-zoomlion",
+     "Cả dải đang có trang",
+     "Xe bơm bê tông Zoomlion"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-chon-mua-xe-bom-be-tong-can-zoomlion",
+     "Trước khi mua",
+     "Kinh nghiệm chọn xe bơm cần"
+    ],
+    [
+     "/blogs/news/so-sanh-xe-bom-be-tong-zoomlion-40m-47m-56m-62m",
+     "So số với số",
+     "So sánh 40 m, 47 m, 56 m, 62 m"
+    ],
+    [
+     "/pages/xe-bom-be-tong-zoomlion",
+     "Đọc mã X, RZ",
+     "Xe bơm bê tông Zoomlion là gì"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Công trình hay đổ của anh chị cao mấy tầng, ngõ vào rộng bao nhiêu?",
+   "phu": "Nhắn hai số đó kèm một tấm ảnh sân đỗ. Chúng tôi nói thẳng 40 m đủ hay phải lên cỡ khác.",
+   "ly_do": [
+    "Đối chiếu chiều cao mở cần với ảnh công trường",
+    "Đưa tem, CO/CQ và hồ sơ đăng kiểm để kiểm",
+    "Hỗ trợ đăng ký, đăng kiểm và hồ sơ vay",
+    "Hướng dẫn thợ ra chân chống, bung cần, rửa ống"
+   ],
+   "tags": "Zoomlion 40X-5RZ | xe bơm bê tông 40m | xe bơm cần 5 đốt | xe bơm Howo 3 trục",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

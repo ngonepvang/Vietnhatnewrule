@@ -1,0 +1,449 @@
+{
+ "url": "/products/mam-quay-toa-cau-banh-xich-kobelco-sumitomo-hitachi-ihi",
+ "type": "product",
+ "id": "1073097932",
+ "breadcrumb": [
+  [
+   "/collections/mam-quay-toa-xe-tai-gan-cau",
+   "Mâm quay toa cần cẩu"
+  ],
+  "Mâm cẩu bánh xích Nhật"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Mâm cho cẩu bánh xích Nhật: tra theo số serial và số đo của từng máy",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/ban-mam-quay-toa-cau-banh-xich-kobelco-sumitomo-hitachi-ihi__1__9b0d7644c6264b18b1e7fc0e239960e1.jpg",
+    "alt": "Bốn cỡ mâm quay toa răng trong xếp cạnh nhau"
+   },
+   "so": [
+    [
+     "4",
+     "hãng",
+     "Kobelco, Sumitomo, Hitachi, IHI"
+    ],
+    [
+     "1,5",
+     "mm",
+     "Khe hở dọc trục, vượt là phải kiểm ngay"
+    ],
+    [
+     "500",
+     "giờ",
+     "Một chu kỳ kiểm khe hở và răng"
+    ],
+    [
+     "15–45",
+     "ngày",
+     "Hàng nhập theo đơn"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa cẩu bánh xích Kobelco, Sumitomo, Hitachi, IHI</strong> là khớp vòng lớn giữa toa quay và khung xích. Nó chịu cùng lúc trọng lượng phần trên, lực ngang khi quay và mô men lật khi cần với xa.",
+    "Ba trong bốn hãng này còn làm máy xúc. Mâm máy xúc không lắp thay mâm cẩu được: cẩu chịu mô men lật khi vươn cần, máy xúc chịu phản lực đào. Máy có gầu thì xem trang máy xúc, máy có cần dàn và móc thì ở đúng trang."
+   ],
+   "ten_hop": "Trang này dành cho",
+   "hop": [
+    "Cẩu 7000 series, CK của Kobelco",
+    "SC của Sumitomo, KH và SCX của Hitachi",
+    "CCH, DCH, SCH của IHI"
+   ],
+   "ten_khong": "Không dành cho",
+   "khong": [
+    "Kobelco SK, Sumitomo SH máy đào",
+    "Hitachi EX, ZAX, UH",
+    "Xe tải gắn cẩu"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Trong vòng đời một mâm, có ít nhất 10 lần để phát hiện sớm",
+   "doan": [
+    "Mâm hãng thường chạy 5.000 tới 10.000 giờ tùy việc. Kiểm mỗi 500 giờ nghĩa là 10 tới 20 lần nhìn vào nó trước khi phải thay:"
+   ],
+   "thanh": [
+    {
+     "so": 10000,
+     "nhan": "10.000 giờ",
+     "chu": "tuổi thọ mức cao"
+    },
+    {
+     "so": 5000,
+     "nhan": "5.000 giờ",
+     "chu": "tuổi thọ mức thấp"
+    },
+    {
+     "so": 500,
+     "nhan": "500 giờ",
+     "chu": "khoảng cách giữa hai lần kiểm"
+    }
+   ],
+   "sau": [
+    "Mỗi lần kiểm ghi lại khe hở dọc trục. Số tăng dần qua các lần là tín hiệu đặt hàng, trong khi hàng nhập còn mất 15 tới 45 ngày. Chạm 1,5 mm hoặc có tiếng lạ thì không đợi tới kỳ."
+   ],
+   "nguon": "Tuổi thọ, chu kỳ và ngưỡng theo khuyến nghị của VietNhatCorp; điều kiện thực tế từng công trường khác nhau."
+  },
+  {
+   "loai": "chu",
+   "h2": "Đo khe hở bằng đồng hồ so",
+   "doan": [
+    "Đặt đế đồng hồ lên khung xích, đầu đo tì vào toa quay gần mép mâm. Cho cẩu hạ cần về vị trí nghỉ, đọc số, rồi đổi tư thế cần để mô men đảo sang phía kia và đọc lại.",
+    "Đo ở bốn góc: trước, sau, trái, phải. Lần nào cũng đúng bốn điểm đó, đúng một tư thế cần, thì các con số mới so được với nhau.",
+    "Cẩu bánh xích hay làm một phía trên bến hoặc bên hố móng. Răng và rãnh lăn phía đó mòn trước, nên đừng chỉ soi một chỗ."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Dòng cẩu đang gặp",
+   "ten": "Mâm thay thế theo hãng và dòng cẩu",
+   "cot": [
+    "Hãng",
+    "Dòng cẩu",
+    "Sức nâng cẩu"
+   ],
+   "hang": [
+    [
+     "Kobelco",
+     "7080 / 7100",
+     "80 tấn / 100 tấn"
+    ],
+    [
+     "Kobelco",
+     "7150 / 7200",
+     "160 tấn / 200 tấn"
+    ],
+    [
+     "Kobelco",
+     "7045, 7055, 7065, CK800, CK1000",
+     "Theo tem máy"
+    ],
+    [
+     "Kobelco",
+     "SR250, SR300",
+     "Theo tem máy"
+    ],
+    [
+     "Sumitomo",
+     "SC500 / SC700 / SC1000",
+     "50 / 70 / 100 tấn"
+    ],
+    [
+     "Sumitomo",
+     "LS, SH (dòng cẩu)",
+     "Theo tem máy"
+    ],
+    [
+     "Hitachi",
+     "KH100, KH125, KH150, KH180, KH230",
+     "Theo tem máy"
+    ],
+    [
+     "Hitachi",
+     "SCX400 / SCX700, SCX900",
+     "40 / 70–90 tấn"
+    ],
+    [
+     "IHI",
+     "CCH500 / CCH1000, CCH1500",
+     "50 / 100–150 tấn"
+    ],
+    [
+     "IHI",
+     "DCH, SCH",
+     "Theo tem máy"
+    ]
+   ],
+   "nguon": "Cột cuối là sức nâng của cẩu, không phải sức chịu của mâm. Kích thước mâm xác nhận theo mã và số đo từng máy.",
+   "sau": [
+    "Chữ SH và LS trùng với tên máy đào: nói rõ là cẩu cần dàn khi hỏi hàng."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp tấm tem trên cẩu và một ảnh toàn máy có cần. Nhìn ảnh là biết cẩu hay máy đào.",
+   "zalo": "Gửi ảnh tem cẩu"
+  },
+  {
+   "loai": "anh",
+   "h2": "Mâm cỡ lớn trông ra sao",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/4d94aa05-377c-471b-9391-6098df5fbec1_a84e1e5c9b524902be5c02813ead5092.png",
+     "alt": "Nhiều mâm quay toa cỡ lớn đặt trong xưởng",
+     "h3": "Đường kính lớn, khó chở hơn là khó lắp",
+     "doan": "Mâm cẩu trăm tấn thường quá khổ thùng xe nhỏ. Báo trước lối vào công trường, có xe cẩu hạ hàng hay không, để chọn xe chở.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ban-mam-quay-toa-cau-banh-xich-kobelco-sumitomo-hitachi-ihi__4__ae746b16368b4b8b8bf6812c1bd4118e.jpg",
+     "alt": "Hai mâm quay toa răng ngoài xếp chồng",
+     "h3": "Răng ngoài, răng trong đều có",
+     "doan": "Vị trí răng quyết định bánh răng dẫn động nằm phía nào. Ghi rõ khi hỏi hàng.",
+     "chu_thich": ""
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ban-mam-quay-toa-cau-banh-xich-kobelco-sumitomo-hitachi-ihi__3__bc94a62ff69c4320b0dff920a9eb6cc0.jpg",
+     "alt": "Chồng mâm quay toa răng trong",
+     "h3": "Nhìn giống nhau, khác mã",
+     "doan": "Cùng một hãng, hai đời cẩu cùng tên có thể khác số lỗ. Tra theo serial.",
+     "chu_thich": ""
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đưa một cái mâm lớn tới công trường",
+   "doan": [
+    "Nhận hàng: kê phẳng trên nhiều điểm kê, đừng dựng nghiêng tựa một phía. Vòng mỏng và rộng, kê hai đầu là dễ võng.",
+    "Nâng bằng ít nhất ba điểm cách đều. Móc vào lỗ bu lông bằng ma ní vừa cỡ, đừng luồn cáp qua răng.",
+    "Giữ nguyên lớp bọc và dầu chống gỉ tới lúc lắp. Bãi ven biển thì che cả khi chỉ để qua đêm.",
+    "Trước ngày tháo toa, kiểm lại đủ ba thứ: mâm mới đúng số lỗ, bu lông đúng cỡ, cẩu phụ đủ sức nhấc phần trên."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Vật liệu và hàng hóa",
+   "ten": "Mâm cẩu bánh xích VietNhatCorp cung cấp",
+   "nhom": [
+    [
+     "CẤU TẠO",
+     [
+      [
+       "Vật liệu",
+       "Thép hợp kim cường độ cao, nhiệt luyện"
+      ],
+      [
+       "Răng",
+       "Độ cứng HRC 55–62, gia công CNC"
+      ],
+      [
+       "Bi, con lăn",
+       "Thép HRC 60 trở lên"
+      ],
+      [
+       "Kiểm tra",
+       "Thử không phá hủy (NDT)"
+      ],
+      [
+       "Bề mặt",
+       "Mạ chống gỉ cho môi trường ẩm, cảng biển"
+      ]
+     ]
+    ],
+    [
+     "GIAO HÀNG",
+     [
+      [
+       "Có sẵn ở Hà Nội",
+       "Một số mã CK800, CK1000, SC700, KH100: 3–7 ngày làm việc"
+      ],
+      [
+       "Nhập theo đơn",
+       "15–45 ngày tùy xuất xứ và model"
+      ],
+      [
+       "Chứng từ",
+       "Chứng từ xuất xứ"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Xác nhận tồn kho trước khi đặt cọc."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Trong một cụm mâm có gì",
+   "ten": "Cấu tạo và việc của từng phần",
+   "cot": [
+    "Bộ phận",
+    "Việc của nó",
+    "Dấu hiệu khi hỏng"
+   ],
+   "hang": [
+    [
+     "Vành ngoài",
+     "Bắt với khung dưới, đỡ lực ngang",
+     "Bu lông lỏng, đứt"
+    ],
+    [
+     "Vành trong",
+     "Bắt với toa quay, chịu mô men lật và lực dọc",
+     "Toa nhấc khi đổi tầm với"
+    ],
+    [
+     "Bi, con lăn",
+     "Truyền lực, giảm ma sát khi quay",
+     "Lạo xạo, gõ"
+    ],
+    [
+     "Vành răng",
+     "Ăn khớp với mô tơ quay toa",
+     "Giật cục, mẻ răng"
+    ],
+    [
+     "Lỗ bơm mỡ",
+     "Đưa mỡ đi khắp vòng",
+     "Mỡ không trào đều ở phớt"
+    ]
+   ],
+   "nguon": "Áp dụng cho mâm quay toa cẩu bánh xích nói chung.",
+   "sau": [
+    "Bơm mỡ đủ tất cả các vú, vừa bơm vừa quay toa từng đoạn."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Vì sao không chọn theo tên model",
+   "doan": [
+    "Cùng tên model, khác đời có thể khác mã mâm. Đặt nhầm ở nước ngoài về mất cả tiền vận chuyển lẫn thời gian chờ.",
+    "Mâm sai số phải lắp ép hoặc để lỏng, cả hai đều không chấp nhận được trên cẩu nâng vài chục tới hàng trăm tấn.",
+    "Toa quay chậm, giật, mô tơ quay phải gắng hơn thường lệ, hoặc mỡ rò nhiều sau khi bơm cũng là lúc nên lấy số serial ra tra, trước khi phải dừng cẩu.",
+    "Vành răng ngoài hoặc trong còn tốt mà chỉ mòn bi, phớt thì có thể không cần thay nguyên cụm. Với mâm cỡ lớn, khoản tiết kiệm này đáng để kiểm trước."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi đặt, trả lời bốn câu",
+   "cau": [
+    "Máy có cần dàn để cẩu hay gầu để đào?",
+    "Serial trên tem hoặc hồ sơ máy là gì?",
+    "Răng trong hay răng ngoài, bao nhiêu răng, mỗi vòng mấy lỗ?",
+    "Thay nguyên cụm, hay vành răng còn tốt và chỉ cần bi, phớt?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Dừng cẩu ngay, đừng cố hết ca",
+   "muc": [
+    "Gõ kim loại rõ khi quay có tải.",
+    "Toa rung, khựng ở một vị trí.",
+    "Bu lông mâm đứt hoặc lỏng hàng loạt.",
+    "Khe hở dọc trục vượt 1,5 mm."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Trang đúng với máy của bạn",
+   "link": [
+    [
+     "/products/mam-quay-toa-may-xuc-kobelco",
+     "Máy đào Kobelco",
+     "Mâm quay toa máy xúc Kobelco SK"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-sumitomo",
+     "Máy đào Sumitomo",
+     "Mâm quay toa máy xúc Sumitomo SH"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-hitachi",
+     "Máy đào Hitachi",
+     "Mâm quay toa máy xúc Hitachi"
+    ],
+    [
+     "/products/mam-quay-toa-cau-sany",
+     "Cẩu Sany",
+     "Mâm quay toa cẩu Sany"
+    ],
+    [
+     "/products/mam-quay-toa-cau-zoomlion-xcmg",
+     "Cẩu Trung Quốc",
+     "Mâm quay toa Zoomlion, XCMG"
+    ],
+    [
+     "/blogs/news/quy-trinh-lap-dat-bao-duong-mam-quay-toa-cau",
+     "Lắp và giữ",
+     "Quy trình lắp, bảo dưỡng mâm"
+    ],
+    [
+     "/pages/mam-quay-toa-can-cau",
+     "Kiến thức nền",
+     "Mâm quay toa cần cẩu là gì"
+    ],
+    [
+     "/collections/mam-quay-toa-xe-tai-gan-cau",
+     "Xe gắn cẩu",
+     "Danh mục mâm xe tải gắn cẩu"
+    ],
+    [
+     "/products/mam-quay-toa-soosan",
+     "Soosan",
+     "Mâm quay toa Soosan"
+    ],
+    [
+     "/products/mam-quay-toa-kanglim",
+     "Kanglim",
+     "Mâm quay toa Kanglim"
+    ],
+    [
+     "/products/mam-quay-toa-dongyang",
+     "Dongyang",
+     "Mâm quay toa Dongyang"
+    ],
+    [
+     "/products/mam-quay-toa-cau-tadano-unic-3-5-tan",
+     "Unic, Tadano",
+     "Mâm cẩu Tadano Unic 3–5 tấn"
+    ],
+    [
+     "/collections/phu-tung-phu-kien",
+     "Phụ tùng cẩu",
+     "Phụ tùng và phụ kiện cẩu"
+    ],
+    [
+     "/collections/phu-tung-may-cong-trinh",
+     "Phụ tùng máy",
+     "Phụ tùng máy công trình"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ cẩu bánh xích hỏi",
+   "cau": [
+    [
+     "Không còn tem và hồ sơ thì tra được không?",
+     "Được. Đo đường kính ngoài, trong, chiều dày, số lỗ bu lông, số răng trên mâm cũ."
+    ],
+    [
+     "Mâm cẩu Kobelco có dùng cho máy đào Kobelco không?",
+     "Không. Hai loại máy chịu lực khác nhau, mâm không lắp lẫn."
+    ],
+    [
+     "Hàng không chính hãng thì sao?",
+     "Chúng tôi không khuyên dùng cho cẩu xích: mâm hỏng là chuyện an toàn của cả máy. Hỏi rõ nguồn gốc và chứng từ."
+    ],
+    [
+     "Tháo lắp cần gì?",
+     "Thiết bị nâng đủ sức cho phần trên, mặt bằng cứng, thợ đã làm cẩu. Siết bu lông theo lực của nhà sản xuất."
+    ],
+    [
+     "Bao lâu bơm mỡ?",
+     "Theo sổ máy và điều kiện làm việc. Cảng, bãi ngập thì rút ngắn."
+    ],
+    [
+     "Có giao ra công trường tỉnh không?",
+     "Có, giao toàn quốc. Báo địa chỉ và điều kiện hạ hàng."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cẩu xích: gửi serial trước khi gửi tên model",
+   "phu": "Kèm ảnh tem, ảnh máy và số đo nếu đã tháo.",
+   "ly_do": [
+    "Tra mã theo serial máy",
+    "Tách rõ cẩu và máy đào",
+    "Báo ngày giao trước khi cọc",
+    "Chỉ lắp đặt, lực siết, chu kỳ bơm mỡ",
+    "Giao toàn quốc"
+   ],
+   "tags": "mâm quay toa cẩu bánh xích | mâm quay toa Kobelco 7100 | mâm quay toa Sumitomo SC700 | mâm quay toa Hitachi KH | mâm quay toa IHI CCH500",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

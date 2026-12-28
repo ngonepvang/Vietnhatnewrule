@@ -1,0 +1,394 @@
+{
+ "url": "/products/mam-quay-toa-soosan",
+ "type": "product",
+ "id": "1075968409",
+ "breadcrumb": [
+  [
+   "/collections/mam-quay-toa-xe-tai-gan-cau",
+   "Mâm quay toa cần cẩu"
+  ],
+  "Mâm quay toa cẩu Soosan"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Mâm cẩu Soosan SCS524, SCS746L, SCS1015LS: đặt theo part number của từng máy",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/mam-quay-toa-cau-soosan_59b3768175aa4920bbc3ff88d4b516ed.jpg",
+    "alt": "Thợ đo đường kính mâm quay toa cẩu Soosan bằng thước dây"
+   },
+   "so": [
+    [
+     "2",
+     "giờ làm việc",
+     "Phản hồi tra part number"
+    ],
+    [
+     "3–7",
+     "ngày",
+     "Giao model thông dụng"
+    ],
+    [
+     "15–30",
+     "ngày",
+     "Model đặt riêng"
+    ],
+    [
+     "6",
+     "mục",
+     "Thông tin để tra mã"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa cẩu Soosan</strong> đỡ toàn bộ phần trên, cho toa quay 360° và giữ cẩu ổn định khi vươn cần. Mỗi model SCS gắn một part number, không có bộ kích thước chung cho cả họ.",
+    "Hai máy cùng cỡ tải vẫn có thể khác số răng hoặc vòng tâm lỗ. Vì vậy trang này không đăng bảng số: kích thước xác nhận theo mã và số đo từng máy."
+   ],
+   "ten_hop": "Nên thay khi",
+   "hop": [
+    "Kêu lạ, quay giật cục",
+    "Rung lắc toa khi mang tải",
+    "Mỡ rò ra lẫn mạt sắt"
+   ],
+   "ten_khong": "Chưa cần khi",
+   "khong": [
+    "Mòn nhẹ, chưa có dấu hiệu hỏng",
+    "Chỉ thiếu mỡ",
+    "Chưa biết model cẩu"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Tra mã tính bằng giờ, chờ hàng đặt tính bằng tuần",
+   "doan": [
+    "Phần nhanh là tra, phần lâu là chờ. Hỏi mã ngay khi toa mới kêu gần như không mất gì:"
+   ],
+   "thanh": [
+    {
+     "so": 30,
+     "nhan": "tới 30 ngày",
+     "chu": "model đặc biệt đặt theo đơn"
+    },
+    {
+     "so": 7,
+     "nhan": "tới 7 ngày làm việc",
+     "chu": "model thông dụng có sẵn kho"
+    },
+    {
+     "so": 0.5,
+     "nhan": "2 giờ làm việc",
+     "chu": "tra ra part number"
+    }
+   ],
+   "sau": [
+    "Biết mã rồi mới biết máy mình thuộc nhóm có sẵn hay phải đặt. Nếu phải đặt, anh chị còn kịp xếp lịch công trình trước khi toa kẹt. Chúng tôi xác nhận tình trạng hàng trước khi nhận cọc."
+   ],
+   "nguon": "Thời gian theo cam kết phản hồi và giao hàng của VietNhatCorp."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Sáu mục để tra part number",
+   "ten": "Thông tin cần gửi",
+   "cot": [
+    "Mục",
+    "Cách lấy"
+   ],
+   "hang": [
+    [
+     "Ảnh nameplate",
+     "Chụp thẳng tem cẩu, rõ model và serial"
+    ],
+    [
+     "Đường kính ngoài, trong",
+     "Đo qua tâm, đơn vị mm"
+    ],
+    [
+     "Số răng, vị trí răng",
+     "Đếm trên mâm cũ, ghi trong hay ngoài"
+    ],
+    [
+     "Lỗ bu lông",
+     "Đếm riêng vòng trong, vòng ngoài, kèm cỡ"
+    ],
+    [
+     "Chiều cao mâm",
+     "Mặt trên tới mặt dưới khi đã tháo"
+    ],
+    [
+     "Ảnh hai mặt mâm",
+     "Để so biên dạng răng và kiểu phớt"
+    ]
+   ],
+   "nguon": "Có nameplate đọc được thì chỉ cần mục đầu. Mất tem thì đo đủ năm mục còn lại.",
+   "sau": [
+    "Đo hai lần ở hai hướng, ghi cả hai số, đừng làm tròn."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi ảnh nameplate Soosan qua Zalo, đội kỹ thuật tra mã trong 2 giờ làm việc.",
+   "zalo": "Gửi nameplate Soosan"
+  },
+  {
+   "loai": "anh",
+   "h2": "Mâm Soosan thực tế",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/mam-soosan_c3c031991d284d8888e46cde639bbcae.jpg",
+     "alt": "Mâm quay toa răng trong đang được treo",
+     "h3": "Treo đúng điểm, đếm đúng vòng",
+     "doan": "Khi mâm đã tháo, đếm lỗ từng vòng và chụp cả hai mặt. Đây là lúc lấy số chính xác nhất.",
+     "chu_thich": ""
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/part-bearing-soosan_68894c1c75014a6885a3ee7b5bc9cc33.jpg",
+     "alt": "Bản vẽ chi tiết vị trí mâm trên khung cẩu Soosan",
+     "h3": "Vị trí trên cẩu",
+     "doan": "Mâm nằm giữa khung đế và toa cẩu. Muốn lấy ra phải nhấc cả toa, cần và mô tơ đi cùng.",
+     "chu_thich": ""
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/mam-cau-soosan_5c072acca2af47a892aa6b42a6cb2f3c.jpg",
+     "alt": "Hình minh họa mâm quay toa và móc cẩu Soosan",
+     "h3": "Răng trong khác răng ngoài",
+     "doan": "Hai mâm cùng đường kính mà khác vị trí răng thì bánh răng mô tơ nằm sai phía, không ăn khớp. Chỉ so đường kính rồi đặt qua mạng là lỗi hay gặp.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Mua mâm cho đơn vị phải quyết toán",
+   "doan": [
+    "Công ty vận tải, mỏ, nhà thầu nhà nước mua phụ tùng thường phải qua khâu kiểm toán thiết bị. Phụ tùng không rõ nguồn gốc bị loại ngay lúc duyệt hồ sơ, dù hàng lắp vừa.",
+    "Nhận hàng thì so số lô trên CO, CQ với số trên mâm, chụp lại cả hai rồi cất cùng hóa đơn. Mã trên giấy phải trùng part number đã tra, ví dụ mâm của SCS1015LS thì giấy cũng phải ghi đúng mâm của SCS1015LS.",
+    "Cần giấy thì nói từ lúc hỏi giá, đừng để tới lúc kế toán đòi."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Mâm chịu lật nhiều hơn chịu nén",
+   "doan": [
+    "Cần vươn ra mang hàng tạo mô men lật lớn hơn nhiều so với lực nén. Mâm phải áp khít cả chiều rộng vào kết cấu, bu lông siết đúng lực theo trình tự chéo.",
+    "Siết sai hoặc khe hở sườn răng sai có thể làm hỏng mâm mới ngay trong những giờ đầu. Đo khe hở bằng căn lá sau khi lắp.",
+    "Cũng đừng chọn kiểu to hơn cho chắc. Mâm phải đúng thiết kế của cẩu, kể cả dải tải làm việc. Trình tự đầy đủ ở bài <a href=\"/blogs/news/quy-trinh-lap-dat-bao-duong-mam-quay-toa-cau\" style=\"color:#1a3c6e;font-weight:bold;\">lắp đặt và bảo dưỡng mâm quay toa cẩu</a>."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Cẩu làm việc gì thì để ý gì",
+   "the": [
+    [
+     "Lắp dựng kết cấu",
+     "Ca liên tục, cần độ rơ nhỏ để đặt cột, dầm đúng vị trí."
+    ],
+    [
+     "Mỏ than, mỏ đá",
+     "Bụi nhiều, phớt chắn bụi quan trọng, hồ sơ phụ tùng chặt."
+    ],
+    [
+     "Nhà máy, bảo trì",
+     "Quay trong chỗ hẹp gần máy móc, độ rơ quyết định an toàn."
+    ],
+    [
+     "Giao nhận hàng",
+     "Quay toa nhiều lượt mỗi ngày, mòn nhanh hơn dự tính."
+    ]
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Đi kèm và hỗ trợ",
+   "ten": "Mâm Soosan VietNhatCorp cung cấp",
+   "nhom": [
+    [
+     "HÀNG",
+     [
+      [
+       "Xuất xứ",
+       "Soosan, Hàn Quốc"
+      ],
+      [
+       "Đời cẩu",
+       "Cả dòng SCS đời cũ đã ngừng bán xe mới"
+      ],
+      [
+       "Chứng từ",
+       "CO, CQ theo lô"
+      ]
+     ]
+    ],
+    [
+     "PHỤ KIỆN",
+     [
+      [
+       "Phớt chắn bụi",
+       "Đúng loại theo part number"
+      ],
+      [
+       "Bu lông",
+       "Cấp bền cao, xác nhận cỡ khi đặt"
+      ],
+      [
+       "Mỡ, căn lá đo khe hở",
+       "Theo đơn"
+      ]
+     ]
+    ],
+    [
+     "SAU BÁN",
+     [
+      [
+       "Hướng dẫn",
+       "Lực siết, khe hở răng, chu kỳ bơm mỡ"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Phụ kiện đi theo từng đơn, ghi rõ trong báo giá."
+  },
+  {
+   "loai": "chu",
+   "h2": "Bốn dấu hiệu và cách thử tại chỗ",
+   "doan": [
+    "Kêu lạ: quay toa chậm một vòng khi không tải, nghe tiếng lặp ở cùng một góc hay không.",
+    "Giật cục: đảo chiều quay, để ý toa có khựng rồi mới đi.",
+    "Rung lắc: nâng hàng nhẹ, nhìn khe giữa đế và toa khi đổi tầm với.",
+    "Mỡ lẫn mạt sắt: bơm mỡ mới, quệt mỡ cũ trào ra lên giấy trắng. Thấy hạt lấp lánh thì đừng cẩu nặng nữa, gọi để tra mã."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đặt hàng đi qua mấy bước",
+   "doan": [
+    "Bạn gửi nameplate hoặc số đo. Đội kỹ thuật tra part number trong 2 giờ làm việc.",
+    "Chúng tôi đối chiếu số răng, số lỗ, đường kính và vị trí răng trên mâm cũ, rồi mới trả lời mâm có lắp được hay không.",
+    "Tiếp đó xác nhận hàng có sẵn hay phải đặt, ngày giao và chứng từ đi kèm. Lúc này mới tới chuyện đặt cọc.",
+    "Hàng giao toàn quốc. Báo trước địa chỉ nhận và xưởng lắp để hàng tới đúng chỗ.",
+    "Đội kỹ thuật có trên 10 năm làm xe chuyên dùng, gồm cả xe gắn cẩu Hàn Quốc, nên câu hỏi về cây cẩu gốc cũng trả lời được."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Soát trước khi đặt cọc",
+   "cau": [
+    "Mã trong báo giá tra từ serial hay chỉ từ tên model?",
+    "Số răng, số lỗ có khớp mâm cũ?",
+    "Có sẵn hay đặt, ngày giao nào?",
+    "Cần CO/CQ cho kiểm toán hay chỉ cần thay nhanh?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Những cách làm tốn tiền hai lần",
+   "muc": [
+    "Lấy mâm Kanglim, Dongyang cùng tải lắp thử cho Soosan.",
+    "Chêm, ép hoặc gia công lại để vừa mâm lệch số.",
+    "Đặt hàng khi mới biết đường kính ngoài.",
+    "Chạy tải ngay, không quay thử."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem thêm",
+   "link": [
+    [
+     "/collections/mam-quay-toa-xe-tai-gan-cau",
+     "Hãng khác",
+     "Mâm quay toa xe tải gắn cẩu"
+    ],
+    [
+     "/pages/mam-quay-toa-can-cau",
+     "Cấu tạo",
+     "Mâm quay toa cần cẩu là gì"
+    ],
+    [
+     "/blogs/news/cau-soosan-scs746l-8-tan",
+     "Cẩu 8 tấn",
+     "Cẩu Soosan SCS746L"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Cải tạo, đăng kiểm",
+     "Pháp lý và đăng kiểm xe cẩu"
+    ],
+    [
+     "/products/mam-quay-toa-kanglim",
+     "Kanglim",
+     "Mâm quay toa Kanglim"
+    ],
+    [
+     "/products/mam-quay-toa-dongyang",
+     "Dongyang",
+     "Mâm quay toa Dongyang"
+    ],
+    [
+     "/products/mam-quay-toa-cau-tadano-unic-3-5-tan",
+     "Unic, Tadano",
+     "Mâm cẩu Tadano Unic 3–5 tấn"
+    ],
+    [
+     "/products/mam-quay-toa-slewing-bearing-cau-css-hiab",
+     "CSS, Hiab",
+     "Mâm quay toa CSS, Hiab"
+    ],
+    [
+     "/products/mam-quay-toa-cau-zoomlion-xcmg",
+     "Zoomlion, XCMG",
+     "Mâm cẩu Zoomlion, XCMG"
+    ],
+    [
+     "/products/phu-tung-cau-soosan",
+     "Món khác",
+     "Phụ tùng cẩu Soosan"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ cẩu Soosan hỏi",
+   "cau": [
+    [
+     "Vì sao không đăng sẵn số răng, đường kính?",
+     "Mỗi part number một bộ số. Một bảng chung dễ làm khách tự so rồi đặt sai."
+    ],
+    [
+     "Cẩu đời cũ còn mâm không?",
+     "Có tra và cấp hàng cho các đời SCS cũ. Gửi nameplate hoặc số đo."
+    ],
+    [
+     "Nameplate mờ thì sao?",
+     "Đo hai đường kính, đếm răng, đếm lỗ từng vòng, ghi vị trí răng."
+    ],
+    [
+     "Hai model cùng tải có chung mâm không?",
+     "Đừng giả định. Chúng tôi so số răng, lỗ, đường kính rồi mới trả lời."
+    ],
+    [
+     "Hàng gia công, hàng bãi khác gì?",
+     "Thiếu hồ sơ CO/CQ và không chắc khớp. Lệch số làm mòn lệch và hại mô tơ quay."
+    ],
+    [
+     "Thay mâm có phải đăng kiểm lại?",
+     "Thay đúng mã là bảo dưỡng. Lắp cẩu mới hoặc đổi kết cấu hệ quay thì phải làm hồ sơ cải tạo."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Soosan: nameplate trước, đặt cọc sau",
+   "phu": "Gửi ảnh tem, hoặc số đo nếu tem mờ. Có mã và ngày giao rồi mới cọc.",
+   "ly_do": [
+    "Tra part number miễn phí",
+    "CO/CQ theo lô",
+    "Đã giao SCS1015LS cho hai đơn vị",
+    "Báo tình trạng hàng trước khi nhận cọc",
+    "Giao toàn quốc"
+   ],
+   "tags": "mâm quay toa Soosan | mâm quay toa SCS746L | mâm quay toa SCS1015LS | mâm quay toa SCS524 | phụ tùng cẩu Soosan",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
