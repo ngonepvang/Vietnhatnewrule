@@ -1,0 +1,346 @@
+{
+ "url": "/products/xylanh-thuy-luc-xe-tai-gan-cau",
+ "type": "product",
+ "id": "1047892316",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-phu-kien",
+   "Phụ tùng - phụ kiện"
+  ],
+  "Xy lanh chân chống xe tải gắn cẩu"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Ty chân chống rỉ dầu hay tự tụt: đo đúng ba số rồi hãy đặt cây mới",
+   "so": [
+    [
+     "3",
+     "số đo",
+     "Vỏ, cán ty, chiều dài khi thu hết"
+    ],
+    [
+     "2",
+     "loại",
+     "Đẩy ngang và chống đứng"
+    ],
+    [
+     "3–15",
+     "tấn",
+     "Cỡ cẩu có ty thay thế"
+    ],
+    [
+     "7",
+     "hãng",
+     "Soosan, Kanglim, Unic, Dongyang, CSS, Sany Palfinger, XCMG"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xy lanh thủy lực chân chống xe tải gắn cẩu</strong> có hai loại: cây nằm ngang đẩy dầm chân ra, và cây đứng ép đế xuống đất. Cây đứng gánh cả xe lúc cẩu, nên nó hỏng thì phải dừng ngay, không làm cố hết chuyến.",
+    "Nhưng chân tụt chưa chắc do xy lanh. Van khóa trên đầu xy lanh bị kẹt cặn cũng làm chân lún y như vậy. Kiểm tra xong hãy đặt hàng, kẻo thay cả cây mà bệnh còn nguyên."
+   ],
+   "ten_hop": "Phải thay cả cây khi",
+   "hop": [
+    "Cán ty cong, lăn trên mặt phẳng thấy đảo",
+    "Lớp mạ rỗ sâu, thay phớt vài tuần lại rỉ",
+    "Vỏ phình, móp hoặc lòng ống xước dọc"
+   ],
+   "ten_khong": "Chỉ cần sửa khi",
+   "khong": [
+    "Rỉ nhẹ ở cổ, ty còn bóng: thay bộ phớt",
+    "Chân lún nhưng ty khô: xem van khóa",
+    "Rỉ ở đầu ống dầu: siết lại hoặc thay gioăng"
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Vạch một nét bút lên cán ty",
+   "doan": [
+    "Chống chân lên nền cứng, không treo hàng, tắt bơm. Lấy bút vạch lên cán ty sát cổ phớt rồi chờ. Vạch chạy vào trong là chân đang lún.",
+    "Ty khô mà vẫn lún thì dầu đi đường trong: qua van khóa hoặc qua phớt piston. Thợ thường thu chân, xả áp rồi đổi cụm van của hai bên cho nhau để thử. Bệnh chạy theo van thì thay van, bệnh ở yên chỗ cũ thì xử lý xy lanh.",
+    "Ty ướt dầu quanh cổ thì lau khô, vuốt móng tay dọc cán. Móng vướng vào vết rỗ là phớt mới cũng bị cứa."
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Lòng ống to hơn 2 cm, lực chống hơn 56%",
+   "doan": [
+    "Hai cây xy lanh nhìn hao hao nhau, một cây lòng 80 mm, một cây lòng 100 mm. Cho cùng áp suất 200 bar, lực đẩy ra thế này:"
+   ],
+   "thanh": [
+    {
+     "so": 16,
+     "nhan": "khoảng 16 tấn",
+     "chu": "lòng ống 100 mm"
+    },
+    {
+     "so": 13,
+     "nhan": "khoảng 13 tấn",
+     "chu": "lòng ống 90 mm"
+    },
+    {
+     "so": 10.2,
+     "nhan": "khoảng 10,2 tấn",
+     "chu": "lòng ống 80 mm"
+    }
+   ],
+   "sau": [
+    "Lắp cây nhỏ hơn vào thì chân vẫn ra, vẫn chạm đất, tới lúc quay hàng ngang sườn mới thấy đuối. Ngược lại, cây to hơn thì ăn nhiều dầu, chân ra chậm và có khi thiếu dầu trong thùng.",
+    "Đo vỏ ngoài chưa biết được lòng ống vì thành ống dày mỏng khác nhau. Có tem cẩu thì tra, không thì tháo ra đo piston."
+   ],
+   "nguon": "Tính theo diện tích lòng ống × 200 bar, chưa trừ ma sát. Đường kính và áp suất là ví dụ, số thật xem trên tem cẩu."
+  },
+  {
+   "loai": "bang",
+   "h2": "Phiếu đo gửi đi một lần là đủ",
+   "ten": "Số đo xy lanh chân chống",
+   "nhom": [
+    [
+     "BA SỐ BẮT BUỘC",
+     [
+      [
+       "Đường kính ngoài vỏ",
+       "Kẹp thước cặp giữa thân ống"
+      ],
+      [
+       "Đường kính cán ty",
+       "Đo đoạn mạ còn sáng"
+      ],
+      [
+       "Chiều dài khi thu hết",
+       "Từ tâm lỗ tới tâm lỗ, hoặc tới mặt bích"
+      ]
+     ]
+    ],
+    [
+     "THÊM ĐỂ KHỎI NHẦM",
+     [
+      [
+       "Hành trình",
+       "Chiều dài ra hết trừ đi thu hết"
+      ],
+      [
+       "Kiểu bắt hai đầu",
+       "Tai có lỗ chốt, mặt bích hay ren"
+      ],
+      [
+       "Lỗ chốt",
+       "Đường kính và bề rộng tai"
+      ],
+      [
+       "Đầu ống dầu",
+       "Cỡ ren, nằm phía nào"
+      ],
+      [
+       "Van khóa",
+       "Gắn liền xy lanh hay đi rời"
+      ]
+     ]
+    ],
+    [
+     "TRÊN XE",
+     [
+      [
+       "Tem cẩu",
+       "Ví dụ Unic URV340, Soosan SCS746L, Kanglim KS1056"
+      ],
+      [
+       "Vị trí",
+       "Trước hay sau, trái hay phải, ngang hay đứng"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Cùng hãng, cùng model nhưng khác năm vẫn có thể khác mặt bích và hành trình."
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp hai đầu xy lanh, để thước cặp trong khung hình. Nhìn ảnh là biết kiểu bắt, khỏi tả bằng lời.",
+   "zalo": "Gửi ảnh xy lanh"
+  },
+  {
+   "loai": "anh",
+   "h2": "Đầu bắt, phớt, cổng dầu: xem ở đâu?",
+   "muc": [
+    {
+     "src": "https://product.hstatic.net/200000335365/product/xy_lanh_thuy_luc_chan_cau__4__a9a27e14b09c4954a782dcfe9f7c5d88.jpg",
+     "alt": "Nhiều xy lanh thủy lực với kiểu bắt tai, ngõng và mặt bích đặt cạnh nhau",
+     "h3": "Cùng là xy lanh, năm bảy kiểu bắt",
+     "doan": "Có cây bắt bằng tai lỗ, có cây bắt mặt bích tròn, có cây có hai ngõng chìa ra ở thân. Đường kính trùng mà kiểu bắt khác thì vẫn không vào được gá trên cẩu.",
+     "chu_thich": "Ảnh minh họa các kiểu xy lanh."
+    },
+    {
+     "src": "https://product.hstatic.net/200000335365/product/xy_lanh_thuy_luc_chan_cau__1__3b30a1cb1b99401da7ec39504a7cc8a9.png",
+     "alt": "Hình cắt xy lanh thủy lực, thấy piston, cán ty, phớt và bạc ở hai đầu",
+     "h3": "Phớt cổ và phớt piston",
+     "doan": [
+      "Phớt ở cổ ống giữ dầu khỏi chảy ra ngoài và gạt bụi khỏi cán. Phớt trên piston ngăn hai khoang dầu với nhau.",
+      "Phớt cổ hỏng thì thấy dầu. Phớt piston hỏng thì bên ngoài vẫn sạch mà chân yếu, nên hay bị bỏ sót."
+     ],
+     "chu_thich": "Ảnh minh họa cấu tạo, không phải bản vẽ của một model cẩu."
+    },
+    {
+     "src": "https://product.hstatic.net/200000335365/product/xy_lanh_thuy_luc_chan_cau__2__e23054ee0cc8457ea0dda3e6b8261bb1.jpg",
+     "alt": "Xy lanh thủy lực hai đầu tai, hai cổng dầu có nút bịt đỏ",
+     "h3": "Nút bịt cổng dầu để làm gì?",
+     "doan": "Hai nút đỏ giữ bụi khỏi lọt vào. Để nguyên tới lúc nối ống mới tháo. Hạt cát lọt vào trước khi lắp cũng đủ cứa phớt.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Đặt cây mới, xem luôn bốn thứ đi cùng",
+   "the": [
+    [
+     "Van khóa chống lún",
+     "Giữ dầu trong xy lanh khi đứt ống hoặc tắt bơm. Van cũ rỉ trong thì thay cùng."
+    ],
+    [
+     "Chốt và bạc",
+     "Lỗ chốt mòn bầu dục làm chân lắc. Lắp cây mới vào lỗ rộng thì vẫn lắc."
+    ],
+    [
+     "Ống dầu",
+     "Ống phồng, nứt vỏ thì thay lúc đang tháo, khỏi xả dầu lần hai."
+    ],
+    [
+     "Dầu và lọc",
+     "Ty cũ xước thì dầu dễ lẫn mạt. Không lọc sạch thì phớt mới xước tiếp."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Lắp xong, thử theo thứ tự này",
+   "cau": [
+    "Ra vào không tải nhiều lần cho hết khí, châm thêm dầu cho đủ mức.",
+    "Siết lại đầu ống, lau khô, chạy lại xem có chỗ nào ướt.",
+    "Chống đỡ xe ở mức thợ vẫn làm, tắt bơm, vạch bút và chờ xem có lún.",
+    "Cẩu tải nhẹ quay đủ hai bên sườn, đạt rồi mới nhận hàng nặng."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Xe nằm chờ bao lâu?",
+   "doan": [
+    "Chỉ thay phớt hay van khóa thì thường xong trong ngày. Thay cả cây mà có sẵn hàng đúng kích thước cũng nhanh. Lâu là khi mặt bích hoặc hành trình lạ, phải tìm hàng.",
+    "Xe ở tỉnh nên gửi số đo và ảnh trước, hàng về tới nơi mới tháo cây cũ. Xe quanh Hà Nội có thể đưa tới xưởng ở Long Biên để đo, lắp và thử tải.",
+    "Xe chưa có chân sau thì tính lắp thêm <a href=\"/products/chan-chong-sau\" style=\"color:#1a3c6e;font-weight:bold;\">bộ chân chống sau</a>, đỡ vặn khung khi cẩu với ra đuôi thùng."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Cách làm cong cây ty mới",
+   "muc": [
+    "Chống trên đất mềm không kê gỗ. Đế trượt nghiêng, ty chịu lực ngang rồi cong.",
+    "Quên chân chưa thu hết mà cho xe chạy.",
+    "Chống chân khi dầm ngang chưa ra hết, xe chòng chành khi quay hàng.",
+    "Thấy chân lún vẫn cẩu tiếp, định bụng xong chuyến mới sửa. Xe có thể lật ngay chuyến đó."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đồ thủy lực và chân chống khác",
+   "link": [
+    [
+     "/products/chan-chong-sau",
+     "Lắp thêm chân sau",
+     "Chân chống sau xe cẩu tự hành"
+    ],
+    [
+     "/products/bom-thuy-luc-cho-xe-tai-cau-gan-cau",
+     "Cả bốn chân đều yếu",
+     "Bơm thủy lực xe tải gắn cẩu"
+    ],
+    [
+     "/products/ban-bom-ben-hyva-thuy-luc",
+     "Bơm Hyva",
+     "Bơm ben Hyva"
+    ],
+    [
+     "/products/bo-trich-cong-suat-pto-hyva-isuzu",
+     "Xe Isuzu, bơm không quay",
+     "Bộ trích công suất Hyva"
+    ],
+    [
+     "/products/ghe-ngoi-dieu-khien-tren-cao-cua-xe-tai-gan-cau",
+     "Trạm lái",
+     "Ghế điều khiển trên cao"
+    ],
+    [
+     "/collections/phu-tung-phu-kien",
+     "Món khác cho cẩu",
+     "Danh mục phụ tùng xe cẩu"
+    ],
+    [
+     "/collections/mam-quay-toa-xe-tai-gan-cau",
+     "Toa quay kêu, rơ",
+     "Mâm quay toa xe tải gắn cẩu"
+    ],
+    [
+     "/pages/xe-tai-gan-cau",
+     "Hiểu cả hệ thống",
+     "Kiến thức xe tải gắn cẩu"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "Đang tính đổi cẩu",
+     "So sánh Everdigm, Kanglim, Soosan, Dongyang"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Mua xe mới",
+     "Danh mục xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp quanh cây ty chân chống",
+   "cau": [
+    [
+     "Mạ lại cán ty cũ có bền không?",
+     "Rỗ nông, ty còn thẳng thì còn cân nhắc được. Rỗ sâu hoặc đã cong thì mạ xong dễ rỉ lại sau vài tháng, thay luôn đỡ tháo hai lần."
+    ],
+    [
+     "Cẩu Unic, Tadano bãi Nhật có tìm được ty không?",
+     "Có nguồn cho cẩu Nhật cũ. Đời cũ hay mất tem, nên ba số đo và ảnh hai đầu quan trọng hơn tên cẩu."
+    ],
+    [
+     "Chỉ hỏng một bên thì thay một hay thay cặp?",
+     "Hỏng một thay một được. Nên thử luôn bên kia bằng cách vạch bút, vì hai bên làm việc như nhau từng ấy năm."
+    ],
+    [
+     "Ty ngang và ty đứng đổi cho nhau được không?",
+     "Không. Ty ngang chỉ đẩy dầm, ty đứng chịu cả xe. Hai loại khác hẳn sức chịu."
+    ],
+    [
+     "Xy lanh cho cẩu XCMG, Sany Palfinger có không?",
+     "Có, cả cẩu thẳng và cẩu gập. Gửi tem cẩu và vị trí chân cần thay."
+    ],
+    [
+     "Lắp thêm chân sau thì dầu có đủ không?",
+     "Phải xem thùng dầu và cụm van còn cổng trống không. Gửi ảnh cụm van để thợ tính trước."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Chân chống đang lún? Dừng cẩu, vạch bút, gửi ảnh",
+   "phu": "Thay van hay thay ty, chúng tôi xem ảnh và số đo rồi nói rõ trước khi báo giá.",
+   "ly_do": [
+    "Đối chiếu số đo và kiểu bắt trước khi gửi hàng",
+    "Có ty cho cẩu Hàn, Nhật, Trung Quốc",
+    "Xy lanh thử kín áp trước khi giao",
+    "Tháo lắp, thử tải tại xưởng Long Biên",
+    "Gửi hàng đi tỉnh"
+   ],
+   "tags": "xy lanh chân chống xe cẩu | ty thủy lực chân cẩu | xy lanh cẩu Soosan Kanglim | ty chân cẩu Unic | van khóa chân chống",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
