@@ -1,0 +1,387 @@
+{
+ "url": "/products/xe-quet-duong-cabin-kin-yx-g21a-g20b-16a",
+ "type": "product",
+ "id": "1078311997",
+ "breadcrumb": [
+  [
+   "/collections/xe-thu-gom-rac-dien",
+   "Xe thu gom rác điện"
+  ],
+  "Xe quét đường cabin kín YX-G21A, G20B, 16A"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Người lái ngồi trong cabin, xe quét dải từ 1,58 đến 2,2 mét",
+   "so": [
+    [
+     "1,58",
+     "m",
+     "Bản hẹp nhất, YX-16A"
+    ],
+    [
+     "2,2",
+     "m",
+     "Vệt quét rộng nhất"
+    ],
+    [
+     "160",
+     "lít",
+     "Nước trên G21A, G20E"
+    ],
+    [
+     "1.200",
+     "W",
+     "Bơm rửa trên bản chữ G"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-quet-duong-cabin-kin-yx-g21a-mingma_d7e6cabf31024f8bb15c343cbdadf2a4.jpg",
+    "alt": "Xe quét đường cabin kín YX-G21A Mingma viền xanh lá, súng phun sương phía sau, chổi vàng"
+   },
+   "chu_thich": "Ảnh minh họa."
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe quét đường cabin kín 48V YX-G21A, YX-G20B, YX-16A</strong> cùng các mã YX-21A, 20A, G20E, 20E là dải xe quét điện cỡ trung Mingma cho đường nội khu, bệnh viện, trường học, nhà xưởng.",
+    "Đọc mã trước khi đọc giá. Có chữ G là có bơm rửa 1.200W. Không có chữ G thì xe quét, hút và phun sương dập bụi."
+   ],
+   "ten_hop": "Hợp khi",
+   "hop": [
+    "Đường nội khu rộng từ khoảng 2 m, hoặc 1,7 m với bản 16A nhỏ",
+    "Tổ quét phải làm cả lúc nắng gắt, mưa nhẹ",
+    "Rác là bụi, lá khô, vụn nhỏ"
+   ],
+   "ten_khong": "Không hợp khi",
+   "khong": [
+    "Trần hầm dưới 2,1 m",
+    "Đất đá cục, cành to",
+    "Chạy ra quốc lộ, xe chỉ đi tối đa 14 km/h"
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Tám biến thể, đọc theo hàng",
+   "ten": "Dải YX cỡ trung",
+   "cot": [
+    "Mã",
+    "Quét",
+    "Dài × Cao",
+    "Thùng / Nước",
+    "Bơm"
+   ],
+   "hang": [
+    [
+     "G21A",
+     "2,1 m",
+     "2,3 × 2,1 m",
+     "190 / 160 L",
+     "Có"
+    ],
+    [
+     "21A",
+     "2,1 m",
+     "2,3 × 2,1 m",
+     "190 / 160 L",
+     "Không"
+    ],
+    [
+     "G20E",
+     "2,05 m",
+     "2,4 × 2,06 m",
+     "180 / 160 L",
+     "Có"
+    ],
+    [
+     "20E",
+     "2,05 m",
+     "2,4 × 2,06 m",
+     "180 / 160 L",
+     "Không"
+    ],
+    [
+     "G20B",
+     "2,0 m",
+     "2,1 × 2,03 m",
+     "180 / 80 L",
+     "Có"
+    ],
+    [
+     "20A",
+     "2,0 m",
+     "2,1 × 2,03 m",
+     "180 / 80 L",
+     "Không"
+    ],
+    [
+     "16A 5 chổi",
+     "2,2 m",
+     "2,4 × 2,0 m",
+     "180 / 80 L",
+     "Không"
+    ],
+    [
+     "16A",
+     "1,58 m",
+     "1,8 × 2,0 m",
+     "180 / 80 L",
+     "Không"
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Mingma tại VietNhatCorp. Bề rộng phủ bì ghi trong hồ sơ bằng đúng vệt quét."
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng tên 16A, hai xe chênh nhau 62 cm bề ngang",
+   "doan": [
+    "YX-16A thường rộng 1,58 m. YX-16A 5 chổi rộng 2,2 m và dài thêm 60 cm. Đặt hàng mà chỉ ghi “16A” là chưa đủ."
+   ],
+   "thanh": [
+    {
+     "so": 1580,
+     "nhan": "1.580 mm",
+     "chu": "16A thường, dài 1,8 m"
+    },
+    {
+     "so": 2200,
+     "nhan": "2.200 mm",
+     "chu": "16A 5 chổi, dài 2,4 m"
+    }
+   ],
+   "sau": [
+    "Vệt quét rộng hơn 39% nhưng hồ sơ ghi 9.000–16.000 m²/giờ cho bản 5 chổi, so với 9.000–15.000 của bản thường. Chỉ hơn 1.000 m² ở đầu cao. Sân trống thì bản 5 chổi đỡ vòng. Đường có trụ chắn cách nhau 2 m thì nó đứng ngoài."
+   ],
+   "nguon": "Số đo và năng suất theo hồ sơ hai bản YX-16A."
+  },
+  {
+   "loai": "goi",
+   "cau": "Nói bề rộng cổng và có cần xịt rửa hay không. Từ tám mã còn lại hai, ba.",
+   "zalo": "Hỏi mã YX phù hợp"
+  },
+  {
+   "loai": "anh",
+   "h2": "Cabin kín và cabin hở hông",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-quet-duong-cabin-kin-yx-g20b-mingma_c960676718cb457c80a0430c0d80f78c.jpg",
+     "alt": "Xe quét đường YX-G20B nhìn từ trước với cabin kính",
+     "h3": "Cabin kính, có gạt mưa",
+     "doan": "Người lái thấy đường và cụm chổi phía trước. Kính mờ bụi thì lau ngay đầu ca, đừng đợi tới lúc sát bó vỉa mới đoán mép.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-quet-duong-cabin-kin-yx-16a-mingma_04beb7c1e0bb4b389abc56236e4ff22c.jpg",
+     "alt": "Xe quét đường điện bản có mái, hông mở",
+     "h3": "Kiểu mái che, hông mở",
+     "doan": "Lên xuống nhanh, thoáng hơn. Đổi lại mưa tạt vào người. Khi đặt hàng, xin ảnh đúng dáng cabin sẽ giao và ghi vào báo giá.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "80 lít hay 160 lít nước",
+   "doan": [
+    "Nước dùng cho hai việc: phun sương ở chổi trước và, trên bản G, cấp cho bơm rửa. Bản G20B vừa có bơm vừa chỉ mang 80 lít. Xịt vài ghế đá, một góc bãi rác là phải đi lấy nước.",
+    "Nếu xịt rửa là việc hằng ngày, xem G21A hoặc G20E với bồn 160 lít. Nếu chỉ thỉnh thoảng rửa một vệt bẩn, G20B đủ và ngắn hơn 20–30 cm."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Phần chung của cả dải",
+   "ten": "YX cỡ trung 48V",
+   "nhom": [
+    [
+     "MÁY",
+     [
+      [
+       "Chổi lăn",
+       "48V 1.000W, chổi chính 700–750 mm"
+      ],
+      [
+       "Truyền động",
+       "48V 1.000W"
+      ],
+      [
+       "Quạt hút",
+       "500W, có lọc bụi"
+      ],
+      [
+       "Tốc độ",
+       "0–14 km/h"
+      ]
+     ]
+    ],
+    [
+     "LÀM VIỆC",
+     [
+      [
+       "Thời gian mỗi lần sạc",
+       "2–6 giờ (16A thường: 2–4 giờ)"
+      ],
+      [
+       "Năng suất",
+       "8.000–16.000 m²/giờ tùy bản"
+      ],
+      [
+       "Bơm rửa bản G",
+       "1.200W kèm súng cầm tay"
+      ],
+      [
+       "Đèn",
+       "Pha, hậu, xi nhan"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Mingma tại VietNhatCorp."
+  },
+  {
+   "loai": "chu",
+   "h2": "Chổi, quạt và một ca làm việc",
+   "doan": [
+    "Chổi bên gạt rác khỏi mép vào giữa, chổi lăn 700–750 mm hất lên thùng, quạt 500W hút giữ bụi. Trên bản 16A 5 chổi, chổi phụ vươn thêm ra chân tường và khúc cua, nơi xe 1,58 m phải vòng lại lượt nữa.",
+    "Động cơ chổi và động cơ chạy cùng loại 48V 1.000W ở cả dải. Đơn vị nuôi nhiều xe đỡ phải trữ nhiều loại phụ tùng điện.",
+    "Xe không dành cho đá cục, cành to. Gặp đống cành sau bão thì nhặt trước rồi mới cho xe vào. Mỗi lần sạc làm 2–6 giờ, tùy bình đặt mua và việc có dùng bơm rửa hay không."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Ghép việc với mã",
+   "the": [
+    [
+     "Khu biệt thự, chung cư",
+     "Đường hẹp có trụ chắn: 16A thường. Nhớ đo khe giữa hai trụ."
+    ],
+    [
+     "Trường, bệnh viện",
+     "Lá rụng và bụi sân. 20A hoặc G20B, dài 2,1 m, xoay dễ."
+    ],
+    [
+     "Nhà xưởng, kho",
+     "Sàn bụi nhiều, ca dài: 21A với thùng 190 lít."
+    ],
+    [
+     "Resort, công viên",
+     "Vừa quét vừa rửa ghế, quảng trường: G21A hoặc G20E."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi đặt cọc, trả lời được chưa",
+   "cau": [
+    "Chỗ hẹp nhất phải đi qua là mấy mét?",
+    "Nóc cabin 2,0–2,1 m có chui được cửa cuốn, cổng hầm không?",
+    "Ca quét dài mấy giờ, giữa ca có chỗ sạc và lấy nước không?",
+    "Ai cần súng xịt, mỗi ngày dùng bao lâu?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Giữ xe bền",
+   "muc": [
+    "Quét đá cục, cành lớn rồi mong chổi lăn chịu được.",
+    "Phun sương khi bồn đã cạn.",
+    "Chĩa súng rửa vào ổ điện, vào bình điện.",
+    "Để thùng đầy rác ướt qua đêm."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xe quét khác cỡ",
+   "link": [
+    [
+     "/products/xe-quet-duong-mini-yx-14c-14a-1360a",
+     "Trần thấp, lối hẹp",
+     "Xe quét mini YX-14C, 14A, 1360A"
+    ],
+    [
+     "/products/xe-quet-duong-cong-nghiep-2m2-2m5",
+     "Cần thùng và quạt lớn hơn",
+     "Xe quét công nghiệp 2,2–2,5 m"
+    ],
+    [
+     "/products/xe-quet-hut-nang-thung-rac-240l-480l",
+     "Đổ rác bằng thùng 240L",
+     "Xe quét hút YX-G240L, G480L"
+    ],
+    [
+     "/products/xe-dien-3-banh-lau-bui-ct1-ct2-mingma",
+     "Lau ẩm sảnh lớn",
+     "Xe lau bụi CT1, CT2"
+    ],
+    [
+     "/blogs/news/so-sanh-xe-thu-gom-rac-dien-va-xang-nen-mua-gi-2026",
+     "So chi phí",
+     "Xe rác điện và xe xăng"
+    ],
+    [
+     "/blogs/news/cac-loai-pin-acquy-xe-gom-rac-dien-3-banh",
+     "Chọn bình",
+     "Pin và ắc quy xe điện 3 bánh"
+    ],
+    [
+     "/blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong",
+     "Trước khi ra đường",
+     "Xe điện gom rác có phải đăng ký không"
+    ],
+    [
+     "/pages/xe-dien-3-banh",
+     "Kiến thức nền",
+     "Tổng quan xe điện 3 bánh"
+    ],
+    [
+     "/collections/xe-thu-gom-rac-dien",
+     "Cả nhóm xe",
+     "Danh mục xe thu gom rác điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách hay hỏi về dải YX cỡ trung",
+   "cau": [
+    [
+     "YX-G21A khác YX-G20B chỗ nào?",
+     "G21A quét 2,1 m, chổi 750 mm, thùng 190 lít, nước 160 lít. G20B quét 2,0 m, thùng 180 lít, nước 80 lít và ngắn hơn 20 cm."
+    ],
+    [
+     "Mua bản không chữ G rồi lắp bơm sau được không?",
+     "Đừng tính trước như vậy. Nguồn điện, chỗ đặt bơm phải hỏi hãng. Cần xịt rửa thì đặt bản G ngay từ đầu."
+    ],
+    [
+     "Mưa to có quét được không?",
+     "Cabin che được người, còn rác ướt dính xuống đường thì chổi và quạt làm kém. Chờ ráo."
+    ],
+    [
+     "Pin lithium có đáng thêm tiền?",
+     "Đáng xem khi chạy hai ca, vì sạc giữa ca nhanh hơn. Một ca ngắn mỗi ngày thì so giá rồi quyết."
+    ],
+    [
+     "Bảo hành thế nào?",
+     "Theo chính sách hãng, ghi trong hợp đồng. Phần chổi là vật tư mòn, hỏi riêng."
+    ],
+    [
+     "Một giờ quét được bao nhiêu thật?",
+     "Hồ sơ ghi 8.000–16.000 m². Xe 2 m phải chạy đều 8 km/h mới được 16.000 m². Nội khu nhiều cua thì lấy số thấp."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Lối hẹp nhất rộng mấy mét, có cần xịt rửa không?",
+   "phu": "Hai câu đó đủ để rút từ tám mã xuống hai. Gửi kèm ảnh cổng càng tốt.",
+   "ly_do": [
+    "Mingma, có CO/CQ, hồ sơ kỹ thuật",
+    "Đối chiếu mã xe với việc thật",
+    "Chọn ắc quy hoặc pin lithium",
+    "Hướng dẫn lái, vệ sinh chổi khi giao",
+    "Có phụ tùng thay thế"
+   ],
+   "tags": "xe quét đường cabin kín | YX-G21A | YX-G20B | YX-16A | xe quét đường 48V",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

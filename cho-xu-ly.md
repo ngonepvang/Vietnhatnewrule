@@ -160,3 +160,8 @@ Cẩu cũ, cần giấy tờ thật để chốt (28/12):
 - Kobelco 7055 đời 1991: động cơ, đối trọng trên trang là tài liệu chung của dòng 7055; đối chiếu tem máy.
 - QY90K đời 2011: chiều dài cần, khối lượng trên đăng kiểm.
 - KRM13H-2: bề rộng thân xe. KR-25H-V6: kích thước thân. RK250-8: kích thước, khối lượng, động cơ.
+
+Xe quét, xe rửa điện Mingma, cần hãng xác nhận (28/12):
+- Xe 4 thùng giữ xích: mức leo dốc 25 độ (47%) rất cao, chỉ bản inox ghi có số leo dốc.
+- Xe rửa M2/M3 và xe rửa 4 bánh: áp suất, lưu lượng bơm, dung lượng pin; bản 500 lít có đúng là MJ-02/M2, bản 800 lít là M3 không.
+- Các mã quét YX: khối lượng xe, bán kính quay, độ dốc; bề rộng phủ bì trong hồ sơ bằng đúng vệt quét.
