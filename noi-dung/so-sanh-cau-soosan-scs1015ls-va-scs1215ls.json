@@ -1,0 +1,319 @@
+{
+ "url": "/blogs/news/so-sanh-cau-soosan-scs1015ls-va-scs1215ls",
+ "type": "article",
+ "id": "1003164254",
+ "blog_id": "1000620485",
+ "breadcrumb": [
+  [
+   "/collections/cau-soosan",
+   "Xe tải gắn cẩu Soosan"
+  ],
+  "So sánh SCS1015LS và SCS1215LS"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "anh": {
+    "src": "https://cdn.hstatic.net/files/200000335365/file/scs1015-hay-scs1215_154cf492c07b49bb88ae0eddf9663f0f_master.jpg",
+    "alt": "So sánh cẩu Soosan SCS1015LS và SCS1215LS lắp trên xe tải"
+   },
+   "chu_thich": "Ảnh minh họa.",
+   "cau": "Hai cây cẩu giống nhau gần hết. Khác đúng một tấn, và chỉ ở sát chân trụ",
+   "so": [
+    [
+     "36",
+     "tấn.m",
+     "Mô-men, cả hai cẩu"
+    ],
+    [
+     "20,7",
+     "m",
+     "Tầm với, cả hai cẩu"
+    ],
+    [
+     "12 / 13",
+     "tấn",
+     "Nâng ở tầm 2,0 m"
+    ],
+    [
+     "6.510",
+     "kg",
+     "Cẩu nặng, đủ chân sau"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>So sánh SCS1015LS và SCS1215LS</strong> thì ngắn thôi: cùng mô-men 36 tấn.m, cùng cần 6 đốt ra 20,7 m, cùng cân nặng, cùng tốc độ. Chỉ khác mức nâng ở tầm 2,0 m, một bên 12 tấn, một bên 13 tấn.",
+    "Nên đừng chọn bằng cây cẩu. Hai cẩu này đang được lắp trên hai chiếc xe 4 chân khác nhau, và chính chiếc xe mới làm giá tiền, tải chở, chiều dài thùng khác đi."
+   ],
+   "ten_hop": "Nghiêng về SCS1015LS nếu",
+   "hop": [
+    "Kiện nặng nhất dưới 12 tấn, hoặc phải đặt cách trụ quá 2 m",
+    "Thích nền Dongfeng L315, máy Cummins",
+    "Muốn có giá tham khảo rõ để tính vốn ngay"
+   ],
+   "ten_khong": "Nghiêng về SCS1215LS nếu",
+   "khong": [
+    "Hay nhấc khối đặc 12–13 tấn, nhỏ, áp được sát thành xe",
+    "Thích nền Chenglong LZ1310, máy 350 PS",
+    "Cần thùng dài trên 8,3 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Một tấn chênh lệch đó dùng được tới đâu?",
+   "doan": "Lấy sức nâng nhân tầm với ở mốc 2,0 m, SCS1015LS ra 24 tấn.m, SCS1215LS ra 26 tấn.m. Cả hai còn dưới mức 36 tấn.m của máy, nên ở sát trụ thì cái chặn lại là móc, cáp, đốt cần, không phải mô-men. Cây 13 tấn được phép hơn ở đúng chỗ ấy.",
+   "thanh": [
+    {
+     "nhan": "13 tấn",
+     "so": 13,
+     "chu": "SCS1215LS ở tầm 2,0 m"
+    },
+    {
+     "nhan": "12 tấn",
+     "so": 12,
+     "chu": "SCS1015LS ở tầm 2,0 m"
+    },
+    {
+     "nhan": "6 tấn",
+     "so": 6,
+     "chu": "SCS1015LS khi ra tới 5,6 m"
+    }
+   ],
+   "sau": [
+    "Ra xa thì mô-men mới là giới hạn, mà mô-men hai cây bằng nhau. Vì vậy ở 6 m, 9 m hay 20 m đừng trông đợi cây 13 tấn khỏe hơn.",
+    "Tâm trụ đã cách thành xe chừng 1,25 m. Muốn hưởng tấn thứ 13, tâm kiện hàng phải nằm trong khoảng 75 cm tính từ thành xe. Khối thép, quả đối trọng thì được. Cỗ máy to bề ngang thì không."
+   ],
+   "nguon": "Spec Sheet Soosan SCS1015LS TOP và SCS1215LS. Khoảng cách từ tâm trụ tới thành tính theo xe rộng 2,5 m."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Đặt hai bản thông số cạnh nhau",
+   "ten": "Soosan SCS1015LS TOP và SCS1215LS",
+   "cot": [
+    "Mục",
+    "SCS1015LS",
+    "SCS1215LS"
+   ],
+   "hang": [
+    [
+     "Nâng ở 2,0 m",
+     "12.000 kg",
+     "13.000 kg"
+    ],
+    [
+     "Mô-men nâng",
+     "36 tấn.m",
+     "36 tấn.m"
+    ],
+    [
+     "Tầm với",
+     "2,0 – 20,7 m",
+     "2,0 – 20,7 m"
+    ],
+    [
+     "Đầu cần cao nhất",
+     "23 m",
+     "23 m"
+    ],
+    [
+     "Cần",
+     "6 đốt, 5,6 – 20,7 m",
+     "6 đốt, 5,6 – 20,7 m"
+    ],
+    [
+     "Ra hết cần",
+     "40 giây",
+     "40 giây"
+    ],
+    [
+     "Dựng cần 0° – 81°",
+     "20 giây",
+     "20 giây"
+    ],
+    [
+     "Cẩu nặng, có chân sau",
+     "6.510 kg",
+     "6.510 kg"
+    ],
+    [
+     "Chỉ có chân trước",
+     "5.140 kg",
+     "5.140 kg"
+    ],
+    [
+     "Chân trước mở",
+     "2,48 – 6,18 m",
+     "2,48 – 6,18 m"
+    ],
+    [
+     "Xe nền hãng yêu cầu",
+     "Tải từ 11 tấn",
+     "Tải từ 11 tấn"
+    ]
+   ],
+   "nguon": "Nguồn: Spec Sheet Soosan CEBOTICS của hai mẫu cẩu."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Cái khác thật nằm ở xe nền",
+   "doan": "Đây là hai xe chúng tôi đang lắp sẵn cấu hình, đều 4 chân 8×4, tổng tải 30 tấn:",
+   "ten": "Hai chiếc xe mang hai cây cẩu",
+   "cot": [
+    "Mục",
+    "Dongfeng L315 + SCS1015LS",
+    "Chenglong LZ1310 + SCS1215LS"
+   ],
+   "hang": [
+    [
+     "Máy",
+     "Cummins ISL9.5, 9,46 lít",
+     "Yuchai YC6L, 8,42 lít"
+    ],
+    [
+     "Công suất",
+     "232 kW, khoảng 315 PS",
+     "257 kW, khoảng 350 PS"
+    ],
+    [
+     "Hàng được chở",
+     "11.500 kg",
+     "11.300 kg (dự kiến)"
+    ],
+    [
+     "Lòng thùng",
+     "Theo bản đóng",
+     "8.360 × 2.350 × 650 mm (dự kiến)"
+    ],
+    [
+     "Giá",
+     "Tham khảo 2,9 tỷ đồng",
+     "Báo theo cấu hình"
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ hai xe tại VietNhatCorp. Số cuối cùng theo giấy chứng nhận của chiếc xe được giao.",
+   "sau": "Chenglong mạnh hơn khoảng 35 mã lực, đỡ ì ở cầu vượt, dốc dài. Dongfeng chở nhỉnh hơn 200 kg và đã có mức giá để so. Khoảng chênh này không lớn, nên trạm sửa chữa gần bãi xe là hãng nào cũng đáng để cân nhắc."
+  },
+  {
+   "loai": "goi",
+   "cau": "Kiện nặng nhất của anh chị rộng mấy mét, đặt cách thành xe bao xa? Hai số đó trả lời được nên lấy 12 hay 13 tấn.",
+   "zalo": "Gửi kích thước kiện"
+  },
+  {
+   "loai": "chu",
+   "h2": "Sao không lắp lên xe 3 chân cho rẻ?",
+   "doan": [
+    "Hãng yêu cầu xe nền chở từ 11 tấn. Riêng cây cẩu đủ chân sau đã 6,5 tấn. Đặt lên xe 3 chân tổng tải 24 tấn, trừ xe, trừ cẩu, trừ thùng thì phần hàng còn lại rất ít.",
+    "Muốn xe 3 chân thì xuống nhóm cẩu 7–8 tấn, cẩu nhẹ hơn, xe vừa cẩu vừa chở được. Xem các bản đó ở danh mục <a href=\"/collections/cau-soosan\" style=\"color:#1a3c6e;font-weight:bold;\">xe tải gắn cẩu Soosan</a>."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn tình huống khách hay kể",
+   "doan": "Gặp việc giống mình thì xem luôn gợi ý bên dưới.",
+   "the": [
+    [
+     "Giao thép, ống cống mỗi ngày",
+     "Bó 1–2,5 tấn, đặt cách trụ 6–9 m. Hai cẩu như nhau, chọn theo xe và giá."
+    ],
+    [
+     "Bốc quả đối trọng 12,5 tấn",
+     "SCS1015LS không được phép. SCS1215LS làm được nếu áp sát thành xe."
+    ],
+    [
+     "Hạ máy 6 tấn vào nền xưởng",
+     "Phải đứng trong tầm 5,6 m. Vẫn như nhau, đo chỗ mở chân 6,18 m trước."
+    ],
+    [
+     "Hay cẩu 3–5 tấn ở ngoài 9 m",
+     "Cả hai đều đuối. Lên SCS1516S, mô-men 47 tấn.m, với 25 m."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trả lời bốn câu là chọn xong",
+   "cau": [
+    "Kiện nặng nhất có vượt 12 tấn không, mỗi tháng mấy lần?",
+    "Tâm kiện đó cách thành xe được dưới 75 cm không?",
+    "Tuyến chạy có dốc dài, cần thêm mã lực không?",
+    "Trạm Dongfeng hay Chenglong gần bãi xe hơn?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Ba hiểu nhầm quanh cặp cẩu này",
+   "muc": [
+    "Nghĩ cây 13 tấn khỏe hơn ở mọi tầm. Chỉ hơn ở sát trụ.",
+    "Cẩu được 13 tấn nên chở luôn 13 tấn. Xe chỉ được chở khoảng 11,3–11,5 tấn.",
+    "Nhìn mã 1015 tưởng cẩu 10 tấn. Tài liệu đời trước lấy mốc 10 tấn ở 3,0 m, bản nay ghi 12 tấn ở 2,0 m."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Vào từng xe để xem kỹ hơn",
+   "link": [
+    [
+     "/products/dongfeng-l315-gan-cau-scs1015ls-12-tan",
+     "Cẩu 12 tấn",
+     "Dongfeng L315 gắn cẩu Soosan SCS1015LS"
+    ],
+    [
+     "/products/chenglong-lz1310-gan-cau-scs1215ls-13-tan",
+     "Cẩu 13 tấn",
+     "Chenglong LZ1310 gắn cẩu Soosan SCS1215LS"
+    ],
+    [
+     "/products/chenglong-lz1340-gan-cau-scs1516s-15-tan",
+     "Lên 15 tấn, 47 tấn.m",
+     "Chenglong LZ1340 gắn cẩu Soosan SCS1516S"
+    ],
+    [
+     "/pages/cau-soosan",
+     "Đọc mã, xem dải cẩu",
+     "Cẩm nang cẩu Soosan"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-10-13-tan",
+     "So với hãng khác",
+     "Xe tải gắn cẩu 10 – 13 tấn"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi thêm về SCS1015LS và SCS1215LS",
+   "cau": [
+    [
+     "SCS1015LS nâng được bao nhiêu ở tầm xa nhất?",
+     "1.030 kg ở 20,7 m, cần nằm ngang. Phải trừ móc và dây buộc."
+    ],
+    [
+     "Có bảng tải riêng cho SCS1215LS không?",
+     "Bảng tải dán theo cẩu khi giao. Trước khi mua, gửi vài tầm với hay dùng, chúng tôi tra giúp."
+    ],
+    [
+     "Hai cẩu có dùng chung phụ tùng không?",
+     "Kích thước cần, tốc độ và chân chống trên Spec Sheet trùng nhau. Dù vậy vẫn phải đặt đồ theo tem và số máy của từng cây."
+    ],
+    [
+     "Lắp thêm cần phụ được không?",
+     "Được, cần phụ 4 m là món đặt thêm, chỉ để nâng hàng nhẹ."
+    ],
+    [
+     "Đăng ký, đăng kiểm hai xe có khác gì nhau không?",
+     "Không khác về trình tự. Trọn gói thường 7–15 ngày làm việc khi đủ hồ sơ."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Vẫn phân vân giữa 12 và 13 tấn?",
+   "phu": "Gửi cân nặng, bề ngang kiện và khoảng cách đặt hàng. Hai cây như nhau với việc của anh chị thì chúng tôi nói thẳng, khỏi trả thêm.",
+   "tags": "So sánh SCS1015LS và SCS1215LS | cẩu Soosan 12 tấn | cẩu Soosan 13 tấn | xe tải gắn cẩu Soosan",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
