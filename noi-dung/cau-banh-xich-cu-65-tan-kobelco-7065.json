@@ -1,0 +1,442 @@
+{
+ "url": "/products/cau-banh-xich-cu-65-tan-kobelco-7065",
+ "type": "product",
+ "id": "1075399804",
+ "breadcrumb": [
+  [
+   "/collections/cau-cu",
+   "Xe cẩu cũ"
+  ],
+  [
+   "/collections/cau-xich-cu",
+   "Cẩu bánh xích cũ"
+  ],
+  "Kobelco 7065 65 tấn đời 1996"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "190 mét cáp trên tang: thả móc xuống hố sâu được bao nhiêu mét?",
+   "so": [
+    [
+     "65",
+     "tấn",
+     "Ở tầm 4,0 m"
+    ],
+    [
+     "36",
+     "m",
+     "Cần đang lắp"
+    ],
+    [
+     "59,6",
+     "tấn",
+     "Khối lượng làm việc"
+    ],
+    [
+     "3,4",
+     "m",
+     "Bề ngang khi thu xích"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-xich-cu-65-tan-kobelco-7065-1k_7c1acec748ea416aa9b8dda384cda56e.jpg",
+    "alt": "Cẩu bánh xích 65 tấn Kobelco 7065 đời 1996 màu xanh, cần đỏ, cabin nhìn gần"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh xích 65 tấn Kobelco 7065 đời 1996</strong> đã qua sử dụng, nhập nguyên chiếc từ Nhật. Đang lắp cần 36 m, đối trọng 18,5 tấn chia hai tấm, tời hai tang chạy riêng.",
+    "Kobelco 7065 là cỡ mà đội cọc nhồi hay mua đầu tiên: đủ sức cho cọc 1–1,2 m, thu xích còn 3,4 m để lên moóc, máy 6D22 dễ sửa."
+   ],
+   "ten_hop": "7065 vừa sức với",
+   "hop": [
+    "Cọc khoan nhồi, hạ ống vách, lồng thép",
+    "Hố đào, giếng, trạm bơm phải thả sâu",
+    "Dầm nhỏ, ván khuôn trụ cầu",
+    "Đội mới mua chiếc cẩu xích đầu tiên"
+   ],
+   "ten_khong": "7065 hụt sức khi",
+   "khong": [
+    "Lồng thép nặng 20 tấn trở lên",
+    "Phải cao trên 36 m mà chưa có đốt nối",
+    "Hồ sơ thầu đòi máy đời mới",
+    "Đi lại hằng ngày bằng đường nhựa"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Thả móc xuống hố: một đường cáp 118 m, bốn đường chỉ còn 2–3 m",
+   "doan": [
+    "Hồ sơ ghi cáp làm việc 190 m. Một phần đã nằm dọc theo cần 36 m từ tang lên đầu cần. Còn lại chia cho số đường luồn qua móc. Tính với cần dựng gần đứng, móc xuống dưới mặt đất được:"
+   ],
+   "thanh": [
+    {
+     "so": 118,
+     "nhan": "1 đường cáp",
+     "chu": "khoảng 118 m"
+    },
+    {
+     "so": 41,
+     "nhan": "2 đường cáp",
+     "chu": "khoảng 41 m"
+    },
+    {
+     "so": 2.5,
+     "nhan": "4 đường cáp",
+     "chu": "khoảng 2–3 m"
+    }
+   ],
+   "sau": [
+    "Bốn đường cáp thì móc vừa chạm đất là gần hết dây. Đội làm giếng, hố đào sâu mà mang theo cụm móc bốn đường là đứng nhìn hố. Phải đổi móc nhẹ, luồn ít đường, và chấp nhận tải nhỏ đi.",
+    "Tang chứa được 273 m, nên thay cuộn cáp dài hơn là một cách. Nhớ trên tang luôn phải chừa vài vòng, không thả hết."
+   ],
+   "nguon": "(190 − 36) ÷ số đường cáp − 36 m, chưa trừ vòng cáp chừa lại. Phép tính gần đúng."
+  },
+  {
+   "loai": "goi",
+   "cau": "Hố của anh chị sâu bao nhiêu, hàng hạ xuống nặng mấy tấn? Nhắn để tính số đường cáp.",
+   "zalo": "Nhắn độ sâu hố"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số Kobelco 7065 đời 1996",
+   "ten": "Kobelco 7065, đã qua sử dụng",
+   "nhom": [
+    [
+     "NÂNG",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "65 tấn × 4,0 m"
+      ],
+      [
+       "Cần đang lắp",
+       "36 m"
+      ],
+      [
+       "Cần dài nhất / có cần phụ",
+       "54,86 / 60,96 m"
+      ],
+      [
+       "Tời hai tang, nhanh",
+       "45 / 90 m/phút"
+      ],
+      [
+       "Tời hai tang, chậm",
+       "30 / 60 m/phút"
+      ],
+      [
+       "Tời cần",
+       "50 m/phút"
+      ],
+      [
+       "Cáp tời chính",
+       "Ø22 mm, làm việc 190 m, tang chứa 273 m"
+      ],
+      [
+       "Quay toa",
+       "3,0 vòng/phút"
+      ]
+     ]
+    ],
+    [
+     "GẦM, KHỐI LƯỢNG",
+     [
+      [
+       "Khối lượng làm việc",
+       "Khoảng 59.600 kg"
+      ],
+      [
+       "Đối trọng",
+       "18.500 kg, 2 tấm"
+      ],
+      [
+       "Bề ngang xích mở / thu",
+       "4.640 / 3.400 mm"
+      ],
+      [
+       "Dài dải xích",
+       "5.830 mm"
+      ],
+      [
+       "Guốc",
+       "61 guốc mỗi bên, rộng 800 mm"
+      ],
+      [
+       "Áp lực nền",
+       "0,71 kg/cm²"
+      ],
+      [
+       "Đuôi toa quét",
+       "4.380 mm"
+      ]
+     ]
+    ],
+    [
+     "MÁY",
+     [
+      [
+       "Động cơ",
+       "Mitsubishi 6D22C, 11,1 lít"
+      ],
+      [
+       "Công suất, mô-men",
+       "180 PS (132 kW) tại 2.000; 70 kgf·m tại 1.200 vòng/phút"
+      ],
+      [
+       "Suất tiêu hao",
+       "164 g/PS.giờ"
+      ],
+      [
+       "Áp suất thủy lực",
+       "280 kg/cm², mạch quay 250 kg/cm²"
+      ]
+     ]
+    ],
+    [
+     "MUA BÁN",
+     [
+      [
+       "Đời, nguồn",
+       "1996, Nhật Bản"
+      ],
+      [
+       "Giá",
+       "Liên hệ, theo số đốt cần"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Bảng kỹ thuật Kobelco 7065 tại VietNhatCorp."
+  },
+  {
+   "loai": "anh",
+   "h2": "Ảnh thật, xem phần gầm cho kỹ",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-xich-cu-65-tan-kobelco-7065-1k__5__f48e991a9fa648d3bf3fa94d4673bde9.jpg",
+     "alt": "Cận dải xích Kobelco 7065, guốc xích gỉ mặt ngoài",
+     "h3": "Dải xích",
+     "doan": [
+      "Gỉ mặt ngoài do để bãi, chạy vài hôm là bóng. Cái đáng lo là chốt xích và con lăn. Nâng một bên lên, cho xích chạy không tải, nhìn xem có đảo."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-xich-cu-65-tan-kobelco-7065-1k__3__68e7eeef99df41b6aabcc574c74ddd1d.jpg",
+     "alt": "Phía sau máy Kobelco 7065, đối trọng có chữ Kobelco, sơn gỉ",
+     "h3": "Đối trọng hai tấm",
+     "doan": [
+      "Hai tấm xếp chồng, tổng 18,5 tấn. Mỗi tấm trên dưới 9 tấn nên cẩu phụ phải đủ sức. Sơn xấu không sao, tai móc phải lành."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-xich-cu-65-tan-kobelco-7065-1k__1__1d9cfd285f164dcdb6cf2b7af4442520.jpg",
+     "alt": "Thân máy Kobelco 7065, chân cần màu đỏ và khung chữ A",
+     "h3": "Chân cần",
+     "doan": [
+      "Chốt chân cần gánh cả cần và hàng. Lay nhẹ cần khi hạ thấp, nghe tiếng cộc là lỗ chốt đã rộng."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đổi 164 g/PS.giờ ra lít dầu",
+   "doan": [
+    "Nếu máy chạy hết 180 PS suốt một giờ thì ăn 164 × 180 = 29,5 kg dầu, khoảng 35 lít. Cẩu làm việc chẳng bao giờ gồng hết sức cả giờ; trung bình một phần ba tới một nửa là thường, tức chừng 12–18 lít mỗi giờ.",
+    "Đó là số tính từ hồ sơ máy mới. Máy gần ba mươi tuổi tốn hơn. Cách biết chắc: đổ đầy bình đầu ca, đổ đầy lại cuối ca."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Hai tang tời chạy riêng để làm gì?",
+   "doan": [
+    "Một tang giữ ống vách, tang kia kéo gầu hoặc hạ lồng. Hoặc một tang móc lớn, một tang móc con. Mỗi tang có cấp nhanh và chậm: 90 và 45 ở số cao, 60 và 30 ở số thấp.",
+    "Thử bằng cách treo hai vật nhẹ, kéo một bên, giữ một bên. Bên giữ mà trôi xuống là phanh tang đó yếu. Lỗi này hay gặp ở máy từng làm cọc nhồi nhiều năm."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "3,4 mét bề ngang vẫn phải xin phép",
+   "doan": [
+    "Thu xích từ 4,64 về 3,4 m giúp máy lọt cổng, xếp gọn trên moóc. Nhưng quá 2,5 m là hàng quá khổ, phải có giấy lưu hành. Tháo đối trọng 18,5 tấn ra thì thân còn khoảng 41 tấn, tháo cần nữa thì nhẹ thêm, chọn moóc theo con số sau khi tháo.",
+    "Đến nơi, mở xích ra hết rồi mới dựng cần. Dựng cần khi xích còn thu là tự đẩy mình vào chỗ lật."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đuôi quét 4,38 mét",
+   "doan": [
+    "Đuôi máy khi quay vạch một vòng tròn đường kính 8,76 m. Đứng cạnh tường hay hàng rào phải chừa thêm nửa mét cho người đi. Công trường chật thì căng dây quanh vòng này, treo biển, vì người bị đuôi cẩu kẹp thường là người không nhìn thấy nó quay."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Kobelco 7065 hay Sumitomo SC650-2?",
+   "ten": "Hai chiếc 65 tấn đang có trang",
+   "cot": [
+    "",
+    "Kobelco 7065",
+    "Sumitomo SC650-2"
+   ],
+   "hang": [
+    [
+     "Đời",
+     "1996",
+     "1995"
+    ],
+    [
+     "Khối lượng",
+     "59,6 tấn",
+     "66,7 tấn"
+    ],
+    [
+     "Cần đang lắp",
+     "36 m",
+     "37 m"
+    ],
+    [
+     "Cần dài nhất",
+     "54,86 m",
+     "54,85 m"
+    ],
+    [
+     "Công suất",
+     "180 PS",
+     "180 PS"
+    ],
+    [
+     "Quay toa",
+     "3,0 v/ph",
+     "3,4 v/ph"
+    ],
+    [
+     "Áp lực nền",
+     "0,71 kg/cm²",
+     "0,75 kg/cm²"
+    ]
+   ],
+   "nguon": "Theo hồ sơ hai máy. 73,1 kPa của SC650-2 đổi ra khoảng 0,75 kg/cm².",
+   "sau": [
+    "Đường yếu, bãi mềm thì 7065 nhẹ hơn 7 tấn là lợi. Còn lại, chọn chiếc nào thử tải thấy êm hơn."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn việc làm ngay khi tới bãi",
+   "cau": [
+    "Chụp số khung, giờ máy trước khi nghe giá.",
+    "Đếm đốt cần, đo tổng có đủ 36 m.",
+    "Treo tải, tắt máy, nhìn móc năm phút.",
+    "Mở nắp két nước, rút que nhớt."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Nhớ kỹ với chiếc này",
+   "muc": [
+    "Luồn bốn đường cáp rồi thả xuống hố sâu tới lúc tang trơ lõi.",
+    "Cẩu khi hai dải xích chưa mở hết.",
+    "Tự nối thêm đốt cần không cùng dòng máy.",
+    "Đứng trong vòng quay của đuôi máy."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Các máy nên so",
+   "link": [
+    [
+     "/products/can-cau-banh-xich-65-tan-sumitomo-sc650-2-cu-1995",
+     "Cùng 65 tấn",
+     "Sumitomo SC650-2"
+    ],
+    [
+     "/products/cau-xich-70-tan-kobelco-doi-2008-nhap-nhat",
+     "70 tấn, đời 2008",
+     "Kobelco 7070-1F"
+    ],
+    [
+     "/products/cau-banh-xich-kobelco-7080-cu-1996",
+     "80 tấn",
+     "Kobelco 7080"
+    ],
+    [
+     "/products/cau-banh-xich-kobelco-7055-cu-1991",
+     "55 tấn",
+     "Kobelco 7055"
+    ],
+    [
+     "/collections/cau-xich-cu",
+     "Cả nhóm",
+     "Cẩu bánh xích cũ"
+    ],
+    [
+     "/blogs/news/bao-duong-va-kiem-tra-gam-xich-cau-banh-xich-cu",
+     "Xem phần gầm",
+     "Bảo dưỡng, kiểm tra gầm xích"
+    ],
+    [
+     "/blogs/news/cach-chon-cau-xich-cu-theo-tai-trong-va-cong-trinh",
+     "Chọn cỡ máy",
+     "Chọn cẩu xích cũ theo công trình"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-xich-cu-kobelco-sumitomo-hitachi-ihi",
+     "So bốn hãng",
+     "Kobelco, Sumitomo, Hitachi, IHI"
+    ],
+    [
+     "/pages/bang-gia-xe-cau-cu-cap-nhat",
+     "Mặt bằng giá",
+     "Bảng giá xe cẩu cũ"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp Kobelco 7065",
+   "cau": [
+    [
+     "Kobelco 7065 nặng bao nhiêu?",
+     "Khoảng 59,6 tấn khi làm việc với cần cơ bản."
+    ],
+    [
+     "Máy đời nào, mới hay cũ?",
+     "Sản xuất 1996, đã qua sử dụng, nhập từ Nhật."
+    ],
+    [
+     "Lắp thêm cần tới 54 m được không?",
+     "Dòng máy cho phép 54,86 m. Phải mua thêm đốt đúng dòng và xem lại bảng tải."
+    ],
+    [
+     "Giá cẩu Kobelco 7065 cũ?",
+     "Giá liên hệ, theo số đốt cần và tình trạng gầm. Gọi 0918 666 480."
+    ],
+    [
+     "7065 làm cọc nhồi 1,5 m được không?",
+     "Tùy chiều sâu và cân nặng lồng thép. Lồng trên 15 tấn ở tầm 7–8 m nên xem máy 80 tấn."
+    ],
+    [
+     "Thuế và hóa đơn thế nào?",
+     "Ghi trong báo giá tại thời điểm mua. Hỏi rõ trước khi đặt cọc."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đây có phải chiếc cẩu xích đầu tiên của đội?",
+   "phu": "Nói cỡ cọc và chiều sâu. Chúng tôi giúp chọn giữa 7055, 7065 và 7080.",
+   "ly_do": [
+    "Xem gầm, thử phanh hai tang cùng khách",
+    "Chỉ cách luồn cáp theo độ sâu hố",
+    "Ghi đốt cần, đối trọng vào hợp đồng",
+    "Sắp moóc, phối hợp kiểm định",
+    "Hướng dẫn lái máy buổi đầu"
+   ],
+   "tags": "Kobelco 7065 | cẩu bánh xích 65 tấn cũ | cẩu xích Kobelco | cẩu 65 tấn đời 1996",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
