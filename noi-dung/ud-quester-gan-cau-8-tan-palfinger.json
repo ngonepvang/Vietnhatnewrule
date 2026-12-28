@@ -1,0 +1,466 @@
+{
+ "url": "/products/ud-quester-gan-cau-8-tan-palfinger",
+ "type": "product",
+ "id": "1070627619",
+ "breadcrumb": [
+  [
+   "/collections/palfinger",
+   "Xe gắn cẩu gập Palfinger"
+  ],
+  "UD Quester 8x4 gắn PK18500"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Xe 4 chân chở 14,72 tấn hàng, vì cây cẩu gập chỉ nặng chưa tới 2,4 tấn",
+   "so": [
+    [
+     "14.720",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "8,64",
+     "m",
+     "Chiều dài lòng thùng"
+    ],
+    [
+     "12,3",
+     "m",
+     "Tầm với thủy lực"
+    ],
+    [
+     "350",
+     "PS",
+     "Máy GH8E, Euro 5"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Doanh thu chính là tiền cước, cẩu chỉ để khỏi chờ xe nâng ở hai đầu. Với kiểu làm ăn đó, <strong>xe tải UD Quester 8x4 gắn cẩu Palfinger 8 tấn</strong> hợp hơn các xe 4 chân mang cẩu lớn: chở được 14.720 kg, thùng dài 8,64 m.",
+    "Xe nền CGE 350 nhập nguyên chiếc từ Thái Lan, cẩu PK18500 bản C sản xuất tại Áo. Mức 8 tấn chỉ có ở sát trụ và phải dùng móc chuyên dụng. Xa 10 m, cẩu nhấc 1,5 tấn. Kiện của anh chị nặng hơn mức đó mà phải đặt xa thì nên xem xe khác."
+   ],
+   "ten_hop": "Nên lấy khi",
+   "hop": [
+    "Chạy liên tỉnh, chuyến nào cũng trên 12 tấn",
+    "Hàng nhiều kiện, mỗi kiện dưới 2,5 tấn",
+    "Dỡ hàng dưới mái, trong kho"
+   ],
+   "ten_khong": "Nên tránh khi",
+   "khong": [
+    "Hay cẩu kiện 3–5 tấn cách xe 6 m trở lên",
+    "Thả hàng xuống hố bằng dây cáp",
+    "Bãi chật, xe 12,2 m không quay được"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cẩu nhẹ hơn 1,7 tấn, mỗi chuyến chở thêm 1,4 tấn",
+   "doan": [
+    "Cùng xe nền UD Quester CGE350, cùng gọi là cẩu 8 tấn, chúng tôi có hai bản: cẩu gập Palfinger và cẩu thẳng Soosan. Riêng cây cẩu nặng:"
+   ],
+   "thanh": [
+    {
+     "so": 2374,
+     "nhan": "2.374 kg",
+     "chu": "Palfinger PK18500 C, xe chở 14.720 kg"
+    },
+    {
+     "so": 4118,
+     "nhan": "4.118 kg",
+     "chu": "Soosan SCS746L có chân sau, xe chở 13.300 kg"
+    }
+   ],
+   "sau": [
+    "Mỗi chuyến hơn 1.420 kg. Đi 200 chuyến đầy tải là 284 tấn hàng, tương đương 19 chuyến xe khỏi phải chạy.",
+    "Cẩu thẳng cũng có phần hơn: với tới 19,6 m, có tời thả sâu, thùng dài 9 m, dài hơn bản này 36 cm. Ai cần ba thứ đó thì chấp nhận bớt hàng."
+   ],
+   "nguon": "Khối lượng cẩu theo tài liệu Palfinger và Soosan, tải hàng theo hồ sơ hai xe. Một phần chênh lệch đến từ tổng tải trên giấy: 30.000 và 29.700 kg."
+  },
+  {
+   "loai": "luoi",
+   "h2": "PK18500 C nhấc được mấy tạ ở từng khoảng cách?",
+   "ten": "Biểu đồ PK18500 C, 4 đốt thủy lực",
+   "cot": [
+    "Cách trụ khoảng",
+    "Tải lớn nhất",
+    "Trên xe UD là chỗ nào"
+   ],
+   "hang": [
+    [
+     "2 m",
+     "8.000 kg",
+     "Đầu thùng, móc chuyên dụng"
+    ],
+    [
+     "2,9 m",
+     "5.850 kg",
+     "Mét thứ 2 của thùng"
+    ],
+    [
+     "4,4 m",
+     "3.800 kg",
+     "Trước giữa thùng"
+    ],
+    [
+     "6,1 m",
+     "2.650 kg",
+     "Quá giữa thùng"
+    ],
+    [
+     "8,0 m",
+     "1.950 kg",
+     "Còn cách bửng 1,4 m"
+    ],
+    [
+     "10,2 m",
+     "1.500 kg",
+     "Vừa qua bửng sau"
+    ],
+    [
+     "12,3 m",
+     "1.220 kg",
+     "Hết cần"
+    ]
+   ],
+   "nguon": "Tải theo Lifting capacity diagram PK 18500 C của Palfinger, tầm với đọc trên đường cong nên ghi gần đúng. Vị trí tính với trụ cẩu cách vách thùng chừng 0,8 m, là ước lượng.",
+   "sau": [
+    "Bửng sau cách trụ khoảng 9,4 m, nên hàng ở cuối thùng chỉ được tới 1,5 tấn. Lúc bốc ở kho, xếp kiện nặng vào nửa trước, kiện nhẹ ra đuôi, tới nơi mới tự hạ được hết.",
+    "Đó là sức của cẩu. Chân chống mở hẹp, nền đất mềm hay quay ra hướng bất lợi thì phải nhấc ít hơn bảng."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Cho biết chuyến hàng gồm mấy kiện, kiện nặng nhất bao nhiêu. Chúng tôi thử xếp lên thùng 8,64 m xem dỡ hết được không.",
+   "zalo": "Nhờ xếp thử thùng"
+  },
+  {
+   "loai": "bang",
+   "h2": "Xe CGE 350 và cẩu PK18500 C, từng con số",
+   "ten": "UD Quester CGE 350 8×4 · Palfinger PK18500 C",
+   "nhom": [
+    [
+     "XE SAU KHI ĐÓNG THÙNG",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "12.200 × 2.500 × 3.500 mm"
+      ],
+      [
+       "Lòng thùng",
+       "8.640 × 2.330 × 590 mm"
+      ],
+      [
+       "Xe không hàng",
+       "15.150 kg"
+      ],
+      [
+       "Hàng được chở",
+       "14.720 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "30.000 kg"
+      ],
+      [
+       "Số chỗ",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "UD QUESTER CGE 350",
+     [
+      [
+       "Xuất xứ",
+       "UD Trucks, nhập nguyên chiếc Thái Lan"
+      ],
+      [
+       "Công thức bánh",
+       "8×4, bốn trục"
+      ],
+      [
+       "Động cơ",
+       "GH8E 350 EUV, 6 xi-lanh, tăng áp, Euro 5"
+      ],
+      [
+       "Dung tích",
+       "7.698 cm³"
+      ],
+      [
+       "Công suất",
+       "350 PS tại 2.200 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.200 N.m từ 1.200 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "F9R11T, 9 số tiến, 1 số lùi"
+      ],
+      [
+       "Khung",
+       "Hai lớp 8 + 5 mm, dập nguội"
+      ],
+      [
+       "Treo",
+       "Trước nhíp parabol, sau kiểu T-ride"
+      ],
+      [
+       "Phanh",
+       "Tang trống, khí nén"
+      ],
+      [
+       "Lốp",
+       "11.00R20"
+      ],
+      [
+       "Cabin",
+       "Ghế lái hơi, giường nằm, hộc đồ 104 lít, 6 gương"
+      ]
+     ]
+    ],
+    [
+     "PALFINGER PK18500 C",
+     [
+      [
+       "Xuất xứ",
+       "Áo"
+      ],
+      [
+       "Nâng lớn nhất",
+       "8.000 kg, dùng móc chuyên dụng"
+      ],
+      [
+       "Với xa nhất",
+       "12,3 m, còn 1.220 kg"
+      ],
+      [
+       "Số đốt thủy lực",
+       "4"
+      ],
+      [
+       "Góc quay",
+       "400°"
+      ],
+      [
+       "Mô-men quay",
+       "2,4 tấn.m"
+      ],
+      [
+       "Bề ngang chân chống",
+       "4,8 m bản tiêu chuẩn"
+      ],
+      [
+       "Áp suất",
+       "300 bar"
+      ],
+      [
+       "Bơm nên dùng",
+       "45 – 65 lít/phút"
+      ],
+      [
+       "Khoảng lắp trên sát-xi",
+       "940 mm"
+      ],
+      [
+       "Khối lượng cẩu",
+       "2.374 kg"
+      ]
+     ]
+    ],
+    [
+     "PHẦN LẮP ĐẶT",
+     [
+      [
+       "Làm kèm",
+       "Khung phụ gia cường, bộ trích công suất, bơm, thùng lửng"
+      ],
+      [
+       "Đặt thêm",
+       "Điều khiển từ xa, bộ điện tử Paltronic"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: bảng thông số xe UD Quester gắn PK18500 tại VietNhatCorp, tài liệu PK 18500 của Palfinger. 15.150 + 14.720 + 130 (hai người) = 30.000 kg."
+  },
+  {
+   "loai": "chu",
+   "h2": "Đầy tải 30 tấn, tài xế thấy khác gì?",
+   "doan": [
+    "Máy GH8E đạt mô-men 1.200 N.m ngay từ 1.200 vòng/phút. Xe đầy hàng khởi hành hay lên cầu vượt không phải rú ga, giữ vòng tua thấp thì đỡ hao dầu. Hộp số 9 cấp đủ dày để giữ nhịp khi đường dốc thoai thoải.",
+    "Khung hai lớp và treo sau T-ride hợp với xe chở nặng thường xuyên. Cabin có ghế hơi, giường nằm. Chạy Hà Nội – Vinh rồi ngủ lại trên xe thì hai món đó đáng giá hơn vài mã lực."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Bốn chiếc 4 chân, càng mang cẩu to càng ít hàng",
+   "doan": "Đặt xe này cạnh ba xe 4 chân khác đang bán, đều ở mức tổng tải quanh 30 tấn:",
+   "thanh": [
+    {
+     "so": 14720,
+     "nhan": "14.720 kg",
+     "chu": "UD Quester, cẩu gập PK18500"
+    },
+    {
+     "so": 13400,
+     "nhan": "13.400 kg",
+     "chu": "Hyundai HD320, cẩu gập PK23500"
+    },
+    {
+     "so": 13300,
+     "nhan": "13.300 kg",
+     "chu": "UD Quester, cẩu thẳng SCS746L"
+    },
+    {
+     "so": 9400,
+     "nhan": "9.400 kg",
+     "chu": "UD Trucks thùng 7,1 m, cẩu thẳng 12 tấn"
+    }
+   ],
+   "sau": [
+    "Chiếc cuối chở ít hơn 5,3 tấn nhưng nhấc khỏe hơn nhiều. Vì vậy đừng hỏi xe nào tốt nhất. Hỏi một tháng cẩu mấy giờ, chạy mấy nghìn cây số."
+   ],
+   "nguon": "Hàng được chở theo hồ sơ từng xe tại VietNhatCorp."
+  },
+  {
+   "loai": "the",
+   "h2": "Hàng nào đi xe này thì có lãi",
+   "the": [
+    [
+     "Thép hình, thép hộp 8 m",
+     "Chia bó dưới 2 tấn, xếp dọc thùng. Bó nằm giữa thùng thì nhấc dễ nhất."
+    ],
+    [
+     "Máy móc giao tận xưởng",
+     "Cần gập luồn qua cửa, đặt máy vào trong. Máy trên 2,6 tấn phải lùi xe cho trụ cách bệ dưới 6 m."
+    ],
+    [
+     "Vật tư đường dây",
+     "Cuộn cáp, xà, tủ điện đi nhiều tỉnh. Cuộn tròn phải chèn gỗ hai bên."
+    ],
+    [
+     "Phụ tùng cho mỏ, nhà máy xa",
+     "Nơi giao không có xe nâng. Hai cầu sau cùng kéo nên vào đường đất đỡ lo."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu để loại nhanh nếu không hợp",
+   "cau": [
+    "Tháng rồi có mấy chuyến vượt 13 tấn? Không có thì xe 3 chân là đủ.",
+    "Kiện nặng nhất nằm ở đâu trên thùng khi tới nơi?",
+    "Có hay phải với qua 12 m không?",
+    "Cẩu trong báo giá ghi PK18500 C hay D? Bản D với xa hơn mà cẩu nặng hơn."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Mất tải, mất tiền vì những thói quen này",
+   "muc": [
+    "Lắp thêm tời, gàu, thùng đồ nặng rồi vẫn chở 14,72 tấn. Mỗi món thêm phải trừ vào hàng.",
+    "Để kiện 2 tấn sát bửng sau, tới nơi cẩu không nhấc nổi.",
+    "Đổ dầu kém chất lượng cho máy Euro 5. Tắc hệ thống xử lý khí thải là xe nằm.",
+    "Chạy khi cần chưa gập hết và khóa chốt."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Thắc mắc về UD Quester lắp Palfinger",
+   "cau": [
+    [
+     "14.720 kg là số thiết kế hay số được chở?",
+     "Số được chở theo bảng thông số xe. Trước khi ký, đối chiếu lại dòng này trên giấy của đúng chiếc xe."
+    ],
+    [
+     "Sao cẩu 8 tấn mà ở 6 m nhấc có 2.650 kg?",
+     "Cẩu nào ra xa cũng yếu đi. 8.000 kg là mức sát trụ, cách 2 m, với móc chuyên dụng."
+    ],
+    [
+     "Quester có còn thuộc Volvo không?",
+     "UD Trucks từng thuộc tập đoàn Volvo và nay là hãng xe Nhật. Xe Quester lắp tại Thái Lan rồi nhập nguyên chiếc về."
+    ],
+    [
+     "PK18500 trên xe này có điều khiển từ xa chưa?",
+     "Đó là món đặt thêm. Muốn có thì ghi vào hợp đồng, kèm cả Paltronic nếu nhà máy yêu cầu."
+    ],
+    [
+     "Xe này giá bao nhiêu?",
+     "Chúng tôi báo theo lô xe nhập và cấu hình cẩu, vì hai phần đó thay đổi từng đợt. Vay được 70–80%, tối đa 60 tháng."
+    ],
+    [
+     "Phụ tùng cẩu Áo có phải chờ lâu không?",
+     "Phớt, lọc, ống dầu hay thay thì nên trữ sẵn một bộ. Món hiếm phải đặt hãng, hỏi thời gian trước khi mua."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Nếu muốn so thêm",
+   "link": [
+    [
+     "/products/ud-quester-cge350-gan-cau-scs746l-8-tan",
+     "Cùng xe, cẩu thẳng, thùng 9 m",
+     "UD Quester gắn Soosan SCS746L"
+    ],
+    [
+     "/products/xe-isuzu-fvz-gan-cau-gap-palfinger-pk18500",
+     "Cùng dòng cẩu, xe 3 chân",
+     "Isuzu FVZ gắn PK18500"
+    ],
+    [
+     "/products/xe-hyundai-hd320-gan-cau-gap-palfinger",
+     "Cẩu gập lớn hơn một cỡ",
+     "Hyundai HD320 gắn PK23500"
+    ],
+    [
+     "/products/xe-tai-gan-cau-ud-15-tan-teakang-tsk-1506",
+     "Cùng UD, cẩu 15 tấn",
+     "UD Trucks gắn Taekang 15 tấn"
+    ],
+    [
+     "/collections/palfinger",
+     "Tất cả xe Palfinger",
+     "Xe gắn cẩu Palfinger"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-7-8-tan",
+     "Nhóm cẩu 7–8 tấn",
+     "Xe tải gắn cẩu 7–8 tấn"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Mọi mẫu",
+     "Xe tải gắn cẩu"
+    ],
+    [
+     "/pages/cau-gap-palfinger",
+     "Nguyên lý, cách đọc mã",
+     "Cẩu gập Palfinger"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-cau-8-tan",
+     "Tham khảo giá",
+     "Giá xe tải gắn cẩu 8 tấn"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "Bốn hãng cẩu Hàn",
+     "So sánh cẩu tự hành"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Một chuyến của anh chị nặng mấy tấn?",
+   "phu": "Trên 13 tấn thì xe này đáng xem. Dưới 10 tấn, chúng tôi sẽ gợi ý xe 3 chân cho đỡ vốn.",
+   "tags": "UD Quester gắn cẩu Palfinger | UD Quester 8x4 | Palfinger PK18500 C | xe tải 4 chân gắn cẩu gập 8 tấn",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

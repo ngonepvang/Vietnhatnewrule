@@ -1,0 +1,463 @@
+{
+ "url": "/products/xe-tai-dongfeng-6x4-cau-gap-palfinger-spk32080c",
+ "type": "product",
+ "id": "1075412009",
+ "breadcrumb": [
+  [
+   "/collections/sany-palfinger",
+   "Xe gắn cẩu Sany Palfinger"
+  ],
+  "Dongfeng 6x4 gắn SPK32080-C"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu gập cỡ 12 tấn, thùng 8 mét, cả xe chỉ cao 3,48 mét",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-tai-dongfeng-6x4-cau-gap-palfinger-spk32080c__2__._783cd495aad8427ba7d4b4b51946ea35.jpg",
+    "alt": "Dongfeng 6x4 cabin trắng gắn cẩu gập Sany Palfinger SPK32080, cần đỏ gập sau cabin, thùng bửng nhôm"
+   },
+   "so": [
+    [
+     "3,48",
+     "m",
+     "Chiều cao xe"
+    ],
+    [
+     "8.700",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "2.260",
+     "kg",
+     "Nhấc được ở 12,2 m"
+    ],
+    [
+     "2,87",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe tải Dongfeng 6x4 gắn cẩu gập Palfinger 12 tấn</strong> có giá tham khảo 2,87 tỷ đồng, kèm giấy chứng nhận kiểu loại số 11597/NVICC09-01/26-00 hiệu lực tới 19/06/2029. Mã cẩu là SPK32080-C, hàng liên doanh Sany Palfinger, có ghế ngồi trên cao.",
+    "Xe hợp với ai cần sức cẩu của dòng PK32080 mà không bị ràng buộc xuất xứ Áo hay xe nền Nhật. Đổi lại, xe nặng 15.170 kg lúc thùng trống nên hàng chỉ còn 8.700 kg. Nhà xe sống bằng tiền cước theo tấn thì không nên lấy."
+   ],
+   "ten_hop": "Người mua hợp",
+   "hop": [
+    "Xưởng cơ khí, kết cấu thép tự giao tự lắp",
+    "Hay qua cổng, mái che thấp",
+    "Cần giấy kiểu loại có sẵn để làm hồ sơ vay"
+   ],
+   "ten_khong": "Người mua nên dừng",
+   "khong": [
+    "Chở trên 8,7 tấn mỗi chuyến",
+    "Cần kéo moóc: đây là xe thùng, không phải đầu kéo",
+    "Phải thả hàng sâu bằng cáp"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Thấp hơn 38 phân so với chính chiếc Dongfeng đó khi lắp cẩu thẳng",
+   "doan": [
+    "Cẩu thẳng gác cần dọc trên nóc cabin hoặc trên thùng. Cẩu gập xếp gọn sau lưng cabin. Cùng xe nền DFL1250A13, chiều cao cả xe trên giấy là:"
+   ],
+   "thanh": [
+    {
+     "so": 3480,
+     "nhan": "3,48 m",
+     "chu": "gắn cẩu gập SPK32080-C"
+    },
+    {
+     "so": 3820,
+     "nhan": "3,82 m",
+     "chu": "gắn cẩu thẳng Kanglim KS2056T-S"
+    },
+    {
+     "so": 3860,
+     "nhan": "3,86 m",
+     "chu": "gắn cẩu thẳng Everdigm HLC-8016"
+    }
+   ],
+   "sau": [
+    "Cổng nhà máy treo biển 3,6 m: xe này qua, hai xe kia đứng ngoài. Mái bạt, ống dẫn, dây viễn thông trong khu dân cư cũng thường nằm ở khoảng 3,6–4 m.",
+    "Chỉ đúng khi hàng trên thùng thấp hơn nóc cần. Chở máy cao thì đo từ mặt đường lên đỉnh máy rồi mới chọn đường."
+   ],
+   "nguon": "Chiều cao theo giấy chứng nhận và hồ sơ ba xe tại VietNhatCorp."
+  },
+  {
+   "loai": "luoi",
+   "h2": "SPK32080-C nhấc được gì ở cuối thùng, ngoài đường, trên bệ?",
+   "ten": "Biểu đồ tải bản C",
+   "cot": [
+    "Cách trụ khoảng",
+    "Tải lớn nhất",
+    "Trên thực địa"
+   ],
+   "hang": [
+    [
+     "2,0 m",
+     "12.000 kg",
+     "Mức thiết kế ghi trên giấy chứng nhận"
+    ],
+    [
+     "Gần trụ",
+     "8.100 kg",
+     "Đường tải đầu tiên trên biểu đồ hãng"
+    ],
+    [
+     "4,4 m",
+     "6.660 kg",
+     "Quãng giữa thùng"
+    ],
+    [
+     "6,2 m",
+     "4.570 kg",
+     "Hai phần ba thùng"
+    ],
+    [
+     "8,0 m",
+     "3.430 kg",
+     "Gần bửng sau"
+    ],
+    [
+     "10,0 m",
+     "2.710 kg",
+     "Qua khỏi đuôi xe"
+    ],
+    [
+     "12,2 m",
+     "2.260 kg",
+     "Hết cần"
+    ]
+   ],
+   "nguon": "Mức 2,0 m và 12,2 m theo giấy chứng nhận 11597/NVICC09-01/26-00. Các mức còn lại đọc từ Lifting chart SPK 32080 C của Sany Palfinger, tầm với là gần đúng.",
+   "sau": [
+    "Bửng sau cách trụ chừng 8,8 m, nằm giữa hai mốc 8 và 10 m. Lấy mốc xa hơn cho an toàn: kiện để cuối thùng tối đa 2,7 tấn.",
+    "Các số này là của cẩu. Trên xe còn phụ thuộc chân chống, nền đất và hướng quay, xuống hàng về phía đầu xe thì càng phải dè."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp cổng, mái che hoặc lối vào kho kèm số đo chiều cao. Chúng tôi trả lời xe có qua lọt không.",
+   "zalo": "Gửi ảnh lối vào"
+  },
+  {
+   "loai": "anh",
+   "h2": "Chân chống và ghế điều khiển",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-tai-dongfeng-6x4-cau-gap-palfinger-spk32080c__4__._2614ea2f09dc4e3a967a60717e0c8c6f.jpg",
+     "alt": "Dongfeng 6x4 gắn SPK32080 đã ra chân chống trước và sau, ghế điều khiển nằm trên thân cẩu",
+     "h3": "Bốn chân, ngồi trên cao mà lái",
+     "doan": [
+      "Xe có chân trước và chân sau, kê đủ bốn điểm. Hãng ghi bề ngang chân chống 6 m, nên chỗ đỗ phải trống hơn 6 m bề ngang mới mở hết.",
+      "Ghế gắn trên thân cẩu, ngồi lên thấy trọn sàn thùng 8 m. Việc phải đứng sát kiện thì đặt thêm điều khiển từ xa."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Theo giấy chứng nhận 11597",
+   "ten": "Dongfeng DFL1250A13/TKI-TC32080 · SPK32080 (C)",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Mã kiểu loại",
+       "DFL1250A13/TKI-TC32080"
+      ],
+      [
+       "Nơi lắp ráp",
+       "Công ty TNHH Cơ khí Ôtô Thành Kim"
+      ],
+      [
+       "Quy chuẩn, hiệu lực",
+       "QCVN 09:2024/BGTVT, đến 19/06/2029"
+      ],
+      [
+       "Công thức bánh",
+       "6×4, 3 trục"
+      ],
+      [
+       "Kích thước bao",
+       "11.890 × 2.500 × 3.480 mm"
+      ],
+      [
+       "Lòng thùng",
+       "8.000 × 2.350 × 625 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "5.850 + 1.350 mm"
+      ],
+      [
+       "Vết bánh các trục",
+       "2.040 / 1.860 / 1.860 mm"
+      ],
+      [
+       "Khối lượng bản thân",
+       "15.170 kg (6.640 / 4.265 / 4.265)"
+      ],
+      [
+       "Hàng được chở",
+       "8.700 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "24.000 kg (7.000 / 8.500 / 8.500)"
+      ],
+      [
+       "Số người",
+       "1 người, không kể lái xe"
+      ],
+      [
+       "Động cơ",
+       "ISD270 50, dầu, 6 xi-lanh thẳng hàng, tăng áp"
+      ],
+      [
+       "Dung tích, công suất",
+       "6.690 cm³, 198 kW tại 2.500 vòng/phút"
+      ],
+      [
+       "Lốp",
+       "11.00R20, số bánh 2 / 4 / 4"
+      ],
+      [
+       "Lái",
+       "Trục vít – ê cu bi, trợ lực thủy lực"
+      ],
+      [
+       "Phanh",
+       "Tang trống khí nén; phanh đỗ ở trục 2 và 3"
+      ]
+     ]
+    ],
+    [
+     "CẨU SANY PALFINGER",
+     [
+      [
+       "Model",
+       "SPK 32080 (C), cẩu gập, 4 đốt thủy lực"
+      ],
+      [
+       "Sức nâng thiết kế",
+       "12.000 kg ở 2,0 m"
+      ],
+      [
+       "Tầm với xa nhất",
+       "12,2 m, nâng 2.260 kg"
+      ],
+      [
+       "Mô-men nâng cao nhất dòng",
+       "30,4 tấn.m"
+      ],
+      [
+       "Góc quay",
+       "400°"
+      ],
+      [
+       "Bề ngang chân chống",
+       "6.000 mm"
+      ],
+      [
+       "Áp suất, lưu lượng bơm",
+       "300 bar, 55 – 80 lít/phút"
+      ],
+      [
+       "Khoảng lắp trên sát-xi",
+       "972 mm"
+      ],
+      [
+       "Bề rộng khi gập",
+       "2.484 mm"
+      ],
+      [
+       "Khối lượng cẩu",
+       "3.130 kg, bản tiêu chuẩn"
+      ],
+      [
+       "Điều khiển",
+       "Ghế trên cao"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: <a href=\"https://drive.google.com/file/d/1j_MgplVzMN3l1pFMpUtKL0gt1xsUkDgv/view?usp=sharing\" style=\"color:#1a3c6e;\">giấy chứng nhận 11597/NVICC09-01/26-00 (PDF)</a> và tài liệu SPK 32080 của Sany Palfinger. 15.170 + 8.700 + 130 (hai người) = 24.000 kg."
+  },
+  {
+   "loai": "chu",
+   "h2": "Trục trước chỉ còn chỗ cho 360 kg",
+   "doan": [
+    "Thùng trống, trục trước đã gánh 6.640 kg. Giấy cho tối đa 7.000 kg. Nghĩa là 8,7 tấn hàng gần như phải dồn hết về hai trục sau.",
+    "Kiện nặng nhất nên có tâm nằm quanh phía trên cụm bánh sau, đừng dựa vào vách trước. Cẩu SPK32080-C giúp được chỗ này: ra tới 6 m vẫn nhấc hơn 4,5 tấn nên đặt kiện lùi về sau không cần nhờ xe nâng."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Bỏ thêm 570 triệu cho cẩu gập thì lấy lại được gì?",
+   "doan": "Cùng nền DFL1250A13, bản lắp cẩu thẳng HLC-8016 có giá từ 2,3 tỷ. So ở quãng 10 m, nơi cẩu làm nhiều nhất:",
+   "thanh": [
+    {
+     "so": 2710,
+     "nhan": "2.710 kg",
+     "chu": "SPK32080-C, cách trụ khoảng 10 m"
+    },
+    {
+     "so": 1425,
+     "nhan": "1.425 kg",
+     "chu": "HLC-8016, cách trụ 10,7 m"
+    }
+   ],
+   "sau": [
+    "Gần gấp đôi sức nhấc, xe lại thấp hơn. Phần mất là tầm với: cẩu thẳng ra tới 19,8 m, và hàng chở nhiều hơn 300 kg. Lợp mái, dựng cột thì cẩu thẳng. Đặt máy, giao kết cấu thì cẩu gập."
+   ],
+   "nguon": "Giá tham khảo và tải theo hồ sơ hai xe. Hai tầm với lệch nhau 0,7 m nên mức chênh thật thấp hơn một chút."
+  },
+  {
+   "loai": "the",
+   "h2": "Việc xe này làm gọn trong một buổi",
+   "the": [
+    [
+     "Giao khuôn, máy công cụ",
+     "Máy 4 tấn hạ cách trụ 6 m, đưa thẳng qua cửa xưởng. Nặng hơn thì lùi sát cửa."
+    ],
+    [
+     "Chở dầm, cột thép 8 m",
+     "Nằm vừa khít lòng thùng 8,0 m, nên đặt cắt 7,9 m cho dễ đóng bửng."
+    ],
+    [
+     "Đưa tủ trạm vào bệ",
+     "Tủ hợp bộ 2–2,7 tấn đặt được từ mép đường, cách 10 m."
+    ],
+    [
+     "Gom hàng ở nơi không xe nâng",
+     "Tự bốc ở đầu này, tự dỡ ở đầu kia, khỏi thuê cẩu đứng chờ."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi chốt SPK32080-C, trả lời",
+   "cau": [
+    "Cổng thấp nhất trên đường đi cao mấy mét?",
+    "Hàng hay chở có vượt 8,7 tấn không?",
+    "Bên mua hàng, bên thầu có đòi cẩu sản xuất tại Áo không?",
+    "Xe đi hai người, vậy thợ phụ thứ hai đi bằng gì?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Sai một lần là đắt",
+   "muc": [
+    "Đọc 12 tấn trên giấy rồi móc 9 tấn ở cách trụ 3 m. Biểu đồ hãng ở quãng đó chỉ 8,1 tấn.",
+    "Để cần chưa gập hết rồi chạy qua cổng thấp, vì nghĩ xe cao 3,48 m.",
+    "Xếp kiện nặng sát vách trước, trục trước quá mức 7.000 kg.",
+    "Quay tiếp khi đã hết 400°."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách cân nhắc Dongfeng gắn SPK32080-C hay hỏi",
+   "cau": [
+    [
+     "SPK32080-C khác PK32080 C chỗ nào?",
+     "Khác nơi sản xuất: SPK do liên doanh Sany Palfinger làm. Hai bản có cùng mô-men nâng 30,4 tấn.m, biểu đồ bản C như nhau."
+    ],
+    [
+     "Vì sao cùng một cẩu, chỗ ghi 12 tấn chỗ ghi 8,5 tấn?",
+     "12.000 kg ở 2 m là mức thiết kế trên giấy chứng nhận xe. 8.500 kg là mức nâng lớn nhất trong tài liệu hãng. Dùng hằng ngày nên theo số thấp."
+    ],
+    [
+     "Giấy chỉ cho 1 người, vậy lái xe có tính không?",
+     "Không tính. Giấy ghi 1 người ngoài lái xe, tức cabin đi được hai người."
+    ],
+    [
+     "2,87 tỷ là giá gồm những phần nào?",
+     "Giá tham khảo cho xe nền, cẩu và thùng, đổi theo từng lô xe. Chi phí ra biển tính riêng."
+    ],
+    [
+     "Giấy chứng nhận hết hạn 2029 có ảnh hưởng xe đã mua không?",
+     "Mốc đó dành cho việc sản xuất, lắp ráp thêm xe cùng kiểu. Xe đã đăng ký thì theo lịch đăng kiểm của riêng nó."
+    ],
+    [
+     "Mua xe này vay ngân hàng thế nào?",
+     "Thường 70–80%, thời hạn tối đa 60 tháng. Đăng ký và đăng kiểm trọn gói 7–15 ngày."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Tài liệu và xe liên quan",
+   "link": [
+    [
+     "https://drive.google.com/file/d/1j_MgplVzMN3l1pFMpUtKL0gt1xsUkDgv/view?usp=sharing",
+     "Bản PDF một trang",
+     "Giấy chứng nhận kiểu loại 11597"
+    ],
+    [
+     "/products/xe-tai-gan-cau-gap-hino-fm8jn7a-e4-gan-pk32080",
+     "Xe nền Nhật, cẩu làm tại Áo",
+     "Hino FM gắn PK32080"
+    ],
+    [
+     "/products/dongfeng-n270-gan-cau-hlc-8016-8-tan",
+     "Cùng xe nền, cẩu thẳng",
+     "Dongfeng N270 gắn HLC-8016"
+    ],
+    [
+     "/products/dongfeng-zton-atom-1205-12-tan",
+     "4 chân, cẩu thẳng 12 tấn",
+     "Dongfeng gắn Z-TON 12 tấn"
+    ],
+    [
+     "/products/dau-keo-faw-j6p-375hp-cau-sany-palfinger-spk18500",
+     "Cần kéo moóc",
+     "Đầu kéo FAW J6P gắn SPK18500"
+    ],
+    [
+     "/collections/sany-palfinger",
+     "Các xe lắp SPK, SPS",
+     "Cẩu Sany Palfinger"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-10-13-tan",
+     "Cẩu 10–13 tấn",
+     "Xe tải gắn cẩu 10–13 tấn"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Toàn bộ mẫu",
+     "Xe tải gắn cẩu"
+    ],
+    [
+     "/collections/palfinger",
+     "Dòng PK sản xuất tại Áo",
+     "Xe gắn cẩu Palfinger"
+    ],
+    [
+     "/pages/cau-gap-palfinger",
+     "Phân biệt PK và SPK",
+     "Tìm hiểu cẩu gập Palfinger"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Theo QCVN 09:2024",
+     "Đăng kiểm xe gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Lối vào chỗ giao hàng cao mấy mét?",
+   "phu": "Đo giúp chúng tôi con số đó cùng cân nặng kiện, sẽ biết ngay nên lấy cẩu gập hay cẩu thẳng.",
+   "tags": "Dongfeng 6x4 gắn cẩu gập Palfinger | Sany Palfinger SPK32080-C | DFL1250A13 gắn cẩu | cẩu gập 12 tấn",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
