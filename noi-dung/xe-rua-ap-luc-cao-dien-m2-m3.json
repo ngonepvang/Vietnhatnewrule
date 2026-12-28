@@ -1,0 +1,368 @@
+{
+ "url": "/products/xe-rua-ap-luc-cao-dien-m2-m3",
+ "type": "product",
+ "id": "1077282145",
+ "breadcrumb": [
+  [
+   "/collections/xe-thu-gom-rac-dien",
+   "Xe thu gom rác điện"
+  ],
+  "Xe phun nước áp lực cao M2/M3"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Xe ba bánh điện mang 500 hoặc 800 lít nước và bơm cao áp",
+   "so": [
+    [
+     "500–800",
+     "lít",
+     "Bồn nước theo bản"
+    ],
+    [
+     "5.500",
+     "W",
+     "Mức bơm lớn nhất"
+    ],
+    [
+     "1.800",
+     "W",
+     "Mô tơ chạy, 60V"
+    ],
+    [
+     "15",
+     "m",
+     "Cuộn ống tự thu"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-phun-rua-cao-ap-dien-m2-mj02-mingma_67c1516da2c44ffdba5ccc74d784357e.jpg",
+    "alt": "Xe phun nước áp lực cao M2 Mingma màu cam, thùng inox"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe phun nước áp lực cao M2/M3</strong> là xe ba bánh chạy điện của Mingma, chở bồn nước, cụm bơm và cuộn ống tới chỗ cần rửa: đường nội bộ, sân xưởng, khuôn viên.",
+    "Tên M2, M3 chưa nói hết cấu hình. Báo giá phải ghi mã, dung tích bồn và loại bơm. Thiếu một trong ba thì hỏi lại."
+   ],
+   "ten_hop": "Hợp với",
+   "hop": [
+    "Rửa nhiều điểm rải rác trong một khu",
+    "Lối đi rộng từ khoảng 1,4 m",
+    "Nền có rãnh thoát nước"
+   ],
+   "ten_khong": "Không hợp khi",
+   "khong": [
+    "Phải thu gom rác hoặc hút nước bẩn",
+    "Cần rửa trong nhà không thoát nước",
+    "Đường dốc gắt chưa chạy thử"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Bơm lớn nhất ăn điện gấp ba lần mô tơ chạy xe",
+   "doan": [
+    "Trên xe này bơm mới là thứ ngốn bình. Đặt cạnh mô tơ chạy 1.800W:"
+   ],
+   "thanh": [
+    {
+     "so": 1800,
+     "nhan": "1.800 W",
+     "chu": "mô tơ chạy xe"
+    },
+    {
+     "so": 3000,
+     "nhan": "3.000 W",
+     "chu": "bơm mức thấp, gấp 1,7 lần"
+    },
+    {
+     "so": 4000,
+     "nhan": "4.000 W",
+     "chu": "gấp 2,2 lần"
+    },
+    {
+     "so": 5500,
+     "nhan": "5.500 W",
+     "chu": "gấp hơn 3 lần"
+    }
+   ],
+   "sau": [
+    "Chọn bơm điện càng lớn thì bình càng phải to, số giờ phun càng ngắn. Đừng mua 5.500W để tưới bụi sân. Ngại bình thì có lựa chọn máy xăng Honda 390 bơm AR hoặc Lifan, bình điện lúc đó chỉ lo chạy."
+   ],
+   "nguon": "Công suất theo hồ sơ xe. Bội số là phép chia của chúng tôi."
+  },
+  {
+   "loai": "anh",
+   "h2": "Hai bản đặt cạnh nhau",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/bo-doi-xe-phun-rua-cao-ap-m2-va-m3-mingma_759850bfc9b74125b129eb0830e4f86d.jpg",
+     "alt": "Hai xe phun rửa cao áp M2 và M3 màu cam và xanh dương",
+     "h3": "Nhìn ngoài trước, đọc mã sau",
+     "doan": "Màu sơn không phải cách phân biệt cấu hình. Khi nhận xe, so tem bơm, dung tích bồn và bình điện với báo giá.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bản 500 lít và bản 800 lít",
+   "ten": "M2 / M3",
+   "cot": [
+    "Mục",
+    "500 L (MJ-02)",
+    "800 L (M3)"
+   ],
+   "hang": [
+    [
+     "Dài",
+     "2,9 m",
+     "3,29 m"
+    ],
+    [
+     "Rộng",
+     "1,15 m",
+     "1,15 m"
+    ],
+    [
+     "Cao",
+     "1,38 m",
+     "1,5 m"
+    ],
+    [
+     "Nước đầy nặng khoảng",
+     "500 kg",
+     "800 kg"
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu MJ-02 inox 500L và catalogue M2/M3 Mingma.",
+   "sau": [
+    "Hai bản cùng rộng 1,15 m. Ngõ lọt bản nhỏ thì cũng lọt bản lớn, chỉ khác lúc quay đầu vì dài thêm 39 cm. Đường yếu, nắp cống mỏng thì tính thêm 300 kg nước."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi ảnh chỗ cần rửa và chỗ lấy nước. Chúng tôi ghi rõ mã, bồn, bơm trong một báo giá.",
+   "zalo": "Gửi ảnh mặt bằng"
+  },
+  {
+   "loai": "chu",
+   "h2": "Một ca rửa chạy thế nào",
+   "doan": [
+    "Đổ đầy bồn qua cửa trên hoặc đầu nối trụ cứu hỏa DN65. Nước đi qua lọc 80 mesh trước khi tới bơm. Tới điểm rửa thì kéo ống, chọn góc súng 0°, 15°, 25° hoặc 40°. Đoạn đường dài thì dùng hai vòi đối xứng phía trước, chạy chậm.",
+    "Hồ sơ ghi thời gian làm việc tối đa 3–4 giờ. Đó không phải 3–4 giờ phun liền một bồn. Hãy yêu cầu ghi áp suất, lưu lượng của đúng bơm vào báo giá và xem phun thử trước khi nhận."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số chung",
+   "ten": "Phun rửa M2 / M3",
+   "nhom": [
+    [
+     "XE",
+     [
+      [
+       "Mô tơ",
+       "1.800W, 60V, hiệu Yitian"
+      ],
+      [
+       "Tốc độ",
+       "Tối đa 35 km/h"
+      ],
+      [
+       "Vệt bánh / cơ sở",
+       "955 / 2.200 mm, chở 1 người"
+      ],
+      [
+       "Treo",
+       "Trước giảm xóc ống đôi, sau nhíp lá"
+      ],
+      [
+       "Phanh",
+       "Phanh cơ trước, sau, có phanh đỗ; phanh đĩa tùy chọn"
+      ],
+      [
+       "Lốp trước / sau",
+       "4.00-12 / 4.50-12"
+      ]
+     ]
+    ],
+    [
+     "BỒN VÀ PHUN",
+     [
+      [
+       "Vỏ thùng",
+       "Inox, 1.500 × 1.100 × 750 mm; khung sơn sấy"
+      ],
+      [
+       "Bồn",
+       "500 L nhựa đúc quay hoặc 800 L; có cấp, xả, tràn, xem mực"
+      ],
+      [
+       "Bơm",
+       "Điện 3.000 / 4.000 / 5.500W, hoặc máy Honda 390 bơm AR, Lifan"
+      ],
+      [
+       "Ống và van",
+       "Tự thu 15 m; van bi inox chịu áp 31,5 MPa"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: tài liệu kỹ thuật MJ-02 inox 500L và catalogue M2/M3 Mingma."
+  },
+  {
+   "loai": "chu",
+   "h2": "Đi xem xe thì xem gì",
+   "doan": [
+    "Bảo người bán khởi động bơm với bồn có nước, kéo hết 15 m ống và phun đủ bốn góc súng. Nghe tiếng bơm, nhìn chỗ nối có rỉ nước không. Xả thử qua cửa xả.",
+    "Mở nắp xem tem bơm, tem mô tơ, dung lượng bình. Ảnh một bản không chứng minh được cấu hình của bản khác. Video quay đúng chiếc sẽ giao mới có giá trị.",
+    "Nhận xe xong, ghi lại số giờ phun được từ một lần sạc đầy. Đó là mốc để sau này biết bình đã yếu hay chưa."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Việc và mức bơm nên xem",
+   "the": [
+    [
+     "Sân, lối đi ít bùn",
+     "3.000W là điểm xuất phát, bình đỡ tụt."
+    ],
+    [
+     "Đường xưởng có đất, dầu",
+     "4.000–5.500W, xịt thử một vệt dầu cũ trước khi chốt."
+    ],
+    [
+     "Điểm tập kết rác",
+     "Rửa sau khi xe ép đi. Lo sẵn hướng nước chảy."
+    ],
+    [
+     "Khu đô thị cần yên",
+     "Bơm điện. Máy xăng nổ nghe rõ lúc 5 giờ sáng."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Gửi gì để báo giá không thiếu món",
+   "doan": [
+    "Một tấm ảnh chỗ bẩn nhất, chiều rộng lối hẹp nhất, khoảng cách tới vòi nước và ổ điện. Thêm giờ được phép phun, vì khu dân cư thường không cho làm ồn sáng sớm.",
+    "Báo giá nên có đủ từng dòng: xe, bồn, bơm, bình điện, sạc, cuộn ống, súng, vòi trước, phanh đĩa nếu chọn. Dòng nào không ghi thì coi như không có. Thời gian giao và cách xử lý khi bơm hỏng cũng ghi vào hợp đồng."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Hỏi người bán cho ra lẽ",
+   "cau": [
+    "Bản này bồn mấy lít, mã gì?",
+    "Bơm điện hay máy xăng, công suất bao nhiêu?",
+    "Bình điện bao nhiêu Ah, sạc mấy giờ?",
+    "Súng, ống, vòi trước có nằm trong giá không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Tia áp lực cao cắt được da",
+   "muc": [
+    "Phun vào người, kể cả để đùa.",
+    "Xịt vào thiết bị điện, gạch mới, sơn yếu.",
+    "Tự pha hóa chất vào bồn khi chưa hỏi.",
+    "Chạy bơm khi bồn cạn."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Ba bánh và 800 kg nước",
+   "doan": [
+    "Xe ba bánh quay gọn nhưng cần vào cua chậm, nhất là khi nước trong bồn còn lưng chừng và dồn sang một bên. Đường dốc ngang, ổ gà một bên là chỗ phải giảm ga.",
+    "Xe chở một người. Người thứ hai phụ kéo ống thì đi bộ tới điểm rửa, không đứng bám trên thùng. Khu đông người nên có người phụ canh, vì tiếng bơm làm người lái khó nghe nhắc."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So với cấu hình khác",
+   "link": [
+    [
+     "/products/xe-dien-bon-banh-phun-rua-cao-ap",
+     "Cần bốn bánh, bồn inox",
+     "Xe phun rửa bốn bánh"
+    ],
+    [
+     "/products/xe-phun-rua-cao-ap-day-tay-va-m1",
+     "Nhỏ hơn",
+     "Xe phun rửa đẩy tay và M1"
+    ],
+    [
+     "/products/xe-thu-gom-ve-sinh-dien-800l",
+     "Thùng 800 lít",
+     "Xe vệ sinh điện 800L"
+    ],
+    [
+     "/blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong",
+     "Trước khi ra đường",
+     "Xe điện gom rác có phải đăng ký không"
+    ],
+    [
+     "/blogs/news/cac-loai-pin-acquy-xe-gom-rac-dien-3-banh",
+     "Chọn bình",
+     "Pin và ắc quy xe điện 3 bánh"
+    ],
+    [
+     "/pages/xe-dien-3-banh",
+     "Kiến thức nền",
+     "Tổng quan xe điện 3 bánh"
+    ],
+    [
+     "/collections/xe-thu-gom-rac-dien",
+     "Cả nhóm xe",
+     "Danh mục xe thu gom rác điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Trước khi đặt xe M2 hoặc M3",
+   "cau": [
+    [
+     "Ba mức bơm có chuyển qua lại trên một xe không?",
+     "Không nên hiểu vậy. Đó là ba lựa chọn khi đặt hàng."
+    ],
+    [
+     "1.800W có phải công suất bơm không?",
+     "Không. Đó là mô tơ chạy. Bơm ghi riêng."
+    ],
+    [
+     "Một bồn 500 lít rửa được bao nhiêu mét đường?",
+     "Tùy đầu phun, độ bẩn và tốc độ đi. Chạy thử một bồn, đo quãng đã rửa, đó là số của anh chị."
+    ],
+    [
+     "Xe lên được dốc bao nhiêu?",
+     "Bồn đầy 800 lít là thêm khoảng 800 kg, leo khác hẳn xe không. Chạy thử đúng dốc, đúng bồn đầy rồi mới chốt."
+    ],
+    [
+     "Bảo hành bao lâu?",
+     "Theo chính sách hãng, ghi trong hợp đồng. Tách rõ xe, bơm, bình điện."
+    ],
+    [
+     "Giá tính thế nào?",
+     "Theo bồn, bơm, loại bình và phanh đĩa nếu chọn. Gọi 0918 666 480."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Mỗi ngày anh chị cần rửa mấy điểm?",
+   "phu": "Số điểm, khoảng cách tới vòi nước và loại vết bẩn. Ba thứ đó quyết bồn và bơm.",
+   "ly_do": [
+    "Mingma, đối chiếu mã trước khi đặt",
+    "Báo giá ghi rõ bồn, bơm, bình",
+    "Phụ kiện liệt kê từng món",
+    "Hướng dẫn cấp nước, vận hành bơm",
+    "Hỗ trợ kỹ thuật, phụ tùng"
+   ],
+   "tags": "xe phun nước M2 M3 | xe rửa áp lực cao điện | xe 3 bánh chạy điện | bơm cao áp | xe rửa đường",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
