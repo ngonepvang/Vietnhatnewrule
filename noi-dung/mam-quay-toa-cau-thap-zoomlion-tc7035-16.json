@@ -1,0 +1,324 @@
+{
+ "url": "/products/mam-quay-toa-cau-thap-zoomlion-tc7035-16",
+ "type": "product",
+ "id": "1071792330",
+ "breadcrumb": [
+  [
+   "/collections/mam-quay-toa-xe-tai-gan-cau",
+   "Mâm quay toa cần cẩu"
+  ],
+  "Mâm quay cẩu tháp Zoomlion TC7035-16"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cần dài 70 m tựa trên một vòng bi. Mâm rơ một chút, đầu cần đi một đoạn",
+   "so": [
+    [
+     "70",
+     "m",
+     "Chiều dài cần theo tên máy"
+    ],
+    [
+     "16",
+     "tấn",
+     "Tải nâng lớn nhất"
+    ],
+    [
+     "3,5",
+     "tấn",
+     "Tải ở đầu cần"
+    ],
+    [
+     "10.9–12.9",
+     "",
+     "Cấp bền bu lông thay kèm"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa cẩu tháp Zoomlion TC7035-16</strong> nằm giữa thân tháp đứng yên và phần quay phía trên. Cần trước, đối trọng sau, hàng và gió đều dồn qua vòng bi này rồi mới xuống thân tháp.",
+    "Khác xe tải gắn cẩu ở chỗ không chạy về xưởng được. Muốn thay phải hạ hoặc đỡ cả cụm trên cao, nên số đo phải đúng từ lúc còn trên giấy. Lên tới nơi mới biết lệch lỗ thì cả công trường đứng."
+   ],
+   "ten_hop": "Đặt mâm mới khi",
+   "hop": [
+    "Độ rơ đo được vượt mức cho phép trong sổ máy",
+    "Răng mẻ, mòn sâu, mỡ xả có mạt kim loại",
+    "Đang hạ tháp chuyển công trình, tiện đại tu"
+   ],
+   "ten_khong": "Đừng đặt vội khi",
+   "khong": [
+    "Chưa có mã mâm hoặc số đo thật",
+    "Cần giật lúc phanh nhưng chưa kiểm phanh, mô tơ quay",
+    "Máy là model Zoomlion khác, hoặc đã thay cụm quay từ trước"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Rơ 1 mm ở mâm, đầu cần nhúc nhích cỡ 35 mm",
+   "doan": [
+    "Cần càng dài thì khe hở nhỏ ở gốc càng phóng to ra ở đầu. Lấy ví dụ mâm đường kính 2 m, cần 70 m, tỉ lệ là 35 lần:"
+   ],
+   "thanh": [
+    {
+     "so": 52.5,
+     "nhan": "khoảng 53 mm ở đầu cần",
+     "chu": "khi mâm rơ 1,5 mm"
+    },
+    {
+     "so": 35,
+     "nhan": "35 mm ở đầu cần",
+     "chu": "khi mâm rơ 1 mm"
+    },
+    {
+     "so": 8.75,
+     "nhan": "khoảng 9 mm ở đầu cần",
+     "chu": "khi mâm rơ 0,25 mm"
+    }
+   ],
+   "sau": [
+    "Cho nên thợ lái có khi cảm thấy trước khi thợ máy đo ra: hàng gật khi vừa phanh, phải chỉnh lại nhiều lần mới đúng chỗ. Nghe thợ lái than như vậy thì lên đo mâm, đừng chỉ chỉnh phanh."
+   ],
+   "nguon": "Ước lượng hình học: độ rơ × 70 m ÷ đường kính mâm. Mức 2 m là giả định để dễ hình dung, không phải kích thước mâm TC7035-16. Chưa tính cần tự võng."
+  },
+  {
+   "loai": "so",
+   "h2": "Lên tháp kiểm tra, xem bốn chỗ",
+   "doan": "Làm lúc lặng gió, đã khóa nguồn và đeo dây an toàn. Việc đo độ rơ cần thợ cẩu tháp phối hợp.",
+   "cau": [
+    "Bu lông hai vòng: con nào lỏng, gãy, có vệt gỉ chảy quanh đầu mũ thì đánh dấu lại.",
+    "Độ rơ: gắn đồng hồ so, đổi thế tải theo sổ máy, đọc độ nhấc ở nhiều hướng quanh vòng.",
+    "Mỡ xả: lấy mẫu ở vài vú mỡ, tìm hạt kim loại.",
+    "Răng: soi kỹ những hướng cần hay quay tới, chỗ đó thường mòn trước."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Tập đọc bản vẽ mâm trước khi đặt",
+   "doan": "Đặt mâm cẩu tháp nên có bản vẽ hai bên cùng xác nhận. Lấy tờ dưới đây làm bài tập, đây là một mâm răng trong cỡ nhỏ khác, không phải mâm TC7035-16.",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0006-1k-vietnhatcorp_e1686a25291f40b29a96521fb8a4f22e.jpg",
+     "alt": "Bản vẽ mặt cắt mâm quay toa răng trong, ghi đường kính, mô-đun và số răng",
+     "h3": "Mỗi con số trả lời một câu",
+     "doan": [
+      "Ø616 là đường kính ngoài, Ø590 là vòng tâm lỗ. Nhiều người đo đường kính ngoài mà quên vòng tâm lỗ, trong khi bu lông có vào được hay không là do số thứ hai.",
+      "m6, z76 là mô-đun 6 và 76 răng. Nhân lại được 456, đúng bằng đường kính vòng chia ghi trên bản vẽ. Nhận bản vẽ nào cũng thử phép nhân này.",
+      "Khe hở dọc trục ghi 0,04–0,25 mm. Đó là mức khi mới, giữ lại để sau này so."
+     ],
+     "chu_thich": "Ảnh minh họa, bản vẽ của một mâm khác. Chữ S trên bản vẽ chỉ vị trí vùng mềm."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Phiếu gửi đi để tra đúng mâm",
+   "ten": "Thông tin cần có cho mâm TC7035-16",
+   "nhom": [
+    [
+     "TRÊN MÁY",
+     [
+      [
+       "Tem cẩu tháp",
+       "Model đầy đủ, số máy, năm sản xuất"
+      ],
+      [
+       "Mã trên mâm cũ",
+       "Lau sạch mỡ ở mặt bên rồi tìm chữ dập"
+      ],
+      [
+       "Kiểu răng",
+       "Răng trong hay răng ngoài"
+      ]
+     ]
+    ],
+    [
+     "SỐ ĐO",
+     [
+      [
+       "Đường kính ngoài, đường kính trong",
+       "Tính bằng mm, đo hai hướng"
+      ],
+      [
+       "Vòng tâm lỗ của cả hai vòng",
+       "Đo từ tâm lỗ tới tâm lỗ đối diện"
+      ],
+      [
+       "Số lỗ, đường kính lỗ hoặc cỡ ren",
+       "Ghi riêng từng vòng"
+      ],
+      [
+       "Số răng, mô-đun, bề rộng răng",
+       "Đếm hai lần"
+      ],
+      [
+       "Chiều cao mâm",
+       "Cả thân, không tính đầu bu lông"
+      ]
+     ]
+    ],
+    [
+     "GIẤY TỜ",
+     [
+      [
+       "Chứng từ kèm hàng",
+       "CO và CQ"
+      ],
+      [
+       "Tài liệu nên có",
+       "Bản vẽ mâm đã đối chiếu"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Tên TC7035-16 đọc là: cần 70 m, tải đầu cần 3,5 tấn, tải lớn nhất 16 tấn. Kích thước mâm xác nhận theo mã và bản vẽ của từng máy."
+  },
+  {
+   "loai": "goi",
+   "cau": "Có ảnh tem cẩu và mã dập trên mâm cũ là bắt đầu tra được. Chưa lên tháp thì gửi số máy trước.",
+   "zalo": "Gửi tem cẩu tháp"
+  },
+  {
+   "loai": "the",
+   "h2": "Đặt hàng một lượt cho đủ",
+   "the": [
+    [
+     "Bộ bu lông mới",
+     "Cấp bền 10.9 hoặc 12.9 theo máy, thay toàn bộ. Bu lông cũ có thể đã nứt bên trong mà mắt không thấy."
+    ],
+    [
+     "Bánh răng hộp giảm tốc quay",
+     "Đem so với răng mâm mới. Bánh răng mòn mà giữ lại thì mâm mới mẻ răng sớm."
+    ],
+    [
+     "Phớt",
+     "Công trường nhiều bụi xi măng và nước mưa. Phớt hở là bụi trộn mỡ thành bột mài."
+    ],
+    [
+     "Mỡ EP2",
+     "Bơm vào rãnh bi, bôi riêng cho răng. Tính lượng cho cả lần chạy rà đầu tiên."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Thay mâm cẩu tháp mất bao lâu?",
+   "doan": [
+    "Thời gian vặn bu lông là phần ngắn. Phần dài là xin dừng cẩu, thuê cẩu hỗ trợ đủ cao, chờ ngày lặng gió, hạ cần và đối trọng theo đúng thứ tự, rồi lắp ngược lại và kiểm định.",
+    "Vì vậy nên ghép vào lúc hạ tháp chuyển công trình. Khi đó cụm quay đã nằm dưới đất, lau sạch và đo phẳng mặt bích dễ hơn nhiều, lại khỏi trả thêm một lượt cẩu hỗ trợ.",
+    "Bắt buộc thay giữa công trình thì để mâm mới, bu lông, bánh răng có mặt tại chỗ và đã đo thử với nhau rồi hãy dừng cẩu."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Vùng mềm quay về hướng nào?",
+   "doan": [
+    "Rãnh lăn được tôi cứng theo vòng, chỗ bắt đầu và kết thúc gặp nhau có một đoạn mềm hơn. Trên mâm thường đánh dấu bằng chữ S hoặc nút bịt lỗ nạp bi.",
+    "Đoạn này phải đặt lệch 90° so với hướng chịu tải nặng nhất, tức là không để nằm dưới trục cần và đối trọng. Lắp xong bu lông che hết dấu, nên chụp ảnh lại trước khi đặt cụm trên xuống.",
+    "Siết bu lông theo đường chéo, ba lượt 30%, 60%, 100% lực, chạy rà xong siết kiểm lại. Trình tự đầy đủ xem <a href=\"/blogs/news/quy-trinh-lap-dat-bao-duong-mam-quay-toa-cau\" style=\"color:#1a3c6e;font-weight:bold;\">bài lắp đặt mâm quay toa</a>."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Đừng làm trên tháp",
+   "muc": [
+    "Hàn đắp rãnh bi hay răng mẻ để chạy tạm. Mối hàn làm mất độ cứng và dễ nứt lan.",
+    "Lắp mâm của model Zoomlion khác vì thấy cùng đường kính. Lỗ và răng vẫn có thể lệch.",
+    "Đặt mâm lên mặt bích còn sơn cũ, gờ gỉ. Siết vào là vòng bi vênh.",
+    "Tiếp tục cẩu nặng khi đã nghe tiếng gõ theo từng vòng quay."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đọc thêm và xem mâm khác",
+   "link": [
+    [
+     "/pages/mam-quay-toa-can-cau",
+     "Cấu tạo vòng bi",
+     "Kiến thức mâm quay toa cần cẩu"
+    ],
+    [
+     "/blogs/news/quy-trinh-lap-dat-bao-duong-mam-quay-toa-cau",
+     "Siết bu lông, đo khe hở",
+     "Quy trình lắp đặt và bảo dưỡng"
+    ],
+    [
+     "/products/mam-quay-toa-cau-zoomlion-xcmg",
+     "Xe cẩu Zoomlion, XCMG",
+     "Mâm quay toa cẩu Zoomlion - XCMG"
+    ],
+    [
+     "/products/mam-quay-toa-cau-sany",
+     "Cẩu lốp, cẩu xích Sany",
+     "Mâm quay toa cẩu Sany"
+    ],
+    [
+     "/products/mam-quay-toa-cau-banh-xich-kobelco-sumitomo-hitachi-ihi",
+     "Cẩu xích Nhật",
+     "Mâm quay toa cẩu bánh xích"
+    ],
+    [
+     "/collections/mam-quay-toa-xe-tai-gan-cau",
+     "Tất cả loại mâm",
+     "Danh mục mâm quay toa"
+    ],
+    [
+     "/blogs/news/cau-tao-va-cach-van-hanh-cau-thap",
+     "Tìm hiểu cẩu tháp",
+     "Cấu tạo và cách vận hành cẩu tháp"
+    ],
+    [
+     "/collections/cau-thap",
+     "Xem cả máy",
+     "Danh mục cẩu tháp"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Câu hỏi từ đội cẩu tháp",
+   "cau": [
+    [
+     "Trang này sao không ghi luôn kích thước mâm TC7035-16?",
+     "Vì kích thước phải theo mã của từng máy. Ghi một số chung rồi anh chị đặt theo mà lệch thì tốn một lượt hạ tháp. Gửi số máy, chúng tôi đối chiếu bản vẽ lỗ và răng trước khi xuất kho."
+    ],
+    [
+     "Mâm có giấy để trình tư vấn giám sát không?",
+     "Có CO và CQ. Công trình cần bản gốc hay bản sao công chứng thì nói ngay lúc hỏi giá."
+    ],
+    [
+     "Bu lông mới thay năm ngoái, giữ lại được không?",
+     "Không nên. Bu lông cường độ cao đã siết và chịu tải rồi thì khó biết còn giữ lực được bao nhiêu. Tiền bu lông nhỏ hơn nhiều so với tiền dừng cẩu."
+    ],
+    [
+     "Cần giật khi phanh có phải tại mâm?",
+     "Có thể do phanh, khớp nối, mô tơ hoặc khe hở răng. Đo độ rơ của mâm để loại trừ, còn trong mức thì tìm sang phanh."
+    ],
+    [
+     "Giao mâm tới chân công trình được không?",
+     "Được, giao toàn quốc. Mâm to phải chở nằm ngang và cần xe nâng hoặc cẩu ở chỗ nhận."
+    ],
+    [
+     "Mâm cẩu tháp lắp cho xe tải gắn cẩu được không?",
+     "Không. Mặt bích, số răng và cách chịu tải khác hẳn nhau."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Sắp hạ tháp? Tra mâm từ bây giờ cho kịp",
+   "phu": "Gửi tem cẩu, mã mâm cũ và ngày dự kiến hạ. Chúng tôi đối chiếu bản vẽ, báo hàng có sẵn hay phải đặt.",
+   "ly_do": [
+    "Đối chiếu mã, lỗ bu lông và mô-đun răng trước khi giao",
+    "CO/CQ cho hồ sơ kiểm định thiết bị nâng",
+    "Báo kèm bu lông, phớt, mỡ, bánh răng nếu cần",
+    "Giao tới công trường trên toàn quốc",
+    "Hướng dẫn trình tự siết và chu kỳ bơm mỡ"
+   ],
+   "tags": "mâm quay toa cẩu tháp | mâm quay Zoomlion TC7035-16 | vòng bi cẩu tháp | phụ tùng cẩu tháp Zoomlion | bu lông mâm quay cẩu tháp",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "url": "/products/dieu-khien-tu-xa-xe-cau",
+ "type": "product",
+ "id": "1048418382",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-phu-kien",
+   "Phụ tùng - phụ kiện"
+  ],
+  "Điều khiển từ xa xe cẩu"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Đứng cạnh kiện hàng mà bấm cẩu, khỏi ngồi trên ghế đoán tín hiệu tay",
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/dieu_khien_tu_xa_cho_xe_tai_gan_cau__2__f33898d7ad824d58a784bbe984d074e5.jpg",
+    "alt": "Tay điều khiển từ xa có cần gạt, màn hình và nút dừng khẩn, phía xa là xe tải gắn cẩu"
+   },
+   "so": [
+    [
+     "8",
+     "lệnh",
+     "Cho cẩu có 4 động tác chính"
+    ],
+    [
+     "12/24",
+     "V",
+     "Hỏi điện áp xe trước khi đặt"
+    ],
+    [
+     "1",
+     "nút đỏ",
+     "Dừng khẩn cấp trên tay phát"
+    ],
+    [
+     "2",
+     "cách lái",
+     "Bấm từ xa, vẫn còn tay gạt trên cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Bộ điều khiển từ xa cho xe tải gắn cẩu</strong> gồm tay phát đeo trước bụng, hộp thu gắn trên cẩu và phần van điện nhận lệnh. Người lái gạt cần trên tay phát, sóng radio truyền về hộp thu, van mở dầu cho cẩu quay toa, nâng cần, ra cần hay thả cáp.",
+    "Món này đáng tiền khi hàng hay rơi vào chỗ khuất: sau tường rào, dưới hố, trong cửa xưởng. Còn nếu cả ngày chỉ bốc hàng lên thùng xe mình, nhìn từ ghế đã thấy hết, thì chưa cần vội."
+   ],
+   "ten_hop": "Nên lắp khi",
+   "hop": [
+    "Hay hạ hàng qua tường, xuống hố móng, vào cửa xưởng",
+    "Lắp dựng thép, cần đứng ngay chỗ bắt bu lông",
+    "Đội xe muốn bớt người đứng ra hiệu ở mỗi chuyến"
+   ],
+   "ten_khong": "Khoan lắp nếu",
+   "khong": [
+    "Cẩu chỉ có tay gạt cơ và anh chị chưa tính tiền làm thêm cụm van điện",
+    "Van hoặc bơm đang yếu, cẩu đã giật sẵn",
+    "Chỉ bốc dỡ tại bãi trống, tầm nhìn thoáng"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đếm cần gạt trên cẩu rồi nhân đôi",
+   "doan": [
+    "Cấu hình bộ điều khiển đi theo số lệnh, không đi theo số tấn của cẩu. Mỗi cần gạt có hai chiều: nâng với hạ, ra với thu, quay trái với quay phải. Mỗi chiều là một lệnh riêng cho van."
+   ],
+   "thanh": [
+    {
+     "so": 12,
+     "nhan": "12 lệnh",
+     "chu": "cẩu 6 động tác, ví dụ có thêm hai động tác chân chống"
+    },
+    {
+     "so": 8,
+     "nhan": "8 lệnh",
+     "chu": "cẩu 4 động tác: quay toa, nâng cần, ra cần, tời"
+    }
+   ],
+   "sau": [
+    "Vì vậy hai xe cùng cẩu 8 tấn có thể cần hai bộ khác nhau. Trước khi hỏi giá, ra cẩu đếm cần gạt, ghi xem cái nào thật sự cần bấm từ xa. Bỏ bớt động tác ít dùng là bớt được van và dây."
+   ],
+   "nguon": "Cách đếm: số động tác × 2 chiều. Chưa tính nút khởi động, tắt máy và dừng khẩn."
+  },
+  {
+   "loai": "anh",
+   "h2": "Trên tay phát có những gì?",
+   "muc": [
+    {
+     "src": "https://product.hstatic.net/200000335365/product/dieu_khien_tu_xa_cho_xe_tai_gan_cau__3__f8124b5b93b34e118d50b86b3b11b67a.jpg",
+     "alt": "Tay phát bốn cần gạt có ăng ten, đứng trước xe Hyundai gắn cẩu gập màu đỏ",
+     "h3": "Bốn cần gạt, một núm vặn, một nút đỏ",
+     "doan": [
+      "Tay phát trong ảnh ghi “proportional remote control”, nghĩa là loại tỉ lệ: gạt nhẹ cẩu đi chậm, gạt sâu cẩu đi nhanh. Phía trước là một chiếc cẩu gập.",
+      "Nút đỏ nằm ở góc ngoài để đập tay vào là trúng. Nhận hàng thì thử nút này đầu tiên, trước cả khi thử nâng cần."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Cẩu tay gạt cơ có lắp được không?",
+   "doan": [
+    "Được, nhưng phải thêm phần chấp hành. Tay phát chỉ gửi lệnh; muốn dầu chạy thì phải có van điện từ, van tỉ lệ hoặc bộ kéo gắn vào tay gạt sẵn có. Cẩu thẳng Hàn, Nhật đời cũ thường rơi vào trường hợp này.",
+    "Van đóng mở thường thì chỉ có chạy hoặc dừng, nhích hàng vào lỗ bu lông sẽ khó. Làm lắp dựng, đặt máy thì nên hỏi loại tỉ lệ.",
+    "Cẩu gập nhiều đời đã đi sẵn với điều khiển radio. Xe mua lại mà mất tay phát thì gửi ảnh hộp thu và tem cẩu, xem có ghép lại được hay phải thay cả bộ."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp dãy tay gạt và tem cẩu gửi qua Zalo. Chúng tôi xem cẩu có van điện chưa rồi mới nói tới giá.",
+   "zalo": "Gửi ảnh tay gạt"
+  },
+  {
+   "loai": "bang",
+   "h2": "Trong bộ có gì, cần báo gì khi đặt",
+   "ten": "Điều khiển từ xa cho cẩu lắp trên xe tải",
+   "nhom": [
+    [
+     "THÀNH PHẦN",
+     [
+      [
+       "Tay phát",
+       "Cần gạt, nút khởi động, tắt, dừng khẩn, dây đeo"
+      ],
+      [
+       "Truyền lệnh",
+       "Sóng radio, không dây"
+      ],
+      [
+       "Hộp thu",
+       "Gắn cố định trên thân cẩu, chống bụi ẩm"
+      ],
+      [
+       "Phần chấp hành",
+       "Van điện từ hoặc van tỉ lệ, tùy cẩu"
+      ],
+      [
+       "Tay gạt cơ trên cẩu",
+       "Giữ lại để dự phòng"
+      ]
+     ]
+    ],
+    [
+     "THÔNG TIN CẦN BÁO",
+     [
+      [
+       "Hãng và model cẩu",
+       "Đọc trên tem thân cẩu"
+      ],
+      [
+       "Số động tác cần bấm",
+       "Quay toa, nâng cần, ra cần, tời, chân chống"
+      ],
+      [
+       "Điện áp xe",
+       "12V hoặc 24V"
+      ],
+      [
+       "Loại van hiện có",
+       "Tay gạt cơ hay đã có van điện"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Cấu hình chốt theo model cẩu và cụm van thực tế trên xe."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn chỗ người bấm đứng gần có lợi hơn",
+   "the": [
+    [
+     "Bắt dầm, dựng cột thép",
+     "Đứng ngang lỗ bu lông, nhích cần từng chút cho lỗ trùng nhau. Khỏi hô qua hai người."
+    ],
+    [
+     "Đưa máy qua cửa xưởng",
+     "Đi theo kiện máy, thấy được mép trên của cửa và đầu cần. Ngồi sau cabin thì chỗ này bị che."
+    ],
+    [
+     "Hạ cống, hạ cấu kiện xuống hào",
+     "Nhìn được đáy hào. Đứng lùi khỏi mép đất, đừng ra sát chỉ vì muốn thấy rõ."
+    ],
+    [
+     "Giao vật tư trong ngõ",
+     "Tài xế kiêm lái cẩu tự hạ pallet gạch, vừa bấm vừa canh người đi đường."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Hỏi thợ bốn câu này trước khi cho khoan lỗ",
+   "cau": [
+    "Bộ này gạt nhanh chậm được theo tay, hay chỉ có chạy và dừng?",
+    "Bấm nút đỏ thì cẩu đứng hẳn, hay mới chỉ ngắt tay phát?",
+    "Lắp xong, tay gạt cơ còn dùng được như cũ không?",
+    "Hết pin giữa chừng, đang treo hàng, thì hạ xuống bằng cách nào?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Cầm tay phát rồi vẫn còn nguyên các luật cũ",
+   "muc": [
+    "Chưa ra hết chân chống thì không nâng, dù đang đứng xa xe.",
+    "Tầm với bao nhiêu mét thì tải bấy nhiêu theo bảng của cẩu. Điều khiển từ xa không làm cẩu khỏe thêm.",
+    "Đi bộ theo hàng thì đi bên hông, không đi lùi và không đứng dưới tải.",
+    "Gần dây điện phải giữ khoảng cách cho cả cần và cáp. Đứng dưới đất ngước lên rất dễ ước sai.",
+    "Rời tay phát thì tắt nguồn. Để trên thùng xe, vướng áo một cái là cẩu chạy."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Bớt được người nào, không bớt được người nào?",
+   "doan": [
+    "Cách làm cũ cần một thợ ngồi ghế và một người đứng chỗ khuất ra hiệu. Có tay phát, người lái tự tới chỗ hạ hàng nên bỏ được khâu ra hiệu qua lại.",
+    "Người móc cáp và giữ dây lái thì vẫn cần với hàng dài, hàng to hoặc chỗ đông người qua lại. Đừng lấy điều khiển từ xa làm lý do để một mình vừa móc, vừa bấm, vừa giữ hàng.",
+    "Nếu chỉ cần nhìn cao hơn, thoáng hơn thì xem <a href=\"/products/ghe-ngoi-dieu-khien-tren-cao-cua-xe-tai-gan-cau\" style=\"color:#1a3c6e;font-weight:bold;\">ghế điều khiển trên cao</a>. Ghế giữ nguyên van cơ, khỏi đụng tới phần điện."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem thêm đồ lắp cho cẩu",
+   "link": [
+    [
+     "/products/ghe-ngoi-dieu-khien-tren-cao-cua-xe-tai-gan-cau",
+     "Muốn giữ van cơ",
+     "Ghế ngồi điều khiển trên cao"
+    ],
+    [
+     "/products/he-thong-can-phu-va-toi-phu-cho-xe-tai-gan-cau",
+     "Cần với xa hơn, cẩu nhẹ nhanh hơn",
+     "Cần phụ và tời phụ"
+    ],
+    [
+     "/products/xylanh-thuy-luc-xe-tai-gan-cau",
+     "Chân chống bị tụt, rỉ dầu",
+     "Xy lanh thủy lực chân chống"
+    ],
+    [
+     "/collections/phu-tung-phu-kien",
+     "Các món khác",
+     "Danh mục phụ tùng xe cẩu"
+    ],
+    [
+     "/collections/mam-quay-toa-xe-tai-gan-cau",
+     "Toa quay bị rơ, kêu",
+     "Mâm quay toa xe tải gắn cẩu"
+    ],
+    [
+     "/pages/xe-tai-gan-cau",
+     "Mới tìm hiểu xe cẩu",
+     "Xe tải gắn cẩu: phân loại, cách đọc bảng tải"
+    ],
+    [
+     "/collections/xe-tai-gan-cau",
+     "Tính mua cả xe",
+     "Danh mục xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách hỏi về cẩu bấm từ xa",
+   "cau": [
+    [
+     "Hết pin tay phát thì cẩu có đứng luôn không?",
+     "Tay gạt cơ trên thân cẩu vẫn giữ nguyên, ra đó lái tiếp được. Vẫn nên sạc trước ca làm."
+    ],
+    [
+     "Lắp xong có phải bỏ ghế lái cũ không?",
+     "Không. Ghế, tay gạt vẫn ở đó. Hôm nào làm chỗ thoáng, thích ngồi ghế thì ngồi."
+    ],
+    [
+     "Xe tôi dùng điện 24V thì đặt thế nào?",
+     "Báo 12V hay 24V ngay khi đặt, vì hộp thu và cuộn van chọn theo điện áp xe."
+    ],
+    [
+     "Cẩu Unic, Soosan đời cũ lắp được chứ?",
+     "Lắp được nếu làm thêm van điện hoặc bộ kéo tay gạt. Gửi ảnh cụm van, vì cùng tên cẩu mà cụm van có thể khác đời."
+    ],
+    [
+     "Cẩu gập Palfinger có cần bộ rời này không?",
+     "Nhiều xe cẩu gập đã có điều khiển radio theo cẩu. Kiểm tra hộp thu trước, có rồi thì chỉ tìm tay phát tương thích."
+    ],
+    [
+     "Vì sao không ghi giá sẵn trên trang?",
+     "Phần van là chỗ chênh nhau. Cẩu đã có van điện và cẩu còn tay gạt cơ là hai khoản tiền khác nhau."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cẩu của anh chị có mấy cần gạt?",
+   "phu": "Gửi con số đó, tem cẩu và điện áp xe. Ba thứ này đủ để chúng tôi chọn đúng bộ.",
+   "ly_do": [
+    "Xem cụm van trước, báo giá sau",
+    "Nói rõ phần tay phát và phần van trong báo giá",
+    "Hỗ trợ đấu nối điện, thủy lực trên xe cẩu",
+    "Có phụ tùng cẩu đi kèm",
+    "Bảo hành, hỗ trợ kỹ thuật"
+   ],
+   "tags": "điều khiển từ xa xe cẩu | remote xe tải gắn cẩu | cần cẩu điều khiển từ xa | điều khiển không dây cẩu tự hành | phụ kiện xe cẩu",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "url": "/products/mam-quay-toa-may-xuc-caterpillar",
+ "type": "product",
+ "id": "1075907728",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-may-cong-trinh",
+   "Phụ tùng máy công trình"
+  ],
+  "Mâm quay toa máy xúc Caterpillar"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Bảng kích thước mâm quay toa CAT 305.5 tới 345B, có số lỗ và số răng để đối chiếu",
+   "so": [
+    [
+     "17",
+     "dòng",
+     "Trong bảng tra, từ 305.5 tới 345B"
+    ],
+    [
+     "770–1.680",
+     "mm",
+     "Đường kính ngoài"
+    ],
+    [
+     "75–136",
+     "răng",
+     "Răng nằm phía trong"
+    ],
+    [
+     "93–550",
+     "kg",
+     "Khối lượng một mâm"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa máy xúc Caterpillar</strong> phải chọn bằng thước, đừng chọn bằng chữ dán trên máy. CAT có hai kiểu đặt tên cùng chạy ở Việt Nam: số 3xx như 312, 320, 330 và chữ E đời cũ như E70B, E120B, E200B. Có tên khác nhau mà mâm giống nhau, có tên giống nhau mà mâm lại khác.",
+    "Bảng bên dưới đủ đường kính, số lỗ, số răng. Anh chị đo cái mâm đang tháo, so từng cột, cột nào lệch thì dừng lại hỏi."
+   ],
+   "ten_hop": "Dấu hiệu mâm đã mòn",
+   "hop": [
+    "Đứng máy, lắc gầu trái phải thấy cabin rơ theo",
+    "Quay toa kêu lạch cạch, giật khi đảo chiều",
+    "Rỉ ra ngoài phớt, mỡ có mạt sắt"
+   ],
+   "ten_khong": "Dễ nhầm với mâm hỏng",
+   "khong": [
+    "Toa quay yếu, chậm đều: xem mô tơ và bơm",
+    "Toa trôi khi đỗ dốc: xem phanh quay",
+    "Kêu mà không rơ: soi bánh răng nhỏ của mô tơ quay"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng chữ CAT311, hai cái mâm lệch nhau 22 mm và 27 kg",
+   "doan": [
+    "Bảng tra ghi hai bản cho CAT311. Bản 1 rộng 1.093 mm, bản 2 rộng 1.115 mm. Đặt lên cân thì khác hẳn:"
+   ],
+   "thanh": [
+    {
+     "so": 152,
+     "nhan": "152 kg",
+     "chu": "bản 2: ngoài 1.115 mm, 30 lỗ ngoài, 30 lỗ trong"
+    },
+    {
+     "so": 125,
+     "nhan": "125 kg",
+     "chu": "bản 1: ngoài 1.093 mm, 34 lỗ ngoài, 38 lỗ trong"
+    }
+   ],
+   "sau": [
+    "Chỗ dễ mắc bẫy là cả hai đều 90 răng, lòng trong chỉ hơn kém 1 mm. Nhìn răng thì tưởng một loại, tới lúc bắt bu lông mới biết sai số lỗ. Với máy đã qua vài đời chủ, đếm lỗ trước rồi hãy đếm răng."
+   ],
+   "nguon": "Theo bảng tra mâm quay toa Caterpillar của VietNhatCorp."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng tra theo từng đời máy",
+   "ten": "Kích thước mâm quay toa Caterpillar",
+   "cot": [
+    "Máy",
+    "Ngoài (mm)",
+    "Trong (mm)",
+    "Lỗ ngoài",
+    "Lỗ trong",
+    "Số răng",
+    "Nặng (kg)",
+    "Mô-đun*"
+   ],
+   "hang": [
+    [
+     "CAT 305.5",
+     "770",
+     "575",
+     "20-Ø18,5",
+     "18-Ø18,5",
+     "84",
+     "93",
+     "7"
+    ],
+    [
+     "CAT 307C/D",
+     "810",
+     "586",
+     "29-Ø18",
+     "38-Ø18",
+     "75",
+     "100",
+     "8"
+    ],
+    [
+     "E70B, CAT308",
+     "810",
+     "586",
+     "25-Ø18",
+     "30-Ø18,5",
+     "75",
+     "108",
+     "8"
+    ],
+    [
+     "CAT110",
+     "1.093",
+     "881",
+     "34-Ø18",
+     "38-M16",
+     "90",
+     "125",
+     "10"
+    ],
+    [
+     "CAT312C",
+     "1.093",
+     "882,5",
+     "34-Ø18",
+     "38-M16",
+     "90",
+     "125",
+     "10"
+    ],
+    [
+     "CAT311 bản 1",
+     "1.093",
+     "881",
+     "34-Ø18",
+     "38-M16",
+     "90",
+     "125",
+     "10"
+    ],
+    [
+     "CAT311 bản 2",
+     "1.115",
+     "882",
+     "30-Ø18,5",
+     "30-M16",
+     "90",
+     "152",
+     "10"
+    ],
+    [
+     "CAT312B",
+     "1.115",
+     "883",
+     "29-Ø18,5",
+     "30-M16",
+     "90",
+     "153",
+     "10"
+    ],
+    [
+     "E120B",
+     "1.115",
+     "883",
+     "29-Ø18",
+     "30-M16",
+     "90",
+     "153",
+     "10"
+    ],
+    [
+     "CAT320C/D",
+     "1.316",
+     "1.081",
+     "42-Ø22",
+     "40-M20",
+     "110",
+     "235",
+     "10"
+    ],
+    [
+     "E200B",
+     "1.308",
+     "1.082",
+     "33-M20",
+     "36-M20",
+     "110",
+     "233",
+     "10"
+    ],
+    [
+     "CAT320B/A",
+     "1.316",
+     "1.082",
+     "33-Ø22",
+     "36-M20",
+     "110",
+     "241",
+     "10"
+    ],
+    [
+     "CAT320L",
+     "1.316",
+     "1.084",
+     "38-Ø22",
+     "36-M20",
+     "110",
+     "241",
+     "10"
+    ],
+    [
+     "CAT324D",
+     "1.495",
+     "1.164",
+     "34-Ø26",
+     "36-M24",
+     "85",
+     "334",
+     "14"
+    ],
+    [
+     "CAT325B/C/D",
+     "1.495",
+     "1.164",
+     "35-Ø26",
+     "38-M24",
+     "85",
+     "395",
+     "14"
+    ],
+    [
+     "CAT330B/C",
+     "1.664",
+     "1.313",
+     "42-Ø26",
+     "44-M24",
+     "84",
+     "540",
+     "16"
+    ],
+    [
+     "CAT345B",
+     "1.680",
+     "1.343",
+     "45-Ø26",
+     "60-M24",
+     "136",
+     "550",
+     "10"
+    ]
+   ],
+   "nguon": "* Mô-đun là số ước tính từ đường kính trong và số răng, dùng để kiểm chéo. 34-Ø18 là 34 lỗ trơn 18 mm, 38-M16 là 38 lỗ ren M16. Nguồn: bảng tra phụ tùng thay thế của VietNhatCorp. Xác nhận lại theo số khung trước khi đặt.",
+   "sau": [
+    "Vuốt ngang bảng khi xem trên điện thoại. Máy không có trong bảng thì gửi số đo, chúng tôi tra tiếp."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Một phép chia để bắt lỗi số đo",
+   "doan": [
+    "Mâm CAT trong bảng có răng ở lòng trong. Lấy đường kính trong chia cho số răng trừ 2 sẽ ra gần đúng mô-đun, tức độ to của răng. CAT320C: 1.081 chia 108 được 10. CAT330: 1.313 chia 82 được 16.",
+    "Mâm trong bảng đều ra sát một trong các số 7, 8, 10, 14, 16. Anh chị tính ra 10,6 hay 13,3 nghĩa là đo nhầm hoặc đếm sót răng, đếm lại rồi hãy gửi.",
+    "Phép này cũng cho thấy vì sao 345B to nhất bảng mà răng lại nhỏ hơn 330: 136 răng mô-đun 10, còn 330 chỉ 84 răng mô-đun 16."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Bên trong mâm máy xúc",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/mam-quay-toa-may-xuc-caterpillar_._grande.jpg",
+     "alt": "Hình minh họa mâm quay toa răng trong cắt góc thấy bi, bên cạnh máy xúc Caterpillar",
+     "h3": "Răng quay vào lòng, bi nằm giữa hai vòng",
+     "doan": [
+      "Góc cắt trong hình cho thấy hàng bi chạy giữa vòng ngoài và vòng trong. Bi và rãnh mòn thì cabin rơ, còn răng mòn thì nghe giật khi đảo chiều.",
+      "Răng nằm bên trong nên đứng ngoài không thấy. Muốn soi phải mở nắp dưới bụng máy hoặc nhìn từ chỗ mô tơ quay."
+     ],
+     "chu_thich": "Ảnh minh họa. Số lỗ, số răng tra theo bảng phía trên."
+    }
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Đo xong thấy lệch bảng một hai cột? Gửi số đo kèm ảnh tem máy, đừng đặt theo tên máy.",
+   "zalo": "Gửi số đo mâm CAT"
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn nhóm tên hay bị đặt nhầm",
+   "the": [
+    [
+     "320C/D và 320B/A",
+     "Cùng 1.316 mm, cùng 110 răng. Khác số lỗ: 42 lỗ ngoài với 33 lỗ ngoài. Đếm lỗ là phân biệt được."
+    ],
+    [
+     "E200B và 320B",
+     "E200B nhỏ hơn 8 mm ở vòng ngoài và lỗ ngoài là ren M20, còn 320B là lỗ trơn 22 mm."
+    ],
+    [
+     "E120B và 312B",
+     "Cùng 1.115 × 883 mm, cùng số lỗ, chỉ lệch lỗ ngoài 18 với 18,5 mm. Vẫn nên xem số khung."
+    ],
+    [
+     "324D và 325",
+     "Cùng đường kính, cùng 85 răng. Khác 34 với 35 lỗ ngoài, và 325 nặng hơn 61 kg."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Tháo ra rồi, ghi bốn dòng này",
+   "cau": [
+    "Tem máy ghi gì, số khung bao nhiêu, máy đã từng thay mâm chưa?",
+    "Đường kính ngoài và đường kính trong bao nhiêu mm?",
+    "Mỗi vòng mấy lỗ, lỗ trơn hay lỗ ren, cỡ bao nhiêu?",
+    "Bao nhiêu răng, răng mẻ hay mòn ở đoạn nào?"
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Thay nguyên mâm hay chỉ thay bi, phớt?",
+   "doan": [
+    "Răng còn tốt, rãnh lăn chưa tróc thì có thể chỉ thay bi và phớt. Rãnh đã rỗ thì bi mới vào chạy một thời gian lại hỏng, mất thêm một lần tháo máy.",
+    "Thay nguyên mâm thì chuẩn bị luôn bu lông, phớt, mỡ và kiểm tra bánh răng mô tơ quay. Mâm 320 nặng hơn 230 kg, mâm 330 trên 500 kg, nên phải có cẩu hoặc palăng để nhấc cả toa lẫn mâm.",
+    "Chừng nào xong thì tùy máy và chỗ làm: có sẵn mâm, đủ đồ nâng thì thường tính bằng ngày. Chi phí chia ra mấy khoản, xem bài <a href=\"/blogs/news/chi-phi-thay-mam-quay-toa-may-xuc\" style=\"color:#1a3c6e;font-weight:bold;\">chi phí thay mâm quay toa máy xúc</a>."
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Hàng có gì, chờ bao lâu",
+   "ten": "Điều kiện cung cấp mâm Caterpillar",
+   "nhom": [
+    [
+     "HÀNG HÓA",
+     [
+      [
+       "Loại hàng",
+       "Hàng thay thế làm theo thông số gốc"
+      ],
+      [
+       "Răng",
+       "Tôi cao tần bề mặt"
+      ],
+      [
+       "Phớt",
+       "Hai lớp chắn bụi, nước"
+      ],
+      [
+       "Chứng từ",
+       "CO/CQ theo lô nhập"
+      ]
+     ]
+    ],
+    [
+     "THỜI GIAN",
+     [
+      [
+       "CAT311 tới CAT325",
+       "Thường có sẵn hoặc giao trong vài ngày"
+      ],
+      [
+       "CAT330 trở lên",
+       "Có thể phải đặt nhập, báo ngày cụ thể"
+      ],
+      [
+       "Máy chữ E đời cũ",
+       "Hỏi trước, có mã phải tìm hàng"
+      ]
+     ]
+    ],
+    [
+     "ĐI KÈM",
+     [
+      [
+       "Bu lông",
+       "Tính theo đơn, ghi rõ trong báo giá"
+      ],
+      [
+       "Mỡ, phớt rời",
+       "Đặt thêm nếu muốn thay cùng lượt"
+      ],
+      [
+       "Hỗ trợ lắp",
+       "Điện thoại, gọi video; gần Hà Nội có thể hẹn thợ"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Tồn kho thay đổi theo đợt nhập, hỏi lại trước khi tháo máy."
+  },
+  {
+   "loai": "do",
+   "h2": "Tháo máy rồi mới biết thì muộn",
+   "muc": [
+    "Chuyển tiền khi mới báo “mâm CAT 320”. Bảng trên có bốn mâm khác nhau quanh cỡ này.",
+    "Khoan rộng lỗ cho vừa mâm sai. Bu lông chịu lực lệch, dễ gãy.",
+    "Lắp mâm mới mà để nguyên bánh răng mô tơ đã mòn nhọn.",
+    "Đứng dưới toa đang treo để căn lỗ. Phải kê đỡ chắc rồi mới đưa tay vào."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Máy hãng khác, bảng tra khác",
+   "link": [
+    [
+     "/products/mam-quay-toa-may-xuc-komatsu",
+     "Komatsu PC",
+     "Mâm quay toa máy xúc Komatsu"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-hitachi",
+     "Hitachi EX, ZAX",
+     "Mâm quay toa máy xúc Hitachi"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-doosan",
+     "Doosan DH, DX",
+     "Mâm quay toa máy xúc Doosan"
+    ],
+    [
+     "/products/mam-quay-toa-may-xuc-kobelco",
+     "Kobelco SK",
+     "Mâm quay toa máy xúc Kobelco"
+    ],
+    [
+     "/pages/cach-chon-mam-quay-toa-may-cong-trinh",
+     "Chưa biết đo từ đâu",
+     "Cách chọn mâm quay toa máy xúc"
+    ],
+    [
+     "/blogs/news/dau-hieu-mam-quay-toa-may-xuc-bi-hong",
+     "Chưa chắc mâm hỏng",
+     "Dấu hiệu mâm quay toa bị hỏng"
+    ],
+    [
+     "/blogs/news/chi-phi-thay-mam-quay-toa-may-xuc",
+     "Tính tiền trước",
+     "Chi phí thay mâm quay toa máy xúc"
+    ],
+    [
+     "/collections/phu-tung-may-cong-trinh",
+     "Phụ tùng khác",
+     "Phụ tùng máy công trình"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Thợ máy xúc CAT hay hỏi",
+   "cau": [
+    [
+     "Mâm CAT 320 giá bao nhiêu?",
+     "Phải biết là 320C/D, 320B/A, 320L hay E200B, bốn mâm này khác nhau. Có số khung hoặc số đo là báo giá được."
+    ],
+    [
+     "Máy tôi ghi E70B, là máy gì?",
+     "Là tên đời cũ, dùng mâm cùng thông số với CAT308: ngoài 810 mm, trong 586 mm, 75 răng."
+    ],
+    [
+     "CAT307 và CAT308 lắp lẫn được không?",
+     "Cùng đường kính và số răng nhưng số lỗ khác: 307C/D có 29 lỗ ngoài, 38 lỗ trong; E70B/308 có 25 và 30. Không lắp lẫn được."
+    ],
+    [
+     "Hàng thay thế khác hàng Caterpillar chỗ nào?",
+     "Làm theo kích thước gốc, giá thấp hơn. Hợp máy đã hết bảo hành hoặc qua nhiều đời chủ. Máy còn bảo hành hãng thì hỏi hãng trước."
+    ],
+    [
+     "CAT110 với CAT312C có dùng chung mâm không?",
+     "Bảng ghi gần như trùng: ngoài 1.093 mm, 34 và 38 lỗ, 90 răng, 125 kg, lòng trong lệch 1,5 mm. Đo mâm thật rồi mới kết luận."
+    ],
+    [
+     "Bao lâu bơm mỡ một lần cho mâm khỏi mòn?",
+     "Theo sổ máy. Máy làm trong bùn nước, mỏ đá thì rút ngắn lại, bơm tới khi mỡ cũ trào ra ở phớt."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Mâm CAT: gửi số đo trước, chốt mã sau",
+   "phu": "Tem máy, hai đường kính, số lỗ, số răng. Thiếu số nào cứ gửi trước, chúng tôi chỉ cách đo phần còn lại.",
+   "ly_do": [
+    "Có bảng tra 17 dòng mâm CAT để đối chiếu",
+    "Kiểm chéo số đo trước khi báo giá",
+    "CO/CQ theo lô nhập",
+    "Giao toàn quốc, hướng dẫn lắp qua video",
+    "Nói rõ hàng thay thế hay hàng hãng"
+   ],
+   "tags": "mâm quay toa máy xúc Caterpillar | mâm quay toa CAT 320 | mâm quay CAT 312 | mâm quay E120B | mâm quay CAT 330 | vòng răng máy xúc CAT",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

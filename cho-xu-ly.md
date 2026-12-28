@@ -144,3 +144,12 @@ Cần chủ web xử lý, đợt hai chiều 28/12:
 Lượt sau làm sớm:
 - /blogs/news/tong-quan-cac-doi-cau-kobelco-rk250: RK250-7 rộng 2,49 m (không phải 2,07), RK250-6 cần thu 9,32 m, cao 43,6 m, leo dốc 57%, nặng 26.495 kg.
 - /blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong: thêm Thông báo 418/TB-VPCP ngày 10/8/2026, đổi tác giả sang Cao Hà.
+
+Cần chủ web xử lý, nhóm mâm quay (28/12):
+- Ô giá 12.000.000 đ trên trang mâm Kanglim, CAT, Sany: trong bài ghi báo giá theo mã. Giữ hay để Liên hệ?
+- Mã và kích thước mâm Kanglim, Sany, Zoomlion TC7035-16.
+- Hai khách mâm Kanglim (Phú Quốc, Campuchia) nếu là khách thật thì báo để đưa tên vào.
+- Trang điều khiển từ xa: hãng, mã, tầm sóng, thời lượng pin. Gỡ ảnh cửa xe in số điện thoại công ty khác.
+
+Lượt sau làm sớm:
+- /blogs/news/chi-phi-thay-mam-quay-toa-may-xuc: khối cuối nói về cẩu, lạc chủ đề; chu kỳ bơm mỡ lệch với bài quy trình.

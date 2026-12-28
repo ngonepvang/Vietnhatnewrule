@@ -1,0 +1,385 @@
+{
+ "url": "/products/mam-quay-toa-cau-sany",
+ "type": "product",
+ "id": "1070804768",
+ "breadcrumb": [
+  [
+   "/collections/mam-quay-toa-xe-tai-gan-cau",
+   "Mâm quay toa cần cẩu"
+  ],
+  "Mâm quay toa cẩu Sany"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu Sany STC hay SCC? Trả lời xong câu này mới tra được mâm",
+   "so": [
+    [
+     "2",
+     "nhóm máy",
+     "STC bánh lốp, SCC bánh xích"
+    ],
+    [
+     "360°",
+     "",
+     "Góc quay của toa"
+    ],
+    [
+     "500",
+     "giờ",
+     "Một lần kiểm bu lông, khe hở"
+    ],
+    [
+     "5",
+     "số đo",
+     "Ngoài, trong, lỗ, răng, chiều cao"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Mâm quay toa cẩu Sany</strong> là vòng bi có răng nằm giữa gầm xe và phần toa quay. Cabin, cần, đối trọng và hàng đều ngồi trên nó, nên mâm hỏng là phải dừng cẩu, không chạy tạm được như hỏng đèn hay hỏng còi.",
+    "Mấy chữ đầu trong tên máy cho biết nhóm: STC là cẩu lốp, SCC là cẩu xích. Đừng lấy mâm nhóm này lắp cho nhóm kia dù cùng số tấn. Cẩu xích chịu thêm tải động khi di chuyển nên vòng bi và răng thường nặng hơn."
+   ],
+   "ten_hop": "Gọi thợ đo mâm khi",
+   "hop": [
+    "Quay không tải đã nghe lọc xọc, rè",
+    "Đảo chiều quay nghe tiếng “bạch” rồi toa mới đi",
+    "Nâng hàng lệch thấy toa nghiêng hơn trước"
+   ],
+   "ten_khong": "Kiểm thứ khác trước khi",
+   "khong": [
+    "Toa quay ì nhưng êm: xem áp dầu, lọc dầu, mô tơ quay",
+    "Toa chỉ quay được một chiều: xem van điều khiển",
+    "Rỉ dầu loãng quanh trụ: xem khớp quay dầu, mâm chỉ rỉ mỡ"
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Đo bằng gì để khỏi cãi nhau?",
+   "doan": [
+    "Nghe tai thì mỗi người một ý. Gắn đồng hồ so vào toa, đầu dò tì lên gầm, cho cần chuyển từ thế gần sang thế xa rồi đọc số. Lần sau đo đúng chỗ đó, đúng thế cần đó:"
+   ],
+   "thanh": [
+    {
+     "so": 1.5,
+     "nhan": "từ 1,5 mm",
+     "chu": "mòn quá, dừng cẩu và lên kế hoạch thay",
+     "mau": "#b3261e"
+    },
+    {
+     "so": 0.25,
+     "nhan": "khoảng 0,25 mm",
+     "chu": "mức trên của một mâm cỡ nhỏ còn mới"
+    }
+   ],
+   "sau": [
+    "Giữa hai mức đó thì nhìn tốc độ tăng qua các lần đo. Con số nhảy nhanh sau một đợt làm nặng là lúc nên tra mã mâm sẵn.",
+    "Máy lớn có mức cho phép riêng trong sổ của Sany, có sổ thì theo sổ."
+   ],
+   "nguon": "Mốc 1,5 mm theo tài liệu kỹ thuật mâm quay toa dùng chung. Mốc 0,25 mm lấy từ bản vẽ một mâm cỡ nhỏ, chỉ để hình dung."
+  },
+  {
+   "loai": "tim",
+   "h2": "Khe hở răng đúng chỉ dày bằng ba bốn tờ giấy",
+   "doan": [
+    "Mâm đúng mã mà lắp ẩu vẫn hỏng nhanh. Chỗ phải đo là khe giữa răng mâm với bánh răng mô tơ quay. Khe này tính theo mô-đun, tức độ to của răng. Lấy răng mô-đun 10 làm ví dụ:"
+   ],
+   "thanh": [
+    {
+     "so": 1.0,
+     "nhan": "1,0 mm",
+     "chu": "mỗi mặt răng mòn tới mức này là hết hạn dùng"
+    },
+    {
+     "so": 0.4,
+     "nhan": "0,4 mm",
+     "chu": "khe hở lớn nhất khi mới lắp"
+    },
+    {
+     "so": 0.3,
+     "nhan": "0,3 mm",
+     "chu": "khe hở nhỏ nhất khi mới lắp"
+    }
+   ],
+   "sau": [
+    "Chật quá thì răng nóng, có lúc kẹt. Rộng quá thì mỗi lần đảo chiều răng đập vào nhau. Cả hai thường chỉ lộ ra khi thợ đã về.",
+    "Nghiệm thu nên đo tại chỗ bằng thước lá, ở răng có chấm sơn xanh, quay hai ba vòng rồi đo lại."
+   ],
+   "nguon": "Khe hở lắp 0,03–0,04 × mô-đun; giới hạn mòn 0,1 × mô-đun mỗi mặt răng theo tài liệu Liebherr. Mô-đun 10 là ví dụ, mâm trên máy phải đo."
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi tên máy đầy đủ, STC hay SCC kèm số phía sau, và ảnh mâm. Trong giờ làm việc là có người đối chiếu.",
+   "zalo": "Gửi tên máy Sany"
+  },
+  {
+   "loai": "bang",
+   "h2": "Cẩu lốp và cẩu xích: ghi phiếu thế nào?",
+   "ten": "Phiếu tra mâm quay toa Sany",
+   "nhom": [
+    [
+     "CẨU BÁNH LỐP STC",
+     [
+      [
+       "Tên máy",
+       "Biển nhận dạng trên xe, ghi cả số khung"
+      ],
+      [
+       "Trước khi đo độ rơ",
+       "Ra chân chống, cân xe cho phẳng"
+      ]
+     ]
+    ],
+    [
+     "CẨU BÁNH XÍCH SCC",
+     [
+      [
+       "Tên máy",
+       "Biển nhận dạng trên máy, ghi cả số máy"
+      ],
+      [
+       "Trước khi đo độ rơ",
+       "Đứng trên nền phẳng, cứng, khóa di chuyển"
+      ]
+     ]
+    ],
+    [
+     "SỐ ĐO CHUNG",
+     [
+      [
+       "Đường kính ngoài, đường kính trong",
+       "mm, đo hai hướng"
+      ],
+      [
+       "Lỗ bu lông từng vòng",
+       "Số lỗ, cỡ lỗ, lỗ trơn hay ren"
+      ],
+      [
+       "Răng",
+       "Số răng, răng trong hay ngoài, mô-đun nếu biết"
+      ],
+      [
+       "Chiều cao mâm",
+       "Cả hai vòng"
+      ],
+      [
+       "Tải làm việc",
+       "Mức nâng lớn nhất hay dùng"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Kích thước mâm xác nhận theo từng model, có bảng thông số trước khi giao."
+  },
+  {
+   "loai": "anh",
+   "h2": "Răng trong hay răng ngoài?",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/mam-quay-toa-cau-sany__1__bc158fab7b4a4335b44801495e28b6d6.jpg",
+     "alt": "Mâm quay toa răng trong có hai vòng lỗ bu lông và hai khoen treo",
+     "h3": "Răng trong: mô tơ nằm phía trong",
+     "doan": "Răng được vành ngoài che nên đỡ bụi, nhưng muốn soi phải chui vào giữa. Hai khoen vặn trên mặt là để treo mâm, lắp xong thì tháo ra.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/files/200000335365/file/mam-quay-toa-cau-sany__2__1024x1024.jpg",
+     "alt": "Bốn mâm quay toa nhiều cỡ, có cái răng trong, có cái răng ngoài",
+     "h3": "Răng ngoài: đứng ngoài là thấy",
+     "doan": "Dễ kiểm tra, dễ bôi mỡ, bù lại hứng cát bụi nhiều hơn. Hai kiểu không đổi cho nhau được, dù đường kính bằng nhau.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Lệch vài milimét có gia công lại được không?",
+   "doan": [
+    "Đường kính lệch thì mâm không ngồi thẳng vào bích. Tiện lại bích cho vừa thì tốn công và dễ mất đồng tâm, toa quay một vòng sẽ có chỗ nặng chỗ nhẹ.",
+    "Lệch răng còn tệ hơn. Khác mô-đun thì răng ăn không hết mặt, kêu to, mòn nhanh, gặp hàng nặng là vỡ răng. Chỗ này không gia công cứu được.",
+    "Mâm chịu tải cao hơn máy cần mà khớp kích thước thì vẫn dùng được, chỉ tốn thêm tiền. Mâm yếu hơn thì đừng, dù bên bán bảo “chạy nhẹ là được”."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Từ bơm dầu tới mâm, hỏng ở khâu nào?",
+   "doan": [
+    "Bơm đẩy dầu tới cụm van, van chia dầu cho mô tơ quay, mô tơ kéo bánh răng nhỏ, bánh răng nhỏ đẩy vành răng của mâm. Toa quay sai thì lần ngược từ bơm xuống, đừng nhảy thẳng tới mâm vì đó là khâu tháo tốn công nhất.",
+    "Dầu nóng, dầu bẩn cũng làm toa quay giật. Két làm mát tắc bụi, lọc dầu lâu chưa thay, van điều áp chỉnh sai đều gây ra cảm giác giống mâm mòn. Thay lọc và đo áp rẻ hơn nhiều so với nhấc toa.",
+    "Còn khi toa quay êm lúc không tải mà lạo xạo khi có tải, áp dầu lại đủ, thì khả năng cao là rãnh bi."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Chỗ làm việc quyết định chọn phớt và mỡ",
+   "doan": [
+    "Cẩu lốp STC chạy nhiều công trình, hôm đường bê tông, hôm bãi đất, nên bụi là kẻ thù chính. Phớt phải kín và lau quanh mâm trước mỗi lần bơm mỡ.",
+    "Cẩu xích SCC làm cầu, làm thủy điện có khi đứng cả năm một chỗ, mưa nắng đủ cả. Để lâu không quay thì mỡ đọng xuống một phía, trước khi làm lại nên quay không tải vài vòng và bơm thêm.",
+    "Máy ở cảng thì lo muối. Vành răng trần cần bôi mỡ dày hơn và xem gỉ ở chân răng thường xuyên."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Tính tiền thì nhớ mấy khoản này",
+   "the": [
+    [
+     "Bu lông cường độ cao",
+     "Thay hết hai vòng. Trộn con cũ con mới thì lực siết không đều."
+    ],
+    [
+     "Gioăng, phớt",
+     "Hàng rào giữ bụi công trường ngoài rãnh bi. Đi cùng mâm thì khỏi tìm lẻ."
+    ],
+    [
+     "Mỡ chịu tải",
+     "Bơm đầy trước lần quay đầu tiên, sau đó cứ 100–150 giờ làm ngoài trời thì bơm lại."
+    ],
+    [
+     "Công và máy hỗ trợ",
+     "Nhấc toa cẩu lớn cần một chiếc cẩu khác. Hỏi trước khoản này tính riêng hay gộp."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Kế hoạch dừng máy để thay mâm",
+   "doan": [
+    "Đầu tiên là tháo cần, đối trọng, ngắt ống dầu và dây điện rồi nhấc toa. Mỗi đường ống phải đánh số, vì nối lại nhầm một ống là mất thêm buổi dò lỗi.",
+    "Sau đó lau bích, kiểm độ phẳng, đặt mâm, siết ba lượt và chỉnh khe hở răng. Đủ người, đủ đồ nâng thì thường tính bằng vài ngày; máy càng lớn càng phải cộng thêm.",
+    "Mâm có sẵn ở Hà Nội thì giao nhanh, mã phải đặt thì theo tiến độ từng đơn. Vì vậy đừng tháo toa khi mâm mới chưa về tới nơi. Các bước lắp xem <a href=\"/blogs/news/quy-trinh-lap-dat-bao-duong-mam-quay-toa-cau\" style=\"color:#1a3c6e;font-weight:bold;\">quy trình lắp đặt mâm quay toa</a>."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu nên bắt bên bán trả lời",
+   "cau": [
+    "Mâm này cho đúng model máy tôi, hay cho “dòng tương đương”?",
+    "Bảng thông số có ghi đủ số răng, mô-đun, số lỗ hai vòng không?",
+    "Có tới đo tại xe không, hay chỉ xem ảnh?",
+    "Thợ lắp có đo khe hở răng và ghi vào biên bản không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Thấy những việc này thì dừng",
+   "muc": [
+    "Mua mâm chỉ theo số tấn của cẩu.",
+    "Lấy mâm Zoomlion, XCMG cùng tấn lắp sang mà chưa so từng số đo.",
+    "Tiếp tục nâng hàng khi toa đã nghiêng thấy bằng mắt.",
+    "Bôi mỡ thật nhiều để át tiếng kêu rồi làm tiếp."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cẩu khác, mâm khác",
+   "link": [
+    [
+     "/collections/mam-quay-toa-xe-tai-gan-cau",
+     "Tất cả hãng",
+     "Danh mục mâm quay toa cần cẩu"
+    ],
+    [
+     "/pages/mam-quay-toa-can-cau",
+     "Tìm hiểu trước",
+     "Mâm quay toa cần cẩu là gì"
+    ],
+    [
+     "/blogs/news/quy-trinh-lap-dat-bao-duong-mam-quay-toa-cau",
+     "Tự kiểm, bơm mỡ",
+     "Lắp đặt, bảo dưỡng mâm quay toa"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-chon-mam-quay-toa-cau-tadano-unic-3-5-tan",
+     "Cẩu nhỏ 3–5 tấn",
+     "Kinh nghiệm chọn mâm Tadano, Unic"
+    ],
+    [
+     "/products/mam-quay-toa-cau-zoomlion-xcmg",
+     "Cẩu Zoomlion, XCMG",
+     "Mâm quay toa Zoomlion - XCMG"
+    ],
+    [
+     "/products/mam-quay-toa-cau-thap-zoomlion-tc7035-16",
+     "Cẩu tháp",
+     "Mâm cẩu tháp Zoomlion TC7035-16"
+    ],
+    [
+     "/products/mam-quay-toa-soosan",
+     "Cẩu Soosan trên xe tải",
+     "Mâm quay toa Soosan"
+    ],
+    [
+     "/products/mam-quay-toa-kanglim",
+     "Cẩu Kanglim trên xe tải",
+     "Mâm quay toa Kanglim"
+    ],
+    [
+     "/products/mam-quay-toa-dongyang",
+     "Cẩu Dongyang trên xe tải",
+     "Mâm quay toa Dongyang"
+    ],
+    [
+     "/products/mam-quay-toa-slewing-bearing-cau-css-hiab",
+     "Cẩu CSS, Hiab",
+     "Mâm quay toa CSS - Hiab"
+    ],
+    [
+     "/products/mam-quay-toa-cau-tadano-unic-3-5-tan",
+     "Cẩu Tadano, Unic",
+     "Mâm Tadano Unic 3–5 tấn"
+    ],
+    [
+     "/collections/sany",
+     "Xem cả máy",
+     "Cẩu Sany"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ cẩu Sany hỏi, thợ trả lời",
+   "cau": [
+    [
+     "STC và SCC cùng 50 tấn có dùng chung mâm không?",
+     "Không. Một bên bánh lốp, một bên bánh xích, kết cấu gầm và mức chịu lật khác nhau. Tra theo từng model."
+    ],
+    [
+     "Có mâm XCMG, Zoomlion nào lắp vừa Sany không?",
+     "Vài model cùng cỡ có thể gần nhau, nhưng phải trùng cả đường kính, lỗ, răng và sức chịu. Chưa so đủ thì coi như không lắp được."
+    ],
+    [
+     "Ở Hà Nội có người tới đo giúp không?",
+     "Có. Khách Hà Nội và lân cận hẹn được kỹ thuật tới đo trên xe trước khi chốt. Phạm vi đi xác nhận theo từng đơn."
+    ],
+    [
+     "Tôi ở tỉnh xa thì sao?",
+     "Gửi ảnh hoặc video, chúng tôi chỉ chỗ đặt thước. Kèm ảnh biển máy và ảnh răng là đối chiếu được."
+    ],
+    [
+     "Sao cùng cẩu Sany mà nơi báo thấp, nơi báo cao?",
+     "Hỏi xem đã gồm bu lông, phớt, công tháo lắp và cẩu hỗ trợ chưa. Giá riêng cái mâm và giá trọn việc là hai con số khác nhau."
+    ],
+    [
+     "Bơm mỡ đều rồi sao mâm vẫn hỏng?",
+     "Bu lông lỏng lâu ngày, bơm mỡ mà không quay toa, hoặc hay cẩu sát tải về một hướng đều làm mâm mòn lệch."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đọc cho chúng tôi tên máy Sany trên biển xe",
+   "phu": "STC hay SCC, số đi sau, kèm ảnh mâm. Có bảng thông số đối chiếu rồi anh chị mới phải quyết.",
+   "ly_do": [
+    "Tách riêng cẩu lốp và cẩu xích khi tra mã",
+    "Hẹn đo tại xe quanh Hà Nội",
+    "Gửi bảng thông số trước khi giao",
+    "Hỗ trợ vận chuyển, lắp đặt, kiểm tra",
+    "CO/CQ đầy đủ, có bảo hành"
+   ],
+   "tags": "mâm quay toa cẩu Sany | mâm quay toa Sany STC | mâm quay toa Sany SCC | vòng bi mâm quay Sany | phụ tùng xe cẩu Sany",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
