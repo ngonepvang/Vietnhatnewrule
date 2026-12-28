@@ -125,7 +125,6 @@ Lượt chạy: làm mục "Lượt sau làm sớm" trước, xong thì xoá dò
 - /products/dongfeng-b180-gan-cau-kanglim-ks1256g-ii-7-tan: giá, giấy chứng nhận. Ảnh có chữ "TUPA" ở hông xe, hỏi là gì.
 
 Lượt sau làm sớm:
-- /blogs/news/so-sanh-cau-soosan-scs1015ls-va-scs1215ls: ghi L315 là 3 chân 6×4 (đúng 4 chân 8×4), SCS1516S 45 tấn.m (đúng 47), tác giả "Hải" đổi thành Cao Hà.
 - Trang LZ1340: đoạn so tải trục JH6 theo 31 tấn, xem lại theo 30 tấn.
 - B180 gắn KS1056 ghi máy 2.300 vòng/phút, các trang B180 khác ghi 2.500.
 
