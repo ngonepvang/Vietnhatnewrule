@@ -155,3 +155,9 @@ Lượt sau làm sớm:
 
 - Xe rác điện 3 khối nâng sau: lòng thùng bài cũ (2.400×1.300×1.200 mm) nhân ra 3,7 m³, không khớp 3 m³, đã bỏ. Cần catalogue.
 - Xe rác điện 400L: thùng rộng 840 mm bằng cả thân xe, kiểm lại số.
+
+Cẩu cũ, cần giấy tờ thật để chốt (28/12):
+- RT35: giấy đăng ký ghi 88 kW, thấp so với xe 32 tấn; đọc lại tem máy.
+- Kobelco 7055 đời 1991: động cơ, đối trọng trên trang là tài liệu chung của dòng 7055; đối chiếu tem máy.
+- QY90K đời 2011: chiều dài cần, khối lượng trên đăng kiểm.
+- KRM13H-2: bề rộng thân xe. KR-25H-V6: kích thước thân. RK250-8: kích thước, khối lượng, động cơ.

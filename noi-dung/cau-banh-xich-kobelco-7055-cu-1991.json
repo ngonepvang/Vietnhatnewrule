@@ -1,0 +1,361 @@
+{
+ "url": "/products/cau-banh-xich-kobelco-7055-cu-1991",
+ "type": "product",
+ "id": "1073490068",
+ "breadcrumb": [
+  [
+   "/collections/cau-cu",
+   "Xe cẩu cũ"
+  ],
+  [
+   "/collections/cau-xich-cu",
+   "Cẩu bánh xích cũ"
+  ],
+  "Kobelco 7055 đời 1991"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu xích đã qua sử dụng đời 1991, đang lắp sẵn 30 mét cần",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/z7581962644553_aeacc5587a81ced227cded25ee818d19_cb576916348d4c1eab8b4e749a74cc1c.jpg",
+    "alt": "Thân máy và cabin cẩu bánh xích Kobelco 7055 đã qua sử dụng"
+   },
+   "so": [
+    [
+     "55",
+     "tấn",
+     "Sức nâng lớn nhất"
+    ],
+    [
+     "3,7",
+     "m",
+     "Tầm với ở mức 55 tấn"
+    ],
+    [
+     "30",
+     "m",
+     "Cần chính đang lắp"
+    ],
+    [
+     "2",
+     "móc",
+     "Móc chính 55 tấn và móc con"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh xích 55 tấn Kobelco 7055 đời 1991</strong> là máy Nhật đã qua sử dụng, chào bán kèm cần chính 30 m, móc 55 tấn và móc con.",
+    "Máy hơn ba mươi tuổi. Thứ quyết định giá là phanh tời, gầm xích và từng đốt cần. Giá để liên hệ."
+   ],
+   "hop": [
+    "Hạ lồng thép, ép cừ, việc nền móng cỡ vừa",
+    "Dựng khung thép nhà xưởng một tầng",
+    "Đội có lái và thợ quen cẩu xích đời cũ"
+   ],
+   "khong": [
+    "Gói thầu giới hạn tuổi thiết bị",
+    "Đổi chỗ liên tục, mỗi nơi vài ngày",
+    "Việc đòi cần dài hơn 30 m mà chưa tính tiền mua thêm đốt"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Lắp cần 30 m thì đừng tính theo 55 tấn",
+   "doan": [
+    "55 tấn đi với tầm với 3,7 m. Cần 30 m dựng 80 độ thì riêng đầu cần đã đưa ra ngang khoảng 5,2 m, chưa cộng đoạn từ tâm quay tới chân cần. Nghĩa là với cần đang lắp, móc không về tới 3,7 m được. Hạ cần xuống thì càng xa:"
+   ],
+   "thanh": [
+    {
+     "so": 5.2,
+     "nhan": "Cần dựng 80°",
+     "chu": "đầu cần đưa ngang khoảng 5,2 m"
+    },
+    {
+     "so": 10.3,
+     "nhan": "Cần 70°",
+     "chu": "khoảng 10,3 m"
+    },
+    {
+     "so": 15,
+     "nhan": "Cần 60°",
+     "chu": "khoảng 15 m"
+    },
+    {
+     "so": 21.2,
+     "nhan": "Cần 45°",
+     "chu": "khoảng 21,2 m"
+    }
+   ],
+   "sau": [
+    "Vì vậy đừng nhận việc 40–50 tấn chỉ vì máy mang chữ 55. Lấy bảng tải cột cần 30 m ra tra, đúng tầm với của công trường.",
+    "Người bán phải đưa được bảng tải. Không có bảng thì đơn vị kiểm định và lái cẩu đều phải làm mò."
+   ],
+   "nguon": "Khoảng cách ngang tính bằng hình học: 30 m × cos góc cần. Đây không phải bảng tải. Góc dựng tối đa thật xem trong tài liệu của máy."
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn đuôi máy và dải xích",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/z7581962644760_ea294af9b21b5a8767d3f7b210bc46aa_a13380105eb2474a94ad8014334c3b0a.jpg",
+     "alt": "Đuôi máy, đối trọng và dải xích cẩu Kobelco 7055 cũ",
+     "h3": "Đối trọng, con lăn, guốc",
+     "doan": "Đếm khối đối trọng và đối chiếu với tài liệu. Đi dọc dải xích tìm guốc nứt, con lăn chảy dầu, bánh sao mòn nhọn."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Cấu hình đang chào",
+   "ten": "Kobelco 7055 đời 1991, đã qua sử dụng",
+   "nhom": [
+    [
+     "MÁY",
+     [
+      [
+       "Đời, nguồn máy",
+       "1991, nhập Nhật"
+      ],
+      [
+       "Sức nâng lớn nhất",
+       "55 tấn ở 3,7 m"
+      ]
+     ]
+    ],
+    [
+     "ĐI KÈM",
+     [
+      [
+       "Cần chính",
+       "30 m"
+      ],
+      [
+       "Móc",
+       "Móc chính 55 tấn và móc con"
+      ],
+      [
+       "Giá",
+       "Liên hệ"
+      ]
+     ]
+    ],
+    [
+     "TÀI LIỆU KỸ THUẬT DÒNG 7055, ĐỂ ĐỐI CHIẾU",
+     [
+      [
+       "Cần chính dài nhất",
+       "51,8 m"
+      ],
+      [
+       "Động cơ",
+       "Mitsubishi 6D22C, 180 PS (132 kW) ở 2.000 vòng/phút"
+      ],
+      [
+       "Đối trọng",
+       "15,7 tấn, 2 khối"
+      ],
+      [
+       "Dải xích",
+       "59 guốc mỗi bên, rộng 760 mm"
+      ],
+      [
+       "Tốc độ móc / quay toa",
+       "Tới 90 m/phút / 3,7 vòng/phút"
+      ],
+      [
+       "Di chuyển / leo dốc",
+       "1,6 km/h / 40%"
+      ],
+      [
+       "Cáp",
+       "Ø22 mm"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ máy tại VietNhatCorp. Phần cuối bảng là tài liệu chung của dòng 7055, máy qua nhiều đời chủ có thể đã khác: đọc tem máy, đếm guốc, đếm đối trọng rồi ghi vào hợp đồng."
+  },
+  {
+   "loai": "so",
+   "h2": "Tời, phanh, xích: thử theo thứ tự nào?",
+   "cau": [
+    "Đo mặt trên dải xích võng bao nhiêu, rồi xem cơ cấu tăng xích đã chỉnh hết hành trình chưa.",
+    "Làm nóng máy 30 phút. Treo tải, dừng tời, đánh dấu cáp và chờ xem tang có nhích không.",
+    "Quay toa trái phải, dừng gấp. Nghe tiếng khục ở vành răng và xem toa có trôi.",
+    "Hạ cần xuống giá, soi từng thanh giằng và mối hàn của cả 30 m."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Công trường cần với bao xa, nâng nặng mấy tấn? Nhắn hai số đó, chúng tôi nói 30 m cần có đủ không.",
+   "zalo": "Gửi hai số"
+  },
+  {
+   "loai": "thanh",
+   "h2": "Một cần 30 m, chở đi cũng phải tính",
+   "doan": "Máy xích không tự chạy ra đường. So chiều dài cần đang lắp với thùng mooc thường 12 m để thấy vì sao phải tháo:",
+   "thanh": [
+    {
+     "so": 30,
+     "nhan": "Cần đang lắp",
+     "chu": "30 m"
+    },
+    {
+     "so": 12,
+     "nhan": "Thùng mooc thường",
+     "chu": "khoảng 12 m"
+    }
+   ],
+   "sau": "Cần tháo thành đốt, thân máy đi mooc lùn, đối trọng đi riêng. Hỏi đơn vị vận chuyển số chuyến trước khi chốt giá."
+  },
+  {
+   "loai": "the",
+   "h2": "Việc nào hợp một chiếc 7055?",
+   "the": [
+    [
+     "Hạ lồng thép cọc khoan nhồi",
+     "Móc con làm việc nhẹ cho nhanh, móc chính giữ cho lồng nặng và ống vách."
+    ],
+    [
+     "Ép cừ, đóng cọc",
+     "Rung giật làm mỏi cần. Soi giằng và chốt thường xuyên hơn."
+    ],
+    [
+     "Kèo thép nhà xưởng",
+     "Nền đã lu thì đi được giữa các hàng móng, vẫn phải lót chỗ đất mới san."
+    ],
+    [
+     "Kênh mương, cầu dân sinh",
+     "Đứng gần mép thì lùi xa mái dốc, lót tấm thép dưới xích."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Chỗ hay đội chi phí ở máy 1991",
+   "muc": [
+    "Đốt cần không cùng bộ, chốt mài lại. Hỏi nguồn gốc từng đốt.",
+    "Dải xích giãn hết cỡ. Thay cả bộ xích, bánh sao là khoản lớn.",
+    "Phớt xi lanh tăng xích và khớp xoay trung tâm rò dầu.",
+    "Máy đã đổi động cơ mà giấy tờ không ghi. Đọc tem, đối chiếu hồ sơ."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Mua thêm cần, làm giấy, phụ tùng",
+   "doan": [
+    "Cần nối phải đúng kiểu đầu nối của máy. Lắp đốt lạ hoặc hàn chế thì không qua được <a href=\"/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung\" style=\"color:#1a3c6e;font-weight:bold;\">kiểm định thiết bị nâng</a>.",
+    "Gầm xích chăm thế nào xem ở bài <a href=\"/blogs/news/bao-duong-va-kiem-tra-gam-xich-cau-banh-xich-cu\" style=\"color:#1a3c6e;font-weight:bold;\">bảo dưỡng gầm xích</a>. Giá mặt bằng ở <a href=\"/pages/bang-gia-xe-cau-cu-cap-nhat\" style=\"color:#1a3c6e;font-weight:bold;\">bảng giá xe cẩu cũ</a>."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đi xem nên mang theo gì?",
+   "doan": [
+    "Thước cuộn dài, sơn đánh dấu, đèn pin và một người thợ máy xúc hoặc thợ cẩu đi cùng. Thước để đo từng đốt cần rồi cộng lại xem có đúng 30 m. Đèn để soi trong khung toa, chỗ dầu rỉ hay đọng.",
+    "Chụp tem máy, tem động cơ, số khung và bảng tải trong cabin. Gửi các ảnh đó cho đơn vị kiểm định hỏi trước: với hồ sơ này, họ cần thêm giấy gì. Làm vậy đỡ cảnh mua về rồi máy nằm bãi chờ giấy.",
+    "Máy đời 1991 có thể đã qua vài lần sửa lớn. Người bán còn hóa đơn hay ghi chép sửa chữa thì xin bản chụp."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So với xích cũ 50–65 tấn",
+   "link": [
+    [
+     "/products/cau-banh-xich-cu-kobelco-bm600-doi-1996",
+     "Cùng hãng, đời 1996",
+     "Kobelco BM600"
+    ],
+    [
+     "/products/cau-xich-cu-50-tan-sumitomo-sc500-doi-1995",
+     "Nhẹ hơn một chút",
+     "Sumitomo SC500 đời 1995"
+    ],
+    [
+     "/products/cau-banh-xich-cu-65-tan-kobelco-7065",
+     "Cần tải lớn hơn",
+     "Kobelco 7065 đời 1996"
+    ],
+    [
+     "/products/cau-banh-xich-xcmg-xgc55-55-tan-doi-2019",
+     "Đời mới hơn",
+     "XCMG XGC55 đời 2019"
+    ],
+    [
+     "/pages/cau-cu-nhat-ban",
+     "Tìm hiểu máy bãi",
+     "Cẩu cũ Nhật Bản"
+    ],
+    [
+     "/collections/cau-xich-cu",
+     "Các chiếc khác",
+     "Cẩu bánh xích cũ"
+    ],
+    [
+     "/collections/cau-xich",
+     "Máy mới",
+     "Cẩu bánh xích"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-kiem-tra-cau-cu-truoc-khi-mua",
+     "Trước ngày đi xem",
+     "Checklist kiểm tra cẩu cũ"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-cu-nhat-ban-va-trung-quoc",
+     "Chọn nguồn máy",
+     "So cẩu cũ Nhật và Trung Quốc"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp về chiếc 7055",
+   "cau": [
+    [
+     "Máy này còn mới không?",
+     "Không. Máy đã qua sử dụng, sản xuất năm 1991."
+    ],
+    [
+     "Đang lắp bao nhiêu mét cần?",
+     "30 m cần chính, kèm móc 55 tấn và móc con."
+    ],
+    [
+     "Nối dài cần thêm được không?",
+     "Tài liệu dòng 7055 cho cần chính tới 51,8 m. Phải tìm được đốt cùng kiểu, cùng đầu nối, rồi mới tính chuyện nối."
+    ],
+    [
+     "55 tấn ở cần 30 m được không?",
+     "Không nên nghĩ vậy. Cần 30 m không đưa móc về sát 3,7 m, tải thật tra theo bảng."
+    ],
+    [
+     "Giá bao nhiêu?",
+     "Để liên hệ. Giá tính theo số đốt cần, gầm xích và phanh tời. Gọi 0918 666 480."
+    ],
+    [
+     "Máy đã bán thì sao?",
+     "Chúng tôi nhận tìm chiếc 7055 hoặc cỡ 55 tấn tương đương theo tầm tiền."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Xem Kobelco 7055 đời 1991 đã qua sử dụng",
+   "phu": "Xin bảng tải, danh sách đốt cần và video thử tời của chiếc đang chào.",
+   "ly_do": [
+    "Kê đốt cần, đối trọng, móc vào hợp đồng",
+    "Thử tời, phanh, quay toa trước mặt khách",
+    "Cho xem chứng từ nhập và hải quan",
+    "Vay 70–80% tới 60 tháng nếu hồ sơ đạt",
+    "Kiểm định, đăng ký khoảng 7–15 ngày",
+    "Lo mooc lùn chở máy",
+    "Hỗ trợ kỹ thuật toàn quốc"
+   ],
+   "tags": "cẩu bánh xích 55 tấn Kobelco 7055 đời 1991 | Kobelco 7055 cũ | cẩu xích 55 tấn đã qua sử dụng",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
