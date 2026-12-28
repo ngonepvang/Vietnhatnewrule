@@ -7,7 +7,7 @@
    "/collections/xe-tai-gan-cau-15-tan",
    "Xe tải gắn cẩu 15 tấn"
   ],
-  "Chenglong H7 gắn Atom1506"
+  "Chenglong H5 gắn Atom1506"
  ],
  "khoi": [
   {
@@ -39,7 +39,7 @@
   {
    "loai": "mo",
    "doan": [
-    "<strong>Chenglong H7 gắn cẩu Z-TON Atom1506 15 tấn</strong> là xe 4 chân dùng để tự chở, tự dựng: thùng dài 8,42 m, máy Yuchai 330 HP, cẩu Hàn Quốc 6 đốt đặt sau cabin. Hợp nhất với đội lắp dựng có hàng dài và chỗ đặt nằm sâu trong công trình.",
+    "<strong>Chenglong H5 gắn cẩu Z-TON Atom1506 15 tấn</strong> là xe 4 chân dùng để tự chở, tự dựng: thùng dài 8,42 m, máy Yuchai 330 HP, cẩu Hàn Quốc 6 đốt đặt sau cabin H5 loại thấp, hợp với xe gắn cẩu. Hợp nhất với đội lắp dựng có hàng dài và chỗ đặt nằm sâu trong công trình.",
     "Đừng chọn xe theo chữ “15 tấn” rồi tính chở 15 tấn. Cẩu nhấc được chừng ấy khi hàng sát trụ, còn thùng xe chỉ nhận 9.400 kg."
    ],
    "ten_hop": "Xe này hợp khi",
@@ -57,8 +57,8 @@
   },
   {
    "loai": "bang",
-   "h2": "Chenglong LZ1310H7 và Atom1506 trên hồ sơ",
-   "ten": "Chenglong LZ1310H7 · Z-TON Atom1506",
+   "h2": "Chenglong LZ1310 cabin H5 và Atom1506 trên hồ sơ",
+   "ten": "Chenglong LZ1310 cabin H5 · Z-TON Atom1506",
    "nhom": [
     [
      "KÍCH THƯỚC, KHỐI LƯỢNG",
@@ -152,7 +152,7 @@
      ]
     ]
    ],
-   "nguon": "Hồ sơ xe Chenglong LZ1310H7 gắn Atom1506 tại VietNhatCorp. Giấy chứng nhận của chiếc xe giao là căn cứ cuối cùng."
+   "nguon": "Hồ sơ xe Chenglong LZ1310 cabin H5 gắn Atom1506 tại VietNhatCorp. Giấy chứng nhận của chiếc xe giao là căn cứ cuối cùng."
   },
   {
    "loai": "tim",
@@ -365,7 +365,7 @@
    "loai": "chot",
    "cau": "Một chuyến của anh chị nặng bao nhiêu, đặt xa mấy mét?",
    "phu": "Có hai số đó là biết Atom1506 vừa sức, hay nên xuống bản 12 tấn cho đỡ tốn.",
-   "tags": "Chenglong H7 gắn cẩu Z-TON Atom1506 | xe cẩu thùng 15 tấn | Chenglong LZ1310H7 | cẩu tự hành 15 tấn",
+   "tags": "Chenglong H5 gắn cẩu Z-TON Atom1506 | xe cẩu thùng 15 tấn | Chenglong LZ1310 | cẩu tự hành 15 tấn",
    "ngay": "28/12/2026"
   }
  ]
