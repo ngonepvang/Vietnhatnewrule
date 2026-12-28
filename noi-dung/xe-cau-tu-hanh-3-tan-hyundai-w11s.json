@@ -1,0 +1,419 @@
+{
+ "url": "/products/xe-cau-tu-hanh-3-tan-hyundai-w11s",
+ "type": "product",
+ "id": "1070050723",
+ "breadcrumb": [
+  [
+   "/collections/unic",
+   "Xe tải gắn cẩu Unic"
+  ],
+  "Hyundai W11S gắn UR-V345"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cả xe dài chưa tới 7 mét, thùng 4,3 mét, vẫn chở đủ 5 tấn",
+   "so": [
+    [
+     "6,87",
+     "m",
+     "Chiều dài cả xe"
+    ],
+    [
+     "5.000",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "12,11",
+     "m",
+     "Tầm với 5 đốt"
+    ],
+    [
+     "170",
+     "mã lực",
+     "Máy D4GA, Euro 5"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Máy biến áp, khuôn dập, đá khối có điểm chung: nặng mà ngắn. Chở chúng bằng xe thùng 6 m thì nửa thùng bỏ không, vào ngõ lại vướng đuôi. <strong>Hyundai W11S gắn cẩu Unic UR-V345 thùng ngắn</strong> làm ra cho nhóm hàng này: thùng 4,3 m, tải 5 tấn, cẩu Nhật 5 đốt.",
+    "Ai chở thép cây 6 m thì bỏ qua xe này ngay. Đóng bửng lại là hết chỗ, để hàng thò đuôi gần hai mét thì vừa nguy hiểm vừa dễ bị phạt."
+   ],
+   "ten_hop": "W11S làm gọn",
+   "hop": [
+    "Hàng nặng, dài dưới 4,2 m",
+    "Giao trong phố cũ, bến sông, xưởng chật",
+    "Cần đưa đồ nhẹ lên sân thượng nhà 3 tầng"
+   ],
+   "ten_khong": "W11S chịu thua",
+   "khong": [
+    "Sắt cây, ống nhựa nguyên 6 m",
+    "Kiện trên 1,2 tấn phải đặt cách trụ quá 5 m",
+    "Hàng cồng kềnh mà nhẹ như xốp, ống gió"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Mỗi mét thùng gánh 1.163 kg",
+   "doan": [
+    "Lấy tải được chở chia cho chiều dài lòng thùng, sẽ thấy xe nào sinh ra cho hàng đặc, xe nào cho hàng dài. Hai xe Hyundai cùng tải 5.000 kg:"
+   ],
+   "thanh": [
+    {
+     "so": 1163,
+     "nhan": "1.163 kg mỗi mét",
+     "chu": "W11S, thùng 4,3 m"
+    },
+    {
+     "so": 962,
+     "nhan": "962 kg mỗi mét",
+     "chu": "W11SL, thùng 5,2 m"
+    }
+   ],
+   "sau": [
+    "Kiện máy 4 tấn dài 3 m nằm gọn trên W11S, chỉ thừa hơn một mét. Trên xe dài hơn thì vẫn kiện đó, vẫn tải đó, chỉ thêm phần thân xe phải lách.",
+    "Ngược lại, hàng nhẹ dưới một tấn mỗi mét thì thùng ngắn đầy trước khi đủ tải. Khi đó nên lấy W11SL."
+   ],
+   "nguon": "5.000 : 4,3 và 5.000 : 5,2, theo hồ sơ hai xe tại VietNhatCorp."
+  },
+  {
+   "loai": "thanh",
+   "h2": "10,6 tấn trên giấy gồm những gì?",
+   "thanh": [
+    {
+     "so": 5405,
+     "nhan": "5.405 kg",
+     "chu": "xe, cẩu và thùng"
+    },
+    {
+     "so": 5000,
+     "nhan": "5.000 kg",
+     "chu": "hàng"
+    },
+    {
+     "so": 195,
+     "nhan": "195 kg",
+     "chu": "ba người trong cabin"
+    }
+   ],
+   "sau": [
+    "Cộng ba phần vừa khít 10.600 kg. Hàn thêm thùng đồ nghề 80 kg hay chở thêm một cuộn cáp dự phòng là đã lấn sang phần hàng."
+   ],
+   "nguon": "Hồ sơ xe Hyundai W11S gắn UR-V345, người tính 65 kg."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Hàng đặt cách hông xe bao xa?",
+   "doan": "Catalogue đo từ tâm trụ cẩu, còn người đứng ngoài đường nhìn từ thành xe. W11S rộng 2,28 m nên hai cách đo lệch nhau 1,14 m:",
+   "ten": "UR-V345 trên Hyundai W11S",
+   "cot": [
+    "Cách hông xe",
+    "Tầm với trên bảng",
+    "Tải tối đa"
+   ],
+   "hang": [
+    [
+     "1,3 m",
+     "2,4 m",
+     "3.030 kg"
+    ],
+    [
+     "1,9 m",
+     "3 m",
+     "2.280 kg"
+    ],
+    [
+     "2,9 m",
+     "4 m",
+     "1.630 kg"
+    ],
+    [
+     "3,9 m",
+     "5 m",
+     "1.250 kg"
+    ],
+    [
+     "4,9 m",
+     "6 m",
+     "830 kg"
+    ],
+    [
+     "5,9 m",
+     "7 m",
+     "680 kg"
+    ],
+    [
+     "7,9 m",
+     "9 m",
+     "480 kg"
+    ],
+    [
+     "11,0 m",
+     "12,11 m",
+     "250 kg"
+    ]
+   ],
+   "nguon": "Tải theo catalogue Furukawa Unic UR-V340, cột UR-V345, gồm cả móc 30 kg, chân chống ra hết. Cột đầu do chúng tôi trừ nửa bề rộng xe.",
+   "sau": [
+    "Vỉa hè 3 m cộng bậc thềm là đã ở dòng 1.250 kg. Đây là sức của cẩu; xe nhẹ, thùng trống, quay ngang hông thì phải giảm theo bảng dán trên máy."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Hàng nặng mấy tấn, dài mấy mét? Hai số đó đủ để biết thùng 4,3 m có vừa không.",
+   "zalo": "Gửi kích thước hàng"
+  },
+  {
+   "loai": "bang",
+   "h2": "Số đo xe và cẩu",
+   "ten": "Hyundai New Mighty W11S · Unic UR-V345",
+   "nhom": [
+    [
+     "XE HYUNDAI W11S",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "6.870 × 2.280 × 3.060 mm"
+      ],
+      [
+       "Lòng thùng",
+       "4.300 × 2.130 × 500 mm"
+      ],
+      [
+       "Khối lượng bản thân",
+       "5.405 kg"
+      ],
+      [
+       "Hàng được chở",
+       "5.000 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "10.600 kg"
+      ],
+      [
+       "Số người",
+       "3"
+      ],
+      [
+       "Động cơ",
+       "Hyundai D4GA, diesel 4 xi-lanh, tăng áp, Euro 5"
+      ],
+      [
+       "Dung tích",
+       "3.933 cm³"
+      ],
+      [
+       "Công suất",
+       "125 kW (170 mã lực) tại 2.500 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "5 số tiến, 1 số lùi"
+      ],
+      [
+       "Lốp",
+       "8.25-16"
+      ],
+      [
+       "Phanh",
+       "Tang trống, thủy lực trợ lực chân không"
+      ]
+     ]
+    ],
+    [
+     "CẨU UNIC UR-V345",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "3.030 kg tại 2,4 m"
+      ],
+      [
+       "Tầm với",
+       "0,71 – 12,11 m"
+      ],
+      [
+       "Móc lên cao nhất",
+       "13,7 m"
+      ],
+      [
+       "Cần",
+       "5 đốt, dài 3,54 – 12,30 m"
+      ],
+      [
+       "Góc nâng",
+       "1° – 78°"
+      ],
+      [
+       "Quay",
+       "360° liên tục"
+      ],
+      [
+       "Chân chống",
+       "2,0 / 2,7 / 3,5 m, thủy lực"
+      ],
+      [
+       "An toàn",
+       "Van an toàn, cảnh báo quá tải, khóa cần"
+      ]
+     ]
+    ],
+    [
+     "PHẦN LẮP THÊM",
+     [
+      [
+       "Truyền động",
+       "Bộ trích công suất và bơm thủy lực theo hộp số W11S"
+      ],
+      [
+       "Khung xe",
+       "Khung phụ gia cường sát-xi"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ Hyundai W11S gắn UR-V345 tại VietNhatCorp; phần cẩu theo catalogue Furukawa Unic UR-V340."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn mối hàng hợp thùng ngắn",
+   "the": [
+    [
+     "Khuôn, máy công cụ",
+     "Máy tiện nhỏ, khuôn dập 2–4 tấn. Chỉ nhấc được khi xe áp sát, nên đo cửa xưởng trước."
+    ],
+    [
+     "Vật liệu cho nhà trong phố",
+     "Gạch, xi măng, bồn nước, kính. Đỗ trước nhà, đưa thẳng lên ban công, khỏi thuê người vác."
+    ],
+    [
+     "Bến sông, bãi vật liệu",
+     "Xe ngắn quay đầu trên mặt đê dễ hơn. Đất bờ sông mềm, phải có tấm kê chân."
+    ],
+    [
+     "Bonsai, đá cảnh, non bộ",
+     "Chậu và đá nặng nhưng gọn. Bọc cáp vải để khỏi sứt cạnh."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đỗ trước cửa nhà phố, chừa bao nhiêu?",
+   "doan": [
+    "Thân xe 6,87 m chiếm mặt tiền của chừng một nhà rưỡi. Bề ngang thì khác: mở hết chân là 3,5 m, tính thêm lối cho người đi thì cần khoảng 4 m. Đường 5 m vẫn còn chỗ xe máy lách.",
+    "Ngõ không mở hết được chân thì dừng ở 2,7 m và chỉ dùng mức tải của nấc đó. Dây điện, dây mạng trước nhà là thứ cản nhiều nhất, nhìn lên trước khi hạ chân."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Tự trả lời rồi hãy gọi",
+   "cau": [
+    "Món dài nhất anh chị chở là bao nhiêu, có dưới 4,2 m không?",
+    "Ngõ hẹp nhất phải vào rộng mấy mét, có góc cua không?",
+    "Có hay phải đưa đồ lên tầng 3 trở lên không?",
+    "Một tháng mấy lần chở thép cây dài?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Xe ngắn cũng có cái dễ lỗi",
+   "muc": [
+    "Dồn cả khối 4–5 tấn về cuối thùng, đầu xe bị nhấc, lái mất lực bám.",
+    "Hạ bửng sau chở thép 6 m rồi chạy đường đông.",
+    "Ra hết 5 đốt mới nhớ tới dây điện phía trên.",
+    "Kê chân chống lên nắp cống vỉa hè."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Chưa vừa thì xem tiếp",
+   "link": [
+    [
+     "/products/xe-tai-hyundai-w11sl-cau-unic-ur-v344",
+     "Thùng 5,2 m, cẩu 4 đốt",
+     "Hyundai W11SL gắn UR-V344"
+    ],
+    [
+     "/products/xe-cau-tu-hanh-3-tan-unic-375-hyundai-w11xl",
+     "Thùng 5,6 m, chân rộng",
+     "Hyundai W11XL gắn UR-V375"
+    ],
+    [
+     "/products/xe-tai-gan-cau-3-tan-isuzu-unic-urv375",
+     "Đổi sang Isuzu",
+     "Isuzu NQR gắn URV375"
+    ],
+    [
+     "/products/3-tan-hyundai-tadano-tm-ze304",
+     "Cabin vuông, cẩu Tadano",
+     "Hyundai EX8L gắn TM-ZE304"
+    ],
+    [
+     "/pages/cau-unic",
+     "Bảng số các mẫu Unic",
+     "Cẩu Unic Nhật Bản"
+    ],
+    [
+     "/collections/unic",
+     "Mọi xe lắp Unic",
+     "Xe tải gắn cẩu Unic"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-3-tan",
+     "Lọc cỡ 3 tấn",
+     "Xe tải gắn cẩu 3 tấn"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "Nhật hay Hàn",
+     "So sánh cẩu tự hành"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Đăng ký, kiểm định",
+     "Pháp lý xe gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Vài câu về W11S thùng ngắn",
+   "cau": [
+    [
+     "Sao xe nhỏ vậy mà chở được 5 tấn?",
+     "Vì phần xe, cẩu, thùng chỉ nặng 5.405 kg trên mức toàn bộ 10.600 kg. Thùng ngắn cũng đỡ được một phần sắt."
+    ],
+    [
+     "Thùng 4,3 m xếp được mấy pallet?",
+     "Pallet 1 × 1,2 m xếp được sáu cái, hai cái một hàng. Chia ra mỗi pallet chỉ khoảng 830 kg, nên pallet gạch nặng hơn một tấn thì chở bốn cái là hết tải."
+    ],
+    [
+     "Bao giờ nên lấy W11SL thay cho W11S?",
+     "Khi hàng hay dài 4,5–5 m. Hai xe cùng tải 5 tấn, W11SL dài thêm 1,33 m nên khó vào ngõ hơn."
+    ],
+    [
+     "Máy 170 mã lực có thừa không?",
+     "Chạy phố thì thừa sức, leo dốc cầu cảng khi đầy tải thì thấy đáng. Mức dầu tùy tuyến, chúng tôi không hứa một con số."
+    ],
+    [
+     "Cẩu có cảnh báo khi nâng quá tải không?",
+     "Có cảnh báo quá tải và van an toàn. Hai thứ này không biết đất dưới chân chống mềm hay cứng, phần đó người lái phải tự xem."
+    ],
+    [
+     "Mua xe thì mất bao lâu, vay được mấy phần?",
+     "Đăng ký, đăng kiểm khoảng 7–15 ngày làm việc. Ngân hàng cho vay 70–80%, tối đa 60 tháng, tùy hồ sơ."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Chụp cái ngõ khó vào nhất gửi cho chúng tôi",
+   "phu": "Kèm cân nặng món hàng. Vào không lọt thì chúng tôi nói luôn, khỏi mất công xem xe.",
+   "tags": "Hyundai W11S gắn cẩu Unic UR-V345 thùng ngắn | xe cẩu thùng 4m3 | Unic UR-V345 | xe cẩu Hyundai 3 tấn",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

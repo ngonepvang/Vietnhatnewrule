@@ -1,0 +1,383 @@
+{
+ "url": "/products/xe-tai-hyundai-w11sl-cau-unic-ur-v344",
+ "type": "product",
+ "id": "1071210771",
+ "breadcrumb": [
+  [
+   "/collections/unic",
+   "Xe tải gắn cẩu Unic"
+  ],
+  "Hyundai W11SL gắn UR-V344"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Thùng 5,2 mét, thành cao 60 phân: đổ cát hơn nửa thùng là đã đủ 5 tấn",
+   "so": [
+    [
+     "5,2",
+     "m",
+     "Lòng thùng"
+    ],
+    [
+     "5.000",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "9,81",
+     "m",
+     "Tầm với 4 đốt"
+    ],
+    [
+     "6",
+     "số tiến",
+     "Hộp số"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Hyundai W11SL gắn cẩu Unic UR-V344 3 tấn</strong> đứng giữa dòng Mighty W11: dài hơn bản thùng ngắn W11S 90 cm lòng thùng, ngắn hơn W11XL 40 cm. Máy D4GA 150 mã lực, hộp số 6 cấp, cẩu 4 đốt.",
+    "Xe hợp với người bốc hàng quanh xe là chính. Cẩu 4 đốt ít khớp trượt, nhẹ đầu cần, nhưng chỉ đưa móc lên 11,4 m. Việc ở mái nhà bốn tầng thì phải tìm bản 5 đốt."
+   ],
+   "ten_hop": "Lấy W11SL nếu",
+   "hop": [
+    "Hàng dài 4,5–5 m: khung cửa, ống cắt sẵn",
+    "Chuyến nào cũng 4–5 tấn",
+    "Phần lớn điểm hạ cách trụ dưới 6 m"
+   ],
+   "ten_khong": "Bỏ qua nếu",
+   "khong": [
+    "Thép 6 m là hàng hằng ngày",
+    "Nhà phố trong ngõ sâu, xe 8,2 m không quay được",
+    "Cần móc cao hơn 11,4 m"
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng số W11SL và cẩu 4 đốt",
+   "ten": "Hyundai Mighty W11SL 4×2 · Unic UR-V344",
+   "nhom": [
+    [
+     "XE NỀN",
+     [
+      [
+       "Dẫn động",
+       "4×2, cầu sau"
+      ],
+      [
+       "Kích thước cả xe",
+       "8.200 × 2.300 × 3.400 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "4.300 mm"
+      ],
+      [
+       "Lòng thùng",
+       "5.200 × 2.100 × 600 mm"
+      ],
+      [
+       "Hàng được chở",
+       "5.000 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "11.000 kg"
+      ],
+      [
+       "Động cơ",
+       "Hyundai D4GA, diesel 4 xi-lanh, tăng áp"
+      ],
+      [
+       "Công suất",
+       "150 mã lực tại 2.500 vòng/phút"
+      ],
+      [
+       "Hộp số",
+       "6 số tiến, 1 số lùi"
+      ],
+      [
+       "Thùng",
+       "Thép sơn tĩnh điện, có dầm gia cường"
+      ]
+     ]
+    ],
+    [
+     "CẨU UNIC UR-V344",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "3.030 kg tại 2,6 m"
+      ],
+      [
+       "Tầm với",
+       "0,67 – 9,81 m"
+      ],
+      [
+       "Móc lên cao",
+       "11,4 m"
+      ],
+      [
+       "Cần",
+       "4 đốt, dài 3,41 – 10,0 m"
+      ],
+      [
+       "Góc nâng / quay",
+       "1° – 78° / 360° liên tục"
+      ],
+      [
+       "Chân chống trước",
+       "2,0 / 2,7 / 3,5 m"
+      ],
+      [
+       "Cụm móc",
+       "30 kg"
+      ],
+      [
+       "An toàn",
+       "Chống quá tải, van an toàn thủy lực, tự khóa cần"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ Hyundai W11SL gắn UR-V344 tại VietNhatCorp; cẩu theo catalogue Furukawa Unic UR-V340."
+  },
+  {
+   "loai": "tim",
+   "h2": "Đủ 5 tấn thì hàng cao tới đâu trong thùng?",
+   "doan": [
+    "Sàn thùng rộng 5,2 × 2,1 = 10,92 m². Rải đều 5.000 kg hàng rời lên đó, chiều cao lớp hàng khoảng:"
+   ],
+   "thanh": [
+    {
+     "so": 60,
+     "nhan": "60 cm",
+     "chu": "thành thùng, để so"
+    },
+    {
+     "so": 33,
+     "nhan": "khoảng 33 cm",
+     "chu": "cát khô, chừng 1,4 tấn mỗi khối"
+    },
+    {
+     "so": 31,
+     "nhan": "khoảng 31 cm",
+     "chu": "đá dăm, chừng 1,5 tấn mỗi khối"
+    },
+    {
+     "so": 57,
+     "nhan": "khoảng 57 cm",
+     "chu": "hàng nhẹ cỡ 0,8 tấn mỗi khối"
+    }
+   ],
+   "sau": [
+    "Thấy thùng còn vơi nửa mà đổ thêm là quá tải ngay. Kẻ một vạch sơn ở 33 cm bên trong thành thùng, lái mới nhìn vào khỏi đoán.",
+    "Thành 60 phân có ích với hàng nhẹ như gỗ, thùng carton: xếp cao mà vẫn có chỗ tựa để chằng."
+   ],
+   "nguon": "5.000 kg chia khối lượng riêng rồi chia diện tích sàn. Khối lượng riêng là mức thường gặp, cát ướt nặng hơn."
+  },
+  {
+   "loai": "goi",
+   "cau": "Chở loại gì, đóng bao hay để rời? Chúng tôi tính giúp xếp tới vạch nào là đủ tải.",
+   "zalo": "Hỏi cách xếp hàng"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Ra xa thì cẩu còn mấy phần sức?",
+   "doan": "Lấy mức 3.030 kg làm 100%. Người lái chỉ cần nhớ cột giữa:",
+   "ten": "UR-V344, phần sức còn lại",
+   "cot": [
+    "Tầm với",
+    "Còn lại",
+    "Số ký"
+   ],
+   "hang": [
+    [
+     "2,6 m",
+     "100%",
+     "3.030"
+    ],
+    [
+     "3 m",
+     "77%",
+     "2.330"
+    ],
+    [
+     "4 m",
+     "55%",
+     "1.680"
+    ],
+    [
+     "5 m",
+     "42%",
+     "1.280"
+    ],
+    [
+     "6 m",
+     "29%",
+     "880"
+    ],
+    [
+     "7 m",
+     "24%",
+     "730"
+    ],
+    [
+     "9 m",
+     "17%",
+     "500"
+    ],
+    [
+     "9,81 m",
+     "16%",
+     "480"
+    ]
+   ],
+   "nguon": "Số ký theo catalogue Furukawa Unic UR-V340, đã gồm móc 30 kg, chân ra hết trên nền cứng. Phần trăm làm tròn.",
+   "sau": [
+    "Nhớ gọn: 4 m còn hơn nửa, 6 m còn chưa tới một phần ba. Lắp trên xe 11 tấn, lúc thùng trống mà quay ngang thì mức cho phép còn thấp hơn bảng này."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Kiểm giấy: xe được nặng tối đa bao nhiêu?",
+   "doan": [
+    "Toàn bộ 11.000 kg, trừ 5.000 kg hàng, trừ ba người 195 kg, còn 5.805 kg cho xe, cẩu và thùng. Khi nhận xe, dòng khối lượng bản thân phải từ mức này trở xuống thì mới chở đủ 5 tấn.",
+    "Đóng sàn dày hơn, thêm chân chống sau hoặc hộp đồ là con số đó tăng, tải hàng giảm theo. Chốt món lắp thêm trước lúc làm hồ sơ, đừng để làm xong giấy mới hàn."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Khách nào hay chọn bản này",
+   "the": [
+    [
+     "Đại lý gạch, sắt, xi măng",
+     "Đi nhiều đơn nhỏ một chuyến. Đơn giao cuối xếp trong cùng, sát vách trước."
+    ],
+    [
+     "Xưởng cửa, khung cơ khí",
+     "Khung dài 5 m nằm lọt lòng thùng. Kê gỗ giữa các lớp cho khỏi trầy sơn."
+    ],
+    [
+     "Đội cây xanh, đèn đường",
+     "Cây bầu 700–800 kg hạ được cách trụ 6 m. Cột đèn cao trên 11 m thì xem cẩu 5 đốt."
+    ],
+    [
+     "Xe cẩu thuê theo chuyến",
+     "Hỏi rõ hai điều với khách: kiện nặng nhất, và chỗ hạ cách đường mấy mét."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu để chọn giữa ba bản W11",
+   "cau": [
+    "Hàng dài nhất là 4 m, 5 m hay 5,5 m?",
+    "Điểm giao có chỗ cho xe dài 8,2 m quay đầu không?",
+    "Cả năm có mấy việc phải lên cao quá 11 m?",
+    "Chuyến hàng nặng nhất có vượt 5 tấn không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Mấy chỗ tài xế hay sai",
+   "muc": [
+    "Nhìn thùng còn vơi rồi xúc thêm.",
+    "Để móc đung đưa khi chạy, đập vào vách thùng và kính sau.",
+    "Nhấc hàng khi bửng còn khóa, thành thùng bị kéo cong.",
+    "Quên nhả bộ trích công suất trước khi lên đường."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi trước khi mua W11SL",
+   "cau": [
+    [
+     "Lắp cẩu 5 đốt UR-V345 lên xe này được không?",
+     "Được, có cả hai cấu hình. Cẩu 5 đốt với tới 12,11 m nhưng ở tầm dưới 9 m lại nâng kém bản 4 đốt vài chục ký. Phải quyết trước khi làm giấy."
+    ],
+    [
+     "Thép 6 m để chéo thùng có lọt không?",
+     "Không. Đường chéo sàn 5,2 × 2,1 m chỉ khoảng 5,6 m. Cần chở thép 6 m thì lấy xe thùng từ 6,1 m."
+    ],
+    [
+     "W11SL khác W11XL ở đâu?",
+     "W11XL thùng dài 5,6 m và lắp cẩu UR-V375 chân rộng 4,2 m. W11SL ngắn hơn, chân cẩu 3,5 m nên đứng vừa chỗ hẹp hơn."
+    ],
+    [
+     "Hộp số 6 cấp có lợi gì?",
+     "Thêm một số để chọn khi lên dốc đầy tải hoặc chạy quốc lộ. Đi phố chậm thì khác biệt ít."
+    ],
+    [
+     "Cẩu có giấy xuất xứ không?",
+     "Có CO, CQ của cẩu Unic kèm hồ sơ xe. Đối chiếu số chế tạo trên tem cẩu với giấy khi nhận."
+    ],
+    [
+     "Có trả góp và bảo hành không?",
+     "Vay được 70–80% giá xe, dài nhất 60 tháng. Xe và cẩu bảo hành chính hãng, hỗ trợ kỹ thuật toàn quốc."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xe để đặt cạnh W11SL",
+   "link": [
+    [
+     "/products/xe-cau-tu-hanh-3-tan-hyundai-w11s",
+     "Ngắn hơn, vào ngõ",
+     "Hyundai W11S gắn UR-V345"
+    ],
+    [
+     "/products/xe-cau-tu-hanh-3-tan-unic-375-hyundai-w11xl",
+     "Dài hơn, cẩu 5 đốt",
+     "Hyundai W11XL gắn UR-V375"
+    ],
+    [
+     "/products/xzu730l-gan-cau-unic-ur-v344k",
+     "Cùng cỡ cẩu, xe Hino",
+     "Hino XZU730L gắn UR-V344K"
+    ],
+    [
+     "/products/xe-tai-gan-cau-3-tan-isuzu-unic-urv375",
+     "Xe Isuzu thùng 5,5 m",
+     "Isuzu NQR gắn URV375"
+    ],
+    [
+     "/products/3-tan-hyundai-tadano-tm-ze304",
+     "Hyundai đời EX8",
+     "Hyundai EX8L gắn Tadano"
+    ],
+    [
+     "/collections/unic",
+     "Danh mục hãng cẩu",
+     "Xe tải gắn cẩu Unic"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-3-tan",
+     "Danh mục cỡ cẩu",
+     "Xe tải gắn cẩu 3 tấn"
+    ],
+    [
+     "/pages/cau-unic",
+     "Đọc mã UR-V",
+     "Các dòng cẩu Unic"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Thủ tục",
+     "Đăng kiểm xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Ngắn, vừa hay dài: chọn thùng theo món hàng",
+   "phu": "Nhắn chiều dài và cân nặng hàng hay chở, chúng tôi chỉ ra bản W11 nào hợp.",
+   "tags": "Hyundai W11SL gắn cẩu Unic UR-V344 3 tấn | Mighty W11SL gắn cẩu | xe cẩu thùng 5m2 | Unic UR-V344",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

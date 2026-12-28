@@ -1,0 +1,404 @@
+{
+ "url": "/products/xe-tai-jac-n900-gan-cau-soosan-scs334",
+ "type": "product",
+ "id": "1076235571",
+ "breadcrumb": [
+  [
+   "/collections/cau-soosan",
+   "Xe tải gắn cẩu Soosan"
+  ],
+  "JAC N900 gắn SCS334"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "1,2 tỷ cho xe chở 7,1 tấn: tính ra mỗi tấn tải hết 169 triệu",
+   "anh": {
+    "src": "https://cdn.hstatic.net/files/200000335365/file/jac_n900e5_scs334__5__._master.jpg",
+    "alt": "Đuôi xe JAC N900 gắn cẩu Soosan SCS334 màu vàng, thùng lửng trắng khung vàng"
+   },
+   "so": [
+    [
+     "7.100",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "6,2",
+     "m",
+     "Lòng thùng"
+    ],
+    [
+     "3.200",
+     "kg",
+     "Cẩu nâng ở 2,6 m"
+    ],
+    [
+     "1,2",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Thùng 6,2 m chở lọt thép cây 6 m, tải 7,1 tấn, giá tham khảo 1,2 tỷ đồng. <strong>JAC N900.E5 Plus gắn cẩu Soosan SCS334 3 tấn tải 7,1 tấn</strong> là xe cho người kiếm tiền bằng chuyến hàng, còn cây cẩu là để đỡ công bốc vác.",
+    "Chỗ phải chấp nhận là cẩu. Ra 7,5 m chỉ còn 800 kg. Ai nhận việc theo giờ cẩu thì nên bỏ thêm tiền lên cẩu 5 tấn."
+   ],
+   "ten_hop": "N900 gắn SCS334 hợp",
+   "hop": [
+    "Đại lý sắt thép, gạch, xi măng",
+    "Hàng dài 6 m, mỗi chuyến 6–7 tấn",
+    "Kiện lẻ dưới 1,3 tấn"
+   ],
+   "ten_khong": "Chưa hợp",
+   "khong": [
+    "Kiện trên 2 tấn đặt xa quá 3 m",
+    "Việc cần với quá 9,7 m",
+    "Xưởng có cổng thấp dưới 3,5 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đem giá xe chia cho số tấn được chở",
+   "doan": [
+    "So ba xe 2 chân gắn cẩu Hàn Quốc trên web chúng tôi, lấy giá tham khảo chia cho tải ghi trong hồ sơ:"
+   ],
+   "thanh": [
+    {
+     "so": 169,
+     "nhan": "169 triệu mỗi tấn",
+     "chu": "JAC N900 gắn SCS334: 1,2 tỷ, 7.100 kg"
+    },
+    {
+     "so": 213,
+     "nhan": "213 triệu mỗi tấn",
+     "chu": "Chenglong M3 gắn HLC-5014: 1,6 tỷ, 7.500 kg"
+    },
+    {
+     "so": 242,
+     "nhan": "242 triệu mỗi tấn",
+     "chu": "Dongfeng B180 gắn HLC-5014: 1,6 tỷ, 6.600 kg"
+    }
+   ],
+   "sau": [
+    "Phần rẻ hơn đến từ cây cẩu 3 tấn thay cho 5 tấn. Người chở thuê theo tấn sẽ thấy tiền vốn về nhanh hơn.",
+    "Phép chia này vô nghĩa nếu công việc cần cẩu khỏe. Thiếu sức nâng thì phải thuê thêm xe cẩu ngoài, vài lần là hết phần tiết kiệm."
+   ],
+   "nguon": "Giá tham khảo và tải chở của ba xe tại VietNhatCorp tháng 12/2026, làm tròn tới triệu đồng."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Móc và cáp cũng ăn vào sức nâng",
+   "doan": "Cụm móc của SCS334 nặng 35 kg. Trừ ra thì còn cho hàng và dây buộc:",
+   "ten": "Soosan SCS334, 4 đốt (kg)",
+   "cot": [
+    "Tầm với",
+    "Hãng ghi",
+    "Trừ móc còn",
+    "Nhấc thử món gì"
+   ],
+   "hang": [
+    [
+     "2,6 m",
+     "3.200",
+     "3.165",
+     "Máy nén khí lớn sát xe"
+    ],
+    [
+     "3,1 m",
+     "2.340",
+     "2.305",
+     "Pallet gạch hai tấn"
+    ],
+    [
+     "5,3 m",
+     "1.350",
+     "1.315",
+     "Bó thép 1,2 tấn"
+    ],
+    [
+     "7,5 m",
+     "800",
+     "765",
+     "Bồn nước, tủ điện"
+    ],
+    [
+     "9,7 m",
+     "600",
+     "565",
+     "Trụ đèn, khung cửa"
+    ]
+   ],
+   "nguon": "Catalogue Soosan cho thị trường Việt Nam. Cột cuối là gợi ý, phải cân hàng thật. Đây là sức của cẩu; đứng trên xe còn tùy chân chống, nền đất và hướng quay.",
+   "sau": [
+    "Khoảng từ 5,3 ra 7,5 m rơi mất 550 kg. Bó thép 1,2 tấn hạ bên hông xe thì được, đưa qua mương vào sân thì phải tách đôi."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Mỗi chuyến chở mấy tấn, món nặng nhất bao nhiêu? Từ đó biết cẩu 3 tấn có đủ không.",
+   "zalo": "Hỏi cẩu 3 tấn đủ chưa"
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu N900.E5 Plus và SCS334",
+   "ten": "JAC N900.E5 PLUS – SCS334",
+   "nhom": [
+    [
+     "XE JAC",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "9.235 × 2.420 × 3.460 mm"
+      ],
+      [
+       "Lọt lòng thùng",
+       "Dài 6.200, rộng 2.260 mm"
+      ],
+      [
+       "Hàng được chở",
+       "7.100 kg"
+      ],
+      [
+       "Khối lượng toàn bộ",
+       "14.775 kg"
+      ],
+      [
+       "Chỗ ngồi",
+       "3"
+      ],
+      [
+       "Động cơ",
+       "Cummins, 4.460 cm³"
+      ],
+      [
+       "Công suất",
+       "154 kW tại 2.300 vòng/phút"
+      ],
+      [
+       "Mô-men xoắn",
+       "600 Nm tại 1.300 – 1.700 vòng/phút"
+      ]
+     ]
+    ],
+    [
+     "CẨU SOOSAN SCS334, HÀN QUỐC",
+     [
+      [
+       "Mô-men nâng",
+       "8,0 tấn.m"
+      ],
+      [
+       "Sức nâng lớn nhất",
+       "3.200 kg tại 2,6 m"
+      ],
+      [
+       "Tầm với",
+       "0,4 – 9,7 m"
+      ],
+      [
+       "Móc lên cao / đầu cần cao",
+       "11,9 m / 12,4 m"
+      ],
+      [
+       "Cần",
+       "4 đốt, tiết diện ngũ giác"
+      ],
+      [
+       "Ra cần",
+       "6,6 m trong 14 giây"
+      ],
+      [
+       "Nâng cần",
+       "1° – 80° trong 9 giây"
+      ],
+      [
+       "Quay",
+       "360° liên tục, 2 vòng/phút"
+      ],
+      [
+       "Tời",
+       "Cáp đơn 68 m/phút; móc 17 m/phút khi mắc 4 đường"
+      ],
+      [
+       "Cáp",
+       "Ø8 mm × 80 m"
+      ],
+      [
+       "Chân chống trước",
+       "Mở 4,09 m, kéo ngang bằng tay"
+      ],
+      [
+       "Thủy lực",
+       "50 lít/phút, 200 kgf/cm², thùng dầu 50 lít"
+      ],
+      [
+       "Khối lượng khi lắp lên xe",
+       "1.768 kg"
+      ]
+     ]
+    ],
+    [
+     "AN TOÀN",
+     [
+      [
+       "Có sẵn",
+       "Van giảm áp, van đối trọng, van khóa chân đứng, phanh tời tự động, khóa quay, kim báo góc và tải, lẫy móc"
+      ],
+      [
+       "Đặt thêm",
+       "Còi báo cuốn cáp quá mức, bộ chống quá tải, chân chống sau"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe JAC N900.E5 Plus gắn SCS334; cẩu theo catalogue và Spec Sheet Soosan SCS324/334.",
+   "sau": "Lấy 14.775 kg trừ 7.100 kg hàng và ba người 195 kg, còn 7.480 kg cho xe, cẩu và thùng. Đọc dòng khối lượng bản thân trên giấy để kiểm lại."
+  },
+  {
+   "loai": "chu",
+   "h2": "Cùng N900 mà lắp cẩu 5 tấn thì mất gì?",
+   "doan": [
+    "Chúng tôi còn bản <a href=\"/products/xe-tai-jac-9-tan-gan-cau-hyundai-5-tan-hlc5014\">N900 gắn Everdigm HLC-5014</a>, tải 6.550 kg. Đổi sang bản đó là bớt 550 kg hàng mỗi chuyến, được thêm sức cẩu: ở khoảng 8 m nâng gần gấp đôi SCS334.",
+    "Chọn bằng cách đếm phiếu giao hàng tháng trước. Nhiều phiếu hơn 6,5 tấn thì giữ cẩu 3 tấn. Nhiều lần phải gọi cẩu ngoài thì lên 5 tấn."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn kiểu hàng nuôi được xe",
+   "the": [
+    [
+     "Thép cây, thép hộp 6 m",
+     "Nằm trọn thùng, còn dư 20 cm. Kê ba thanh gỗ dưới sàn để luồn cáp."
+    ],
+    [
+     "Gạch, đá ốp, xi măng",
+     "Tải nặng, hạ sát xe. Pallet hai tấn phải đặt trong khoảng 3 m."
+    ],
+    [
+     "Cây phố, trụ đèn",
+     "Móc lên 11,9 m, hợp cây trồng mới và trụ thấp. Rải hàng dọc tuyến rồi mới dựng."
+    ],
+    [
+     "Cửa nhôm kính, đồ gỗ",
+     "Nhẹ, dễ vỡ. Dùng đòn gánh treo hai điểm, nhích tay gạt từng chút."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Hỏi mình bốn điều về đồng vốn",
+   "cau": [
+    "Một tháng chở được bao nhiêu tấn, có đều không?",
+    "Năm ngoái thuê cẩu ngoài hết bao nhiêu tiền?",
+    "Đường quen có biển cấm xe trên 10 hay 15 tấn không?",
+    "Cổng kho nào thấp hơn 3,46 m?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Cẩu nhỏ trên xe lớn: đừng quá tay",
+   "muc": [
+    "Chở được 7 tấn rồi nghĩ cẩu cũng khỏe theo.",
+    "Nối dài dây để với thêm khi cần đã ra hết 9,7 m.",
+    "Dùng thùng dầu 50 lít làm liên tục giữa trưa mà không nghỉ.",
+    "Quay hàng qua đầu người đang xếp gạch trong thùng."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So thêm trước khi chọn",
+   "link": [
+    [
+     "/products/b180-gan-cau-scs524-5-tan",
+     "Cẩu Soosan 5 tấn, 4 đốt",
+     "Dongfeng B180 gắn SCS524"
+    ],
+    [
+     "/products/chenglong-m3-gan-cau-scs525-5-tan",
+     "Cẩu Soosan 5 đốt",
+     "Chenglong M3 gắn SCS525"
+    ],
+    [
+     "/products/xe-tai-jac-9-tan-gan-cau-hyundai-5-tan-hlc5014",
+     "Cùng xe, cẩu 5 tấn",
+     "JAC N900 gắn HLC-5014"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-3-tan",
+     "Các xe cỡ này",
+     "Xe tải gắn cẩu 3 tấn"
+    ],
+    [
+     "/collections/cau-soosan",
+     "Danh mục Soosan",
+     "Xe tải gắn cẩu Soosan"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-tai-gan-cau-soosan",
+     "Khoảng giá",
+     "Bảng giá xe gắn cẩu Soosan"
+    ],
+    [
+     "/pages/cau-soosan",
+     "Cách đọc mã SCS",
+     "Cẩm nang cẩu Soosan"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-soosan-va-hyundai-everdigm",
+     "Hai hãng Hàn",
+     "Soosan và Hyundai Everdigm"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-soosan-va-kanglim",
+     "Hai hãng Hàn khác",
+     "Soosan và Kanglim"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Hồ sơ xe",
+     "Đăng kiểm xe gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp về JAC N900 gắn SCS334",
+   "cau": [
+    [
+     "Giá 1,2 tỷ đã trọn gói chưa?",
+     "Đó là giá tham khảo. Phí ra biển và món lắp thêm tính riêng, giá xe nền cũng thay đổi, nên gọi để có báo giá đúng ngày."
+    ],
+    [
+     "SCS334 đọc thế nào?",
+     "Chữ số cuối là số đốt cần: 4 đốt. Cùng nhóm này hãng còn bản 3 đốt và 5 đốt."
+    ],
+    [
+     "Ra hết cần còn nâng được mấy ký?",
+     "600 kg ở 9,7 m, trừ móc 35 kg thì còn 565 kg cho hàng và dây."
+    ],
+    [
+     "Máy Cummins của N900 mạnh cỡ nào?",
+     "154 kW, mô-men 600 Nm có từ 1.300 vòng/phút. Chở 7 tấn đi tỉnh lộ, đồi thấp thì ổn."
+    ],
+    [
+     "Chân chống ra bằng tay có chậm không?",
+     "Kéo ngang bằng tay, hạ đứng bằng thủy lực. Quen việc thì vài phút. Nhớ gài chốt trước khi chạy."
+    ],
+    [
+     "Vay mua thì trả trước bao nhiêu?",
+     "Vay 70–80% giá 1,2 tỷ thì phần tự có khoảng 240–360 triệu đồng, cộng chi phí ra biển. Trả trong tối đa 60 tháng, đăng kiểm trọn gói 7–15 ngày."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Nuôi xe bằng tấn hàng hay bằng giờ cẩu?",
+   "phu": "Trả lời câu đó là biết N900 gắn SCS334 có hợp không. Nhắn thêm tuyến chạy để chúng tôi tính cùng.",
+   "tags": "JAC N900.E5 Plus gắn cẩu Soosan SCS334 | JAC N900 tải 7,1 tấn | Soosan SCS334 | xe cẩu 3 tấn thùng 6m2",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
