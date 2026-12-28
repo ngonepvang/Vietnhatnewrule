@@ -1,0 +1,377 @@
+{
+ "url": "/products/cau-lop-80-tan-sany-stc800-2019-cu",
+ "type": "product",
+ "id": "1074307468",
+ "breadcrumb": [
+  [
+   "/collections/cau-cu",
+   "Xe cẩu cũ"
+  ],
+  [
+   "/collections/cau-lop-cu",
+   "Cẩu bánh lốp cũ"
+  ],
+  "Sany STC800 80 tấn đời 2019"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu Sany 80 tấn, cần 50 m, đối trọng 15,65 tấn lắp bằng điều khiển từ xa",
+   "so": [
+    [
+     "80",
+     "tấn",
+     "Sức nâng"
+    ],
+    [
+     "50",
+     "m",
+     "Cần chính"
+    ],
+    [
+     "67,5",
+     "m",
+     "Kèm cần phụ 17,5 m"
+    ],
+    [
+     "2019",
+     "",
+     "Năm sản xuất"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-lop-80-tan-sany-stc800-2019_977b47eeb1e04103b8205fde305b2674.jpg",
+    "alt": "Cẩu bánh lốp Sany 80 tấn STC800 đời 2019 đã qua sử dụng, cần đỏ thu gọn"
+   },
+   "chu_thich": "Ảnh minh họa"
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh lốp 80 tấn Sany STC800 đời 2019</strong> là xe đã qua sử dụng, bốn trục, nặng 50 tấn. Cẩu Sany 80 tấn này có mô-men cần gốc 3.293 kN·m, chân mở 8 × 6,43 m.",
+    "Cỡ 80 tấn hay bị mua nhầm. Có người mua vì cần 50 m, có người vì con số 80. Hai nhu cầu đó nằm ở hai đầu bảng tải, và phần dưới cho thấy chúng cách nhau xa thế nào."
+   ],
+   "ten_hop": "Đúng người",
+   "hop": [
+    "Đội cho thuê có việc nhà máy, trạm điện",
+    "Lắp nhà thép cao 30–42 m bằng cần chính",
+    "Thiết bị 10–20 tấn, đứng gần được",
+    "Dự án soát tuổi máy dưới 10 năm"
+   ],
+   "ten_khong": "Sai người",
+   "khong": [
+    "Hàng nặng mà phải với xa trên 20 m",
+    "Đường làng, cầu hạn tải dưới 50 tấn",
+    "Việc nhẹ hằng ngày dưới 5 tấn",
+    "Bãi không đủ 8 m bề ngang để mở chân"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Ra hết 50 m cần thì mất gần nửa sức",
+   "doan": [
+    "Hãng ghi hai mức mô-men: khi cần thu ngắn và khi cần ra hết. Mô-men là cân nặng nhân khoảng cách, nên cho biết máy còn khỏe tới đâu:"
+   ],
+   "thanh": [
+    {
+     "so": 3293,
+     "nhan": "Cần gốc 12,96 m",
+     "chu": "3.293 kN·m"
+    },
+    {
+     "so": 1803,
+     "nhan": "Cần ra hết 50 m",
+     "chu": "1.803 kN·m, còn 55%"
+    }
+   ],
+   "sau": [
+    "1.803 kN·m là khoảng 184 tấn nhân mét. Chia cho tầm 20 m được chừng 9 tấn. Tức là cần dài hết cỡ, đứng cách 20 m, cẩu 80 tấn cùng lắm nâng được cỡ 9 tấn, gồm cả móc và dây. Con số thật trên bảng tải còn có thể thấp hơn.",
+    "Người bán nói “80 tấn cần 50 m” là nói hai chuyện khác nhau trong một câu. Khi hỏi mua, hỏi thẳng tải ở đúng tầm với của mình."
+   ],
+   "nguon": "1.803 ÷ 9,81 ≈ 184 tấn·m; 184 ÷ 20 ≈ 9,2 tấn. Phép tính mức trần, không thay bảng tải."
+  },
+  {
+   "loai": "goi",
+   "cau": "Ca nặng nhất của đội anh chị là mấy tấn, đặt xa mấy mét? Hỏi giá STC800 kèm hai số đó để khỏi mua nhầm.",
+   "zalo": "Hỏi xe STC800"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số STC800 đời 2019",
+   "ten": "Sany STC800, đã qua sử dụng",
+   "nhom": [
+    [
+     "NÂNG",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "80 tấn"
+      ],
+      [
+       "Mô-men cần gốc / cần ra hết",
+       "3.293 / 1.803 kN·m"
+      ],
+      [
+       "Cần chính",
+       "12,96–50 m"
+      ],
+      [
+       "Cần phụ",
+       "17,5 m, tổng 67,5 m"
+      ],
+      [
+       "Đối trọng",
+       "15,65 tấn, lắp bằng điều khiển từ xa"
+      ],
+      [
+       "Chân chống",
+       "Chữ H, 8,0 × 6,43 m"
+      ]
+     ]
+    ],
+    [
+     "XE",
+     [
+      [
+       "Dài × rộng × cao",
+       "15.290 × 2.800 × 3.880 mm"
+      ],
+      [
+       "Khối lượng",
+       "50.000 kg"
+      ],
+      [
+       "Trục 1 và 2",
+       "24.000 kg"
+      ],
+      [
+       "Trục 3 và 4",
+       "26.000 kg"
+      ],
+      [
+       "Điều khiển cẩu",
+       "Điện"
+      ]
+     ]
+    ],
+    [
+     "MUA BÁN",
+     [
+      [
+       "Đời xe",
+       "2019, Trung Quốc"
+      ],
+      [
+       "Tình trạng",
+       "Đã qua sử dụng"
+      ],
+      [
+       "Giá",
+       "Liên hệ, theo tình trạng từng xe"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Bảng kỹ thuật Sany STC800 đời 2019 tại VietNhatCorp. Động cơ, giờ máy đọc trên xe."
+  },
+  {
+   "loai": "anh",
+   "h2": "Ảnh xe",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-lop-80-tan-sany-stc800-2019____5__2b1f052d322b442995eb6a615f5347d4.jpg",
+     "alt": "Cẩu Sany STC800 đỗ cạnh nhà xưởng, nhìn từ bên hông",
+     "h3": "Bốn trục, dài 15,29 m",
+     "doan": [
+      "Đo cổng, đo khúc cua trước khi đưa xe vào. Dài hơn 15 m mà rộng 2,8 m thì đường nội bộ 6 m vẫn phải tiến lùi."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-lop-80-tan-sany-stc800-2019____9__56e6a8019fe34672b6d66dfdf54fd20c.jpg",
+     "alt": "Cẩu Sany STC800 cần đỏ, thợ đang kiểm tra phía trước xe",
+     "h3": "Đầu cần và cụm móc",
+     "doan": [
+      "Nhìn rãnh puly có mòn thành gờ không. Hỏi móc nào đi theo xe: móc lớn cho hàng nặng, móc nhỏ một đường cáp cho hàng nhẹ."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-lop-80-tan-sany-stc800-2019____7__8d1b8194e1b6444c93b84e6f8e76d53e.jpg",
+     "alt": "Buồng lái xe cẩu Sany STC800, vô lăng và ghế bọc đỏ",
+     "h3": "Buồng lái",
+     "doan": [
+      "Ghế, vô lăng, bàn đạp mòn nhiều hay ít phải khớp với số giờ, số cây. Lệch nhau thì hỏi lại."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Lắp 15,65 tấn đối trọng không cần leo trèo",
+   "doan": [
+    "Thợ đứng dưới đất cầm điều khiển, nhìn sát tấm gang vào khớp. An toàn hơn kiểu người trong cabin làm theo tay người dưới ra hiệu. Khi xem xe, bắt chạy thử trọn một lượt tháo và lắp.",
+    "Bộ điều khiển hỏng hay thất lạc thì vẫn lắp được bằng cabin nhưng chậm. Trừ tiền món này vào giá nếu thiếu."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "24 tấn trước, 26 tấn sau: đường nào đi được?",
+   "doan": [
+    "Hai cụm trục gần cân nhau, xe chạy đầm. Nhưng cả hai cụm đều vượt mức thường của đường bộ, xe lại rộng 2,8 m. Vì vậy ra đường phải có giấy phép, đi đúng tuyến, đúng giờ.",
+    "Đối trọng 15,65 tấn đi xe khác. Hỏi rõ con số 50 tấn là đã tính phần đối trọng nào, để khai cho đúng khi xin phép."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Cần chính 50 m đỡ được mấy lần lắp cần phụ",
+   "doan": [
+    "Nhà xưởng cao 35–42 m, đứng sát tường, cần chính là đủ. Lắp cần phụ 17,5 m mất công vài người, rồi phải đổi cấu hình trên màn hình, tải lại tụt mạnh. Nên cứ tính bằng cần chính trước, không với tới mới lắp.",
+    "Đứng xa mái thì chuyện khác: thân cần chạm mép mái trước khi móc tới chỗ đặt. Vẽ một hình tam giác theo đúng tỷ lệ ra giấy là thấy ngay."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Điều khiển điện: hay và dở",
+   "doan": [
+    "Tay gạt nhẹ, rà chậm mượt, đời 2019 báo lỗi bằng chữ trên màn hình. Dở ở chỗ hỏng cảm biến là máy khóa thao tác, thợ quen cẩu cơ sẽ lúng túng. Nên xin luôn bảng mã lỗi và số điện thoại thợ Sany gần nơi mình làm.",
+    "Các chỗ hay trục trặc: cảm biến chiều dài cần, dây cuộn dọc cần, công tắc chặn móc, giắc dưới gầm bị nước bắn. Lay nhẹ từng giắc lúc máy đang bật, màn hình chập chờn là biết."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Việc cỡ 80 tấn hay nhận",
+   "the": [
+    [
+     "Trạm biến áp",
+     "Máy biến áp nặng, xe đứng sát được. Xin cắt điện hoặc giữ khoảng cách an toàn."
+    ],
+    [
+     "Nhà thép tiền chế",
+     "Lắp cột, kèo cao tới 42 m bằng cần chính."
+    ],
+    [
+     "Cầu, đường",
+     "Đặt dầm bản, ván khuôn trụ. Hai xe phối hợp nếu dầm dài."
+    ],
+    [
+     "Phụ trợ điện gió",
+     "Bốc dỡ thiết bị, đỡ đuôi cho cẩu lớn. Không phải để lắp tua-bin."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn điều kiểm trước khi đặt cọc",
+   "cau": [
+    "Lịch sử lỗi trên màn hình, chụp lại từng trang.",
+    "Ra hết 50 m cần, ngắm từ gốc xem có vẹo.",
+    "Bốn chân kích lên giữ nửa giờ, đo xem có tụt.",
+    "Cần phụ, móc, đối trọng, điều khiển từ xa: đếm đủ."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Giới hạn phải nhớ",
+   "muc": [
+    "Nền chưa đầm thì chân phải kê tấm thép rộng. Xe 50 tấn chưa kể hàng.",
+    "Không kéo lê hàng bằng cách quay toa.",
+    "Chân mở nửa chừng thì phải dùng cột tải của nửa chừng.",
+    "Gió giật là hạ cần, đừng cố thêm một mã."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem các xe cùng cỡ",
+   "link": [
+    [
+     "/products/cau-lop-80-tan-zoomlion-doi-2018-2022",
+     "Cùng 80 tấn, giá từ 2,8 tỷ",
+     "Zoomlion ZTC800V đời 2018"
+    ],
+    [
+     "/products/cau-80-tan-tadano-gr-800ex-cu-2017-2018",
+     "80 tấn địa hình",
+     "Tadano GR-800EX"
+    ],
+    [
+     "/products/cau-lop-90-tan-xcmg-qy90k-doi-2011",
+     "90 tấn",
+     "XCMG QY90K đời 2011"
+    ],
+    [
+     "/products/cau-banh-lop-sany-stc550t-55-tan",
+     "Cùng hãng, nhỏ hơn",
+     "Sany STC550T 55 tấn"
+    ],
+    [
+     "/collections/sany",
+     "Cả hãng",
+     "Xe cẩu Sany"
+    ],
+    [
+     "/collections/cau-lop-cu",
+     "Cả nhóm",
+     "Cẩu bánh lốp cũ"
+    ],
+    [
+     "/pages/bang-gia-xe-cau-cu-cap-nhat",
+     "Mặt bằng giá",
+     "Bảng giá xe cẩu cũ"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-kiem-tra-cau-cu-truoc-khi-mua",
+     "Đi xem xe",
+     "Cách kiểm tra cẩu cũ"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+     "Giấy tờ",
+     "Pháp lý, đăng kiểm"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách hỏi về cẩu Sany 80 tấn",
+   "cau": [
+    [
+     "Sany STC800 nặng bao nhiêu?",
+     "50 tấn, chia 24 tấn trước và 26 tấn sau."
+    ],
+    [
+     "Xe đời nào, còn mới không?",
+     "Sản xuất 2019, đã qua sử dụng. Giờ máy và tình trạng xem trên từng xe."
+    ],
+    [
+     "Cẩu 80 tấn cao tối đa bao nhiêu mét?",
+     "Cần chính 50 m, kèm cần phụ 67,5 m tính theo chiều dài cần. Chiều cao móc thấp hơn một chút."
+    ],
+    [
+     "Giá cẩu Sany 80 tấn cũ?",
+     "Giá liên hệ. Gọi 0918 666 480, nói luôn cần cần phụ hay không."
+    ],
+    [
+     "Vào dự án nhà máy nước ngoài được không?",
+     "Đời 2019 thường qua mốc 10 năm. Mỗi nhà thầu có quy định riêng về kiểm định và giờ máy."
+    ],
+    [
+     "Xe bán rồi thì sao?",
+     "Chúng tôi nhận tìm chiếc STC800 khác hoặc máy 80 tấn cùng tầm tiền."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Chưa chắc cần 80 tấn hay 55 tấn?",
+   "phu": "Gửi ca nặng nhất và ca xa nhất. Hai ca đó thường quyết định cỡ xe.",
+   "ly_do": [
+    "Tra bảng tải theo ca của khách trước khi bàn giá",
+    "Chụp lịch sử lỗi, đo áp khi dầu nóng",
+    "Liệt kê phụ kiện từng món",
+    "Hỗ trợ giấy phép lưu hành, đăng kiểm",
+    "Hỗ trợ hồ sơ vay mua xe"
+   ],
+   "tags": "cẩu Sany 80 tấn | Sany STC800 | cẩu bánh lốp 80 tấn cũ | xe cẩu Sany 2019",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

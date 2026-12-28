@@ -1,0 +1,433 @@
+{
+ "url": "/products/cau-banh-lop-1200-tan-xcmg",
+ "type": "product",
+ "id": "1069787206",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu bánh lốp 1200 tấn XCMG XCA1200"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Ra hết 102 m cần mất 43 phút, và gần hết bảng tải không ô nào vượt 213 tấn",
+   "so": [
+    [
+     "1.200",
+     "tấn",
+     "Hạng máy, tầm 3 m"
+    ],
+    [
+     "102",
+     "m",
+     "Cần chính, 8 đoạn"
+    ],
+    [
+     "128",
+     "m",
+     "Cao nhất, có cần phụ"
+    ],
+    [
+     "8",
+     "trục",
+     "Xe tự chạy 80 km/h"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-1200-tan-xca1200__3__010ab016bfd648fa892a31b9fa916194.jpg",
+    "alt": "Cẩu bánh lốp 1200 tấn XCMG XCA1200, chân chống lớn mở ra trên công trường"
+   },
+   "chu_thich": "Ảnh minh họa"
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh lốp 1200 tấn XCMG XCA1200</strong> là cẩu tám trục chạy đường, thuộc nhóm lớn nhất từng làm. Tài liệu kỹ thuật của hãng dày 53 trang, và đọc kỹ thì thấy con số 1.200 chỉ nằm ở đúng một ô.",
+    "Ô ấy có dấu sao: hàng đặt phía sau xe, tầm 3 m, phải lắp thêm thiết bị đặc biệt. Vậy ra công trường, máy này nâng được bao nhiêu? Bảng dưới đây lấy thẳng từ tài liệu."
+   ],
+   "ten_hop": "Bài này dành cho",
+   "hop": [
+    "Kỹ sư lập biện pháp muốn hiểu bảng tải cẩu siêu trọng",
+    "Đơn vị điện gió đang so cỡ máy",
+    "Người tò mò vì sao cẩu 1200 tấn chỉ nâng 213 tấn",
+    "Đội vận tải tính số chuyến xe đi kèm"
+   ],
+   "ten_khong": "Không dành cho",
+   "khong": [
+    "Ai cần báo giá cẩu dưới 100 tấn",
+    "Công trình có mặt bằng dưới 20 × 20 m",
+    "Việc nâng dưới 60 tấn ở gần",
+    "Đường vào chưa khảo sát"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cẩu 1200 tấn, đặt hàng ở tầm 20 m còn bao nhiêu?",
+   "doan": [
+    "Đối trọng 150 tấn, chân mở 13 × 13 m, chưa lắp giằng siêu nâng. Tra bảng theo chiều dài cần ở tầm 20 m:"
+   ],
+   "thanh": [
+    {
+     "so": 134,
+     "nhan": "Cần 29,5 m",
+     "chu": "134 tấn"
+    },
+    {
+     "so": 108.3,
+     "nhan": "Cần 45,9 m",
+     "chu": "108,3 tấn"
+    },
+    {
+     "so": 63.7,
+     "nhan": "Cần 62,4 m",
+     "chu": "63,7 tấn"
+    },
+    {
+     "so": 21.4,
+     "nhan": "Cần 102 m",
+     "chu": "21,4 tấn"
+    }
+   ],
+   "sau": [
+    "Ra hết 102 m cần, máy 1.200 tấn nâng được 21,4 tấn. Một chiếc cẩu 130 tấn đứng gần cũng nâng được chừng ấy, có điều không với tới độ cao đó. Người ta trả tiền cho chiều cao, không phải cho con số trên vỏ xe.",
+    "Lắp giằng siêu nâng và 170 tấn đối trọng thì cần 102 m ở tầm 20 m lên 60 tấn, gần gấp ba. Đó là lý do cẩu điện gió lúc nào cũng thấy hai cánh giằng xòe ra như râu bướm."
+   ],
+   "nguon": "Bảng tải XCA1200, trang 36, 43 và 44 trong tài liệu XCMG. Tải đã gồm móc và dây."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Có giằng siêu nâng và không có, khác nhau ra sao",
+   "ten": "Cần 102 m (tấn)",
+   "cot": [
+    "Tầm với",
+    "Không giằng, đối trọng 150 tấn",
+    "Có giằng, đối trọng 170 tấn"
+   ],
+   "hang": [
+    [
+     "18 m",
+     "22,5",
+     "62"
+    ],
+    [
+     "24 m",
+     "19,5",
+     "55"
+    ],
+    [
+     "30 m",
+     "16,6",
+     "50"
+    ],
+    [
+     "40 m",
+     "12,2",
+     "33,4"
+    ],
+    [
+     "50 m",
+     "8,6",
+     "25,3"
+    ],
+    [
+     "60 m",
+     "5,7",
+     "19,1"
+    ],
+    [
+     "70 m",
+     "3",
+     "13,6"
+    ]
+   ],
+   "nguon": "Tài liệu XCMG XCA1200, trang 36 và 44.",
+   "sau": [
+    "Càng ra xa, giằng càng đáng giá: ở 70 m, có giằng nâng được 13,6 tấn, không giằng chỉ 3 tấn. Cánh giằng chống cần võng, nên cần dài mới dùng hết sức thép."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Có bảng tải trong tay mà chưa biết đọc ô nào? Chụp gửi qua, chúng tôi đọc cùng.",
+   "zalo": "Nhờ đọc bảng tải"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số XCA1200",
+   "ten": "XCMG XCA1200, theo tài liệu kỹ thuật của hãng",
+   "nhom": [
+    [
+     "NÂNG",
+     [
+      [
+       "Hạng máy",
+       "1.200 tấn ở tầm 3 m, phía sau, có thiết bị riêng"
+      ],
+      [
+       "Mô-men lớn nhất, cần gốc",
+       "35.280 kN·m"
+      ],
+      [
+       "Mô-men lớn nhất, cần dài hết",
+       "4.931 kN·m"
+      ],
+      [
+       "Cần chính",
+       "18,5–102 m, 8 đoạn"
+      ],
+      [
+       "Cao nhất với cần chính / có cần phụ",
+       "101,5 / 128 m"
+      ],
+      [
+       "Cần phụ",
+       "Cố định 7,5–37,5 m; điều góc 18–126 m, đặt thêm"
+      ],
+      [
+       "Đối trọng",
+       "Tiêu chuẩn 110 tấn, thêm tới 170 tấn"
+      ],
+      [
+       "Chân chống",
+       "Chữ X, mở 13 × 13 m"
+      ],
+      [
+       "Thời gian ra hết cần / dựng cần",
+       "Tới 2.600 giây / 220 giây"
+      ],
+      [
+       "Quay toa",
+       "Khoảng 1 vòng/phút"
+      ]
+     ]
+    ],
+    [
+     "XE",
+     [
+      [
+       "Động cơ xe",
+       "Daimler OM502LA, V8, 482 kW, 3.000 N·m"
+      ],
+      [
+       "Động cơ cẩu",
+       "Daimler OM460LA, 260 kW, 1.750 N·m"
+      ],
+      [
+       "Dẫn động",
+       "16×12, chọn thêm 16×14; lái cả tám trục, sáu kiểu"
+      ],
+      [
+       "Hộp số",
+       "ZF, 12 tiến 2 lùi"
+      ],
+      [
+       "Dài × rộng × cao",
+       "19.695 × 3.000 × 4.000 mm"
+      ],
+      [
+       "Khối lượng cho phép khi chạy",
+       "88 tấn, đã tháo cần và đối trọng"
+      ],
+      [
+       "Tải trục",
+       "4 trục 10 tấn, 4 trục 12 tấn"
+      ],
+      [
+       "Tốc độ",
+       "Từ 80 km/h"
+      ],
+      [
+       "Vòng quay",
+       "Đường kính 27 m"
+      ]
+     ]
+    ],
+    [
+     "MÓC",
+     [
+      [
+       "Theo máy",
+       "145 tấn"
+      ],
+      [
+       "Đặt thêm",
+       "50, 225, 360 tấn"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Tài liệu XCMG XCA1200, 53 trang. Có hai mức khí thải tùy thị trường."
+  },
+  {
+   "loai": "chu",
+   "h2": "Mỗi chuyến đi là một đoàn xe",
+   "doan": [
+    "Xe chạy đường được phép nặng 88 tấn. Muốn xuống mức đó phải tháo cần ra. Theo tài liệu, đoạn cần một và hai nặng 33,6 tấn, đoạn ba và bốn 17 tấn, đoạn năm tới tám 27,8 tấn. Đối trọng gồm khối gốc 27 tấn, khối phụ 3 tấn và các tấm 10 tấn.",
+    "Cộng lại, riêng cần và 170 tấn đối trọng đã là gần 250 tấn hàng đi theo, tức tám chín chuyến moóc cỡ 30 tấn. Rồi còn giằng, cần phụ, móc, tấm lót. Bởi vậy tiền chở và lắp là phần lớn trong giá một ca cẩu loại này."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Bốn mươi ba phút để thò hết cần",
+   "doan": [
+    "2.600 giây chia ra là hơn 43 phút. Bên trong cần có một xi lanh đi lại, mỗi chuyến đẩy một đoạn ra rồi cắm chốt ở nấc 46, 92 hoặc 100 phần trăm, xong quay về lấy đoạn khác. Chốt nào cũng phải có tín hiệu khóa thì mới làm bước tiếp.",
+    "Vì thế chẳng ai ra cần khi trời sắp dông. Người trực gió phải nhìn trước vài tiếng, vì thu cần lại cũng mất chừng ấy thời gian."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Vài hình về máy",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-1200-tan-xca1200__9__6d1924093a98471c8a6696b50367c84c.jpg",
+     "alt": "Cẩu XCMG XCA1200 thu gọn trên bãi, cánh giằng siêu nâng gập trên cần",
+     "h3": "Hai cánh giằng gập trên lưng cần",
+     "doan": [
+      "Lúc chạy, giằng nằm gọn hoặc đi xe riêng. Lúc làm, nó xòe ra, kéo cáp căng từ gốc tới ngọn cần."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-1200-tan-xca1200__10__250659a74cd9417b92aa83c5612216f2.png",
+     "alt": "Cẩu bánh lốp XCMG XCA1200 nhìn ngang, công trường nhà cao tầng phía sau",
+     "h3": "Tám trục nhìn ngang",
+     "doan": [
+      "Bốn trục trước mỗi trục 10 tấn, bốn trục sau mỗi trục 12 tấn. Cầu đường nào không chịu nổi tải trục đó thì phải đi vòng."
+     ],
+     "chu_thich": "Ảnh minh họa"
+    }
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn kiểu việc hay nhắc tới cỡ máy này",
+   "the": [
+    [
+     "Lắp tua-bin gió",
+     "Đỉnh trụ trên trăm mét, thân tua-bin vài chục tấn trở lên. Dùng giằng siêu nâng và cần gió."
+    ],
+    [
+     "Tháp hóa dầu",
+     "Tháp nằm trên moóc, phải dựng đứng rồi mới hạ vào bệ. Cần thêm một cẩu giữ đuôi."
+    ],
+    [
+     "Dầm thép nhịp lớn",
+     "Đóng đường ban đêm vài tiếng, nên máy phải nâng một lần là xong."
+    ],
+    [
+     "Thay thiết bị nhà máy",
+     "Nhà máy ngừng một ngày mất rất nhiều tiền, thuê cẩu lớn vẫn rẻ hơn dỡ mái."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu hỏi kỹ sư luôn đặt ra",
+   "cau": [
+    "Tầm với tính từ tâm quay, đã trừ khoảng chân chống 13 m chưa?",
+    "Đáy hàng cần cao bao nhiêu, dây treo dài mấy mét?",
+    "Mỗi chân chống ép xuống nền bao nhiêu tấn?",
+    "Gió lớn nhất trong ba ngày tới là mấy mét một giây?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Hiểu sai hay gặp về cẩu siêu trọng",
+   "muc": [
+    "“Cẩu 1200 tấn thì nâng gì chẳng được.” Ở cần 102 m không giằng, 25 tấn đã là quá.",
+    "Quên móc 145 tấn tự nặng 4 tấn, phải trừ vào tải.",
+    "Nghĩ xe chạy 80 km/h là đi đâu cũng tới. Phải xin phép từng tuyến.",
+    "Cho người đứng xem trong vòng quay của đuôi máy, bán kính 9,27 m."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đi tiếp trong dãy cẩu lớn",
+   "link": [
+    [
+     "/products/xe-cau-banh-lop-1600-tan",
+     "Lớn hơn",
+     "XCMG XCA1600 1600 tấn"
+    ],
+    [
+     "/products/xe-cau-banh-lop-2600-tan-xcmg-xca2600",
+     "Lớn hơn nữa",
+     "XCMG XCA2600 2600 tấn"
+    ],
+    [
+     "/products/xe-cau-banh-lop-700-tan-xca700",
+     "Nhỏ hơn",
+     "XCMG XCA700 700 tấn"
+    ],
+    [
+     "/products/xe-cau-banh-lop-300-tan",
+     "Hay gặp ở công trình",
+     "XCMG XCA300H 300 tấn"
+    ],
+    [
+     "/pages/cho-thue-cau-banh-lop-800-1600-2200-tan",
+     "Cần thuê",
+     "Cho thuê cẩu bánh lốp 800–4000 tấn"
+    ],
+    [
+     "/collections/cau-lop",
+     "Cả nhóm",
+     "Cẩu bánh lốp"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Tìm giá",
+     "Bảng giá cẩu XCMG"
+    ],
+    [
+     "https://drive.google.com/file/d/1GIs536MVavLwJeRbOzi-zWLZPaHiL-3L/view?usp=sharing",
+     "Tài liệu 53 trang",
+     "Catalogue XCA1200 PDF"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người ta hay hỏi về cẩu 1200 tấn",
+   "cau": [
+    [
+     "Cẩu 1200 tấn nâng được 1200 tấn thật không?",
+     "Có, trên giấy: tầm 3 m, hàng phía sau, thiết bị riêng. Các ô thường trong bảng cao nhất 213 tấn, tính với móc luồn 14 đường cáp."
+    ],
+    [
+     "Cẩu cao bao nhiêu mét?",
+     "Cần chính đưa móc lên 101,5 m, có cần phụ thì 128 m."
+    ],
+    [
+     "Xe nặng bao nhiêu?",
+     "Chạy đường 88 tấn sau khi tháo. Dựng xong với đủ đối trọng thì nặng thêm vài trăm tấn."
+    ],
+    [
+     "Giá cẩu bánh lốp 1200 tấn?",
+     "Phụ thuộc gói giằng, cần phụ, đối trọng. Đây là hàng đặt theo đơn, hỏi 0918 666 480 để có hướng tham khảo."
+    ],
+    [
+     "Có thuê được ở Việt Nam không?",
+     "Cẩu cỡ này thường làm điện gió và nhà máy điện. Xem trang cho thuê ở phần liên kết phía trên."
+    ],
+    [
+     "Mặt bằng tối thiểu cần bao nhiêu?",
+     "Chân mở 13 × 13 m, đuôi quay bán kính 9,27 m, cộng chỗ cho xe chở đối trọng lùi vào."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Muốn biết một món hàng cụ thể cần cẩu mấy trăm tấn?",
+   "phu": "Đưa cân nặng, tầm với, độ cao. Chúng tôi tra bảng rồi trả lời kèm số ô, số trang.",
+   "ly_do": [
+    "Đọc bảng tải theo tài liệu gốc của hãng",
+    "So cẩu có giằng và không giằng cho cùng ca",
+    "Ước số chuyến xe đi theo",
+    "Đội ngũ trên 10 năm trong nghề xe chuyên dùng"
+   ],
+   "tags": "cẩu 1200 tấn | cẩu bánh lốp 1200 tấn | XCMG XCA1200 | bảng tải XCA1200 | cẩu điện gió",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

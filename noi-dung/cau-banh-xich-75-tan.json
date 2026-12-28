@@ -1,0 +1,381 @@
+{
+ "url": "/products/cau-banh-xich-75-tan",
+ "type": "product",
+ "id": "1070183544",
+ "breadcrumb": [
+  [
+   "/collections/cau-xich",
+   "Cẩu bánh xích"
+  ],
+  "Cẩu bánh xích 75 tấn XCMG XGC75"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Đối trọng 21,6 tấn chẻ thành chín miếng, miếng nặng nhất 4 tấn",
+   "so": [
+    [
+     "75",
+     "tấn",
+     "Ở tầm 3,6 m"
+    ],
+    [
+     "58",
+     "m",
+     "Cần chính dài nhất"
+    ],
+    [
+     "61",
+     "tấn",
+     "Cả máy, cần 13 m"
+    ],
+    [
+     "19",
+     "m",
+     "Cần phụ dài nhất"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/cau_xich_75_tan_2_e7079790f13d40199f7c676672bfd63e.jpg",
+    "alt": "Cẩu xích 75 tấn XCMG XGC75 trên công trường thủy điện"
+   },
+   "chu_thich": "Ảnh minh họa"
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh xích 75 tấn XCMG XGC75</strong> nối vào giữa cỡ 65 và 85 tấn. Cần chính ghép từ 13 tới 58 m, thêm cần phụ 7–19 m. Máy nặng 61 tấn, nâng 75 tấn ở tầm 3,6 m; ra hết tầm 54 m thì còn hơn 1 tấn.",
+    "Ai từng chờ một chiếc cẩu 25 tấn tới chỉ để bốc đối trọng cho chiếc cẩu xích sẽ hiểu vì sao bài này mở đầu bằng chuyện chín miếng gang."
+   ],
+   "ten_hop": "XGC75 vào việc",
+   "hop": [
+    "Trụ cầu, dầm vừa, cọc khoan nhồi",
+    "Nhà thép, bồn bể cao 40–50 m",
+    "Công trường phải tháo máy dời vài lần một năm",
+    "Bãi lắp hẹp, ít cẩu phụ"
+   ],
+   "ten_khong": "Chưa cần XGC75",
+   "khong": [
+    "Hàng dưới 5 tấn, tầm gần",
+    "Việc xong trong một hai ngày",
+    "Hàng 20 tấn đặt xa trên 16 m",
+    "Đường vào không chịu nổi kiện 22 tấn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Miếng nặng nhất 4 tấn: xe cẩu 5 tấn cũng bốc được",
+   "doan": [
+    "Đối trọng của XGC75 không phải một khối. Hãng chia thành khay và các tấm rời:"
+   ],
+   "thanh": [
+    {
+     "so": 12,
+     "nhan": "Sáu tấm bên",
+     "chu": "2 tấn mỗi tấm, tổng 12 tấn"
+    },
+    {
+     "so": 5.6,
+     "nhan": "Hai tấm giữa",
+     "chu": "2,8 tấn mỗi tấm, tổng 5,6 tấn"
+    },
+    {
+     "so": 4,
+     "nhan": "Một khay",
+     "chu": "4 tấn"
+    }
+   ],
+   "sau": [
+    "Cộng lại 21,6 tấn, chín lần móc. Chiếc xe tải gắn cẩu 5 tấn đi theo chở vật tư đứng sát vào là bốc được từng miếng, nếu bảng tải của nó cho phép ở tầm đang đứng. Máy còn có kiểu tự lắp đối trọng.",
+    "Thân máy nặng nhất 37 tấn khi chở. Cầu yếu thì tháo bớt, kiện còn 22 tấn. Cùng một chiếc máy mà có hai cách đi đường, nên khảo sát tuyến trước rồi hãy chọn cách tháo."
+   ],
+   "nguon": "4 + 6 × 2 + 2 × 2,8 = 21,6 tấn, theo tài liệu XGC75 của XCMG."
+  },
+  {
+   "loai": "goi",
+   "cau": "Đang tính dời cẩu xích sang bãi khác? Nhắn tải trọng cầu yếu nhất trên đường, cùng chia kiện cho vừa.",
+   "zalo": "Nhờ chia kiện chở"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số XGC75",
+   "ten": "XCMG XGC75",
+   "nhom": [
+    [
+     "NÂNG",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "75 tấn × 3,6 m"
+      ],
+      [
+       "Mô-men tải lớn nhất",
+       "286 t.m"
+      ],
+      [
+       "Cần chính",
+       "13–58 m, góc 30–80°"
+      ],
+      [
+       "Cần phụ cố định",
+       "7–19 m, lệch 10° hoặc 30°, tới khoảng 12 tấn"
+      ],
+      [
+       "Puly đơn đầu cần",
+       "6,5 tấn"
+      ],
+      [
+       "Tầm xa nhất",
+       "54 m, còn 1,1 tấn"
+      ]
+     ]
+    ],
+    [
+     "TỜI, QUAY, ĐI",
+     [
+      [
+       "Tời nâng, một đường cáp",
+       "128 m/phút"
+      ],
+      [
+       "Tời cần",
+       "70 m/phút"
+      ],
+      [
+       "Cáp tời chính / phụ",
+       "Ø20 mm, 240 m / 140 m"
+      ],
+      [
+       "Quay toa",
+       "2,4 vòng/phút"
+      ],
+      [
+       "Di chuyển, leo dốc",
+       "1,2–1,4 km/h tùy bản; 30%"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ",
+     [
+      [
+       "Máy tiêu chuẩn",
+       "Shanghai SC7H210, 155 kW, hoặc SC8H210, 153 kW, tùy đợt"
+      ],
+      [
+       "Chọn thêm",
+       "Weichai WP7, Cummins QSB6.7"
+      ],
+      [
+       "Thùng dầu / dầu thủy lực",
+       "400 / 400 lít"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG, CHUYÊN CHỞ",
+     [
+      [
+       "Cả máy, cần 13 m, móc 75 tấn",
+       "61 tấn"
+      ],
+      [
+       "Đối trọng",
+       "21,6 tấn, chín miếng"
+      ],
+      [
+       "Kiện nặng nhất",
+       "37 tấn, tháo bớt còn 22 tấn"
+      ],
+      [
+       "Cỡ kiện lớn nhất",
+       "12,7 × 3,4–3,5 × 3,4 m"
+      ],
+      [
+       "Áp lực nền trung bình",
+       "0,08 MPa"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Tài liệu XCMG XGC75, đối chiếu dữ liệu Lectura Specs. Động cơ và tốc độ khác nhau theo đợt máy: đọc tem."
+  },
+  {
+   "loai": "anh",
+   "h2": "Hình máy",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau_xich_75_tan_3_71ced81adec2491783958e6d8cb4f116.jpg",
+     "alt": "Cẩu xích XCMG XGC75 dựng cần trên bãi trống",
+     "h3": "Cần giàn từ 13 m",
+     "doan": [
+      "Cần gốc 13 m gồm chân và đầu. Muốn dài hơn thì chèn đốt giữa. Đốt nào cũng phải đúng chốt, đúng dây giằng theo sơ đồ của hãng."
+     ],
+     "chu_thich": "Ảnh minh họa"
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau_xich_75_tan_82853b1a3bc648109613f3e0dde9e534.jpg",
+     "alt": "Các máy cẩu xích XCMG xếp hàng, phía trước là mô hình",
+     "h3": "Cả dãy XGC dùng chung nhiều món",
+     "doan": [
+      "Theo XCMG, puly, tấm đối trọng, cụm tời dùng chung nền tảng nên dễ thay giữa các máy. Đội có nhiều cẩu XGC đỡ phải tích nhiều loại đồ."
+     ],
+     "chu_thich": "Ảnh minh họa"
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Cần phụ: bảy, mười, mười ba, mười sáu hay mười chín mét?",
+   "doan": [
+    "Cần phụ cố định ghép theo năm nấc như trên, lệch 10° hoặc 30° so với cần chính. Lệch ít thì với cao, lệch nhiều thì thò qua mái. Lắp cần phụ rồi thì tải tối đa quanh 12 tấn, dù máy là máy 75 tấn.",
+    "Có nút chuyển nhanh giữa móc chính và móc phụ, khỏi vào nhiều lớp menu. Nhưng bấm nút xong vẫn phải liếc màn hình xem mã cấu hình đã đổi chưa. Báo tải đọc nhầm cấu hình thì con số nào cũng sai."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "0,08 MPa nghĩa là gì khi đứng trên đất ruộng?",
+   "doan": [
+    "Là 8 tấn trên mỗi mét vuông dưới xích, lúc máy đứng cân. Đất ruộng khô trên mặt chỉ chịu được vài tấn mỗi mét vuông. Vì vậy phải có lớp đá, lớp cát rồi tới tấm thép hoặc tà vẹt.",
+    "Lúc treo hàng quay sang bên, phía xích gần hàng gánh dồn, có khi gấp đôi số trung bình. Nên kỹ sư tính nền theo ca nâng nặng nhất chứ không theo catalogue."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "XGC65, XGC75 hay XGC85?",
+   "ten": "Chọn theo việc",
+   "cot": [
+    "Việc của anh chị",
+    "Nên xem"
+   ],
+   "hang": [
+    [
+     "Hay đổi bãi, hàng vừa, muốn đỡ tháo xích",
+     "XGC65"
+    ],
+    [
+     "Cần 58 m, thêm cần phụ, bãi lắp hẹp",
+     "XGC75"
+    ],
+    [
+     "Hay đặt hàng nặng ở tầm 12 m",
+     "XGC85"
+    ],
+    [
+     "Hàng nhẹ, cọc cừ, nền mềm",
+     "XGC50"
+    ]
+   ],
+   "nguon": "Gợi ý nhanh. Chốt bằng bảng tải ở đúng tầm với, đúng cần."
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn số cần có trước khi tra bảng tải",
+   "cau": [
+    "Cân nặng hàng, cộng móc, xà, dây.",
+    "Khoảng cách từ tâm quay tới chỗ đặt.",
+    "Độ cao đáy hàng lúc đặt.",
+    "Chiều dài bãi để nằm cần ra ghép."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Lỗi thường gặp khi lắp cẩu xích",
+   "muc": [
+    "Dựng cần khi chưa lắp đủ đối trọng theo sách.",
+    "Chui dưới cần đang nằm để tháo chốt dưới.",
+    "Chốt không có khóa hãm, thay tạm bằng bu lông.",
+    "Ghép cần 58 m trên nền gồ ghề rồi kéo thẳng lên."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Các bài liên quan",
+   "link": [
+    [
+     "/products/cau-xich-65-tan-xgc65",
+     "Nhỏ hơn",
+     "XCMG XGC65"
+    ],
+    [
+     "/products/cau-xich-85-tan-xgc85",
+     "Lớn hơn",
+     "XCMG XGC85"
+    ],
+    [
+     "/products/can-cau-banh-xich-xgc50",
+     "Có bảng tải tra được",
+     "XCMG XGC50"
+    ],
+    [
+     "/products/can-xich-xcmg-xgc100a",
+     "Lên 100 tấn",
+     "XCMG XGC100A"
+    ],
+    [
+     "/collections/cau-xich",
+     "Cả nhóm",
+     "Cẩu bánh xích"
+    ],
+    [
+     "/blogs/news/phan-biet-cac-loai-cau-xcmg",
+     "Đọc hiểu mã máy",
+     "Cách đọc mã cẩu XCMG"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Tìm giá",
+     "Bảng giá cẩu XCMG"
+    ],
+    [
+     "https://drive.google.com/file/d/1X08_y7G_ZIQ1AH95UszDmp_PNgJ5OTpD/view?usp=sharing",
+     "Tài liệu của hãng",
+     "Catalogue XGC75"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi về cẩu xích XGC75",
+   "cau": [
+    [
+     "XGC75 nặng bao nhiêu tấn?",
+     "61 tấn với cần 13 m và móc 75 tấn."
+    ],
+    [
+     "Chở XGC75 cần mấy xe?",
+     "Thân máy một moóc, hai dải xích, đối trọng, cần chia thêm vài xe. Số xe tùy cách tháo và tải cầu trên đường."
+    ],
+    [
+     "Cao nhất tới đâu?",
+     "Cần chính 58 m. Muốn hơn thì lắp cần phụ tới 19 m, theo tổ hợp trong catalogue."
+    ],
+    [
+     "XGC75 và XGC75T có giống nhau không?",
+     "Không. XGC75 cần giàn ghép đốt. XGC75T cần ống lồng thụt thò, thiên về đổi độ dài nhanh."
+    ],
+    [
+     "Máy có tự lắp đối trọng được không?",
+     "Có kiểu tự lắp. Hỏi kỹ chiếc đang xem có đủ bộ phận đó không."
+    ],
+    [
+     "Vì sao chỗ ghi 286, chỗ ghi 290 t.m?",
+     "Hai đợt tài liệu của hãng. Làm biện pháp thì dùng bảng tải trong cabin, không dùng mô-men."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đem một ca nâng thật ra tính thử nhé?",
+   "phu": "Gửi ba con số: nặng, xa, cao. Chúng tôi cho biết nên xem XGC65, XGC75 hay XGC85.",
+   "ly_do": [
+    "Tra tài liệu hãng cho đúng cấu hình",
+    "Góp ý cách chia kiện, chọn tuyến",
+    "So các cỡ XGC cho cùng một ca",
+    "Đội ngũ trên 10 năm trong nghề xe chuyên dùng"
+   ],
+   "tags": "cẩu bánh xích 75 tấn | cẩu xích XGC75 | XCMG XGC75 | xe cần trục bánh xích | đối trọng cẩu xích",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
