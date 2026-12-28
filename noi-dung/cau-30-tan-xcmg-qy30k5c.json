@@ -1,0 +1,348 @@
+{
+ "url": "/products/cau-30-tan-xcmg-qy30k5c",
+ "type": "product",
+ "id": "1069313714",
+ "breadcrumb": [
+  [
+   "/collections/cau-lop",
+   "Cẩu bánh lốp"
+  ],
+  "Cẩu 30 tấn XCMG QY30K5C"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Máy 221 kW, chạy được 90 km/h, cần cơ sở khỏe 1.132 kN·m",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe_c_u_b_nh_l_p_30_t_n_qy30k5c__3__968a2668277348999cde12cc16ef3674.png",
+    "alt": "Cẩu XCMG QY30K5C nhìn chéo từ phía đầu"
+   },
+   "so": [
+    [
+     "30",
+     "tấn",
+     "Sức nâng lớn nhất"
+    ],
+    [
+     "42",
+     "m",
+     "Cần chính 5 đốt"
+    ],
+    [
+     "50,2",
+     "m",
+     "Cao nhất có cần phụ"
+    ],
+    [
+     "3,3",
+     "tỷ",
+     "Giá tham khảo 2027"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe cẩu XCMG QY30K5C 30 tấn</strong> đi trên khung 3 trục, cần chữ U 5 đốt dài 10,8 – 42 m và cần phụ 9 m. Đây là bản nghiêng về sức kéo: động cơ 221 kW, số sàn 9 cấp, mô-men cần gốc cao hơn người anh em QY30K5H.",
+    "Giá tham khảo khoảng 3,3 tỷ đồng, đổi theo cấu hình và đợt nhập. Ai cần cần dài thêm một mét và ra cần nhanh hơn thì đọc trang QY30K5H rồi so."
+   ],
+   "ten_hop": "Phù hợp nếu",
+   "hop": [
+    "Lắp dầm, khung thép ở tầm gần đến vừa",
+    "Hay chạy liên tỉnh, đường có đèo dốc",
+    "Đội đã quen hộp số tay nhiều cấp"
+   ],
+   "ten_khong": "Chưa phù hợp nếu",
+   "khong": [
+    "Phải dùng cần chính dài quá 42 m",
+    "Hàng nặng gần 30 tấn mà không áp sát được",
+    "Lối vào hẹp hơn thân xe 2,55 m cộng chỗ mở chân"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Ra hết cần, mô-men còn 63%; gắn cần phụ còn 43%",
+   "doan": [
+    "Mô-men tải là thước đo chung giữa sức nâng và tầm với. XCMG công bố ba mức cho QY30K5C:"
+   ],
+   "thanh": [
+    {
+     "so": 1132,
+     "nhan": "1.132 kN·m",
+     "chu": "cần cơ sở 10,8 m"
+    },
+    {
+     "so": 713,
+     "nhan": "713 kN·m",
+     "chu": "cần chính 42 m"
+    },
+    {
+     "so": 492,
+     "nhan": "492 kN·m",
+     "chu": "cần 42 m nối cần phụ 9 m"
+    }
+   ],
+   "sau": [
+    "713 chia 1.132 được 63%, 492 chia 1.132 được 43%. Cần càng dài thì càng phải tự gánh thép của chính nó, phần dành cho hàng ít đi.",
+    "Khi nhận việc trên cao, đừng lấy kinh nghiệm cẩu sát xe mà ước. Mở bảng tải theo đúng chiều dài cần sẽ dùng."
+   ],
+   "nguon": "Ba mức mô-men theo thông số XCMG QY30K5C. Tỷ lệ phần trăm là phép chia."
+  },
+  {
+   "loai": "chu",
+   "h2": "Móc cao 50,2 m nghĩa là gì ngoài công trường?",
+   "doan": [
+    "Riêng cần chính đưa móc lên 40,7 m, nối thêm 9 m cần phụ thì tới 50,2 m. Cần phụ lắp được ở ba góc 0, 15 và 30 độ: góc 0 đưa đi xa, góc lớn giúp đầu cần tránh mép mái.",
+    "Từ con số đó phải trừ chiều cao móc, chiều dài dây cáp buộc và bản thân cấu kiện. Một vì kèo treo bằng dây dài 4 m sẽ đặt thấp hơn đỉnh móc ít nhất chừng ấy. Vẽ mặt cắt trước, đỡ phải thuê thêm máy giữa chừng."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi chiều cao mái, chỗ xe đứng được và món nặng nhất. Chúng tôi xem QY30K5C hay K5H khớp hơn.",
+   "zalo": "Nhờ chọn giữa K5C và K5H"
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số kỹ thuật XCMG QY30K5C",
+   "ten": "Xe cẩu 30 tấn XCMG QY30K5C",
+   "nhom": [
+    [
+     "CẦN VÀ CƠ CẤU",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "30 tấn"
+      ],
+      [
+       "Cần chính",
+       "5 đốt chữ U, 10,8 – 42 m"
+      ],
+      [
+       "Cần phụ",
+       "9 m, góc 0° / 15° / 30°"
+      ],
+      [
+       "Chiều cao nâng",
+       "40,7 m cần chính, 50,2 m có cần phụ"
+      ],
+      [
+       "Mô-men cần gốc / dài nhất / thêm cần phụ",
+       "1.132 / 713 / 492 kN·m"
+      ],
+      [
+       "Tốc độ tời",
+       "từ 135 m/phút"
+      ],
+      [
+       "Nâng cần / ra hết cần",
+       "tối đa 38 giây / 100 giây"
+      ],
+      [
+       "Quay toa",
+       "360°, chỉnh tốc độ vô cấp, có còi"
+      ],
+      [
+       "Thủy lực",
+       "Bơm bánh răng, van cảm biến tải, dầu 600 lít"
+      ],
+      [
+       "Chân chống",
+       "4 chân chữ H và chân thứ 5, khóa hai chiều, phản lực tới 323 kN"
+      ]
+     ]
+    ],
+    [
+     "KHUNG XE",
+     [
+      [
+       "Động cơ",
+       "SC9DF300.1Q5, 6 xi lanh, 221 kW tại 2.200 v/ph"
+      ],
+      [
+       "Mô-men xoắn",
+       "1.250 Nm tại 1.400 v/ph"
+      ],
+      [
+       "Khí thải",
+       "Euro V"
+      ],
+      [
+       "Hộp số",
+       "FAST 9 cấp cơ khí, có đồng tốc"
+      ],
+      [
+       "Tốc độ / leo dốc",
+       "từ 90 km/h / 40%"
+      ],
+      [
+       "Thùng dầu",
+       "320 lít"
+      ],
+      [
+       "Phanh, lái",
+       "Phanh khí nén 2 mạch, phanh động cơ, lái trợ lực"
+      ],
+      [
+       "Dài × rộng × cao",
+       "12.850 × 2.550 × 3.480 mm"
+      ],
+      [
+       "Khối lượng, chia trục",
+       "33 tấn (7,4 / 12,8 / 12,8)"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Theo thông số XCMG công bố cho QY30K5C. Bản thực giao phải đối chiếu tem máy và tài liệu đi kèm."
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn xe từ ngang và từ sau",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe_c_u_b_nh_l_p_30_t_n_qy30k5c__5__134d836e66394f7cb079aa3e891be0a5.png",
+     "alt": "Cẩu 30 tấn QY30K5C nhìn ngang",
+     "h3": "Một trục trước, hai trục sau",
+     "doan": [
+      "Cả xe 33 tấn, hai trục sau mỗi trục nhận 12,8 tấn. Con số này dùng để xem cầu tạm, đường nội bộ và sàn hầm trên tuyến có chịu nổi không, trước khi cho xe vào."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe_c_u_b_nh_l_p_30_t_n_qy30k5c__4__d0951ddad2744bacbb50dd888c754994.png",
+     "alt": "Minh họa cẩu QY30K5C nhìn từ phía sau",
+     "h3": "Hai cabin, hai công việc",
+     "doan": [
+      "Cabin lái rộng cho 3 người, có giường nằm, điều hòa, kính điện. Cabin cẩu kính toàn cảnh, cần điều khiển gắn trên tay ghế, cửa trượt và bậc kéo, có gạt mưa trên nóc để nhìn móc lúc trời ướt."
+     ],
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Thiết bị giữ an toàn đi theo xe",
+   "the": [
+    [
+     "Bộ giới hạn mô-men",
+     "Theo dõi tải và tầm với, báo bằng đèn ba màu trước khi máy chạm giới hạn."
+    ],
+    [
+     "Chống cuốn cáp, giới hạn độ cao",
+     "Ngắt thao tác khi móc sắp đụng đầu cần hoặc cáp sắp nhả hết."
+    ],
+    [
+     "Đồng hồ đo gió",
+     "Đầu cần ở 40 m gió mạnh hơn dưới đất nhiều. Ngừng khi tới 14,1 m/giây."
+    ],
+    [
+     "Thăng bằng và giám sát tời",
+     "Nhìn bọt nước trước khi nâng, nhìn màn hình tời khi móc khuất tầm mắt."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu quyết định có nên lấy bản K5C",
+   "cau": [
+    "Phần lớn hàng nặng của anh chị nằm trong bao nhiêu mét tính từ tâm quay?",
+    "Có lần nào phải dùng cần chính dài hơn 42 m chưa?",
+    "Lái xe của đội thích số 9 cấp hay đã quen hộp 8 cấp?",
+    "Báo giá đã ghi riêng cần phụ, móc và thủ tục đăng kiểm chưa?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Trước khi nhấc mã đầu tiên",
+   "muc": [
+    "Chân chống chưa ra đủ mà vẫn tra bảng của chân mở hết.",
+    "Ước trọng lượng bằng mắt khi trên kiện hàng có sẵn tem.",
+    "Kéo lê hàng nằm xa bằng cáp xiên để khỏi dời xe.",
+    "Để thợ đứng trên mã hàng lúc đưa lên cao."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Đọc tiếp để so",
+   "link": [
+    [
+     "/products/xe-cau-xcmg-qy30k5h-30-tan",
+     "Cần 43 m, đối trọng 6,6 tấn",
+     "Xe cẩu 30 tấn QY30K5H"
+    ],
+    [
+     "/blogs/news/so-sanh-xcmg-qy30k5c-va-qy30k5h",
+     "Đặt hai bản cạnh nhau",
+     "So sánh QY30K5C và QY30K5H"
+    ],
+    [
+     "/products/cau-lop-25-tan-xcmg-qy25kc",
+     "Việc nhẹ hơn",
+     "Cẩu 25 tấn QY25KC"
+    ],
+    [
+     "/products/cau-lop-50-tan-xcmg",
+     "Hàng nặng hơn",
+     "Cẩu 50 tấn QY50KD"
+    ],
+    [
+     "/products/cau-30-tan-xcmg-xcr30h",
+     "Công trường dốc, lầy",
+     "Cẩu địa hình 30 tấn XCR30H"
+    ],
+    [
+     "/blogs/news/bang-gia-cau-xcmg",
+     "Giá các đời máy",
+     "Bảng giá cẩu XCMG"
+    ],
+    [
+     "/collections/cau-lop",
+     "Mọi cỡ",
+     "Danh mục cẩu bánh lốp"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi nhanh về QY30K5C",
+   "cau": [
+    [
+     "Giá QY30K5C bao nhiêu?",
+     "Mức tham khảo năm 2027 khoảng 3,3 tỷ đồng. Con số chốt tùy cấu hình và thời điểm, gọi 0918 666 480 để nhận báo giá."
+    ],
+    [
+     "30 tấn nâng ở tầm nào?",
+     "Chỉ khi hàng rất gần tâm quay và cần còn ngắn. Ra xa phải tra bảng tải, con số giảm nhanh."
+    ],
+    [
+     "Xe có chân chống thứ năm không?",
+     "Có, cùng bốn chân chữ H, khóa thủy lực hai chiều."
+    ],
+    [
+     "Khác K5H thế nào, nói ngắn?",
+     "K5C: cần 42 m, 221 kW, 9 số. K5H: cần 43 m, 213 kW, 8 số, ra hết cần nhanh hơn 40 giây."
+    ],
+    [
+     "Có hỗ trợ vay và giao xa không?",
+     "VietNhatCorp hỗ trợ hồ sơ vay ngân hàng, giao xe toàn quốc, đăng ký, đăng kiểm và kiểm định thiết bị nâng."
+    ],
+    [
+     "Sau bán hàng thì sao?",
+     "Đội kỹ thuật hỗ trợ vận hành và bảo trì. Điều khoản bảo hành ghi trong hợp đồng, đọc kỹ phần thủy lực và tời."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cần một chiếc 30 tấn chạy được đường dài?",
+   "phu": "Cho chúng tôi biết tuyến đường và loại việc. Hai bản K5C, K5H sẽ được đặt cạnh nhau bằng số.",
+   "ly_do": [
+    "So hai bản 30 tấn theo đúng việc đang làm",
+    "Tra bảng tải theo tầm với trước khi nói giá",
+    "Ghi rõ cấu hình trong báo giá",
+    "Hỗ trợ kỹ thuật vận hành sau khi nhận xe"
+   ],
+   "tags": "xe cẩu XCMG QY30K5C 30 tấn | QY30K5C | cẩu 30 tấn cần 42 m | giá cẩu 30 tấn XCMG",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
