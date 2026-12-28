@@ -108,3 +108,9 @@ Chủ web đã chốt ngày 28/12/2026: số trong bài cũ khác catalogue hãn
 - Ảnh có số tạm vẫn dùng được, ưu tiên ảnh không thấy số nếu có lựa chọn.
 - Ảnh AI hoặc ghép nền: dùng được, ghi "Ảnh minh họa" trong ghi chú, không viết như ảnh xe thật.
 - Vẫn bỏ: ảnh in rõ tên, số điện thoại của công ty khác; ảnh sai loại xe hoặc sai mã cẩu; ảnh bảng số lệch với số trong bài; ảnh đọc được số khung hay giấy tờ. Ảnh bị bỏ thì ghi vào báo cáo: slug, link ảnh, lý do.
+
+## Nhật ký bàn giao (chủ web dặn 28/12/2026)
+
+- Xong mỗi lệnh hoặc mỗi lô: đọc lại `cong-cu/NHAT_KY.md`, thêm một mục mới ở trên cùng (giờ, yêu cầu, đã làm, kết quả kiểm tra, việc dở dang, việc chờ chủ web), chạy `python cong-cu/ban_giao.py <thư mục ra>`.
+- Phiên nào ghi được vào máy chủ web thì chép kết quả vào `H:\My Drive\Claude AGent`. Phiên chạy theo lịch không có quyền thư mục thì chỉ cần gộp nhật ký vào main.
+- Không ghi mật khẩu, token, khoá vào nhật ký.
