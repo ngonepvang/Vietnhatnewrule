@@ -1,0 +1,411 @@
+{
+ "url": "/products/dongfeng-l315-gan-cau-scs1516s-15-tan",
+ "type": "product",
+ "id": "1032838050",
+ "breadcrumb": [
+  [
+   "/collections/cau-soosan",
+   "Xe tải gắn cẩu Soosan"
+  ],
+  "Dongfeng L315 gắn SCS1516S"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu 15 tấn chạy hết bơm cần chừng 72 kW, máy 315 mã lực của L315 dư sức",
+   "so": [
+    [
+     "232",
+     "kW",
+     "Công suất máy Cummins"
+    ],
+    [
+     "15",
+     "tấn",
+     "Sức nâng ở tầm 2 m"
+    ],
+    [
+     "25",
+     "m",
+     "Tầm với xa nhất"
+    ],
+    [
+     "3,5",
+     "tỷ",
+     "Giá tham khảo"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Có nên trả thêm tiền cho cabin mới không, khi xe mua về chủ yếu đứng một chỗ để cẩu? Nếu câu trả lời là không thì <strong>Dongfeng L315 cabin cũ gắn cẩu Soosan SCS1516S 15 tấn</strong> là chiếc nên xem đầu tiên. Cây cẩu giống hệt bản KL340, chỉ phần xe bên dưới giản dị hơn.",
+    "Xe nền mã DFH1310A3, 8×4, cabin Thiên Long D901, máy Cummins ISL9.5-315E51A đạt Euro 5. Giá tham khảo 3,5 tỷ đồng, đổi theo quy cách thùng và thời điểm đặt."
+   ],
+   "ten_hop": "Mua là hợp",
+   "hop": [
+    "Nhận việc cẩu theo ca quanh tỉnh",
+    "Đội có thợ quen máy Cummins, cabin D901",
+    "Muốn giữ vốn lại để quay vòng"
+   ],
+   "ten_khong": "Đừng cố nếu",
+   "khong": [
+    "Tài xế ngủ trên xe nhiều đêm mỗi tuần",
+    "Công trình đòi xe đời mới",
+    "Cả năm không có kiện nào trên 10 tấn"
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Cabin cũ thiệt chỗ nào, lợi chỗ nào",
+   "doan": [
+    "Thiệt trước: D901 ồn hơn và kém tiện nghi hơn cabin KL. Đi 30–40 km ra công trường rồi về thì chịu được, chạy Bắc – Nam liên tục thì tài xế sẽ than.",
+    "Lợi là đồ thay dễ tìm. Đèn, gương, cản của dòng Thiên Long cũ nhiều nơi có, thợ tỉnh đã quen tháo lắp. Xe cẩu nằm xưởng một ngày là mất tiền một ca, nên chuyện này đáng tính.",
+    "Khi xem xe, mở cabin kiểm ty chống, gioăng cửa, điều hòa. Đó là những chỗ xe đời này hay phải sửa vặt."
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Lúc đứng cẩu, máy mới dùng chưa tới một phần ba sức",
+   "doan": [
+    "Nhiều người ngại 315 HP yếu, sợ cẩu ì. Thử tính công suất mà bơm cẩu đòi khi chạy hết cả lưu lượng lẫn áp suất rồi đặt cạnh sức máy:"
+   ],
+   "thanh": [
+    {
+     "so": 251,
+     "nhan": "251 kW",
+     "chu": "máy KL340, bản 340 HP"
+    },
+    {
+     "so": 232,
+     "nhan": "232 kW",
+     "chu": "máy L315, bản 315 HP"
+    },
+    {
+     "so": 72,
+     "nhan": "khoảng 72 kW",
+     "chu": "bơm đôi của SCS1516S ở mức cao nhất"
+    }
+   ],
+   "sau": [
+    "Hai máy cùng dung tích 9,46 lít và bơm chỉ cần một phần nhỏ. Vậy 25 mã lực chênh nhau có ích lúc kéo 30 tấn lên dốc, còn khi cẩu đang làm việc thì khó nhận ra.",
+    "Cẩu chậm hay giật thường do dầu, lọc hoặc bơm. Kiểm ba thứ đó trước khi đổ cho máy."
+   ],
+   "nguon": "Ước lượng của chúng tôi: 200 lít/phút × 220 kgf/cm² ≈ 72 kW, chưa tính hao hụt. Máy nổ ở vòng thấp không ra đủ công suất đỉnh, nên hình này để so tương đối."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Ra hết cần, sức nâng còn một phần mười",
+   "doan": "Khách gọi hay hỏi gọn: “Cẩu 15 tấn phải không?”. Trả lời đúng phải kèm khoảng cách. Cột cuối cho biết còn bao nhiêu phần so với lúc đứng sát xe.",
+   "ten": "Bảng tải SCS1516S trên xe L315",
+   "cot": [
+    "Tầm với",
+    "Tải cho phép",
+    "So với 2 m"
+   ],
+   "hang": [
+    [
+     "2,0 m",
+     "15.000 kg",
+     "100%"
+    ],
+    [
+     "6,0 m",
+     "7.870 kg",
+     "52%"
+    ],
+    [
+     "9,8 m",
+     "4.350 kg",
+     "29%"
+    ],
+    [
+     "13,6 m",
+     "2.880 kg",
+     "19%"
+    ],
+    [
+     "17,4 m",
+     "2.220 kg",
+     "15%"
+    ],
+    [
+     "21,2 m",
+     "1.790 kg",
+     "12%"
+    ],
+    [
+     "25,0 m",
+     "1.490 kg",
+     "10%"
+    ]
+   ],
+   "nguon": "Tải theo tầm với lấy từ bảng thông số SCS1516S công bố tại Việt Nam. Đây là sức của cẩu; lắp lên xe còn tùy nền xe, chân chống và hướng quay, khi làm việc theo bảng dán trên máy. Cột phần trăm do chúng tôi tính, làm tròn.",
+   "sau": "Dời xe vào gần từ 9,8 m xuống 6 m, cẩu nhấc thêm được hơn 3,5 tấn. Mất mười phút thu chân, đỗ lại thường rẻ hơn gọi thêm cẩu lớn."
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu xe L315 và cẩu Soosan 15 tấn",
+   "ten": "Dongfeng L315 (DFH1310A3) · SCS1516S TOP",
+   "nhom": [
+    [
+     "DONGFENG L315",
+     [
+      [
+       "Cabin",
+       "Thiên Long D901, đời cũ"
+      ],
+      [
+       "Công thức bánh",
+       "8×4, 4 trục"
+      ],
+      [
+       "Động cơ",
+       "Cummins ISL9.5-315E51A, Euro 5"
+      ],
+      [
+       "Dung tích",
+       "9.460 cm³"
+      ],
+      [
+       "Công suất",
+       "232 kW tại 1.900 vòng/phút, khoảng 315 PS"
+      ],
+      [
+       "Khoảng cách trục",
+       "1.850 + 5.150 + 1.350 mm"
+      ],
+      [
+       "Giá tham khảo",
+       "3,5 tỷ đồng"
+      ]
+     ]
+    ],
+    [
+     "SOOSAN SCS1516S TOP",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "15.000 kg ở tầm 2,0 m"
+      ],
+      [
+       "Mô-men nâng",
+       "47 tấn.m"
+      ],
+      [
+       "Tầm với",
+       "1,25 – 25,0 m"
+      ],
+      [
+       "Chiều cao",
+       "Móc lên 27,5 m, đầu cần 28,5 m"
+      ],
+      [
+       "Cần",
+       "Lục giác 6 đốt, thu 6,42 m, ra hết 25,42 m"
+      ],
+      [
+       "Ra cần / nâng cần",
+       "19 m trong 62 giây / 1° – 80° trong 34 giây"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 1,8 vòng/phút"
+      ],
+      [
+       "Tời",
+       "2 tốc độ, kéo đơn 2.500 kgf; móc 7 và 12 m/phút khi mắc 4 đường cáp"
+      ],
+      [
+       "Cáp",
+       "19×7 Grade C, Ø14 mm × 120 m, lực đứt 13.900 kgf"
+      ],
+      [
+       "Móc cẩu",
+       "Cụm 16.000 kgf, 3 ròng rọc, có khóa"
+      ],
+      [
+       "Chân chống trước / sau",
+       "2,49 – 6,54 m / 2,40 – 5,0 m, thủy lực"
+      ],
+      [
+       "Thủy lực",
+       "Bơm đôi 100 + 100 lít/phút, 220 kgf/cm², thùng dầu 250 lít"
+      ],
+      [
+       "Cẩu nặng",
+       "6.520 kg có chân sau, 5.920 kg chỉ có chân trước"
+      ],
+      [
+       "An toàn",
+       "Van giảm áp, van đối trọng kép, van một chiều ở chân đứng, phanh tời đa đĩa, khóa quay toa"
+      ],
+      [
+       "Lắp thêm",
+       "Cần phụ 3 m, tời phụ, giỏ nâng 2 người, điều khiển từ xa, bộ chống quá tải AML"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ xe Dongfeng DFH1310A3 tại VietNhatCorp và Spec Sheet Soosan SCS1516S TOP 27/09/2022.",
+   "sau": "Tải chở và kích thước thùng đọc trên giấy của chiếc xe sắp nhận. Để hình dung: cùng nền L315, bản gắn cẩu Dongyang 15 tấn chở 9.000 kg, bản gắn Kanglim 15 tấn chở 9.550 kg."
+  },
+  {
+   "loai": "goi",
+   "cau": "Đang cẩu thuê ở tỉnh nào, một tháng mấy ca? Nói qua, chúng tôi cho biết L315 đủ hay nên lên KL340.",
+   "zalo": "Hỏi về bản L315"
+  },
+  {
+   "loai": "chu",
+   "h2": "3,5 tỷ thì cần có sẵn bao nhiêu?",
+   "doan": [
+    "Ngân hàng cho vay 70–80% giá trị xe, trả trong tối đa 60 tháng. Với 3,5 tỷ, phần tự có rơi vào khoảng 700 triệu tới 1,05 tỷ đồng, chưa tính tiền ra biển, bảo hiểm và kiểm định cẩu.",
+    "Trước khi vay, lấy số ca chắc chắn có mỗi tháng nhân giá ca, trừ dầu và công thợ. Nếu số còn lại không đủ trả góp ở tháng ít việc nhất thì giảm mức vay hoặc hạ cỡ cẩu. Cùng xe nền này còn có <a href=\"/products/dongfeng-l315-gan-cau-scs1015ls-12-tan\" style=\"color:#1a3c6e;\">bản cẩu 12 tấn SCS1015LS</a>."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Việc hằng ngày của một chiếc L315 gắn cẩu",
+   "the": [
+    [
+     "Đi ca lẻ",
+     "Sáng nhấc tủ điện, chiều chuyển máy hàn. Mỗi điểm nhớ ghi giờ bắt đầu mở chân, không phải giờ xe tới cổng."
+    ],
+    [
+     "Hạ cọc, ống cống",
+     "Xe đứng dọc mép rãnh, đặt lần lượt từng cây. Giữ bánh cách mép rãnh ít nhất bằng độ sâu rãnh."
+    ],
+    [
+     "Đảo máy trong công trường",
+     "Máy lu, máy phát, đầm cóc đổi chỗ liên tục. Cẩu tại chỗ, khỏi gọi xe nâng đầu."
+    ],
+    [
+     "Trạm điện, cột thép",
+     "Cột đặt xa đường thì đo tầm trước. Quá 13,6 m là chỉ còn dưới 2,9 tấn."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Tự rà trước khi xuống tiền cho L315",
+   "cau": [
+    "Bao nhiêu phần trăm doanh thu tới từ giờ cẩu, bao nhiêu từ chở hàng?",
+    "Garage gần nhà đã từng sửa máy ISL9.5 chưa?",
+    "Tài xế có chấp nhận cabin D901 cho chuyến dài không?",
+    "Chủ công trình có yêu cầu năm sản xuất của xe không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Ba thói quen khiến xe xuống nhanh",
+   "muc": [
+    "Rú ga cao cho cẩu chạy nhanh. Bơm nóng, dầu loãng, gioăng chảy sớm.",
+    "Để cẩu 6,5 tấn đứng nghiêng khi đỗ qua đêm trên lề. Nhíp một bên sẽ xệ dần.",
+    "Bỏ qua lần xiết lại bu lông gông cẩu sau tuần chạy đầu tiên."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Giải đáp cho người chọn cabin cũ",
+   "cau": [
+    [
+     "Chọn L315 thì cẩu có yếu hơn bản KL340 không?",
+     "Không. Cả hai lắp SCS1516S TOP, cùng 47 tấn.m, cùng tầm 25 m."
+    ],
+    [
+     "Máy 315 HP có phải loại cũ hết đăng kiểm không?",
+     "Mã ISL9.5-315E51A đạt Euro 5. Niên hạn tính theo năm sản xuất của xe, hỏi rõ năm trước khi đặt."
+    ],
+    [
+     "Cáp 19×7 là gì?",
+     "Loại cáp nhiều lớp bện ngược nhau để bớt xoay, kiện lên cao đỡ quay vòng. Cáp Ø14 mm dài 120 m, lực đứt 13.900 kgf."
+    ],
+    [
+     "Sao cẩu có hai số cân nặng?",
+     "6.520 kg tính cả bộ chân sau, 5.920 kg khi chỉ có chân trước. Xe này dùng bản có chân sau."
+    ],
+    [
+     "Bao giờ thì nhận được xe?",
+     "Hồ sơ đăng ký, đăng kiểm mất 7–15 ngày làm việc. Thời gian chờ xe nền và cẩu tùy đợt, chúng tôi báo khi anh chị hỏi."
+    ],
+    [
+     "Có dạy thợ sử dụng cẩu không?",
+     "Có. Kỹ thuật hướng dẫn tại nơi nhận xe, gồm dùng tời hai tốc độ, đọc bảng tải và kê chân."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xe và bài nên xem cùng L315",
+   "link": [
+    [
+     "/products/dongfeng-kl340-gan-cau-scs1516s-15-tan",
+     "Lên cabin KL",
+     "Dongfeng KL340 gắn SCS1516S"
+    ],
+    [
+     "/products/dongfeng-l315-gan-cau-scs1015ls-12-tan",
+     "Xuống cẩu 12 tấn",
+     "Dongfeng L315 gắn SCS1015LS"
+    ],
+    [
+     "/products/faw-jh6-gan-cau-scs1516s-15-tan",
+     "Nền FAW, cùng cẩu",
+     "FAW JH6 gắn SCS1516S"
+    ],
+    [
+     "/blogs/news/cau-soosan-scs1516s-15-tan",
+     "Đi sâu vào cẩu",
+     "SCS1516S có gì"
+    ],
+    [
+     "/blogs/news/bang-gia-xe-tai-gan-cau-soosan",
+     "So mặt bằng giá",
+     "Bảng giá xe gắn cẩu Soosan"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Trước khi ra biển",
+     "Quy định đăng kiểm xe gắn cẩu"
+    ],
+    [
+     "/pages/cau-soosan",
+     "Hiểu hãng cẩu",
+     "Tổng quan cẩu Soosan"
+    ],
+    [
+     "/pages/xe-tai-gan-cau-15-22-tan",
+     "Cả nhóm xe nặng",
+     "Phân khúc 15–22 tấn"
+    ],
+    [
+     "/collections/cau-soosan",
+     "Các xe nền khác",
+     "Xe tải gắn cẩu Soosan"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-soosan-va-hyundai-everdigm",
+     "Đặt cạnh Everdigm",
+     "Soosan hay Hyundai Everdigm"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-soosan-va-kanglim",
+     "Đặt cạnh Kanglim",
+     "Soosan hay Kanglim"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-15-tan-everdigm-kanglim-dy-soosan",
+     "Bốn cây cẩu 15 tấn",
+     "Cẩu 15 tấn hãng nào hợp"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cẩu là chính, chạy là phụ?",
+   "phu": "Cho biết số ca mỗi tháng và quãng đường xa nhất, chúng tôi nói rõ nên giữ L315 hay đổi xe nền.",
+   "tags": "Dongfeng L315 gắn cẩu Soosan SCS1516S | Dongfeng L315 cabin cũ | Soosan SCS1516S | xe tải gắn cẩu Soosan",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

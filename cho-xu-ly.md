@@ -59,6 +59,7 @@
 - Hino FC9JLTC gắn TM-ZE304: khối lượng toàn bộ, trục cơ sở. Hyundai EX8L gắn TM-ZE304: giấy xe (tổng tải, hàng, thùng, dung tích máy 2.891 cm³). JAC N750 gắn SPK8500B: kích thước thùng, hàng được chở. Isuzu FVZ gắn PK18500: bản C hay D, giấy ghi 24 hay 25 tấn.
 - Kanglim: Chenglong M3 gắn KS1256G-II cần tự trọng đúng (hồ sơ 11.305 kg cộng 4.800 kg vượt 16 tấn); Chenglong LZ1340 gắn KS5206 cần tự trọng, tải, thùng; Dongfeng B180 gắn KS1056 cần tải, thùng; UD CGE 350 cần ảnh đúng xe.
 - Giá HOWO TX350 (3,14 tỷ) và Dongfeng DFH1310A3 gắn KS3105 (3,11 tỷ) đang ghi đã gồm VAT 8%: rà lại mức thuế suất VAT áp dụng từ 01/01/2027.
+- Soosan SCS1516S: chưa có bảng tải của hãng (đang lấy từ hai trang bán hàng). KL340, L315, LZ1340: giấy chứng nhận. Hino FL8JW: tự trọng. Giá 3 tỷ của Hino FL8JW, UD CGE350 cao hơn khung 2,25–2,85 tỷ trên /pages/cau-soosan: xác nhận.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
@@ -69,6 +70,7 @@
 - `/products/xe-phun-nuoc-rua-duong-howo-12-5-khoi`: áp suất bơm 8 MPa và 1.880 vòng/phút vô lý; ghi hai mã máy WP10.350E53 và D10.34-50; tự trọng + tải = 23.850 kg, tổng tải 24.000 kg.
 - Bài pháp lý và các trang xe chữa cháy khác: nhiều chỗ ghi kê khai lưu thông (Mẫu PC24) bắt buộc từ 15/9/2026. Khoản 2 Điều 41 Nghị định 347/2026 cho phần này hiệu lực theo mốc khác. Rà lại khi viết.
 - Các trang khác dùng PK18500: rà số 2.117 kg và 4 đốt (bản với 14,6 m nặng 2.490 kg, 5 đốt). Trang TM-ZE306MH ghi cần ngũ giác, hãng ghi thất giác.
+- Soosan: `mrtu-v6.2` và blog SCS1516S ghi móc 28,5 m (đúng 27,5 m; 28,5 m là đầu cần), 200 kgf/cm², thùng dầu 200 lít (Spec Sheet 220 và 250). Hino FM8JW8A, Isuzu FVM gắn SCS746L còn ghi 8.500 kg (đúng 8.000). Blog SCS746L và /pages/cau-soosan nhắc xe N270 đã 301.
 - `/blogs/news/cau-kanglim-ks2825-12-tan`: UD ghi chở 10.500 kg, thùng 8,0 m (đúng 9.400 kg, 7,1 m), số L315, Chenglong, 5 chân cũng lệch; lặp mục lục, lặp khối chốt; tác giả Hải.
 - `/blogs/news/cau-kanglim-15-tan-ks5206`: dòng Hyundai HD320 link nhầm sang Chenglong LZ1340; tác giả Vietnhat. `/blogs/news/kanglim-ks1256g-ii-6-tan`: tác giả Hải.
 - `/blogs/news/cau-hyundai-everdigm-5-tan-hlc-5014`: tác giả còn là Hải, lộ câu nháp DỰ ÁN THỰC TẾ, có đường dẫn trong dấu backtick, hai khối chốt.
