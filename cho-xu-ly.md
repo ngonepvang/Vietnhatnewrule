@@ -152,3 +152,6 @@ Cần chủ web xử lý, nhóm mâm quay (28/12):
 
 Lượt sau làm sớm:
 - /blogs/news/chi-phi-thay-mam-quay-toa-may-xuc: khối cuối nói về cẩu, lạc chủ đề; chu kỳ bơm mỡ lệch với bài quy trình.
+
+- Xe rác điện 3 khối nâng sau: lòng thùng bài cũ (2.400×1.300×1.200 mm) nhân ra 3,7 m³, không khớp 3 m³, đã bỏ. Cần catalogue.
+- Xe rác điện 400L: thùng rộng 840 mm bằng cả thân xe, kiểm lại số.

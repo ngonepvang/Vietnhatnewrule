@@ -1,0 +1,327 @@
+{
+ "url": "/products/xe-thu-gom-rac-thong-minh-2-5-khoi",
+ "type": "product",
+ "id": "1078303840",
+ "breadcrumb": [
+  [
+   "/collections/xe-thu-gom-rac-dien",
+   "Xe thu gom rác điện"
+  ],
+  "Xe thu gom rác thông minh 2.5m³"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Người lái ngồi trong cabin kín, thùng 2,5 khối tự nâng đổ bằng một nút",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-thu-gom-rac-thong-minh-2-5-khoi-mingma_4f9ba97c0d9c44ab996de6a724e5979a.jpg",
+    "alt": "Xe thu gom rác thông minh 2.5m3 Mingma cabin kín, thùng trắng nhìn ngang"
+   },
+   "so": [
+    [
+     "2,5",
+     "m³",
+     "Dung tích thùng"
+    ],
+    [
+     "1.200",
+     "kg",
+     "Tải định mức"
+    ],
+    [
+     "2.200",
+     "W",
+     "Động cơ, pin 72V"
+    ],
+    [
+     "80",
+     "km",
+     "Trở lên mỗi lần sạc"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Xe thu gom rác thông minh 2.5m³ Mingma</strong> là xe điện có cabin dập liền, gạt mưa điện và camera lùi. Có hai bản: tiêu chuẩn và nâng bên, bản nâng bên thêm tùy chọn điều khiển từ xa."
+   ],
+   "ten_hop": "Hợp với",
+   "hop": [
+    "Khu đô thị mới, khu công nghiệp có đường nội bộ",
+    "Tổ gom phải làm cả hôm mưa",
+    "Tuyến dài vài chục cây số mỗi ngày"
+   ],
+   "ten_khong": "Không hợp khi",
+   "khong": [
+    "Ngõ hẹp dưới 1,6 m",
+    "Trần hầm, cổng thấp dưới 2,1 m",
+    "Mỗi chuyến nặng quá 1,2 tấn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đầy thùng mà chưa quá tải, nếu rác nhẹ hơn 480 kg mỗi khối",
+   "doan": [
+    "1.200 kg chia cho 2,5 khối ra 480 kg một khối. Rác của anh chị nặng hơn hay nhẹ hơn mức đó?"
+   ],
+   "thanh": [
+    {
+     "so": 625,
+     "nhan": "khoảng 625 kg",
+     "chu": "thùng đầy rác nhẹ, 250 kg/m³"
+    },
+    {
+     "so": 1125,
+     "nhan": "khoảng 1.125 kg",
+     "chu": "thùng đầy rác nặng, 450 kg/m³"
+    },
+    {
+     "so": 1200,
+     "nhan": "1.200 kg",
+     "chu": "mức xe được chở"
+    },
+    {
+     "so": 1500,
+     "nhan": "khoảng 1.500 kg",
+     "chu": "thùng đầy rác chợ ướt, 600 kg/m³"
+    }
+   ],
+   "sau": [
+    "Rác nhà dân, rác văn phòng cứ chất đầy. Rác chợ, vỏ hoa quả, bùn cống thì dừng ở khoảng bốn phần năm thùng. Đó là chỗ nên dặn lái xe ngay ngày nhận."
+   ],
+   "nguon": "Khối lượng riêng của rác là ước lượng thường gặp, rác thực tế ở từng nơi khác nhau."
+  },
+  {
+   "loai": "anh",
+   "h2": "Nắp hông, cửa đuôi và ben",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-thu-gom-rac-2-5-khoi-mo-cua-canh_ea59b71462a44838961d9b451db4c87d.jpg",
+     "alt": "Xe 2.5m3 mở nắp hông và cửa đuôi",
+     "h3": "Mở hông để bỏ rác, mở đuôi để rửa",
+     "doan": "Nắp cong lật lên cho công nhân bỏ túi rác từ bên cạnh. Cửa đuôi mở riêng, xúc tay hay xịt rửa sâu trong lòng thùng đều được."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-thu-gom-rac-2-5-khoi-nang-ben-tu-do_d76f5bfb93904e63a1b006bb10cde0fa.jpg",
+     "alt": "Xe thu gom rác 2.5m3 đang nâng ben",
+     "h3": "Đổ ben ngay từ buồng lái",
+     "doan": "Một nút cho cả nâng, đổ và hạ. Trước khi bấm nhìn lên đầu: dây điện, mái trạm trung chuyển, cành cây."
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Số đo và truyền động bản 2.5 khối",
+   "ten": "Mingma thu gom rác thông minh 2.5m³",
+   "nhom": [
+    [
+     "THÂN XE, THÙNG",
+     [
+      [
+       "Phủ bì (D × R × C)",
+       "3.500 × 1.400 × 2.000 mm"
+      ],
+      [
+       "Lòng thùng",
+       "1.900 × 1.200 × 1.300 mm"
+      ],
+      [
+       "Dung tích",
+       "2,5 m³"
+      ],
+      [
+       "Tải định mức",
+       "1.200 kg"
+      ],
+      [
+       "Đáy thùng",
+       "Hàn liền, cửa sau có gioăng nhiều lớp"
+      ]
+     ]
+    ],
+    [
+     "ĐIỆN, GẦM",
+     [
+      [
+       "Động cơ",
+       "2.200 W, 6 pha, không chổi than; tùy chọn 3.000 W"
+      ],
+      [
+       "Điều khiển",
+       "Datai 6 pha"
+      ],
+      [
+       "Pin",
+       "72 V"
+      ],
+      [
+       "Quãng đường",
+       "Từ 80 km mỗi lần sạc"
+      ],
+      [
+       "Lốp không săm",
+       "Trước 4.00-12, sau 4.50-12"
+      ],
+      [
+       "Cầu sau",
+       "Ống 60 toàn nổi, số nhanh và chậm"
+      ],
+      [
+       "Phanh",
+       "Tang trống dầu 220"
+      ],
+      [
+       "Trong cabin",
+       "Đồng hồ LCD có radio, Bluetooth, camera lùi"
+      ],
+      [
+       "Đèn",
+       "Pha LED thấu kính đôi, đèn hậu LED"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ và catalogue xe Mingma tại VietNhatCorp."
+  },
+  {
+   "loai": "goi",
+   "cau": "Nói loại rác và số chuyến một ngày, chúng tôi trả lời 2,5 khối đủ hay thiếu.",
+   "zalo": "Hỏi bản 2,5 khối"
+  },
+  {
+   "loai": "chu",
+   "h2": "Catalogue ghi leo dốc từ 25 độ, anh chị vẫn nên thử",
+   "doan": [
+    "Con số đó không ghi rõ đo ở tải nào. Nhà có dốc hầm thì đề nghị chạy thử đúng con dốc ấy, chở gần đủ tải, gạt số chậm.",
+    "Cửa thùng có gioăng và xe được thử phun nước khi xuất xưởng. Gioăng là đồ mòn. Nước rỉ ra đuôi thì kiểm tra gioăng và rác kẹt ở mép cửa trước."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Xe này làm ở đâu",
+   "the": [
+    [
+     "Khu đô thị mới",
+     "Chạy êm giữa các tòa nhà. Đo trần lối xuống hầm trước."
+    ],
+    [
+     "Khu công nghiệp",
+     "Gom nhiều xưởng trong một ngày, ít lo hết pin."
+    ],
+    [
+     "Bệnh viện",
+     "Rác sinh hoạt thông thường. Camera lùi đỡ cho người lái ở sân đông."
+    ],
+    [
+     "Điểm trung chuyển",
+     "Đổ ben rồi quay ra, không ai phải cào tay."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trả lời bốn câu rồi hãy chọn bản",
+   "cau": [
+    "Công nhân bỏ túi rác bằng tay hay cần cơ cấu nâng thùng bên hông?",
+    "Chỗ hẹp và chỗ thấp nhất của tuyến là bao nhiêu mét?",
+    "Một ngày đi tổng cộng mấy cây số?",
+    "Trạm đổ có đủ chiều cao cho thùng nâng lên không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Cabin kín không làm xe an toàn hơn nếu",
+   "muc": [
+    "Nâng thùng khi xe đỗ nghiêng ngang.",
+    "Chui tay vào dưới thùng đang nâng mà không chống đỡ.",
+    "Lùi chỉ nhìn camera, không để ý người đi bên hông.",
+    "Chở rác ướt đầy ắp rồi xuống dốc."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Lớn hơn hoặc gọn hơn",
+   "link": [
+    [
+     "/products/xe-thu-gom-rac-thong-minh-3-7-khoi",
+     "Cần thêm chỗ",
+     "Xe thu gom rác thông minh 3,7 khối"
+    ],
+    [
+     "/products/xe-thu-gom-rac-thong-minh-nang-sau-3-khoi",
+     "Đổ thùng ở đuôi",
+     "Xe 3 khối nâng sau"
+    ],
+    [
+     "/products/xe-thu-gom-rac-dien-2-tan-lithium-2-khoi",
+     "Xem thêm cỡ 2 khối",
+     "Xe rác điện 2 khối pin lithium"
+    ],
+    [
+     "/blogs/news/so-sanh-xe-thu-gom-rac-dien-va-xang-nen-mua-gi-2026",
+     "Tiền chạy xe",
+     "So xe rác điện với xe xăng"
+    ],
+    [
+     "/blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong",
+     "Biển số",
+     "Xe điện thu gom rác có cần đăng ký không"
+    ],
+    [
+     "/pages/xe-dien-3-banh",
+     "Đọc thêm",
+     "Xe điện 3 bánh Mingma"
+    ],
+    [
+     "/collections/xe-thu-gom-rac-dien",
+     "Xem cả nhóm",
+     "Danh mục xe thu gom rác điện"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Khách hỏi về bản 2.5m³",
+   "cau": [
+    [
+     "Bản nâng bên khác bản thường chỗ nào?",
+     "Cùng cỡ xe. Bản nâng bên có thêm tay nâng thùng ở hông và được chọn điều khiển từ xa."
+    ],
+    [
+     "Có nên lấy động cơ 3.000 W?",
+     "Tuyến bằng thì 2.200 W đủ dùng. Có dốc hầm dài, chở nặng cả ngày thì hỏi giá bản 3.000 W."
+    ],
+    [
+     "Cabin có điều hòa không?",
+     "Hồ sơ không ghi điều hòa. Trang bị có gạt mưa điện, radio, Bluetooth, camera lùi."
+    ],
+    [
+     "Xe chạy đường phường được không?",
+     "Sân và đường riêng của khu thì chạy không cần biển. Ra đường dân sinh, xe phải nằm trong phương án gom rác mà địa phương duyệt, nên làm việc với phường, xã trước rồi hãy mua."
+    ],
+    [
+     "80 km là chở nặng hay chạy không?",
+     "Hồ sơ chỉ ghi từ 80 km. Chở nặng, leo dốc, nâng ben nhiều lần thì quãng đường ngắn lại, đừng xếp tuyến sát mức."
+    ],
+    [
+     "Bảo hành và giá?",
+     "Toàn xe 12 tháng, pin lithium 24 tháng theo chính sách Mingma. Giá báo theo bản, gọi 0918 666 480."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Rác của anh chị khô hay ướt?",
+   "phu": "Câu trả lời quyết định chất được đầy thùng hay không. Gửi một tấm ảnh điểm tập kết là đủ để bàn.",
+   "ly_do": [
+    "Hai bản: tiêu chuẩn và nâng bên",
+    "Đủ CO/CQ, hồ sơ cho đấu thầu vệ sinh",
+    "Đối chiếu tải theo loại rác",
+    "Hướng dẫn nâng đổ, sạc pin tận nơi",
+    "Bảo hành theo hãng, có phụ tùng"
+   ],
+   "tags": "xe thu gom rác thông minh 2.5m3 | xe rác điện có cabin | xe rác điện nâng bên | xe điện 72v | mingma",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
