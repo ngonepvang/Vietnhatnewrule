@@ -1,0 +1,412 @@
+{
+ "url": "/products/may-khoan-xi-mang-dat-sunward-swch650v-125m",
+ "type": "product",
+ "id": "1071948041",
+ "breadcrumb": [
+  [
+   "/collections/may-khoan-sunward-thi-cong-coc-xi-mang-dat",
+   "Máy khoan cọc xi măng đất"
+  ],
+  "Sunward SWCH650V-125M"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Hai cần khoan, hai cọc xi măng đất đường kính 1,6 m trong một lần xuống mũi",
+   "so": [
+    [
+     "2",
+     "cọc",
+     "Làm cùng lúc"
+    ],
+    [
+     "1.600",
+     "mm",
+     "Đường kính mỗi cọc"
+    ],
+    [
+     "30",
+     "m",
+     "Sâu nhất"
+    ],
+    [
+     "50",
+     "tấn",
+     "Sức kéo nâng của giàn"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/khoan_xi_mang_dat_sunwardswch650v-125m_49680e09571c40aeba761abe9b153e87.jpg",
+    "alt": "Máy khoan cọc xi măng đất Sunward SWCH650V-125M màu xanh trên công trường, xích đã mở"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Máy khoan cọc xi măng đất Sunward SWCH650V-125M</strong> là giàn bánh xích dựng trụ cao 24–37 m. Lắp bộ đầu khoan 2 cần SWCDM-1602 vào, nó thành máy thi công cọc xi măng đất kiểu trộn sâu (CDM, DSM): khoan xuống, bơm vữa, quấy tại chỗ, rút lên còn lại hai cột đất đã cứng.",
+    "Phải nói rõ ngay một chuyện: SWCH650V là phần giàn, SWCDM-1602 là phần đầu khoan. Hỏi giá thì hỏi cả bộ, kèm bơm vữa và nguồn điện, chứ một mình cái giàn chưa làm ra được mét cọc nào."
+   ],
+   "ten_hop": "Máy này sinh ra để",
+   "hop": [
+    "Gia cố nền khu công nghiệp, đường đầu cầu, bãi container trên đất yếu",
+    "Tường chắn nước, tường vây tầng hầm bằng cọc trộn sâu",
+    "Khối lượng lớn, chủ đầu tư đòi tiến độ",
+    "Cọc to 1,6 m, sâu tới 30 m"
+   ],
+   "ten_khong": "Nên chọn cách khác nếu",
+   "khong": [
+    "Tổng khối lượng chỉ vài trăm mét cọc",
+    "Mặt bằng hẹp, không có chỗ dựng trụ cao hơn 24 m",
+    "Đất có đá mồ côi, móng cũ chưa bóc",
+    "Không kéo được điện 380 V hay máy phát đủ lớn"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Một lần xuống mũi, trộn xong chừng 120 m³ đất",
+   "doan": [
+    "Lấy cọc sâu hết cỡ 30 m, tính thể tích đất được trộn sau mỗi lần mũi đi xuống rồi rút lên. Máy hai cần đường kính 1,6 m so với kiểu cọc nhỏ hay gặp:"
+   ],
+   "thanh": [
+    {
+     "so": 120.6,
+     "nhan": "Hai cọc 1,6 m, máy này",
+     "chu": "khoảng 120 m³"
+    },
+    {
+     "so": 60.3,
+     "nhan": "Một cọc 1,6 m",
+     "chu": "khoảng 60 m³"
+    },
+    {
+     "so": 30.2,
+     "nhan": "Hai cọc 0,8 m",
+     "chu": "khoảng 30 m³"
+    }
+   ],
+   "sau": [
+    "Đường kính gấp đôi thì thể tích gấp bốn. Đó là lý do cọc to đang được dùng nhiều ở các gói nền lớn: số lần dời máy, căn tim, chờ rút cần giảm hẳn.",
+    "Mặt kia của con số ấy là vữa. Trộn 120 m³ đất với 250 kg xi măng mỗi khối là khoảng 30 tấn xi măng cho một cặp cọc. Trạm trộn và silo phải theo kịp máy, không thì giàn đứng chờ."
+   ],
+   "nguon": "Thể tích = số cọc × 3,14 × bán kính² × 30 m. Mức 250 kg/m³ là ví dụ để hình dung, cấp phối thật do thí nghiệm quyết định."
+  },
+  {
+   "loai": "goi",
+   "cau": "Có bản vẽ lưới cọc và chiều sâu chưa? Gửi qua, chúng tôi tính số lần xuống mũi và công suất điện cần có.",
+   "zalo": "Gửi bản vẽ lưới cọc"
+  },
+  {
+   "loai": "luoi",
+   "h2": "Giàn SWCH650V và đầu khoan SWCDM-1602, phần nào lo việc gì",
+   "ten": "Hai nửa của một bộ máy",
+   "cot": [
+    "Hạng mục",
+    "Giàn SWCH650V-125M",
+    "Đầu khoan SWCDM-1602"
+   ],
+   "hang": [
+    [
+     "Việc chính",
+     "Đi lại, giữ trụ thẳng, nâng hạ",
+     "Quay cần, trộn đất với vữa"
+    ],
+    [
+     "Nguồn sức",
+     "Diesel Cummins QSB7, 150 kW",
+     "Điện 380 V / 50 Hz, 2 × 90 kW"
+    ],
+    [
+     "Khối lượng",
+     "Khoảng 100 tấn",
+     "Khoảng 24 tấn"
+    ],
+    [
+     "Ray trượt",
+     "Ø102 × 600 mm",
+     "Ø102 × 600 mm"
+    ],
+    [
+     "Điều khiển",
+     "Thủy lực",
+     "Điện, biến tần"
+    ]
+   ],
+   "nguon": "Theo hồ sơ hai thiết bị của Sunward tại VietNhatCorp.",
+   "sau": [
+    "Hai ray trùng cỡ Ø102 × 600 mm nên đầu khoan lắp thẳng vào trụ, không phải chế bộ gá. Mua đầu khoan hãng khác thì đo lại chỗ này trước tiên."
+   ]
+  },
+  {
+   "loai": "anh",
+   "h2": "Vài góc máy",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/khoan_xi_mang_dat_sunwardswch650v-125m_1_09b7bdf53e5842cc979ed1cd3d1a712d.jpg",
+     "alt": "Giàn Sunward SWCH650V-125M nhìn ngang, khung chữ A dựng phía sau thân máy",
+     "h3": "Thân giàn và khung chữ A",
+     "doan": [
+      "Khung chữ A phía sau giữ dây chằng trụ. Trụ thẳng hay nghiêng, cọc sẽ thẳng hay nghiêng theo. Trước mỗi ca, thợ dọi lại trụ theo hai phương rồi mới cho khoan."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/khoan_xi_mang_dat_sunwardswch650v-125m_3_419f10e02b804365bd3205447d640f0a.jpg",
+     "alt": "Thân giàn Sunward SWCH650V-125M nằm trên moóc lùn khi vận chuyển",
+     "h3": "Lên moóc phải tháo rời",
+     "doan": [
+      "Trụ, đối trọng 15 tấn và đầu khoan đi riêng. Riêng thân giàn đã là hàng quá khổ, quá tải, nên lo giấy phép và khảo sát cầu trên đường trước cả chục ngày."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0001-1k-vietnhatcorp__4__bd477f9126504610b4394fb49b349c43.jpg",
+     "alt": "Giàn khoan dựng trụ cao giữa công trường",
+     "h3": "Khi trụ đã dựng",
+     "doan": [
+      "Trụ cao tới 37 m thì gió là chuyện phải nghĩ tới mỗi sáng. Hỏi giới hạn gió trong sách máy và hạ trụ khi có dông."
+     ],
+     "chu_thich": "Ảnh minh họa"
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng thông số SWCH650V-125M và bộ đầu khoan hai cần",
+   "ten": "Sunward SWCH650V-125M + SWCDM-1602",
+   "nhom": [
+    [
+     "PHẦN CỌC LÀM RA",
+     [
+      [
+       "Số cọc mỗi lần",
+       "2 cọc"
+      ],
+      [
+       "Đường kính cọc",
+       "1.600 mm"
+      ],
+      [
+       "Khoảng cách tâm hai cọc",
+       "2.200 mm, chỉnh được"
+      ],
+      [
+       "Chiều sâu khoan lớn nhất",
+       "30 m"
+      ]
+     ]
+    ],
+    [
+     "ĐẦU KHOAN SWCDM-1602",
+     [
+      [
+       "Động cơ điện",
+       "2 × 90 kW, tổng 180 kW, biến tần"
+      ],
+      [
+       "Nguồn điện",
+       "380 V / 50 Hz, cấp từ ngoài"
+      ],
+      [
+       "Mô-men xoắn mỗi cần",
+       "48 kN.m"
+      ],
+      [
+       "Vòng quay định mức",
+       "16 vòng/phút"
+      ],
+      [
+       "Khối lượng",
+       "Khoảng 24 tấn"
+      ]
+     ]
+    ],
+    [
+     "GIÀN SWCH650V-125M",
+     [
+      [
+       "Động cơ",
+       "Cummins QSB7, 150 kW"
+      ],
+      [
+       "Trụ",
+       "Cao 24–37 m, ống Ø720 mm"
+      ],
+      [
+       "Sức kéo nâng lớn nhất",
+       "50 tấn"
+      ],
+      [
+       "Tời chính",
+       "Cáp Ø20 mm, kéo đơn 10 tấn, 36 m/phút"
+      ],
+      [
+       "Đối trọng",
+       "15 tấn"
+      ],
+      [
+       "Khối lượng giàn",
+       "Khoảng 100 tấn, chưa kể thiết bị lắp thêm"
+      ],
+      [
+       "Khối lượng cho phép cả bộ",
+       "128 tấn"
+      ],
+      [
+       "Áp lực lên nền",
+       "160 kPa, diện tích tiếp đất 7,84 m²"
+      ],
+      [
+       "Tốc độ di chuyển",
+       "0,6–1,0 km/h"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Theo hồ sơ Sunward tại VietNhatCorp. Bản máy bàn giao có thể khác về chiều cao trụ, đối trọng: lấy theo phụ lục hợp đồng."
+  },
+  {
+   "loai": "chu",
+   "h2": "Hai cọc cách nhau 2,2 m: có dính vào nhau không?",
+   "doan": [
+    "Không. Cọc rộng 1,6 m, tâm cách tâm 2,2 m, giữa hai mép còn hở 60 cm. Lưới cọc rời kiểu này dùng để đỡ nền đường, nền nhà xưởng.",
+    "Làm tường chắn nước thì các cọc phải cắn mép lên nhau. Khi đó hoặc chỉnh khoảng cách tâm, hoặc khoan lượt sau chèn vào khe lượt trước. Thiết kế vẽ kiểu nào thì nói trước khi đặt máy, vì khoảng cách tâm chỉnh được nhưng không phải muốn bao nhiêu cũng được."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Điện 180 kW: chỗ hay bị quên",
+   "doan": [
+    "Diesel chỉ nuôi phần giàn. Đầu khoan ăn điện ngoài, hai động cơ cộng lại 180 kW, chưa tính bơm vữa, trạm trộn, đèn. Kéo điện lưới không kịp thì phải có máy phát, và cỡ máy phát do thợ điện tính theo tổng phụ tải thật.",
+    "Bù lại, động cơ điện có biến tần giữ mô-men đều khi gặp lớp đất cứng xen kẽ, và tại miệng cọc đỡ ồn, đỡ khói hơn đầu khoan chạy dầu."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "128 tấn đứng trên nền đất yếu thì sao cho khỏi lún?",
+   "doan": [
+    "160 kPa là khoảng 16 tấn trên mỗi mét vuông dưới xích, tính trung bình. Nền ruộng mới san chịu được mức đó hay không phải để kỹ sư xem số liệu khảo sát. Thường người ta trải lớp cát, đá rồi lót tấm thép dày, đi tới đâu lót tới đó.",
+    "Sức kéo 50 tấn gấp hơn hai lần đầu khoan 24 tấn. Phần dư ấy cần khi rút cần khoan đang ngậm trong đất đã trộn vữa. Mất điện giữa chừng mà để vữa đông thì rút lên rất khổ, nên máy phát dự phòng không phải món xa xỉ."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Khách đang dùng loại máy này vào đâu",
+   "the": [
+    [
+     "Nền nhà xưởng, bãi hàng",
+     "Lưới cọc rời dưới sàn, chia bớt tải cho lớp bùn. Khối lượng hàng chục nghìn mét, hợp máy hai cần."
+    ],
+    [
+     "Đường đầu cầu",
+     "Chỗ nền đường gặp mố cầu hay lún lệch. Cọc xi măng đất làm chuyển tiếp độ cứng."
+    ],
+    [
+     "Hố đào, tầng hầm",
+     "Cọc cắn mép thành tường ngăn nước, có khi cắm thêm thép hình vào lúc vữa còn ướt."
+    ],
+    [
+     "Cảng, kè ven sông",
+     "Đất bùn dày, trộn sâu tới lớp chịu lực. Để ý nước ngầm chảy có thể cuốn vữa."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Trước khi hỏi giá, chuẩn bị bốn thứ",
+   "cau": [
+    "Hồ sơ khoan khảo sát địa chất, nhất là chiều dày lớp bùn và độ sâu lớp cứng.",
+    "Đường kính, chiều sâu, khoảng cách và tổng số mét cọc.",
+    "Công trường có điện 380 V công suất bao nhiêu, đường vào chịu mấy tấn?",
+    "Cần mua cả trạm trộn, bơm vữa, máy phát hay đã có sẵn?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Những lỗi làm hỏng cọc",
+   "muc": [
+    "Rút cần nhanh hơn tốc độ bơm vữa. Cọc sẽ có đoạn rỗng xi măng.",
+    "Bỏ qua cọc thử. Phải khoan lấy lõi, nén mẫu rồi mới chốt lượng xi măng và vòng quay.",
+    "Cho máy đi khi trụ còn dựng cao mà nền chưa lót.",
+    "Khoan tiếp khi thiết bị ghi độ sâu, lưu lượng vữa bị hỏng. Không có nhật ký thì khó nghiệm thu."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem thêm máy và công nghệ",
+   "link": [
+    [
+     "/collections/may-khoan-sunward-thi-cong-coc-xi-mang-dat",
+     "Xem cả nhóm",
+     "Máy khoan cọc xi măng đất"
+    ],
+    [
+     "/blogs/news/cong-nghe-khoan-xi-mang-dat-giai-phap-thiet-bi-sunward-tai-viet-nam",
+     "Đọc về công nghệ",
+     "Cọc xi măng đất CDM, DSM là gì"
+    ],
+    [
+     "/products/may-khoan-xi-mang-dat-nippon-sharyo-dh658-135m-cu-1995",
+     "Bậc 136 tấn, trụ 36 m",
+     "Nippon Sharyo DH658-135M"
+    ],
+    [
+     "/products/khoan-xi-mang-dat-nippon-sharyo-dh608-120m",
+     "Bậc 120 tấn, đời 1991",
+     "Nippon Sharyo DH608-120M"
+    ],
+    [
+     "/products/gian-khoan-coc-nhoi-da-nang-swdm240h",
+     "Khoan cọc nhồi",
+     "Sunward SWDM240H"
+    ],
+    [
+     "/products/xe-tai-gan-cau-co-khoan-hyundai-everdigm-hlc-8026",
+     "Khoan nhỏ gắn trên xe tải",
+     "Xe cẩu khoan Everdigm HLC-8026"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi đáp về máy khoan cọc xi măng đất hai cần",
+   "cau": [
+    [
+     "125M trong tên có phải khoan sâu 125 m không?",
+     "Không phải. Chiều sâu khoan lớn nhất với đầu SWCDM-1602 là 30 m. Khối lượng cho phép của cả bộ là 128 tấn, nên 125 là số chỉ cỡ máy."
+    ],
+    [
+     "Máy khoan CDM và máy khoan xi măng đất khác gì nhau?",
+     "Cùng một thứ. CDM, DCM, DSM đều là cách gọi trộn sâu xi măng với đất tại chỗ."
+    ],
+    [
+     "Khoan cọc nhỏ 800 mm được không?",
+     "Đầu SWCDM-1602 thiết kế cho cọc 1.600 mm. Muốn cọc nhỏ hơn phải đổi đầu khoan và cánh trộn, hỏi kỹ thuật theo bản vẽ."
+    ],
+    [
+     "Máy có sẵn không, giá bao nhiêu?",
+     "Giá liên hệ, tùy chỉ mua giàn hay cả đầu khoan, bơm, trạm trộn. Gọi 0918 666 480 để biết thời gian có máy."
+    ],
+    [
+     "Cần mấy người vận hành?",
+     "Thường có thợ lái giàn, thợ đứng tủ điện đầu khoan, tổ trạm vữa và người ghi nhật ký. Số người tùy cách tổ chức từng công trường."
+    ],
+    [
+     "Mua hay thuê đội thi công?",
+     "Việc nối nhau cả năm thì mua mới đáng. Một gói vài nghìn mét rồi nghỉ thì thuê đội có sẵn máy thường nhẹ đầu hơn."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Gói nền của anh chị bao nhiêu mét cọc, sâu mấy mét?",
+   "phu": "Gửi khảo sát địa chất và lưới cọc. Chúng tôi trả lời máy hai cần này có hợp không, cần thêm những gì.",
+   "ly_do": [
+    "Tách rõ giá giàn, đầu khoan, trạm vữa",
+    "Góp ý phương án chở và lắp dựng trụ",
+    "Hướng dẫn đội vận hành tại công trường",
+    "Hỗ trợ hồ sơ vay ngân hàng",
+    "Hỗ trợ kỹ thuật, phụ tùng sau bán"
+   ],
+   "tags": "máy khoan cọc xi măng đất | máy khoan cọc xi măng đất 2 cần | máy khoan CDM | Sunward SWCH650V-125M | SWCDM-1602",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

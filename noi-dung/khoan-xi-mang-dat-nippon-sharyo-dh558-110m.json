@@ -1,0 +1,463 @@
+{
+ "url": "/products/khoan-xi-mang-dat-nippon-sharyo-dh558-110m",
+ "type": "product",
+ "id": "1072072897",
+ "breadcrumb": [
+  [
+   "/collections/may-khoan-sunward-thi-cong-coc-xi-mang-dat",
+   "Máy khoan cọc xi măng đất"
+  ],
+  "Nippon Sharyo DH558-110M"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "114 tấn, trụ tiêu chuẩn 21 m, bậc giữa cho đội làm cọc hằng ngày",
+   "so": [
+    [
+     "114",
+     "tấn",
+     "Khối lượng cho phép cả bộ"
+    ],
+    [
+     "159",
+     "kW",
+     "Động cơ Hino"
+    ],
+    [
+     "63",
+     "m/phút",
+     "Tời, cấp nhanh"
+    ],
+    [
+     "3",
+     "vòng/phút",
+     "Quay toa"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/khoan-xi-mang-dat-nippon-sharyo-dh558-110m-1k__4__b54725a0da74448b84c4cfb27b02e9a4.jpg",
+    "alt": "Máy khoan xi măng đất Nippon Sharyo DH558-110M, cabin phía trước, trụ dẫn đang ngả"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Máy khoan xi măng đất Nippon Sharyo DH558-110M</strong> là giàn bánh xích thủy lực của Nhật, vốn làm để đóng và khoan dẫn cọc. Gắn thêm đầu khoan trộn và hệ bơm vữa, nó làm cọc xi măng đất gia cố nền.",
+    "DH558 đứng giữa DH508 và DH608. Nhiều đội chọn bậc này vì trụ đủ khỏe cho đầu khoan cỡ vừa, còn máy thì chưa nặng tới mức công trường nào cũng phải làm lại đường."
+   ],
+   "ten_hop": "DH558 hợp với",
+   "hop": [
+    "Cọc vừa, khối lượng đều, dời vị trí liên tục trong ngày",
+    "Công trường chật, cần quay trở nhanh",
+    "Vừa đóng cọc, vừa khoan dẫn, vừa trộn sâu",
+    "Đường vào chở được moóc rộng 3,3 m"
+   ],
+   "ten_khong": "DH558 không hợp với",
+   "khong": [
+    "Đầu khoan có mô-men trên 127 kN·m",
+    "Cọc cần trụ dài hơn trụ đi kèm mà không tính lại tải",
+    "Nền bùn chưa lót, vì máy ép xuống 150 kPa",
+    "Người muốn máy trộn sâu lắp sẵn từ nhà máy"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng máy Hino 159 kW với DH658, nhưng quay nhanh hơn một phần tư",
+   "doan": [
+    "Catalogue ghi hai bậc máy này chung một động cơ. DH558 nhẹ hơn 22 tấn nên thao tác lẹ hơn. Nửa vòng quay toa, tức là từ chỗ lấy cọc sang tim cọc, mất chừng:"
+   ],
+   "thanh": [
+    {
+     "so": 12.5,
+     "nhan": "DH658-135M",
+     "chu": "12,5 giây, 2,4 vòng/phút"
+    },
+    {
+     "so": 10,
+     "nhan": "DH558-110M",
+     "chu": "10 giây, 3,0 vòng/phút"
+    }
+   ],
+   "sau": [
+    "Hai giây rưỡi nghe chẳng đáng gì. Một ngày quay qua quay lại 200 lần thì được hơn 8 phút, chủ yếu thấy ở việc đóng cọc ngắn. Còn làm cọc xi măng đất, thời gian nằm ở khúc khoan và bơm vữa, quay nhanh không cứu được trạm vữa chậm."
+   ],
+   "nguon": "Nửa vòng = 30 giây ÷ số vòng/phút, tính ở tốc độ tối đa. Khi treo cọc dài phải quay chậm hơn nhiều."
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số DH558-110M",
+   "ten": "Nippon Sharyo DH558-110M, theo tài liệu bản DH558-110M-5",
+   "nhom": [
+    [
+     "TRỤ DẪN M85D",
+     [
+      [
+       "Trụ tiêu chuẩn",
+       "21 m"
+      ],
+      [
+       "Mô-men xoắn cho phép",
+       "127 kN·m"
+      ],
+      [
+       "Lực kéo cho phép",
+       "539 kN (khoảng 55 tấn)"
+      ]
+     ]
+    ],
+    [
+     "KHỐI LƯỢNG, KÍCH THƯỚC",
+     [
+      [
+       "Cho phép cả bộ",
+       "114.000 kg"
+      ],
+      [
+       "Đối trọng",
+       "16,5 tấn"
+      ],
+      [
+       "Áp lực trung bình lên nền",
+       "150 kPa"
+      ],
+      [
+       "Bề rộng xích khi làm / khi chở",
+       "4.400 / 3.300 mm"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ, THỦY LỰC, TỜI",
+     [
+      [
+       "Động cơ",
+       "Hino J08E-TM, 159 kW tại 2.000 vòng/phút"
+      ],
+      [
+       "Mô-men động cơ",
+       "797 N·m tại 1.600 vòng/phút"
+      ],
+      [
+       "Chuẩn khí thải",
+       "EU Stage IIIA, US Tier 3"
+      ],
+      [
+       "Thủy lực",
+       "Mạch bán kín, 1 bơm pít-tông đôi, 3 bơm bánh răng"
+      ],
+      [
+       "Tời chính, phụ, thứ ba",
+       "31 / 63 m/phút"
+      ],
+      [
+       "Quay toa",
+       "3,0 vòng/phút"
+      ],
+      [
+       "Di chuyển",
+       "0,9 km/h"
+      ],
+      [
+       "Thùng dầu",
+       "250 lít"
+      ]
+     ]
+    ],
+    [
+     "ĐI KÈM VÀ ĐẶT THÊM",
+     [
+      [
+       "Có sẵn theo catalogue",
+       "4 tời, van tời tốc độ thấp, chân chống tự dựng, điều hòa, đồng hồ đo nghiêng có báo động"
+      ],
+      [
+       "Đặt thêm",
+       "Tời thứ tư ngoài tời trụ, van tốc độ siêu thấp, sàn đặt máy phát hoặc bộ nguồn phụ"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Catalogue là của bản M-5. Máy đã qua sử dụng thì đọc tem, đếm tời và đo trụ của đúng chiếc đang xem."
+  },
+  {
+   "loai": "goi",
+   "cau": "Đang phân vân DH508, DH558 hay DH658? Nhắn đường kính, chiều sâu cọc, chúng tôi chọn giúp.",
+   "zalo": "Nhắn cỡ cọc cần làm"
+  },
+  {
+   "loai": "anh",
+   "h2": "Ảnh chụp máy",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/khoan-xi-mang-dat-nippon-sharyo-dh558-110m-1k__3__8e76eb85d7e04a6fa6d9645372ad2a14.jpg",
+     "alt": "Máy DH558-110M nhìn từ phía sau, dầm chân chống gập trên nóc",
+     "h3": "Dầm chân chống gập lại",
+     "doan": [
+      "Chân chống kiểu gập nên lắp lại ở công trường nhanh hơn, và khi làm thì giữ trụ đỡ rung. Xem chốt bản lề có rơ không."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/khoan-xi-mang-dat-nippon-sharyo-dh558-110m-1k__1__490eeaa65e004215b5d4ccb345160062.jpg",
+     "alt": "Máy DH558-110M mở nắp hông, dải xích đã mở rộng",
+     "h3": "Hông máy, dải xích",
+     "doan": [
+      "Khung xích mở ra bằng xi lanh từ 3,3 m lên 4,4 m. Cho mở ra thu vào vài lần, kẹt một bên là ray trượt gỉ hoặc xi lanh yếu."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/khoan-xi-mang-dat-nippon-sharyo-dh558-110m-1k_d626eb88cab14b75ac47cf8322a27e01.jpg",
+     "alt": "Máy DH558-110M có trụ dẫn dựng xiên ở công trường",
+     "h3": "Trụ dẫn M85D",
+     "doan": [
+      "Trụ là thứ quyết định đầu khoan nào lắp được. Hỏi trụ còn đủ 21 m không, đã nối thêm đốt nào chưa."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Hai giới hạn không được vượt",
+   "doan": [
+    "Một là 127 kN·m. Đầu khoan có mô-men lớn hơn số này sẽ vặn hỏng trụ, dù động cơ kéo nổi. Hai là 539 kN lực kéo, tức khoảng 55 tấn. Rút cần khoan bị vữa đông giữ lại, lực kéo tăng vọt, thợ tời phải nhìn đồng hồ chứ không cố.",
+    "Muốn khoan đất cứng hoặc cọc to hơn thì chuyển sang DH658 có trụ M95D-2, hoặc giàn hai cần Sunward. Đừng gia cố trụ cũ bằng cách hàn ốp thêm thép."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Ngồi trong cabin",
+   "doan": [
+    "Năm tấm kính lớn, có điều hòa, ghế ngả. Cần gạt thủy lực nhẹ tay, một cần đổi được nhanh, chậm và nhả phanh tời. Khóa quay toa bằng chốt cơ khí. Có còi và đèn khi toa quay, đồng hồ đo nghiêng cho cả thân máy và trụ.",
+    "Máy đã qua tay nhiều chủ thì mấy món báo động hay bị rút dây. Thử từng cái trước mặt người bán. Đồng hồ đo nghiêng của trụ mà hỏng thì cọc xiên lúc nào không biết."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đứng được ở nền nào?",
+   "doan": [
+    "150 kPa là chừng 15 tấn trên mét vuông, nhẹ hơn DH658 một chút nhưng vẫn nặng gấp mấy lần xe tải đứng. Nền ruộng, ao lấp phải có lớp cát đá và tấm thép. Xích hai bên chạy riêng được nên máy xoay tại chỗ, có điều xoay trên tấm lót sẽ làm xô tấm. Tiến lùi nhiều nhịp ít hại hơn."
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Đặt ba bậc máy cạnh nhau",
+   "ten": "Chọn bậc theo đầu khoan",
+   "cot": [
+    "",
+    "DH508-105M",
+    "DH558-110M",
+    "DH658-135M"
+   ],
+   "hang": [
+    [
+     "Cả bộ",
+     "105 tấn",
+     "114 tấn",
+     "136 tấn"
+    ],
+    [
+     "Đối trọng",
+     "13 tấn",
+     "16,5 tấn",
+     "18,5 tấn"
+    ],
+    [
+     "Động cơ",
+     "155 PS",
+     "159 kW",
+     "159 kW"
+    ],
+    [
+     "Tời nhanh",
+     "66 m/phút",
+     "63 m/phút",
+     "61 m/phút"
+    ],
+    [
+     "Xoắn cho phép",
+     "Hỏi theo trụ",
+     "127 kN·m",
+     "245 kN·m"
+    ],
+    [
+     "Thu xích",
+     "3,3 m",
+     "3,3 m",
+     "3,3 m"
+    ]
+   ],
+   "nguon": "Theo tài liệu từng dòng máy. 159 kW là khoảng 216 PS."
+  },
+  {
+   "loai": "the",
+   "h2": "Việc máy hay làm",
+   "the": [
+    [
+     "Nền nhà xưởng",
+     "Lưới cọc xi măng đất dưới sàn, khoan theo hàng, máy lùi dần."
+    ],
+    [
+     "Cọc ly tâm cho nhà thấp tầng",
+     "Khoan dẫn qua lớp cứng mặt rồi đóng hoặc ép cọc xuống."
+    ],
+    [
+     "Tường chắn hố đào",
+     "Cọc trộn sâu cắn mép. Đồng hồ nghiêng phải chuẩn."
+    ],
+    [
+     "Đường, cống hộp",
+     "Gia cố dải dài, hẹp. Máy đi dọc tuyến, vữa bơm theo ống."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Hỏi trước khi đặt cọc",
+   "cau": [
+    "Đời máy năm nào, số giờ trên đồng hồ, tem động cơ ghi gì?",
+    "Trụ đi kèm dài bao nhiêu, có đầu khoan không?",
+    "Các báo động và đồng hồ đo nghiêng còn chạy đủ không?",
+    "Ai chịu tiền tháo, chở, dựng lại máy?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Vài điều cấm kỵ",
+   "muc": [
+    "Lắp đầu khoan quá 127 kN·m vào trụ M85D.",
+    "Bỏ chốt khóa quay toa khi chở máy.",
+    "Rút cần khi vữa đã bắt đầu đông mà không theo dõi lực kéo.",
+    "Cho người đứng trong vòng quay của đuôi máy."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Trụ 21 m so với cọc trong bản vẽ",
+   "doan": [
+    "Đầu khoan nằm trên trụ, chiếm vài mét. Phần còn lại mới là hành trình. Cọc xi măng đất 12–15 m thì trụ 21 m thường làm gọn trong một lượt. Cọc 18 m trở lên phải hỏi lại: nối cần, nối trụ hay chuyển sang máy trụ dài hơn.",
+    "Nối cần thì mỗi mối nối phải dừng, khoan chồng lại một đoạn để hai mẻ trộn dính nhau. Nối trụ thì cả bộ nặng thêm, vượt mốc 114 tấn là sai sách. Hai cách đều tốn thời gian, nên tính luôn vào giá mét cọc từ lúc dự thầu."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Máy đỡ công bảo dưỡng ở chỗ nào?",
+   "doan": [
+    "Con lăn, bánh căng, bánh dẫn động dùng phớt nổi. Puly dùng bạc đạn kín. Khung gầm và thân trên hàn xong đều qua xử lý ứng suất nên ít nứt mối hàn. Đó là lý do máy Nippon Sharyo vài chục tuổi vẫn còn đi làm.",
+    "Cái phải chăm đều là dầu thủy lực và ray trụ. Dầu bẩn làm hỏng cặp bơm pít-tông, món đắt nhất trong khoang máy. Ray trụ bám vữa khô thì con trượt mòn, đầu khoan lắc, cọc méo. Cuối ca rửa bằng nước, sáng hôm sau bôi mỡ lại."
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "Kéo móc lên hết trụ 21 m mất bao lâu?",
+   "doan": "Tính ở tốc độ cáp, một đường cáp, chưa có tải:",
+   "thanh": [
+    {
+     "so": 41,
+     "nhan": "Cấp chậm 31 m/phút",
+     "chu": "khoảng 41 giây"
+    },
+    {
+     "so": 20,
+     "nhan": "Cấp nhanh 63 m/phút",
+     "chu": "khoảng 20 giây"
+    }
+   ],
+   "sau": [
+    "Dùng cấp nhanh khi kéo móc không, cấp chậm khi đưa cọc vào búa hoặc hạ đầu khoan sát đất. Đầu khoan nặng thường luồn nhiều đường cáp, tốc độ thật chia theo số đường."
+   ],
+   "nguon": "21 ÷ 31 × 60 và 21 ÷ 63 × 60, tốc độ theo catalogue."
+  },
+  {
+   "loai": "chu",
+   "h2": "Bộ phụ kiện quyết định giá",
+   "doan": [
+    "Hai chiếc DH558 cùng đời có thể chênh nhau nhiều tiền chỉ vì đồ kèm. Trụ đủ hay thiếu đốt. Có đầu khoan guồng xoắn hay không. Có búa thủy lực không. Có tời thứ tư, bộ nguồn phụ không. Khi nghe một mức giá, hỏi ngay danh sách đồ đi kèm rồi mới so với chỗ khác.",
+    "Đồ thiếu vẫn mua bổ sung được, nhưng phải đúng cỡ ray trụ M85D. Trước khi đặt đầu khoan, đo khoảng cách hai ray và đường kính ray, gửi cho bên bán đầu khoan xác nhận bằng văn bản."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Máy cùng nhóm",
+   "link": [
+    [
+     "/products/khoan-xi-mang-dat-dh508-105m-cu-1990-nhap-han-quoc",
+     "Bậc nhỏ, đời 1990",
+     "DH508-105M đã qua sử dụng"
+    ],
+    [
+     "/products/may-khoan-xi-mang-dat-nippon-sharyo-dh658-135m-cu-1995",
+     "Bậc 136 tấn, trụ 36 m",
+     "Nippon Sharyo DH658-135M"
+    ],
+    [
+     "/products/khoan-xi-mang-dat-nippon-sharyo-dh608-120m",
+     "Bậc 120 tấn, đời 1991",
+     "Nippon Sharyo DH608-120M"
+    ],
+    [
+     "/products/may-khoan-xi-mang-dat-sunward-swch650v-125m",
+     "Hai cần, cọc 1,6 m",
+     "Sunward SWCH650V-125M"
+    ],
+    [
+     "/collections/may-khoan-sunward-thi-cong-coc-xi-mang-dat",
+     "Xem cả nhóm",
+     "Máy khoan cọc xi măng đất"
+    ],
+    [
+     "/blogs/news/cong-nghe-khoan-xi-mang-dat-giai-phap-thiet-bi-sunward-tai-viet-nam",
+     "Đọc về công nghệ",
+     "Cọc xi măng đất CDM, DSM là gì"
+    ],
+    [
+     "/collections/khoan-coc-nhoi",
+     "Xem cả nhóm",
+     "Máy khoan cọc nhồi"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Giải đáp về DH558-110M",
+   "cau": [
+    [
+     "DH558 là máy gì?",
+     "Là giàn đóng, ép, khoan cọc bánh xích của Nippon Sharyo, Nhật Bản. Có đầu khoan trộn thì làm cọc xi măng đất."
+    ],
+    [
+     "110M hay 114 tấn mới đúng?",
+     "110M nằm trong tên máy. Catalogue ghi khối lượng làm việc cho phép 114.000 kg."
+    ],
+    [
+     "Máy mới có bảo hành ra sao?",
+     "Hãng ghi 12 tháng từ khi chạy, 14 tháng từ ngày giao ở cảng Nhật hoặc 1.000 giờ, cái nào tới trước. Máy đã qua sử dụng thì bảo hành theo hợp đồng."
+    ],
+    [
+     "Khoan sâu tối đa bao nhiêu?",
+     "Tùy trụ và cần khoan lắp vào. Trụ 21 m trừ chỗ cho đầu khoan, muốn sâu hơn phải nối cần hoặc nối trụ có tính toán."
+    ],
+    [
+     "Giá DH558 bao nhiêu?",
+     "Giá liên hệ, theo đời máy và đồ đi kèm. Gọi 0918 666 480 để hỏi máy đang có."
+    ],
+    [
+     "Có cần cẩu phụ để lắp không?",
+     "Chân chống tự dựng giúp nâng thân máy. Lắp trụ, đối trọng và đầu khoan vẫn nên có một cẩu phụ."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đầu khoan của anh chị hợp DH558 không?",
+   "phu": "Gửi mô-men, khối lượng đầu khoan và chiều sâu cọc. Chúng tôi đối chiếu với trụ M85D rồi trả lời.",
+   "ly_do": [
+    "Gửi ảnh, video máy trước khi hẹn xem",
+    "Kiểm từng thiết bị báo động cùng khách",
+    "Góp ý phương án chở, lắp trụ",
+    "Hỗ trợ hồ sơ vay ngân hàng"
+   ],
+   "tags": "DH558 | DH558-110M | Nippon Sharyo | máy khoan xi măng đất | giàn khoan cọc bánh xích",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

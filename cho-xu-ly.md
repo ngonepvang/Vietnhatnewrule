@@ -228,3 +228,8 @@ Cẩu cũ, 23 trang (28/12, đêm), cần chủ web hoặc xem máy:
 - SC800: động cơ 6D22 ghi 9.145 cc, có thể sai. CC1485G-1: 13,6 tấn nặng bất thường so với mini 4,9 tấn, chưa có đời máy.
 - Thiếu tầm với của mức tải lớn nhất: CCH800, SC1500-2, ZTC800V, GR-1000EX-4. Thiếu năm, giờ máy: TX160, GR-160N-3, MK500.
 - RK500-2: chỉ có ảnh minh họa, cần ảnh thật; chân chống 7,4 m tính giữa đâu với đâu.
+
+Máy nền móng, 5 trang (28/12, đêm):
+- DH658-135M đời 1995: bảng ghi động cơ J08E-TM là của bản 2007. Xin ảnh tem động cơ.
+- DH558-110M: chưa có năm sản xuất, số giờ.
+- XR280E: kelly và gầu đi kèm gồm những gì.
