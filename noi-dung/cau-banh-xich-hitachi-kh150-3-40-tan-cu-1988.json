@@ -1,0 +1,401 @@
+{
+ "url": "/products/cau-banh-xich-hitachi-kh150-3-40-tan-cu-1988",
+ "type": "product",
+ "id": "1075101644",
+ "breadcrumb": [
+  [
+   "/collections/cau-cu",
+   "Xe cẩu cũ"
+  ],
+  [
+   "/collections/cau-xich-cu",
+   "Cẩu bánh xích cũ"
+  ],
+  "Hitachi KH150-3 đời 1988"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu xích Nhật đã qua sử dụng đời 1988, đè xuống đất 0,58 kgf/cm², đang lắp 40 mét cần",
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/cau-xich-40-tan-hitachi-kh150-3-d_i-1988__1__0d9b403388d34eaabd9d791b6cad545e.jpg",
+    "alt": "Cẩu bánh xích Hitachi KH150-3 đời 1988 đã qua sử dụng"
+   },
+   "so": [
+    [
+     "40",
+     "tấn",
+     "Nâng lớn nhất, ở tầm 3,7 m"
+    ],
+    [
+     "40",
+     "m",
+     "Cần chính đang lắp"
+    ],
+    [
+     "0,58",
+     "kgf/cm²",
+     "Áp lực lên nền"
+    ],
+    [
+     "150",
+     "PS",
+     "Máy Hino H06C-T"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cẩu bánh xích 40 tấn Hitachi KH150-3 đời 1988 nhập Nhật</strong> là máy đã qua sử dụng, thuộc cỡ nhỏ trong nhóm cẩu xích cần giàn. Người ta tìm nó khi chỗ đứng là đất đắp, bờ kênh, bãi san lấp, và hàng không quá nặng.",
+    "Máy đã 38 năm tuổi. Nếu công trình của anh chị nền cứng, đường vào rộng thì cẩu bánh lốp 25 tấn chuyển chỗ nhanh hơn nhiều, chưa chắc cần tới cẩu xích."
+   ],
+   "ten_hop": "Nên xem máy này nếu",
+   "hop": [
+    "Làm kè, cống, trạm bơm, cầu nông thôn",
+    "Ép cừ, hạ lồng thép cọc nhồi cỡ nhỏ",
+    "Mới sắm cẩu xích đầu tiên, vốn có hạn"
+   ],
+   "ten_khong": "Bỏ qua nếu",
+   "khong": [
+    "Chủ đầu tư giới hạn tuổi máy dưới 20 năm",
+    "Hàng trên 20 tấn mà phải đứng xa",
+    "Mỗi tuần chuyển công trình một lần"
+   ]
+  },
+  {
+   "loai": "thanh",
+   "h2": "0,58 kgf/cm² nhẹ tới mức nào?",
+   "doan": "Đổi ra dễ hiểu: mỗi mét vuông đất dưới dải xích gánh khoảng 5,8 tấn. Đặt cạnh hai cẩu xích cũ khác trên trang của chúng tôi:",
+   "thanh": [
+    {
+     "so": 0.58,
+     "nhan": "Hitachi KH150-3, 40 tấn",
+     "chu": "0,58 kgf/cm²"
+    },
+    {
+     "so": 0.71,
+     "nhan": "Kobelco BM600, 55 tấn",
+     "chu": "0,71 kg/cm²"
+    },
+    {
+     "so": 0.87,
+     "nhan": "Kobelco 7100, 100 tấn",
+     "chu": "0,87 kg/cm²"
+    }
+   ],
+   "sau": [
+    "Con số này tính khi máy đứng yên, tải chia đều hai dải. Lúc móc hàng nặng ra trước mũi, mép xích phía hàng chịu nhiều hơn hẳn. Bờ kênh mới đắp thì vẫn phải lót tôn hoặc gỗ, và đứng lùi khỏi mép taluy."
+   ],
+   "nguon": "Số trong hồ sơ từng máy tại VietNhatCorp."
+  },
+  {
+   "loai": "anh",
+   "h2": "Xem thân máy và gầm xích",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-xich-40-tan-hitachi-kh150-3-d_i-1988__6__27497197a4524352a37f9969d46e8138.jpg",
+     "alt": "Khoang máy bên hông cẩu xích Hitachi KH150-3 cũ",
+     "h3": "Mở nắp máy xem Hino H06C-T",
+     "doan": "Nhìn két nước, ống dầu và chân máy trước khi nổ. Dầu bám đen quanh thân bơm nghĩa là rò đã lâu, không phải mới rịn."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/cau-xich-40-tan-hitachi-kh150-3-d_i-1988__7__c7b8f06ccec847f684e344db23f52f0e.jpg",
+     "alt": "Dải xích và đuôi đối trọng cẩu Hitachi KH150-3 cũ",
+     "h3": "Gầm quyết định tiền sửa",
+     "doan": [
+      "Xem bánh sao, ga lê, guốc nứt và phớt xi lanh tăng xích. Cách đo độ giãn xích có ở bài <a href=\"/blogs/news/bao-duong-va-kiem-tra-gam-xich-cau-banh-xich-cu\" style=\"color:#1a3c6e;font-weight:bold;\">kiểm tra gầm xích cẩu cũ</a>."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "40 mét cần là vừa khớp để gắn cần phụ dài nhất",
+   "doan": [
+    "Cần chính KH150-3 lắp được tới 46 m. Cần phụ dài từ 6,10 tới 15,25 m. Cộng hai số lớn nhất phải ra 61,25 m, nhưng tài liệu chỉ cho tổng 55,25 m. Lấy 55,25 trừ 15,25 còn đúng 40 m:"
+   ],
+   "thanh": [
+    {
+     "so": 46,
+     "nhan": "Chỉ cần chính, lắp hết cỡ",
+     "chu": "46 m"
+    },
+    {
+     "so": 55.25,
+     "nhan": "Cần chính 40 m thêm cần phụ 15,25 m",
+     "chu": "55,25 m"
+    },
+    {
+     "so": 40,
+     "nhan": "Chiếc đang chào",
+     "chu": "40 m cần chính"
+    }
+   ],
+   "sau": [
+    "Nghĩa là muốn với cao hơn, anh chị nên tìm một bộ cần phụ trước, đừng vội mua thêm 6 m cần chính. Hồ sơ máy không ghi có kèm cần phụ, phải hỏi và tính tiền riêng.",
+    "Cần phụ chỉ dành cho hàng nhẹ. Nâng được bao nhiêu thì tra bảng tải cần phụ của đúng đời máy."
+   ],
+   "nguon": "Chiều dài theo tài liệu KH150-3. Cặp 40 m + 15,25 m là phép trừ của chúng tôi, đối chiếu lại với bảng ghép cần trước khi lắp."
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng số của KH150-3",
+   "ten": "Hitachi KH150-3 đời 1988, đã qua sử dụng",
+   "nhom": [
+    [
+     "NÂNG VÀ CẦN",
+     [
+      [
+       "Nâng lớn nhất",
+       "40.000 kg (40 tấn) ở tầm 3,7 m"
+      ],
+      [
+       "Cần đang lắp",
+       "40 m"
+      ],
+      [
+       "Cần chính ngắn nhất / dài nhất",
+       "10 m / 46 m"
+      ],
+      [
+       "Cần phụ",
+       "6,10 – 15,25 m"
+      ],
+      [
+       "Cần chính cộng cần phụ, dài nhất",
+       "55,25 m"
+      ],
+      [
+       "Móc kèm máy",
+       "Móc chính 40 tấn, móc con"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ, THỦY LỰC",
+     [
+      [
+       "Động cơ",
+       "Hino H06C-T, diesel 4 kỳ, phun trực tiếp"
+      ],
+      [
+       "Công suất",
+       "150 PS (110 kW) ở 2.000 vòng/phút"
+      ],
+      [
+       "Bơm",
+       "2 bơm piston đổi lưu lượng, 1 bơm bánh răng"
+      ]
+     ]
+    ],
+    [
+     "GẦM VÀ KHỐI LƯỢNG",
+     [
+      [
+       "Khối lượng khi làm việc",
+       "Khoảng 41 tấn, lắp cần 10 m"
+      ],
+      [
+       "Đối trọng",
+       "13,2 tấn"
+      ],
+      [
+       "Bề ngang hai dải xích",
+       "Thu 3,3 m / duỗi 4,06 m"
+      ],
+      [
+       "Áp lực lên nền",
+       "0,58 kgf/cm²"
+      ],
+      [
+       "Chạy / quay toa",
+       "0 – 1,5 km/h / 0 – 3,3 vòng/phút"
+      ],
+      [
+       "Leo dốc",
+       "22° (40%)"
+      ]
+     ]
+    ],
+    [
+     "MUA HÀNG",
+     [
+      [
+       "Nguồn máy",
+       "Nhật Bản, sản xuất 1988"
+      ],
+      [
+       "Giao máy",
+       "Khoảng 15 ngày sau đặt cọc, tùy quãng đường"
+      ],
+      [
+       "Giá",
+       "Liên hệ"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: hồ sơ Hitachi KH150-3 tại VietNhatCorp. Khối lượng, đối trọng, bề ngang xích theo tài liệu dòng KH150-3, đã đối chiếu hai nguồn. Đọc tem máy để xác nhận."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn chỗ cẩu xích 40 tấn làm được việc",
+   "the": [
+    [
+     "Kè sông, cống thủy lợi",
+     "Thả rọ đá, cấu kiện bê tông, ống cống. Máy tự bò theo tuyến kè, không phải ra chân chống mỗi lần dịch chỗ."
+    ],
+    [
+     "Cừ Larsen",
+     "Treo búa rung với cần 40 m. Cộng búa, kìm kẹp, cừ và lực rút vào tải trước khi tra bảng."
+    ],
+    [
+     "Cọc nhồi dân dụng",
+     "Hạ lồng thép, đổ bê tông bằng ống. Móc con chạy việc nhẹ, móc chính để dành cho lồng nặng."
+    ],
+    [
+     "Cầu nông thôn",
+     "Đường chưa đổ bê tông vẫn vào được. Đi qua cầu tạm thì hỏi tải trọng cầu, máy nặng trên 41 tấn."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Máy 38 năm tuổi, thử thế nào cho kỹ?",
+   "cau": [
+    "Hạ hết 40 m cần xuống giá. Gõ từng thanh giằng, đút thước vào lỗ chốt xem có bị rộng thành hình bầu dục.",
+    "Nổ máy lúc còn nguội. Khói trắng kéo dài hoặc hơi phì mạnh ở nắp dầu là máy Hino đã mòn.",
+    "Làm nóng 30–45 phút rồi đo áp hai bơm piston và bơm bánh răng khi vừa nâng vừa quay toa.",
+    "Treo tải, khóa tời, đứng nhìn 10 phút. Móc trôi thì hỏi giá phanh tời trước, rồi mới nói giá máy."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Chỗ đặt máy là bờ kênh, ruộng hay bãi san lấp? Gửi vài tấm ảnh nền, chúng tôi xem cẩu 40 tấn vào có ổn không.",
+   "zalo": "Gửi ảnh mặt bằng"
+  },
+  {
+   "loai": "chu",
+   "h2": "Chở đi, bò vào, leo dốc",
+   "doan": [
+    "Khi làm việc, hai dải xích duỗi ra 4,06 m. Lên mooc thì thu lại còn 3,3 m, vẫn rộng hơn thùng xe tải thường nên phải dùng mooc lùn và hỏi trước quy định xe quá khổ trên tuyến.",
+    "Tài liệu ghi leo dốc 40%, tức đi 10 m thì lên 4 m. Đó là khả năng tự bò của máy không mang hàng. Đang treo tải thì không leo dốc, và dựng cần 40 m cũng phải có nền bằng.",
+    "Khối lượng 41 tấn mới tính cần 10 m. Thêm 30 m cần nữa thì máy nặng hơn, nhớ báo đúng cấu hình cho bên kiểm tra nền."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Ba điều phải chấp nhận khi mua đời 1988",
+   "muc": [
+    "Nhiều gói thầu khu công nghiệp từ chối máy quá 20 năm. Hỏi ban quản lý trước khi xuống tiền.",
+    "Khung gầm và chân cần có thể đã gỉ từ trong. Lớp sơn mới không nói lên điều gì.",
+    "Phụ tùng riêng của Hitachi đời này phải đặt tìm, có món chỉ còn đồ tháo máy. Tính thêm một khoản dự phòng."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Giấy tờ, giá, bảo dưỡng",
+   "doan": [
+    "Máy cũ vẫn kiểm định được nếu cần, phanh tời, cáp và bộ hạn vị đạt khi thử tải. Hồ sơ cần gì xem ở bài <a href=\"/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung\" style=\"color:#1a3c6e;font-weight:bold;\">kiểm định xe cẩu chuyên dùng</a>. Chưa đi xem máy lần nào thì đọc <a href=\"/blogs/news/kinh-nghiem-kiem-tra-cau-cu-truoc-khi-mua\" style=\"color:#1a3c6e;font-weight:bold;\">cách kiểm tra cẩu cũ</a> trước.",
+    "Giá để liên hệ vì còn tùy gầm và cần. Muốn biết khung giá chung thì xem <a href=\"/pages/bang-gia-xe-cau-cu-cap-nhat\" style=\"color:#1a3c6e;font-weight:bold;\">bảng giá xe cẩu cũ</a>. Mua về, cứ 250–500 giờ máy thay dầu, lọc một lần. Lần đầu nên thay hết."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem thêm trước khi chọn cỡ 40 tấn",
+   "link": [
+    [
+     "/products/cau-xich-cu-50-tan-sumitomo-sc500-doi-1995",
+     "Lên 50 tấn, cũng máy 150 mã lực",
+     "Sumitomo SC500 đời 1995"
+    ],
+    [
+     "/products/cau-banh-xich-cu-kobelco-bm600-doi-1996",
+     "55 tấn, cần 37 m",
+     "Kobelco BM600 đời 1996"
+    ],
+    [
+     "/products/cau-banh-xich-thuy-luc-hitachi-kh230-3-doi-1995",
+     "Cùng hãng, 60 tấn",
+     "Hitachi KH230-3 đời 1995"
+    ],
+    [
+     "/products/cau-banh-xich-mini-maeda-lc785",
+     "Chỗ hẹp, hàng dưới 4,9 tấn",
+     "Maeda LC785 đời 2009"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-cu-nhat-ban-va-trung-quoc",
+     "Nhật đời sâu hay Trung Quốc đời mới",
+     "So sánh hai nguồn cẩu cũ"
+    ],
+    [
+     "/pages/cau-cu-nhat-ban",
+     "Đời xe, kiểm định",
+     "Cẩu cũ Nhật Bản"
+    ],
+    [
+     "/collections/cau-xich",
+     "Máy mới, đủ cỡ",
+     "Cẩu bánh xích"
+    ],
+    [
+     "/collections/cau-cu",
+     "Cả lốp lẫn xích",
+     "Xe cẩu cũ"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Người hỏi KH150-3 thường muốn biết",
+   "cau": [
+    [
+     "KH150-3 này là máy mới hay cũ?",
+     "Máy đã qua sử dụng, Hitachi sản xuất năm 1988, nhập từ Nhật."
+    ],
+    [
+     "Cần 40 m có nâng được 40 tấn không?",
+     "Không. 40 tấn là mức ở tầm 3,7 m với cần ngắn. Lắp 40 m thì phải tra bảng tải theo đúng chiều dài đó."
+    ],
+    [
+     "Máy nặng bao nhiêu, chở bằng xe gì?",
+     "Khoảng 41 tấn khi lắp cần 10 m, trong đó đối trọng 13,2 tấn. Tháo đối trọng và cần, thân máy đi mooc lùn."
+    ],
+    [
+     "Động cơ Hino H06C-T còn đồ thay không?",
+     "Lọc, gioăng, đồ hao mòn thường tìm được. Món lớn thì nên hỏi trước theo số máy trên tem."
+    ],
+    [
+     "Đặt cọc xong bao lâu có máy?",
+     "Khoảng 15 ngày, tùy nơi giao và lịch mooc. Gọi 0918 666 480 để biết chiếc này còn hay đã giao."
+    ],
+    [
+     "Đời 1988 có làm được kiểm định không?",
+     "Được, nếu kết cấu, phanh, cáp và thiết bị an toàn qua được thử tải. Tuổi máy cao thì đơn vị kiểm định thường soi mối hàn kỹ hơn."
+    ],
+    [
+     "Nếu chiếc này đã bán?",
+     "Chúng tôi nhận tìm KH150-3 khác hoặc máy 40–50 tấn tương đương theo tầm tiền của anh chị."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Hẹn xem Hitachi KH150-3 đời 1988 đã qua sử dụng",
+   "phu": "Cho biết loại đất, chiều cao cần với và ngày cần máy. Chúng tôi gửi ảnh gầm, ảnh từng đốt cần trước.",
+   "ly_do": [
+    "Ảnh số khung, đồng hồ giờ, chứng từ nhập Nhật gửi trước",
+    "Đo áp bơm khi dầu nóng trước mặt khách",
+    "Ghi đủ 40 m cần, hai móc vào hợp đồng",
+    "Hỗ trợ vay 70–80% tới 60 tháng khi máy đủ điều kiện",
+    "Làm đăng ký, kiểm định khoảng 7–15 ngày",
+    "Lo mooc lùn, giao toàn quốc",
+    "Hướng dẫn lái và bảo dưỡng khi nhận máy"
+   ],
+   "tags": "cẩu bánh xích 40 tấn Hitachi KH150-3 đời 1988 | Hitachi KH150 cũ | cẩu xích 40 tấn cũ nhập Nhật",
+   "ngay": "28/12/2026"
+  }
+ ]
+}

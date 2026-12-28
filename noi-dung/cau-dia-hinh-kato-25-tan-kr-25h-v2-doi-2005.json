@@ -1,0 +1,434 @@
+{
+ "url": "/products/cau-dia-hinh-kato-25-tan-kr-25h-v2-doi-2005",
+ "type": "product",
+ "id": "1071705830",
+ "breadcrumb": [
+  [
+   "/collections/cau-cu",
+   "Xe cẩu cũ"
+  ],
+  [
+   "/collections/cau-lop-cu",
+   "Cẩu bánh lốp cũ"
+  ],
+  "Kato KR-25H-V2 đời 2005"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cẩu bánh béo Kato đã qua sử dụng, đời 2005: móc chính lo hàng nặng, móc con lo hàng nhanh",
+   "so": [
+    [
+     "25",
+     "tấn",
+     "Ở 3,5 m, luồn 8 đường cáp"
+    ],
+    [
+     "30,5",
+     "m",
+     "Cần chính ra hết"
+    ],
+    [
+     "106",
+     "m/phút",
+     "Tốc độ móc con"
+    ],
+    [
+     "3,15",
+     "m",
+     "Bán kính đuôi toa"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "Khách hỏi giữa bản V2 và bản V6 nên lấy chiếc nào. Trả lời ngắn: cần chính hai bản bằng nhau, chiều cao có cần phụ cũng bằng nhau. <strong>Cẩu bánh lốp 25 tấn Kato KR-25H-V2 đời 2005</strong> đã qua sử dụng, thua V6 ở tải sát xe và tốc độ quay, bù lại vốn thường nhẹ hơn.",
+    "Trang này để giá liên hệ. Hai chiếc V2 cùng năm có thể chênh nhau nhiều vì giờ máy, lốp và cần phụ còn đủ hay thiếu."
+   ],
+   "ten_hop": "Hợp với đội",
+   "hop": [
+    "Chạy ca trong tỉnh, công trình nối tiếp công trình",
+    "Đưa cốp pha, thép, cục nóng lên mái bằng móc con",
+    "Hay phải đứng sát tường, không đủ chỗ ra hết chân"
+   ],
+   "ten_khong": "Chưa hợp nếu",
+   "khong": [
+    "Nơi làm chỉ nhận máy dưới 20 tuổi",
+    "Việc chính là mã 15–20 tấn, ngày nào cũng có",
+    "Phải chạy liên tỉnh bằng bánh của chính nó"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Cùng một mái nhà 30 mét: 2 phút hay 17 giây?",
+   "doan": [
+    "Móc chính luồn 8 đường cáp thì khỏe mà chậm: 15,2 m/phút. Móc con một đường cáp chạy 106 m/phút. Tính cho một lượt kéo móc lên 30 m:"
+   ],
+   "thanh": [
+    {
+     "so": 118,
+     "nhan": "Khoảng 118 giây",
+     "chu": "móc chính, 8 đường cáp"
+    },
+    {
+     "so": 17,
+     "nhan": "Khoảng 17 giây",
+     "chu": "móc con, 1 đường cáp"
+    }
+   ],
+   "sau": [
+    "Bốn chục lượt vật tư nhẹ một ngày, đi lên rồi đi xuống, chênh nhau hơn hai tiếng chỉ vì chọn móc. Vậy mà nhiều chiếc rao bán lại thiếu móc con, hoặc tời phụ bỏ lâu không chạy.",
+    "Đến bãi, nhờ lái cho chạy tời phụ trước. Tời phụ hú, giật hoặc nhả cáp rối thì trừ tiền."
+   ],
+   "nguon": "Tốc độ móc theo bảng kỹ thuật KR-25H-V2 tại VietNhatCorp. Thời gian là phép chia 30 m cho tốc độ, chưa kể buộc hàng và quay toa. Tải mỗi móc tra theo bảng."
+  },
+  {
+   "loai": "luoi",
+   "h2": "V2 đời 2005 và V6 đời 2007, khác đúng mấy dòng",
+   "ten": "Hai chiếc Kato 25 tấn trên web",
+   "cot": [
+    "Mục",
+    "KR-25H-V2",
+    "KR-25H-V6"
+   ],
+   "hang": [
+    [
+     "Đời",
+     "2005",
+     "2007"
+    ],
+    [
+     "Tải lớn nhất",
+     "25 tấn ở 3,5 m",
+     "26 tấn ở 3,3 m"
+    ],
+    [
+     "Cần chính",
+     "9,5 – 30,5 m",
+     "9,5 – 30,5 m"
+    ],
+    [
+     "Cần phụ",
+     "7,9 – 13,0 m",
+     "7,9 – 13,0 m, thủy lực"
+    ],
+    [
+     "Cao nhất có cần phụ",
+     "44,8 m",
+     "44,8 m"
+    ],
+    [
+     "Quay toa",
+     "2,6 vòng/phút",
+     "3,0 vòng/phút"
+    ],
+    [
+     "Tời chính",
+     "122 m/phút",
+     "118 m/phút"
+    ]
+   ],
+   "nguon": "Theo hồ sơ từng máy tại VietNhatCorp. Số lúc máy mới.",
+   "sau": "Làm việc nhẹ trên cao thì hai chiếc gần như ngang nhau. Hay hạ hàng nặng sát xe, hoặc đổi góc cần phụ liên tục, thì V6 đáng thêm tiền. Còn lại nên chọn chiếc nào khỏe hơn, đừng chọn theo đuôi mã."
+  },
+  {
+   "loai": "thanh",
+   "h2": "Không ra hết chân thì đứng nấc nào?",
+   "doan": "Chân chống mở được ba bề ngang. Bốn chân không nhất thiết phải ra hết, miễn là bảng tải đang tra đúng nấc đang mở:",
+   "thanh": [
+    {
+     "so": 6.3,
+     "nhan": "6.300 mm",
+     "chu": "bãi thoáng, dùng bảng tải đầy đủ"
+    },
+    {
+     "so": 5.1,
+     "nhan": "5.100 mm",
+     "chu": "đứng một nửa đường"
+    },
+    {
+     "so": 3.8,
+     "nhan": "3.800 mm",
+     "chu": "kẹp giữa hai dãy tường"
+    }
+   ],
+   "sau": [
+    "Đuôi toa quét bán kính 3,15 m, tức hai bên tim quay cần 6,3 m trống mới xoay trọn vòng. Ở nấc 3,8 m, chân lọt mà đuôi có thể chạm tường. Đo cả hai số.",
+    "Có máy lắp chân kiểu H, có máy kiểu X. Cúi xuống nhìn, vì kiểu X chiếm chỗ dưới gầm khác kiểu H."
+   ],
+   "nguon": "Bảng kỹ thuật KR-25H-V2 tại VietNhatCorp."
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp chỗ đặt xe, ghi thêm khoảng cách tới tường. Chúng tôi nói nên mở chân nấc nào, V2 có xoay được đuôi không.",
+   "zalo": "Gửi ảnh chỗ đặt xe"
+  },
+  {
+   "loai": "bang",
+   "h2": "KR-25H-V2 ghi trong hồ sơ",
+   "ten": "Kato KR-25H-V2 đời 2005, đã qua sử dụng",
+   "nhom": [
+    [
+     "CẦN",
+     [
+      [
+       "Cần chính",
+       "9,5 – 30,5 m"
+      ],
+      [
+       "Cần phụ",
+       "7,9 – 13,0 m"
+      ],
+      [
+       "Chiều cao nâng",
+       "31,2 m cần chính; 44,8 m có cần phụ"
+      ],
+      [
+       "Dựng cần",
+       "0° – 83° trong 57 giây"
+      ],
+      [
+       "Ra cần",
+       "9,5 tới 30,5 m trong 94 giây"
+      ]
+     ]
+    ],
+    [
+     "TỜI, QUAY",
+     [
+      [
+       "Tải lớn nhất",
+       "25.000 kg ở 3,5 m, 8 đường cáp"
+      ],
+      [
+       "Cáp tời chính",
+       "122 m/phút, lớp 4"
+      ],
+      [
+       "Cáp tời phụ",
+       "106 m/phút, lớp 2"
+      ],
+      [
+       "Móc chính / móc phụ",
+       "15,2 m/phút (8 đường) / 106 m/phút (1 đường)"
+      ],
+      [
+       "Quay toa",
+       "2,6 vòng/phút"
+      ]
+     ]
+    ],
+    [
+     "ĐỨNG VÀ CHẠY",
+     [
+      [
+       "Chân chống",
+       "6.300 / 5.100 / 3.800 mm, kiểu H hoặc X"
+      ],
+      [
+       "Bán kính đuôi toa",
+       "3.150 mm"
+      ],
+      [
+       "Tốc độ đường bộ",
+       "Khoảng 49 km/h"
+      ],
+      [
+       "Giá",
+       "Liên hệ"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: bảng kỹ thuật Kato KR-25H-V2 tại VietNhatCorp. Động cơ, kích thước thân, khối lượng: đọc trên tem và giấy của đúng chiếc xe."
+  },
+  {
+   "loai": "anh",
+   "h2": "Đứng cạnh xe thì nhìn từ đâu?",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0003-1k-vietnhatcorp__3__3d10f249a66f4136974bcfbd998e4efe.jpg",
+     "alt": "Cẩu bánh béo 25 tấn Kato KR-25H-V2 đời 2005 đã qua sử dụng",
+     "h3": "Tem máy trước, nước sơn sau",
+     "doan": "Tìm tem có mã máy và năm. Mã phải là V2, năm phải khớp tờ khai. Tem mất hoặc bắt vít mới thì hỏi rõ, vì Kato 25 tấn có nhiều đời thân giống nhau.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0008-1k-vietnhatcorp_d52d71e5a2b542bcafc6065fd340bbe2.jpg",
+     "alt": "Màn hình báo tải ACS trên cẩu Kato 25 tấn",
+     "h3": "Màn hình ACS còn đọc được không",
+     "doan": "Bật chìa khóa, xem màn hình có sọc, mờ hay báo lỗi. Đổi nấc chân, đổi chiều dài cần thì số trên màn phải đổi theo.",
+     "chu_thich": "Ảnh minh họa."
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0002-1k-vietnhatcorp__4__452f3da5e4734314bdea3931272a2a47.jpg",
+     "alt": "Cẩu Kato KR-25H ra chân chống, đế kê xuống nền",
+     "h3": "Chốt khóa từng nấc chân",
+     "doan": "Ba nấc là ba lỗ chốt. Lỗ bầu, chốt cong thì chân xô đi khi có tải. Rút thử cả bốn chốt bằng tay.",
+     "chu_thich": "Ảnh minh họa."
+    }
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Nửa ngày ở bãi, chia ra thế này",
+   "cau": [
+    "Đầu giờ: xe nguội, tự tay sờ nắp máy. Máy ấm sẵn nghĩa là có người nổ trước, hẹn hôm khác.",
+    "Bấm giờ dựng cần tới 83° và ra hết 30,5 m. Lúc mới là 57 giây và 94 giây. Ghi số thật, ghi cả nhiệt độ dầu.",
+    "Mở chân từng nấc, nhìn màn hình ACS có đổi theo không. Sau đó lắp cần phụ, xem puly đầu cần còn trơn không.",
+    "Cuối buổi: quay toa 360° có tải nhẹ, đo xem có đạt gần 2,6 vòng/phút và dừng có êm không. Khe hở toa nhảy lên xuống khi đảo chiều là vòng bi mâm quay đã mòn."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Một chiếc V2 kiếm cơm bằng việc gì?",
+   "the": [
+    [
+     "Nhà xưởng, nhà vài tầng",
+     "Dựng cột kèo bằng móc chính lúc sáng, chuyển tôn và xà gồ bằng móc con lúc chiều."
+    ],
+    [
+     "Cơ điện trên mái",
+     "Cần phụ 13 m đưa thiết bị nhẹ tới 44,8 m. Trên 31,2 m là phải có cần phụ, hỏi còn đủ hai đoạn không."
+    ],
+    [
+     "Đặt máy trong xưởng",
+     "Mở chân 3,8 hoặc 5,1 m, đuôi 3,15 m. Khảo sát mặt sàn chịu lực trước khi kích."
+    ],
+    [
+     "Trạm điện, cột đèn",
+     "Tới sát đường dây phải xin cắt điện và giữ khoảng cách. Máy nhỏ hay lớn đều như nhau."
+    ]
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Vì sao chiếc V2 rẻ bất thường?",
+   "muc": [
+    "Thiếu cần phụ hoặc thiếu móc con. Mua bù sau không chắc tìm được đồ khớp.",
+    "Giờ máy cao mà đồng hồ đã thay. Nhìn bàn đạp, tay gạt, chốt gốc cần để đoán lại.",
+    "ACS báo lỗi nên bị nối tắt. Kiểm định sẽ soi đúng chỗ này.",
+    "Lốp nứt chân chim cả bốn quả. Xin giá lốp trước rồi hãy mặc cả."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Sáu trang tài liệu Kato KR-25H",
+   "doan": [
+    "Bấm vào từng trang để xem cỡ lớn: <a href=\"https://cdn.hstatic.net/files/200000335365/file/cau-dia-hinh-kato-25-tan-kr-25h-v__1__1024x1024.jpg\" style=\"color:#1a3c6e;font-weight:bold;\">trang 1</a>, <a href=\"https://cdn.hstatic.net/files/200000335365/file/cau-dia-hinh-kato-25-tan-kr-25h-v__2__1024x1024.jpg\" style=\"color:#1a3c6e;font-weight:bold;\">trang 2</a>, <a href=\"https://cdn.hstatic.net/files/200000335365/file/cau-dia-hinh-kato-25-tan-kr-25h-v__3__1024x1024.jpg\" style=\"color:#1a3c6e;font-weight:bold;\">trang 3</a>, <a href=\"https://cdn.hstatic.net/files/200000335365/file/cau-dia-hinh-kato-25-tan-kr-25h-v__4__1024x1024.jpg\" style=\"color:#1a3c6e;font-weight:bold;\">trang 4</a>, <a href=\"https://cdn.hstatic.net/files/200000335365/file/cau-dia-hinh-kato-25-tan-kr-25h-v__5__1024x1024.jpg\" style=\"color:#1a3c6e;font-weight:bold;\">trang 5</a>, <a href=\"https://cdn.hstatic.net/files/200000335365/file/cau-dia-hinh-kato-25-tan-kr-25h-v__6__1024x1024.jpg\" style=\"color:#1a3c6e;font-weight:bold;\">trang 6</a>.",
+    "Bộ tài liệu này ghi mã SR-250SP-V, cùng dòng KR-25H. Kato đặt nhiều mã cho máy 25 tấn, nên đọc mã trên tem xe rồi mới dùng bảng tải trong đó. Khi cẩu thật, theo bảng dán ở cabin.",
+    "So các đời với nhau thì xem bài <a href=\"/blogs/news/tong-quan-cac-doi-xe-cau-kato-25-tan\" style=\"color:#1a3c6e;font-weight:bold;\">các đời xe cẩu Kato 25 tấn</a>."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Làm giấy và đưa xe về",
+   "doan": [
+    "Trước khi cọc, cầm tờ khai hải quan dò từng số khung, số máy. Sau đó tới đăng ký xe máy chuyên dùng, đăng kiểm và <a href=\"/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung\" style=\"color:#1a3c6e;font-weight:bold;\">kiểm định an toàn</a>. Chúng tôi lo thủ tục, hỗ trợ thử tải cùng đơn vị kiểm định.",
+    "Xe chạy tối đa cỡ 49 km/h, đi trong huyện thì được. Qua tỉnh khác nên đặt lên mooc lùn hoặc xe sàn. Về tới nơi thay dầu, thay lọc một lượt, rồi giữ mốc bảo dưỡng 250–500 giờ. Giá tham chiếu ở <a href=\"/pages/bang-gia-xe-cau-cu-cap-nhat\" style=\"color:#1a3c6e;font-weight:bold;\">bảng giá xe cẩu cũ</a>."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Hỏi gọn về Kato KR-25H-V2",
+   "cau": [
+    [
+     "Máy đời 2005 này đã chạy ở Nhật chưa?",
+     "Rồi. Đây là máy đã qua sử dụng nhập từ Nhật. Số giờ đọc trên đồng hồ của chiếc đang chào."
+    ],
+    [
+     "Muốn nâng đủ 25 tấn cần điều kiện gì?",
+     "Tầm với 3,5 m, luồn 8 đường cáp, chân ra 6.300 mm, nền cứng. Lệch một điều kiện là phải tra lại."
+    ],
+    [
+     "Chân mở 3,8 m có cẩu được không?",
+     "Được, theo bảng tải riêng của nấc đó. Tải sang ngang giảm nhiều."
+    ],
+    [
+     "V2 có cần phụ thủy lực như V6 không?",
+     "Hồ sơ V2 chỉ ghi cần phụ 7,9 – 13,0 m. Kiểu lắp, cách đổi góc xem trên xe."
+    ],
+    [
+     "Cao nhất tới tầng mấy?",
+     "Có cần phụ thì 44,8 m, cỡ 12 tầng nếu mỗi tầng 3,6 m. Chỉ cần chính thì 31,2 m."
+    ],
+    [
+     "Còn xe không, giá bao nhiêu?",
+     "Gọi 0918 666 480. Chúng tôi báo chiếc đang có kèm giá, hoặc nhận tìm chiếc cùng đời."
+    ],
+    [
+     "Có lắp bộ giới hạn tải không?",
+     "Máy dùng hệ ACS của Kato. Bắt buộc phải chạy đúng thì mới qua kiểm định."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Xem thêm máy cùng cỡ",
+   "link": [
+    [
+     "/products/cau-lop-25-tan-kato-kr-25h-v6-cu-2007",
+     "Bản sau, đời 2007",
+     "Kato KR-25H-V6"
+    ],
+    [
+     "/products/cau-lop-cu-25-tan-kobelco-rk250-6-doi-2003",
+     "Gần tuổi, hãng Kobelco",
+     "RK250-6 đời 2003 – 2004"
+    ],
+    [
+     "/products/xe-cau-kobelco-rk250-7-25-tan-2013",
+     "Thân ngắn hơn",
+     "RK250-7 đời 2013"
+    ],
+    [
+     "/products/cau-lop-25-tan-cu-kobelco-rk250-8-doi-2013-nhap-nhat",
+     "Cho nơi đòi máy trẻ",
+     "RK250-8 đời 2013"
+    ],
+    [
+     "/blogs/news/kinh-nghiem-kiem-tra-cau-cu-truoc-khi-mua",
+     "Checklist",
+     "Kiểm tra cẩu cũ trước khi mua"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-cu-nhat-ban-va-trung-quoc",
+     "Hai nguồn máy",
+     "Cẩu cũ Nhật so với Trung Quốc"
+    ],
+    [
+     "/pages/cau-cu-nhat-ban",
+     "Hiểu máy bãi",
+     "Cẩu cũ Nhật Bản"
+    ],
+    [
+     "/collections/cau-lop-cu",
+     "Tất cả cẩu lốp cũ",
+     "Danh mục cẩu bánh lốp cũ"
+    ],
+    [
+     "/collections/cau-lop",
+     "Có cả máy mới",
+     "Danh mục cẩu bánh lốp"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đặt lịch thử Kato KR-25H-V2 đời 2005 đã qua sử dụng",
+   "phu": "Nhắn trước để chúng tôi để máy nguội và lắp sẵn cần phụ cho anh chị xem.",
+   "ly_do": [
+    "Cho thử cả tời chính lẫn tời phụ",
+    "Ảnh số khung, giờ máy gửi trước qua Zalo",
+    "Hồ sơ hải quan, CO/CQ mở ra xem tại bàn",
+    "Vay 70–80%, tối đa 60 tháng nếu máy đủ điều kiện",
+    "Trọn gói đăng ký, đăng kiểm, kiểm định 7–15 ngày",
+    "Giao tận công trường, hướng dẫn lái",
+    "Hỗ trợ phụ tùng và thợ toàn quốc"
+   ],
+   "tags": "cẩu bánh lốp 25 tấn Kato KR-25H-V2 đời 2005 | Kato KR-25H-V2 cũ | cẩu bánh béo Kato đã qua sử dụng",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
