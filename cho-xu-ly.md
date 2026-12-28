@@ -84,6 +84,9 @@
 - N270 gắn SCS746L giá 2,4 tỷ, cao hơn KL270 cabin mới (2,265 đến 2,315 tỷ): xem lại giá. Cần ảnh thật cabin cũ.
 - Xe phun nước Howo: máy WP4.1NQ190E61 mô-men 950 hay 680 Nm (bài không ghi); áp suất hai bơm QZF trong hồ sơ vô lý (1,5 và 4,5 MPa, đã bỏ); hộp số HW08C 6 hay 8 số; máy WP25Q151E62 ghi 2.289 cm³. Foton 8,8 khối: mã bơm, lưu lượng, tầm súng, hộp số, khí thải. Chenglong 6 và 8 khối: số chỗ ngồi.
 - Ảnh sạch (không lộ số tạm, giấy trên kính) cho xe phun nước Chenglong 8 khối, Howo 9,2 khối, Foton 8,8 khối. Ảnh lộ số T12-687.33, T12-920.23 nên gỡ khỏi thư viện.
+- PK32080, SPK32080: giấy ghi 12.000 kg ở 2,0 m, hãng ghi tối đa 8.500 kg, biểu đồ bản C từ 8.100 kg. Bài giữ tên 12 tấn và nói rõ cả hai số.
+- Isuzu FVM gắn HLC-8016: FVM60WE5 và WE5A có cùng cấu hình không; thùng, tải, tự trọng. Hino FM8JN7A gắn PK32080: giấy xe, khối lượng cẩu bản C. HOWO gắn S5506: giấy xe, giá, bảng tải đã trừ móc cáp chưa.
+- Cần ảnh sạch: Hino FM gắn HLC-8016 (ảnh hiện có tem DUCLONG AUTO), Hino gắn PK32080, UD gắn PK18500, Isuzu FVM và JAC N900 gắn Everdigm (đang dùng ảnh minh họa).
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
