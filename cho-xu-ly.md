@@ -141,7 +141,6 @@ Cần chủ web xử lý, đợt hai chiều 28/12:
 - Nên gỡ khỏi thư viện: ảnh cho thuê cẩu có số điện thoại đơn vị khác (QY55V), ảnh MAX LOAD 2500KG (RK250-7), logo JCT (7120), logo Quocteviet Auto (Howo 12,5), ảnh có người mặc áo đơn vị khác (xe 6 thùng rác).
 
 Lượt sau làm sớm:
-- /blogs/news/tong-quan-cac-doi-cau-kobelco-rk250: RK250-7 rộng 2,49 m (không phải 2,07), RK250-6 cần thu 9,32 m, cao 43,6 m, leo dốc 57%, nặng 26.495 kg.
 - /blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong: thêm Thông báo 418/TB-VPCP ngày 10/8/2026, đổi tác giả sang Cao Hà.
 
 Cần chủ web xử lý, nhóm mâm quay (28/12):
