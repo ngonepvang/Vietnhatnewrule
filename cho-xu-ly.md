@@ -174,3 +174,14 @@ Bơm bê tông, khoan, STARKE, mâm quay (28/12, tối):
 - Mâm Hitachi: bài cũ nói 22 model, bảng chỉ có 17 dòng; cần số đo EX400, ZAX750, EX870.
 - Mâm cẩu bánh xích, mâm Soosan, mâm Zoomlion XCMG: chủ web chốt để "Liên hệ", đã đổi ô giá về 0 (28/12). Cần sức nâng đúng của KH100–KH230.
 - Bốn trang mâm máy xúc (Doosan, Hyundai, Hitachi, Kato) đã sửa răng ngoài thành răng trong.
+
+Cẩu cũ, lô 64 (28/12, tối), cần chủ web:
+- XCT130G8-1 đời 2023: xe đúng là chưa ra công trường? Cần catalogue, bảng tải bản G8-1. Đối trọng hồ sơ 34 tấn, nguồn ngoài ghi 13 tấn.
+- QY25K5D đời 2021: hồ sơ dài 13.110 mm, chân 5,5×6,4 m; hãng 12.780 mm, 5,14×6,0 m. Đọc tem.
+- Kato KR-25H-V2 đời 2005: tài liệu trên trang là SR-250SP-V (nguồn ngoài xếp vào V3). Cần ảnh tem.
+- GR-800EX (2 chiếc): hồ sơ Cummins 194 kW, 25 km/h; tài liệu bản -3 là Mitsubishi 200 kW, 36 km/h. GR-120NL-1: 4M50-TLU3B hay TLE2A. GR-1450EX FE5110: Mitsubishi hay Cummins. Cần ảnh tem động cơ.
+- Kobelco 7070-1F: giấy kiểm định hết hạn 16/11/2026, đã làm lại chưa?
+- XGC55 đời 2019: đối trọng hồ sơ cộng 13,1 tấn, hãng 16,2 tấn.
+- RK250-2 đời 1991: thiếu chiều dài cần, kích thước, bảng tải. RK450: tem ghi RK450 hay RK450-2.
+- Maeda LC785: giá 650 triệu còn đúng không, bề ngang thật (catalogue 2,35 m, bài cũ 2,84 m).
+- Nên gỡ khỏi thư viện ZAT2000: ảnh đuôi __3__ là xe ZAT4000V 6 trục.
