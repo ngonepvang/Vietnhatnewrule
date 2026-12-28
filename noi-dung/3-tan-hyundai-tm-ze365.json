@@ -1,0 +1,441 @@
+{
+ "url": "/products/3-tan-hyundai-tm-ze365",
+ "type": "product",
+ "id": "1049016208",
+ "breadcrumb": [
+  [
+   "/collections/tadano",
+   "Xe tải gắn cẩu Tadano"
+  ],
+  "Hyundai 110XL gắn TM-ZE365MH"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Chân chống kéo ra tới 4,2 mét: lợi thế lớn nhất, và cũng là chỗ hay bị dùng sai",
+   "so": [
+    [
+     "3.030",
+     "kg",
+     "Sức nâng tới tầm 2,4 m"
+    ],
+    [
+     "12,1",
+     "m",
+     "Tầm với 5 đốt"
+    ],
+    [
+     "5.150",
+     "kg",
+     "Hàng được chở"
+    ],
+    [
+     "4,2",
+     "m",
+     "Bề ngang chân chống"
+    ]
+   ]
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Hyundai 110XL gắn cẩu Tadano TM-ZE365MH 3 tấn 5 đoạn</strong> hợp với người hay đứng cẩu bên hông ở tầm 5 – 9 m mà chỉ muốn đi xe 2 chân. Dòng 360 của Tadano khác dòng 300 ở bộ chân: rộng thêm 80 phân, nhờ đó xe nhẹ vẫn đứng vững.",
+    "Muốn được hưởng phần hơn ấy thì phải kéo chân ra hết nấc cuối. Kéo gần hết không tính."
+   ],
+   "ten_hop": "Lợi khi",
+   "hop": [
+    "Chỗ cẩu có bề ngang từ 5 m",
+    "Hàng 500 kg – 1 tấn, đặt cách xe 5 – 7 m",
+    "Mỗi chuyến chở quanh 5 tấn"
+   ],
+   "ten_khong": "Phí tiền khi",
+   "khong": [
+    "Quanh năm làm trong ngõ, chân không ra hết",
+    "Hàng dài trên 5,5 m",
+    "Phải với quá 12 m"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Thiếu 60 phân chân chống, sức nâng còn một phần ba",
+   "doan": [
+    "Lấy một kiện cách tâm cẩu 4 m, thùng xe đang trống. Kéo chân tới đâu thì được nâng bấy nhiêu:"
+   ],
+   "thanh": [
+    {
+     "so": 1600,
+     "nhan": "1.600 kg",
+     "chu": "chân ra hết, 4,2 m"
+    },
+    {
+     "so": 530,
+     "nhan": "530 kg",
+     "chu": "chân dừng ở nấc 3,6 m",
+     "mau": "#b9a3dd"
+    },
+    {
+     "so": 530,
+     "nhan": "530 kg",
+     "chu": "chân chưa kéo, 2,0 m",
+     "mau": "#b9a3dd"
+    }
+   ],
+   "sau": [
+    "Không phải in nhầm. Tadano quy định cứ dừng ở nấc giữa, 2,9 hay 3,6 m, là phải đọc tải của chân thu hết. Nhìn thì rộng hơn, trên bảng thì như chưa mở.",
+    "Trên tay chân có vạch: vạch vàng là nấc giữa, vạch trắng là ra hết. Dạy người đứng cẩu tìm vạch trắng trước khi nhấc."
+   ],
+   "nguon": "Catalogue Tadano TM-ZE360/300MH, bảng A cho xe từ 8 tới dưới 17 tấn, cần 5,75 m, thùng trống. Xe đóng xong phải thử ổn định để biết dùng bảng nào."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Đổi sang dòng 360 thì được thêm mấy ký?",
+   "doan": "Cùng là cẩu 5 đốt, cùng nền xe trên 8 tấn, thùng trống, chân mở hết. Khác mỗi bộ chân.",
+   "ten": "Tải nâng ở hông và đuôi xe (kg)",
+   "cot": [
+    "Tầm với",
+    "TM-ZE365, chân 4,2 m",
+    "TM-ZE305, chân 3,4 m",
+    "Hơn"
+   ],
+   "hang": [
+    [
+     "3 m",
+     "2.330",
+     "2.150",
+     "180"
+    ],
+    [
+     "4 m",
+     "1.600",
+     "1.200",
+     "400"
+    ],
+    [
+     "5 m",
+     "1.050",
+     "780",
+     "270"
+    ],
+    [
+     "6 m",
+     "780",
+     "550",
+     "230"
+    ],
+    [
+     "7 m",
+     "580",
+     "400",
+     "180"
+    ],
+    [
+     "8 m",
+     "450",
+     "330",
+     "120"
+    ],
+    [
+     "9 m",
+     "380",
+     "250",
+     "130"
+    ],
+    [
+     "10 m",
+     "300",
+     "200",
+     "100"
+    ],
+    [
+     "12,1 m",
+     "230",
+     "150",
+     "80"
+    ]
+   ],
+   "nguon": "Catalogue Tadano, bảng A của hai mẫu, mỗi dòng lấy chiều dài cần cho tải cao nhất. Tải tính cả móc 30 kg.",
+   "sau": [
+    "Riêng cây cẩu thì hai mẫu khỏe như nhau, 12,1 m đều chịu được 330 kg. Khác nhau ở chỗ xe nghiêng sớm hay muộn. Vì thế ai chỉ cẩu sát xe thì tiền chân rộng không thu lại được."
+   ]
+  },
+  {
+   "loai": "goi",
+   "cau": "Kiện hàng cách xe mấy mét, đường rộng bao nhiêu? Hai số ấy đủ để chọn 365 hay 305.",
+   "zalo": "Hỏi chọn dòng 360"
+  },
+  {
+   "loai": "anh",
+   "h2": "Móc cất gọn dưới đầu cần",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/hyundai_110xl_tadano_ze365__5__03e1e9b7e09c43c282de287a81f56437.jpg",
+     "alt": "Đầu cần Tadano màu xanh, móc cẩu 3030 kg gấp gọn bên dưới",
+     "h3": "Gạt một tay, móc tự gập vào",
+     "doan": [
+      "Tadano gọi cơ cấu này là Hook-in. Thu cáp hết cỡ, móc gập ngược lên bụng cần, khỏi phải trèo ra buộc.",
+      "Trên má móc in 3030 kg. Đó là sức của móc và cáp mắc 4 đường, không phải lời hứa cho mọi tầm với."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Số liệu Hyundai 110XL và TM-ZE365MH",
+   "ten": "Hyundai New Mighty 110XL · Tadano TM-ZE365MH",
+   "nhom": [
+    [
+     "XE HYUNDAI 110XL",
+     [
+      [
+       "Dài × Rộng × Cao",
+       "8.260 × 2.200 × 3.040 mm"
+      ],
+      [
+       "Lòng thùng",
+       "5.580 × 2.050 × 500 mm"
+      ],
+      [
+       "Khoảng cách trục",
+       "4.470 mm"
+      ],
+      [
+       "Vệt bánh trước / sau",
+       "1.680 / 1.495 mm"
+      ],
+      [
+       "Khối lượng bản thân",
+       "5.155 kg, trục trước 2.715, trục sau 2.440"
+      ],
+      [
+       "Hàng được chở",
+       "5.150 kg"
+      ],
+      [
+       "Số người",
+       "3"
+      ],
+      [
+       "Máy",
+       "D4GA, diesel 4 xi-lanh thẳng hàng, tăng áp, 3.933 cm³"
+      ],
+      [
+       "Công suất",
+       "110 kW tại 2.500 vòng/phút"
+      ],
+      [
+       "Công thức bánh",
+       "4×2"
+      ],
+      [
+       "Lốp trước / sau",
+       "8.25-16, 2 bánh trước, 4 bánh sau"
+      ],
+      [
+       "Phanh",
+       "Tang trống, thủy lực trợ lực chân không"
+      ],
+      [
+       "Phanh tay",
+       "Cơ khí, tác động lên hệ truyền lực"
+      ],
+      [
+       "Lái",
+       "Trục vít ê-cu bi, trợ lực thủy lực"
+      ]
+     ]
+    ],
+    [
+     "CẨU TADANO TM-ZE365MH",
+     [
+      [
+       "Sức nâng lớn nhất",
+       "3.030 kg tại 2,4 m, mắc 4 đường cáp"
+      ],
+      [
+       "Cần",
+       "5 đốt, hộp thất giác, dài 3,52 – 12,3 m"
+      ],
+      [
+       "Tầm với xa nhất",
+       "12,1 m"
+      ],
+      [
+       "Móc lên cao nhất",
+       "13,7 m"
+      ],
+      [
+       "Ra cần",
+       "8,78 m trong 18 giây"
+      ],
+      [
+       "Nâng cần",
+       "1° – 78° trong 7,5 giây"
+      ],
+      [
+       "Quay toa",
+       "360° liên tục, 2,5 vòng/phút, khóa tự động"
+      ],
+      [
+       "Cáp",
+       "Ø8 mm × 74 m"
+      ],
+      [
+       "Chân chống",
+       "2,0 / 2,9 / 3,6 / 4,2 m, tính giữa hai tâm chân"
+      ],
+      [
+       "Thùng dầu",
+       "Khoảng 41,1 lít"
+      ],
+      [
+       "Cẩu nặng",
+       "Khoảng 1.360 kg, chưa kể phụ kiện lắp"
+      ],
+      [
+       "An toàn có sẵn",
+       "Chống cuốn móc, báo góc cần, đồng hồ tải, chốt móc, bọt thủy, van giữ tải"
+      ],
+      [
+       "Đặt thêm",
+       "Bơm khẩn cấp, tấm kê chân, két mát dầu, chân sau"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Xe nền theo thông số giấy chứng nhận xe 110XL gắn TM-ZE365MH; phần cẩu theo catalogue Tadano TM-ZE360MH."
+  },
+  {
+   "loai": "the",
+   "h2": "Ai nên có bộ chân 4,2 mét?",
+   "the": [
+    [
+     "Vườn ươm, cây cảnh quan",
+     "Bầu đất ướt nặng hơn ước lượng nhiều. Cân thử một cây rồi mới đặt giá cả lô."
+    ],
+    [
+     "Lắp máy, sửa công trình",
+     "Quạt, tủ, máy bơm vài trăm ký đưa qua hàng rào. Tầm 7 m còn 580 kg."
+    ],
+    [
+     "Giao vật liệu",
+     "Pallet gạch chừng 1 tấn đặt được cách tâm cẩu 5 m, khỏi thuê thêm người bốc."
+    ],
+    [
+     "Cứu xe máy, xe con chết máy",
+     "Xe con thường nặng 1 – 1,5 tấn, chỉ nhấc trong tầm 4 m. Dùng bộ dây móc bánh, đừng quàng cáp qua gầm."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Đường 5 mét, 4 mét, 3 mét thì sao?",
+   "doan": [
+    "Tính mép ngoài đế, bộ chân này chiếm 4,35 m. Đường 5 m mở được hết. Đường 4 m thì chỉ dừng ở nấc 3,6, và phải chấp nhận cột tải thấp nhất như đã nói ở trên. Ngõ 3 m thì đứng cẩu với chân thu, chỉ nên nhấc hàng nhẹ sát xe.",
+    "Hãng còn dặn thêm: đã ra quá đốt cần thứ hai thì bắt buộc mở hết chân trước. Trong ngõ hẹp coi như chỉ còn 5,75 m cần để dùng."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn thứ kiểm ngay tại bãi",
+   "cau": [
+    "Tem cẩu ghi TM-ZE365MH hay TM-ZE305MH? Kéo thử chân, đo có đủ 4,2 m giữa hai tâm không?",
+    "Vạch vàng, vạch trắng trên tay chân còn rõ không?",
+    "Bên bán đã thử ổn định chưa, bảng tải dán trên xe là bảng nào?",
+    "Hàng dài nhất có nằm lọt 5,58 m lòng thùng không?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn cách tự lật xe",
+   "muc": [
+    "Kéo chân gần hết rồi tra cột chân ra hết.",
+    "Một bên 4,2 m, bên kia thu lại, xong quay cần sang bên thu.",
+    "Nhấc kiện cuối bằng tải của lúc thùng còn đầy.",
+    "Đứng nghiêng theo mép đường mà bỏ qua bọt thủy."
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Thắc mắc quanh TM-ZE365MH",
+   "cau": [
+    [
+     "365 khác 305 những gì?",
+     "Cần, sức cẩu và tầm với như nhau. 365 có chân 4,2 m thay vì 3,4 m, nặng khoảng 1.360 kg so với 1.290 kg."
+    ],
+    [
+     "5 đoạn hay 5 đốt?",
+     "Một nghĩa, là số khúc cần lồng vào nhau. Càng nhiều khúc càng với xa mà khi gác vẫn ngắn."
+    ],
+    [
+     "Hàng ở 12 m nhấc được mấy ký?",
+     "230 kg khi thùng trống và chân ra hết, đã gồm móc 30 kg. Hàng thật khoảng 200 kg."
+    ],
+    [
+     "Máy D4GA 110 kW bằng mấy mã lực?",
+     "Khoảng 150 PS. Đủ cho xe chở 5 tấn chạy đường tỉnh, lên dốc dài thì về số sớm."
+    ],
+    [
+     "Lắp thêm chân chống sau được không?",
+     "Được, hãng có bán kèm dạng tùy chọn. Lắp thì xe nặng hơn, hàng được chở giảm theo."
+    ],
+    [
+     "Trả góp cần chuẩn bị bao nhiêu?",
+     "Có sẵn chừng 20–30% giá xe cộng tiền giấy tờ. Phần còn lại vay tối đa 5 năm."
+    ]
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Các xe nằm gần mẫu này",
+   "link": [
+    [
+     "/products/3-tan-hyundai-tadano-tm-ze304",
+     "Hyundai đời mới, 4 đốt",
+     "Hyundai EX8L gắn TM-ZE304"
+    ],
+    [
+     "/products/hino-fc9-e5-cau-tadano-3-tan-tm-ze306mh",
+     "Với 14,4 m, thùng 6,6 m",
+     "Hino FC9 E5 gắn TM-ZE306MH"
+    ],
+    [
+     "/products/xe-cau-tu-hanh-3-tan-unic-375-hyundai-w11xl",
+     "Chân 4,2 m của Unic",
+     "Hyundai W11XL gắn UR-V375"
+    ],
+    [
+     "/products/tadano-ud-3t",
+     "Tadano trên xe UD",
+     "UD gắn cẩu Tadano 3 tấn"
+    ],
+    [
+     "/collections/tadano",
+     "Xem hết nhóm Tadano",
+     "Xe tải gắn cẩu Tadano"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-3-tan",
+     "Xem hết cỡ 3 tấn",
+     "Xe tải gắn cẩu 3 tấn"
+    ],
+    [
+     "/pages/cau-tadano",
+     "Các dòng cẩu của hãng",
+     "Cẩu Tadano Nhật Bản"
+    ],
+    [
+     "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+     "Hồ sơ, đăng kiểm",
+     "Pháp lý xe tải gắn cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Chỗ làm có mở nổi 4,35 mét không?",
+   "phu": "Mở được thì lấy 365. Không thì đừng trả tiền cho bộ chân không dùng tới.",
+   "tags": "Hyundai 110XL gắn cẩu Tadano | Tadano TM-ZE365MH | xe cẩu 3 tấn 5 đoạn | Hyundai New Mighty 110XL",
+   "ngay": "28/12/2026"
+  }
+ ]
+}
