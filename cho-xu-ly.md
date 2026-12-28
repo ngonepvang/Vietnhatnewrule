@@ -79,9 +79,13 @@
 - Trang N270 gắn SCS746L: bản đồ v6.2 (13/11/2026) ghi đã ẩn và 301 sang KL270 nhưng trang vẫn đang mở, không có 301. Chờ chủ web: gộp vào KL270 hay giữ (bài mới đã soạn ở noi-dung/, giá cabin cũ 2,4 tỷ cao hơn KL270 2,265 tỷ).
 - Kanglim KS2825: bơm hai hồ sơ lệch (Chenglong 68+68 lít/phút, 276 kgf/cm²; 5 chân 82+82, 240). L315 gắn KS5206 khoảng 3 tỷ lại rẻ hơn bản 12 tấn 3,1 tỷ, xem lại giá. UD gắn KS5206: CGE330 hay CGE350, cần giấy (tải, tự trọng, thùng).
 - Soosan: Isuzu FVM gắn SCS746L cần giấy (tải, thùng, tổng tải); Hino FM8JW8A cần tự trọng chính thức; Chenglong gắn SCS867LS thiếu lòng thùng, tự trọng. Ảnh thật: KL340 gắn KS5206, FVM, FM8JW8A, SCS867LS.
+- Soosan SCS524, SCS525: Spec Sheet 9/2022 ghi 7.000 kg ở 2,0 m, catalogue Việt Nam ghi 5.300 kg (10 tấn.m). Bài theo catalogue Việt Nam, chủ web xác nhận. Tải, tự trọng, lòng thùng của M3 gắn SCS525 và B180 gắn SCS524 cần giấy.
+- UD Croner gắn Tadano: đọc tem cẩu (ZE304, 305 hay 306), lòng thùng, tải, khí thải. Hyundai W11SL gắn UR-V344: tự trọng trên giấy. JAC N900 gắn SCS334: hồ sơ ghi 7.580 kg, cộng ra 7.480 kg.
+- JAC N900 gắn SCS334 có phép chia giá theo tấn (1,2 / 1,6 / 1,6 tỷ của N900, M3, B180): đổi giá thì sửa.
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
 
 ## Lượt sau làm sớm (không cần hỏi)
+- `/pages/cau-soosan` và `mrtu-v6.2`: SCS524/525 còn ghi 7.000 kg, 14 tấn.m, cao 13,8 m; đúng 5.300 kg, 10 tấn.m, móc 12,5 m và 15,5 m.
 - Ảnh dấu 'Minh Hải Auto' được dùng (28/12): thêm lại biểu đồ tải, bản vẽ vào HLC-15026 và các trang đã bỏ vì dấu này.
 - Chenglong H5 gắn Atom1506: ảnh cũ là cabin H5 nên dùng lại được, trừ ảnh lộ giấy số tạm.
 - Chữa cháy Isuzu 2,8 khối: chủ web gửi 8 ảnh thật, chờ tải lên Haravan rồi chèn.
