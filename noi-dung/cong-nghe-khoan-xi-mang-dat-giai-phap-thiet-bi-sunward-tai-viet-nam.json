@@ -1,0 +1,262 @@
+{
+  "url": "/blogs/news/cong-nghe-khoan-xi-mang-dat-giai-phap-thiet-bi-sunward-tai-viet-nam",
+  "type": "article",
+  "id": "1002844237",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/collections/may-khoan-sunward-thi-cong-coc-xi-mang-dat",
+      "Máy khoan xi măng đất Sunward"
+    ],
+    "Công nghệ khoan xi măng đất DSM"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/khoan_xi_mang_dat_sunwardswch650v-125m_49680e09571c40aeba761abe9b153e87.jpg",
+        "alt": "Máy khoan trộn xi măng đất Sunward SWCH650V thi công gia cố nền đất yếu"
+      },
+      "cau": "Gia cố nền đất yếu không gây rung nứt nhà dân: hiểu đúng công nghệ khoan xi măng đất DSM và chọn dòng máy Sunward phù hợp",
+      "so": [
+        [
+          "TCVN 9403",
+          ":2012",
+          "Tiêu chuẩn trụ đất xi măng (nghiêng ≤ 1%)"
+        ],
+        [
+          "2 – 3",
+          "trục",
+          "Khoan cọc chồng lấn trên dòng SWCH"
+        ],
+        [
+          "12 – 15",
+          "lít/giờ",
+          "Mức dầu tham khảo dòng SWDM160"
+        ],
+        [
+          "800+",
+          "mm",
+          "Bản xích rộng chạy nền bùn yếu"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Công nghệ khoan xi măng đất DSM</strong> (Deep Soil Mixing, hay cọc xi măng đất CDM) dùng mũi khoan cắt tơi nền đất yếu tại chỗ rồi phun vữa hoặc bột xi măng trộn trực tiếp ngay trong lòng đất để tạo thành trụ đất xi măng chịu lực. So với đóng cọc gây rung chấn mạnh hoặc ép cọc tốn mặt bằng và vận chuyển cọc bê tông, DSM thi công êm, không làm nứt công trình lân cận và tận dụng luôn lớp đất hiện hữu tại đồng bằng Sông Hồng, Đồng bằng sông Cửu Long hay vùng ven biển.",
+        "Trên công trường Việt Nam hiện có hai nhánh thiết bị chính của Sunward phục vụ thi công DSM: dòng chuyên dụng <strong>SWCH</strong> (khung treo lắp được 2–3 trục khoan tạo tường vây chống thấm liên tục) và dòng máy khoan cọc nhồi đa năng <strong>SWDM</strong> (chuyển đổi đầu cần để vừa khoan cọc nhồi vừa khoan trộn đất)."
+      ],
+      "ten_hop": "Nên áp dụng công nghệ DSM và chọn máy Sunward khi",
+      "hop": [
+        "Xử lý nền đường đắp cao, kè sông, đê bao, nền nhà xưởng trên đất sét mềm hoặc bùn hữu cơ mà không muốn tốn chi phí vận chuyển đất thải",
+        "Thi công tường vây chống thấm (cutoff wall) hố đào sâu trong khu dân cư cần độ êm, không rung chấn sang nhà liền kề",
+        "Nhà thầu cần máy nhỏ gọn chạy trên sà lan, nền bãi bồi yếu hoặc cần chuyển đổi linh hoạt giữa cọc khoan nhồi và trụ xi măng đất"
+      ],
+      "ten_khong": "Không nên chọn DSM đơn thuần nếu",
+      "khong": [
+        "Địa tầng chứa dày đặc đá tảng, cuội sỏi lớn hoặc lớp cát cuội quá cứng khiến cánh trộn không thể cắt tơi đất đều",
+        "Tải trọng công trình siêu cao tầng đòi hỏi cọc khoan nhồi bê tông cốt thép ngàm sâu trực tiếp vào tầng đá gốc"
+      ]
+    },
+    {
+      "loai": "tim",
+      "h2": "Vì sao cùng là khoan trộn sâu nhưng sai số độ thẳng và tốc độ rút cần quyết định trượt hay đạt TCVN 9403:2012?",
+      "doan": "Trụ xi măng đất không giống cọc bê tông đúc sẵn ở nhà máy — chất lượng trụ hình thành ngay dưới lòng đất qua hai phản ứng: thủy hóa (tạo hợp chất CSH cho cường độ ban đầu) và phản ứng Pozzolanic giữa Ca(OH)₂ với khoáng sét Silica, Alumina giúp cường độ tiếp tục tăng dài hạn nhiều tháng sau thi công.",
+      "thanh": [
+        {
+          "nhan": "Độ thẳng đứng theo TCVN 9403:2012",
+          "so": 100,
+          "chu": "Sai số độ nghiêng ≤ 1% — cảm biến inclinometer trên máy Sunward hiển thị trực tiếp tại cabin"
+        },
+        {
+          "nhan": "Đồng bộ tốc độ rút cần & lưu lượng bơm",
+          "so": 88,
+          "chu": "Chế độ Auto-withdraw giữ tốc độ rút đều (ví dụ 1 m/phút) chống hiện tượng cổ chai hoặc đứt đoạn cọc"
+        },
+        {
+          "nhan": "Mô-men xoắn & tốc độ cắt đất",
+          "so": 76,
+          "chu": "Tua quay tới 30–40 vòng/phút cắt nhỏ đất sét dính trước khi trộn vữa, đảm bảo đồng đều toàn tiết diện"
+        }
+      ],
+      "sau": [
+        "Chỉ cần máy khoan bị hụt áp bơm thủy lực khi gặp thấu kính cát chặt, hoặc thợ rút cần không đều tay là lõi cọc sẽ xuất hiện vùng thiếu xi măng — khi khoan lấy mẫu lõi thí nghiệm nén là trượt nghiệm thu ngay."
+      ],
+      "nguon": "Đối chiếu yêu cầu kỹ thuật TCVN 9403:2012 (Gia cố nền đất yếu - Phương pháp trụ đất xi măng) và tài liệu kỹ thuật Sunward."
+    },
+    {
+      "loai": "luoi",
+      "h2": "Phân biệt hai phương pháp trộn ướt (DMM) và trộn khô (DJM)",
+      "doan": "Tùy độ ẩm tự nhiên của tầng bùn sét tại công trường, đơn vị thiết kế sẽ chỉ định trộn ướt hay trộn khô — kéo theo cấu hình máy bơm vữa hoặc hệ khí nén khác nhau:",
+      "ten": "So sánh công nghệ DSM trộn ướt và trộn khô tại công trường Việt Nam",
+      "cot": [
+        "Tiêu chí",
+        "Trộn ướt (Wet Mixing / DMM)",
+        "Trộn khô (Dry Jet Mixing / DJM)"
+      ],
+      "hang": [
+        [
+          "Dạng chất kết dính",
+          "Vữa xi măng trộn sẵn trên mặt đất, bơm qua trục rỗng xuống đáy hố",
+          "Xi măng bột khô phun bằng khí nén qua cần khoan"
+        ],
+        [
+          "Loại nền đất tối ưu",
+          "Đất sét mềm, đất pha cát, nền có độ ẩm trung bình đến cao",
+          "Đất bùn sét, đất than bùn có độ ẩm tự nhiên rất cao"
+        ],
+        [
+          "Ưu điểm nổi bật",
+          "Dễ kiểm soát đồng đều cường độ cọc, bơm cao áp xuyên tốt qua thấu kính đất cứng",
+          "Không thêm nước vào nền đất yếu, ít trồi bùn trên mặt bằng, công trường sạch hơn"
+        ],
+        [
+          "Nhánh máy Sunward",
+          "Cả dòng chuyên dụng SWCH và dòng đa năng SWDM",
+          "Dòng SWCH tích hợp cụm khí nén và bồn chứa bột xi măng chuyên dụng"
+        ]
+      ],
+      "nguon": "Tổng hợp quy trình thi công DSM theo TCVN 9403:2012 và cấu hình thiết bị nền móng Sunward."
+    },
+    {
+      "loai": "anh",
+      "h2": "So sánh hai dòng máy khoan xi măng đất Sunward: chuyên dụng SWCH và đa năng SWDM",
+      "doan": "Sunward (thành lập năm 1999 bởi Giáo sư He Qinghua, có pháp nhân Sunward Việt Nam cùng kho phụ tùng và kỹ sư tại Hà Nội – TP.HCM) tách rõ hai dòng thiết bị cho hai kiểu nhà thầu khác nhau:",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/gian-khoan-coc-nhoi-da-nang-swdm240h__3__729dd892e298426b9907abaa12cd5ac1.jpg",
+          "alt": "Giàn khoan đa năng Sunward SWDM dễ chuyển đổi giữa cọc khoan nhồi và trụ đất xi măng",
+          "h3": "1. Dòng đa năng SWDM (SWDM36H, SWDM160, SWDM220, SWDM240H)",
+          "doan": "Xuất phát từ giàn khoan cọc nhồi đầu bò mô-men xoắn lớn (như SWDM220 đạt 238 kN.m), khi đổi bộ cần Kelly và cánh trộn thì máy làm DSM rất khỏe, khó bị bó kẹt cần. Các model như SWDM160 vận chuyển được nguyên cần Kelly giúp giảm 1–2 ngày tháo lắp mỗi khi đổi công trường; chức năng rũ đất một chạm (Soil Shaking) gỡ sạch đất sét bám cánh trộn chỉ trong vài giây. Nhờ thủy lực Load-sensing (Kawasaki/Rexroth), SWDM160 tiêu hao tham khảo khoảng 12–15 lít dầu/giờ, tiết kiệm hơn khoảng 10–15% so với hệ bơm bánh răng cố định đời cũ."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/gian-khoan-coc-nhoi-da-nang-swdm240h__2__ffbd4d5be58e492d8af3b4d4a0653b45.jpg",
+          "alt": "Khung gầm bánh xích bản rộng của thiết bị nền móng Sunward ổn định trên bãi đất yếu",
+          "h3": "2. Dòng chuyên dụng SWCH (khung treo lắp nhiều trục khoan)",
+          "doan": "Khác với cần Kelly đơn, dòng SWCH dùng hệ dẫn hướng khung treo (Hanging Leader) cho phép gắn 2 hoặc 3 trục khoan chạy song song, tạo cọc chồng lấn liên tục chỉ trong một lần hạ cần — tăng năng suất gấp 2–3 lần và không để lại khe hở dọc trên tường vây chống thấm. Ví dụ model SWCH 750V-160M đạt độ sâu tối đa 42 m, đường kính 820 mm cho dự án kè sông ĐBSCL; bản SWCH 780H-165M chạy động cơ Diesel thủy lực độc lập không cần điện lưới 3 pha; còn bản SWCH650V-125M phù hợp các dự án nền móng đường kính và chiều sâu trung bình."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần chọn giữa dòng chuyên dụng SWCH (nhiều trục) hay dòng đa năng SWDM theo đường kính cọc và độ sâu dự án? Nhắn thông số địa chất qua Zalo để kỹ sư tư vấn.",
+      "zalo": "Hỏi cấu hình máy DSM qua Zalo"
+    },
+    {
+      "loai": "so",
+      "h2": "Năm bước vận hành một trụ xi măng đất chuẩn trên máy Sunward",
+      "cau": [
+        "Định vị tâm cọc: mở rộng khung gầm bánh xích bản rộng (từ 800 mm trở lên) để giảm áp lực nền trên bãi bùn yếu, căn tâm cọc qua camera và cảm biến độ nghiêng điện tử.",
+        "Khoan hạ cần (Penetration): linh hoạt chuyển chế độ Eco qua tầng bùn mềm để tiết kiệm dầu và chế độ Power khi xuyên qua lớp cát chặt.",
+        "Bơm vữa và cắt trộn (Mixing): hệ thủy lực mạch kín duy trì lưu lượng bơm vữa ổn định bất chấp lực cản đất thay đổi, giúp xi măng hòa đều quanh cánh cắt.",
+        "Rút cần có kiểm soát (Withdrawal): bật chế độ Auto-withdraw giữ tốc độ rút đều (như 1 m/phút) đồng bộ lưu lượng vữa nhằm tránh thắt cổ chai thân cọc.",
+        "Vệ sinh và chuyển hố: kích hoạt chế độ quay văng đất (Spin-off) hoặc rũ đất để làm sạch đất sét dính trên cánh khoan trước khi dịch sang vị trí kế tiếp."
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Đặt Sunward cạnh các dòng thiết bị nền móng phổ biến khác tại Việt Nam",
+      "doan": "Khi lập kế hoạch đầu tư thiết bị khoan nền móng, nhà thầu thường đặt Sunward bên cạnh hai hãng lớn khác là Sany và XCMG. Mỗi hãng có thế mạnh riêng theo từng kiểu công trình:",
+      "ten": "Góc nhìn thực tế chọn hãng máy khoan nền móng theo bài toán công trường",
+      "cot": [
+        "Tiêu chí",
+        "Sunward (SWCH / SWDM)",
+        "Sany (SR Series)",
+        "XCMG (XR Series)"
+      ],
+      "hang": [
+        [
+          "Thế mạnh đặc thù",
+          "Chuyên sâu xử lý nền đất yếu (DSM SWCH, ép cọc tĩnh) & khoan đa năng SWDM",
+          "Phổ biến mạnh ở mảng khoan cọc nhồi đá, cộng đồng thợ lái đông",
+          "Máy đầm chắc, thế mạnh khoan tầng đá cứng và dự án lớn"
+        ],
+        [
+          "Tính cơ động đô thị",
+          "Thân máy gọn, bán kính quay đuôi nhỏ; SWDM160 chở nguyên cần Kelly",
+          "Tốt, đa dạng model tầm trung và lớn",
+          "Khung gầm nặng và đầm, cần mặt bằng rộng khi di chuyển"
+        ],
+        [
+          "Chi phí đầu tư ban đầu",
+          "Thường mềm hơn khoảng 10–15% so với cấu hình tương đương cùng phân khúc",
+          "Phân khúc giá trung – cao",
+          "Phân khúc giá trung – cao"
+        ],
+        [
+          "Phù hợp nhất khi",
+          "Chuyên làm DSM nền yếu, kè sông, thi công phố hẹp hoặc trên sà lan",
+          "Nhà thầu chuộng thương hiệu quen tay làm cọc khoan nhồi",
+          "Công trình nền đá cứng, đường kính lớn, mặt bằng rộng"
+        ]
+      ],
+      "nguon": "Tổng hợp đặc tính sản phẩm từ tài liệu kỹ thuật các hãng và kinh nghiệm thi công thực tế của nhà thầu nền móng tại Việt Nam."
+    },
+    {
+      "loai": "link",
+      "h2": "Xem các dòng máy khoan xi măng đất và thiết bị nền móng liên quan",
+      "link": [
+        [
+          "/collections/may-khoan-sunward-thi-cong-coc-xi-mang-dat",
+          "Danh mục chuyên đề",
+          "Máy khoan Sunward thi công cọc xi măng đất"
+        ],
+        [
+          "/products/may-khoan-xi-mang-dat-sunward-swch650v-125m",
+          "Chuyên dụng DSM",
+          "Máy khoan xi măng đất Sunward SWCH650V-125M"
+        ],
+        [
+          "/products/gian-khoan-coc-nhoi-da-nang-swdm240h",
+          "Đa năng cọc nhồi + DSM",
+          "Giàn khoan cọc nhồi đa năng Sunward SWDM240H"
+        ],
+        [
+          "/collections/khoan-coc-nhoi",
+          "Xem thêm máy khoan",
+          "Danh mục máy khoan cọc nhồi các hãng"
+        ],
+        [
+          "/products/khoan-xi-mang-dat-nippon-sharyo-dh558-110m",
+          "Phương án máy Nhật cũ",
+          "Khoan xi măng đất Nippon Sharyo DH558-110M"
+        ],
+        [
+          "/products/khoan-xi-mang-dat-dh508-105m-cu-1990-nhap-han-quoc",
+          "Phương án tiết kiệm vốn",
+          "Khoan xi măng đất DH508-105M cũ đời 1990"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi kỹ sư nền móng hay hỏi về công nghệ khoan xi măng đất DSM",
+      "cau": [
+        [
+          "Thi công trụ xi măng đất DSM có làm nứt nhà dân kế bên không?",
+          "Không gây rung chấn như đóng cọc và ít gây trồi đất hơn ép cọc dày đặc (đặc biệt khi dùng phương pháp trộn khô hoặc kiểm soát tốt áp suất bơm vữa), nên rất phù hợp làm tường vây và gia cố nền trong đô thị."
+        ],
+        [
+          "Khi nào nên đầu tư dòng SWCH thay vì dùng máy khoan cọc nhồi SWDM lắp cánh trộn?",
+          "Nếu anh chị nhận nhiều dự án tường vây chống thấm hố đào sâu, đê kè sông yêu cầu cọc chồng lấn 2–3 trục liên tục với sản lượng mét khoan mỗi ngày lớn, dòng chuyên dụng SWCH cho năng suất cao hơn hẳn. Nếu vừa làm cọc khoan nhồi vừa nhận xen kẽ gói DSM, dòng đa năng SWDM giúp tận dụng máy quanh năm."
+        ],
+        [
+          "Tiêu chuẩn nào áp dụng để nghiệm thu trụ đất xi măng tại Việt Nam?",
+          "Tiêu chuẩn Quốc gia TCVN 9403:2012 (Gia cố nền đất yếu - Phương pháp trụ đất xi măng), quy định rõ yêu cầu độ thẳng đứng (sai số không quá 1%), hàm lượng xi măng theo từng mét sâu và quy trình khoan lấy mẫu nén kiểm tra cường độ."
+        ],
+        [
+          "Phụ tùng và bảo hành thiết bị Sunward tại Việt Nam có sẵn không?",
+          "Sunward có pháp nhân chính thức tại Việt Nam với kho phụ tùng đặt ở Hà Nội và TP.HCM cùng đội kỹ sư hỗ trợ hiện trường trong vòng 24–48 giờ theo chính sách hãng."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần chọn máy khoan xi măng đất Sunward SWCH, SWDM hoặc máy DSM đã qua sử dụng?",
+      "phu": "Nhắn đường kính cọc, chiều sâu thiết kế và điều kiện mặt bằng qua Zalo để kỹ thuật đối chiếu đúng model và gửi báo giá.",
+      "ngay": "29/12/2026",
+      "tags": "công nghệ khoan xi măng đất DSM | máy khoan xi măng đất Sunward | SWCH | SWDM | TCVN 9403:2012 | VietNhatCorp"
+    }
+  ]
+}

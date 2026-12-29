@@ -1,0 +1,296 @@
+{
+  "url": "/blogs/news/xe-nang-dau",
+  "type": "article",
+  "id": "1002420922",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/collections/nangdau",
+      "Xe nâng đầu chở máy công trình"
+    ],
+    "Kinh nghiệm mua xe nâng đầu"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://file.hstatic.net/200000335365/file/u_cho_may_cong_trinh_chenglong_3_chan_a8b6b08271374ef8a4458ff59ab767b4_grande.jpg",
+        "alt": "Xe nâng đầu chở máy công trình 3 chân Chenglong hạ chân chống thủy lực tạo dốc"
+      },
+      "cau": "Đừng nhìn tải trọng trên lời rao. Mua xe nâng đầu phải bắt đầu từ cân nặng chiếc máy xúc nặng nhất trong bãi",
+      "so": [
+        [
+          "5,5 – 18,5",
+          "tấn",
+          "Dải tải cho phép chở (2–5 chân)"
+        ],
+        [
+          "5,7 – 9,1",
+          "m",
+          "Chiều dài sàn chở máy"
+        ],
+        [
+          "10 – 15",
+          "%",
+          "Mức dự phòng nên cộng thêm"
+        ],
+        [
+          "15 – 20",
+          "tấn",
+          "Sức kéo tời trên bản 3–4 chân"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Kinh nghiệm mua xe nâng đầu</strong> (anh em chạy máy hay gọi là xe phooc, xe fooc chở máy công trình) gói gọn ở sáu điểm: cân đúng chiếc máy nặng nhất kèm gầu, chọn số chân xe không vượt tải cầu đường, đo dài sàn trừ phần đầu dốc, tính có cần gắn cẩu hay không, soi kết cấu chân chống và cầu dẫn tại bãi, rồi mới chốt hãng xe nền.",
+        "Rất nhiều chủ máy xúc mua xe 2 chân tải 6 tấn về chở máy 75 kèm búa phá đá — giấy phép thì quá tải, còn sàn thì ngắn khiến xích máy thò đuôi. Ngược lại, mua dư lên 4 chân chỉ để quanh năm chở máy lu 5 tấn trong phố lại vướng đường cấm tải và tốn dầu oan."
+      ],
+      "ten_hop": "Nên đầu tư xe nâng đầu khi",
+      "hop": [
+        "Đội máy công trình phải luân chuyển máy xúc, máy ủi, máy lu giữa các công trường hàng tuần hoặc nhiều chuyến mỗi tháng",
+        "Chủ động nhận thêm cước chở máy thuê cho anh em nhà thầu quanh vùng để nhanh thu hồi vốn",
+        "Công trường nằm rải rác, xe đầu kéo rơ-moóc dài khó quay đầu vào tận bãi máy"
+      ],
+      "ten_khong": "Chưa nên mua xe riêng nếu",
+      "khong": [
+        "Cả năm chỉ chuyển máy vài chuyến cố định — thuê xe ngoài rẻ hơn nhiều so với tiền khấu hao, bảo hiểm và phí đường bộ",
+        "Chuyên chở máy đào trên 25–30 tấn trở lên: lúc này phải dùng đầu kéo kết hợp sơ-mi rơ-moóc lùn chuyên dụng"
+      ]
+    },
+    {
+      "loai": "tim",
+      "h2": "Vì sao cùng gọi là xe nâng đầu nhưng xe 2 chân chỉ chở 5,5–8 tấn, còn 5 chân lên tới 18,5 tấn?",
+      "doan": "Khác với xe tải thùng chỉ cần chở đủ hàng, xe nâng đầu phải cõng thêm toàn bộ sàn thép dày, cặp chân chống thủy lực phía trước, hệ cầu dẫn gập phía sau và bộ tời kéo thủy lực. Toàn bộ phần chuyên dụng này ăn thẳng vào khối lượng bản thân xe.",
+      "thanh": [
+        {
+          "nhan": "5 chân (Chenglong H7)",
+          "so": 18.5,
+          "chu": "Chở tới 18.500 kg · sàn dài 8,94 m · tổng tải 34 tấn"
+        },
+        {
+          "nhan": "4 chân (Dongfeng L315 / Howo)",
+          "so": 15.7,
+          "chu": "Chở 15.300 – 15.700 kg · sàn dài 8,9 – 9,1 m"
+        },
+        {
+          "nhan": "3 chân (Chenglong nóc thấp)",
+          "so": 12.1,
+          "chu": "Chở 12.100 kg · sàn dài 8,88 m · tời 20 tấn"
+        },
+        {
+          "nhan": "2 chân cỡ trung (JAC N900 / L3 / N750 / FRR650)",
+          "so": 8.0,
+          "chu": "Chở 5.500 – 8.000 kg · sàn dài 5,7 – 6,8 m"
+        }
+      ],
+      "sau": [
+        "Lấy ví dụ thực tế: trên cùng một nền xe 2 chân tổng tải 10,8–15,1 tấn, tải cho phép trên sổ đăng kiểm chỉ còn từ 5.500 kg (Isuzu FRR650) đến 8.000 kg (JAC N900 Plus). Ai chỉ nghe tải xe thùng nguyên bản rồi suy ra tải xe nâng đầu là rất dễ hụt 1–2 tấn.",
+        "Quy tắc an toàn ngoài bãi là lấy khối lượng máy công trình nặng nhất (đã cộng búa phá đá, gầu phụ hoặc bánh xích dính bùn đất) nhân thêm 10–15% dự phòng rồi mới tra sang tải cho phép chở trên giấy chứng nhận."
+      ],
+      "nguon": "Số liệu tải cho phép chở và chiều dài sàn tổng hợp từ hồ sơ các mẫu xe nâng đầu đang phân phối tại VietNhatCorp."
+    },
+    {
+      "loai": "luoi",
+      "h2": "Chọn số chân xe nâng đầu theo đúng cỡ máy công trình",
+      "doan": "Bảng dưới đây đối chiếu 4 phân khúc số chân phổ biến cùng thông số thực tế của các cấu hình đang có tại bãi để anh chị khớp ngay với dàn máy của mình:",
+      "ten": "Phân loại xe nâng đầu theo số chân và kích thước sàn thực tế",
+      "cot": [
+        "Số chân",
+        "Tải cho phép chở",
+        "Chiều dài sàn",
+        "Cấu hình tiêu biểu & máy phù hợp"
+      ],
+      "hang": [
+        [
+          "2 chân (4×2)",
+          "3,5 – 8 tấn",
+          "5,7 – 6,8 m",
+          "Isuzu FRR650 (5,5 tấn), Chenglong L3 (6,35 tấn), JAC N750 (6,55 tấn), JAC N900 (8 tấn) — máy xúc mini 30–75, máy gặt, máy lu nhỏ"
+        ],
+        [
+          "3 chân (6×4)",
+          "9 – 14 tấn",
+          "khoảng 8,88 m",
+          "Chenglong 3 chân nóc thấp (12,1 tấn, tời 20 tấn) — máy xúc 120–140, xe nâng, máy lu rung trung bình"
+        ],
+        [
+          "4 chân (8×4)",
+          "14 – 16 tấn",
+          "8,9 – 9,1 m",
+          "Howo 4 chân 400HP (15,3 tấn), Dongfeng L315 (15,7 tấn) — máy xúc 140–200 cỡ vừa, máy ủi, máy khoan nhỏ"
+        ],
+        [
+          "5 chân (10×4)",
+          "17 – 19 tấn",
+          "khoảng 8,94 m",
+          "Chenglong Hải Âu H7 5 chân (18,5 tấn, tổng tải 34 tấn) — máy xúc 200 hạng nặng, dàn thiết bị dự án đường dài"
+        ]
+      ],
+      "nguon": "Thông số tải trọng và lòng sàn cụ thể từng chiếc đối chiếu theo giấy chứng nhận chất lượng an toàn kỹ thuật khi bàn giao.",
+      "sau": "Ngoài tải trọng, anh chị nhớ đo cả bề ngang bánh xích máy và bán kính quay vòng tuyến đường. Xe 2 chân JAC N750 Plus có bán kính quay chỉ 8,45 m luồn đường làng, đường đê rất nhàn; trong khi xe 4–5 chân dài trên 11 m đòi hỏi sân bãi rộng hơn hẳn."
+    },
+    {
+      "loai": "goi",
+      "cau": "Anh chị đang cần chở máy xúc, máy lu hay máy gặt mã gì, nặng bao nhiêu tấn? Gửi tên máy qua Zalo để chúng tôi ghép đúng cấu hình không bị quá tải.",
+      "zalo": "Gửi mã máy cần chở qua Zalo"
+    },
+    {
+      "loai": "anh",
+      "h2": "Soi kỹ 4 chi tiết kết cấu trước khi đặt cọc xe nâng đầu",
+      "doan": "Cùng một chiếc xe nền nhưng phần chuyên dụng đóng sơ sài sẽ xuống cấp rất nhanh sau một mùa mưa bùn. Khi ra bãi xem xe, anh chị kiểm tra thẳng bốn bộ phận sau:",
+      "muc": [
+        {
+          "src": "https://file.hstatic.net/200000335365/file/_dau_cho_may_cong_trinh_chenglong_4x2_e406c9b5047c4106b56000bea06e7bae_grande.jpg",
+          "alt": "Xe nâng đầu chở máy công trình 2 chân Chenglong 4x2 gọn nhẹ đi đường nội đô",
+          "h3": "1. Cặp chân chống thủy lực nâng đầu và van chống tụt",
+          "doan": "Nguyên lý làm việc của xe là hạ chân chống thủy lực phía trước để nâng đầu sàn, hạ đuôi sàn xuống tạo góc dốc cho máy tự bò lên. Cần thử nâng hạ không tải xem hai ti ben lên có đều nhau không, có lắp van khóa thủy lực chống tụt áp khi máy đang đi ngang qua lưng cầu hay không."
+        },
+        {
+          "src": "https://file.hstatic.net/200000335365/file/xe_nang_dau_cho_may_cong_trinh_howo_94d4c1b18be940f6ab89e8fd836eca65_grande.jpg",
+          "alt": "Xe nâng đầu chở máy công trình Howo 4 chân sàn thép gân chống trượt và cầu dẫn gập thủy lực",
+          "h3": "2. Dầm dọc – dầm ngang sàn và cầu dẫn phía sau",
+          "doan": "Máy xích thép đè tập trung lực vào hai dải xích sát mép ngoài sàn. Sàn tốt phải dày, dầm ngang đan mau, mặt sàn có thép gân hoặc hàn thanh chống trượt để máy không tuột xích lúc trời mưa. Cầu dẫn kiểu gập thủy lực cần đủ dài để góc dốc thoai thoải, tránh chạm gầm máy lu hoặc máy gặt."
+        },
+        {
+          "src": "https://file.hstatic.net/200000335365/file/thaco_c34_nang_dau_gan_cau_cho_may_7cb5a5d2fd994ccf89b949cc06317678_grande.jpg",
+          "alt": "Xe nâng đầu chở máy công trình kết hợp gắn cẩu tự hành hỗ trợ tự bốc xếp phụ kiện",
+          "h3": "3. Bản nâng đầu thường hay bản nâng đầu gắn cẩu?",
+          "doan": "Nếu công trường hay thiếu cẩu phụ, cần vừa chở máy vừa tự cẩu gầu, búa phá đá, cọc thép hay máy phát điện thì chọn bản nâng đầu gắn cẩu (như HOWO 6×4 gắn cẩu XCMG 8 tấn hoặc xe nâng đầu gắn cẩu gập Palfinger PK32080). Ngược lại, nếu chỉ thuần chở máy tự hành lên xuống sàn, bản không cẩu nhẹ xác hơn, chở được thêm 2–4 tấn hàng và nhẹ vốn hơn hẳn."
+        },
+        {
+          "src": "https://file.hstatic.net/200000335365/file/e_nang_dau_cho_may_cong_trinh_hyundai_7fb738579dc14442b5795b3c6270a785_grande.jpg",
+          "alt": "Xe nâng đầu chở máy công trình nền Hyundai bền bỉ cho đội thi công chuyên nghiệp",
+          "h3": "4. Tời kéo thủy lực và hệ móc chằng neo máy",
+          "doan": "Máy công trình đôi khi chết máy giữa công trường, không tự bò lên cầu được — lúc đó bộ tời kéo thủy lực (thường 15–20 tấn trên xe 3–4 chân) mới phát huy giá trị. Kiểm tra thêm các lỗ cắm cọc, tai xích chằng buộc dọc hai bên biên sàn để khóa cứng máy khi qua cua gắt."
+        }
+      ]
+    },
+    {
+      "loai": "the",
+      "h2": "Chọn hãng xe nền theo cung đường và bài toán thu hồi vốn",
+      "doan": "Cùng một kiểu sàn nâng đầu, chọn đúng xe nền giúp tiết kiệm hàng trăm triệu vốn ban đầu hoặc giảm mạnh chi phí sửa vặt về sau:",
+      "the": [
+        [
+          "Xe nền Nhật – Hàn (Isuzu, Hino, Hyundai)",
+          "Máy êm, ăn dầu ít, giữ giá khi bán lại. Hợp đội thi công lâu năm chạy máy vừa 5–6 tấn trong đô thị (như Isuzu FRR650). Giá đầu tư ban đầu cao hơn xe Trung Quốc cùng cỡ."
+        ],
+        [
+          "Xe nền Chenglong & Dongfeng",
+          "Phổ biến nhất ở dải 2–5 chân (Chenglong L3, 3 chân nóc thấp, H7 5 chân; Dongfeng L315 4 chân). Khung sát-xi dày, máy Cummins hoặc Yuchai khỏe, phụ tùng tỉnh nào cũng sẵn."
+        ],
+        [
+          "Xe nền Howo 4 chân 400HP",
+          "Máy MC11.40-50 công suất 400 mã lực kéo dốc khỏe, sàn dài 9,1 m chở tới 15,3 tấn. Hợp chạy tuyến đồi núi, mỏ đá hoặc chở máy công trình nặng đường dài."
+        ],
+        [
+          "Xe nền JAC N750 Plus / N900 Plus",
+          "Nhẹ vốn ở phân khúc 2 chân chở máy 6,5–8 tấn, phù hợp chở máy gặt đập liên hợp, máy xúc mini liên tỉnh; phiên bản N750 Plus bảo hành tới 5 năm hoặc 150.000 km."
+        ]
+      ]
+    },
+    {
+      "loai": "do",
+      "h2": "Năm sai lầm hay làm chủ xe mất tiền oan sau khi mua",
+      "muc": [
+        "Chỉ hỏi tải trọng của xe tải thùng gốc mà quên trừ khối lượng sàn, chân chống và tời — dẫn tới tải trên sổ đăng kiểm thấp hơn cân nặng chiếc máy cần chở.",
+        "Không đo chiều dài phủ bì của máy khi duỗi cần hoặc gập gầu, khiến sàn quá ngắn phải thò gầu ra ngoài đuôi xe, dễ bị xử phạt khi chạy quốc lộ.",
+        "Ham xe sàn quá cao so với mặt đất: làm tăng góc dốc cầu dẫn khi lên máy, đồng thời đẩy chiều cao tổng thể xe + máy vượt giới hạn cầu vượt hoặc dây điện dân sinh.",
+        "Chọn bản gắn cẩu theo cảm tính dù công trường lúc nào cũng có sẵn máy xúc hỗ trợ, làm mất 2–4 tấn tải chở và đội vốn đầu tư không cần thiết.",
+        "Bỏ qua giấy chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường cho phần cải tạo/đóng mới xe chuyên dùng — không ra được đăng kiểm hợp lệ."
+      ]
+    },
+    {
+      "loai": "so",
+      "h2": "Sáu bước chốt xe nâng đầu gọn trong một buổi",
+      "cau": [
+        "Liệt kê khối lượng thật và kích thước dài × rộng × cao của chiếc máy nặng nhất anh chị hay chở (tính cả gầu, búa).",
+        "Cộng thêm 10–15% dự phòng tải rồi khoanh vùng số chân xe (2, 3, 4 hay 5 chân).",
+        "Kiểm tra cung đường hẹp nhất hay đi qua (cổng bãi, ngõ làng, cầu tải trọng yếu) để chốt chiều dài tổng thể và bán kính quay.",
+        "Chốt có cần lắp thêm cẩu tự hành hay dùng bản thuần nâng đầu có tời kéo thủy lực.",
+        "Ra bãi thử trực tiếp chân chống thủy lực, cầu dẫn gập, độ dày thép sàn và tời kéo trước khi ký hợp đồng.",
+        "Kiểm tra hồ sơ pháp lý: giấy chứng nhận an toàn kỹ thuật & bảo vệ môi trường xe chuyên dùng, thủ tục đăng ký – đăng kiểm và phương án vay ngân hàng (nếu cần vay 70–80%)."
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Xem các cấu hình xe nâng đầu đang có tại VietNhatCorp",
+      "link": [
+        [
+          "/collections/nangdau",
+          "Xem trọn nhóm",
+          "Danh mục xe nâng đầu chở máy công trình 2–5 chân"
+        ],
+        [
+          "/products/xe-nang-dau-isuzu-frr650-6-tan",
+          "2 chân · 5,5 tấn · sàn 5,7 m",
+          "Xe nâng đầu chở máy công trình Isuzu FRR650"
+        ],
+        [
+          "/products/xe-nang-dau-cho-may-9-tan-jac-n900-plus",
+          "2 chân · 8 tấn · sàn 6,8 m",
+          "Xe nâng đầu chở máy JAC N900 Plus"
+        ],
+        [
+          "/products/xe-nang-dau-3-chan-chenglong-noc-thap",
+          "3 chân · 12,1 tấn · tời 20 tấn",
+          "Xe nâng đầu 3 chân Chenglong nóc thấp"
+        ],
+        [
+          "/products/xe-nang-dau-cho-may-dongfeng-4-chan-l315",
+          "4 chân · 15,7 tấn · sàn 8,9 m",
+          "Xe nâng đầu chở máy Dongfeng 4 chân L315"
+        ],
+        [
+          "/products/h7-nang-dau",
+          "5 chân · 18,5 tấn · sàn 8,94 m",
+          "Xe nâng đầu 5 chân Chenglong Hải Âu H7"
+        ],
+        [
+          "/products/howo-6x4-gan-cau-xcmg-sqs200-6-nang-dau",
+          "Bản nâng đầu gắn cẩu 8 tấn",
+          "HOWO 6×4 nâng đầu gắn cẩu XCMG SQS200-6"
+        ],
+        [
+          "/products/xe-gan-cau-nang-dau-pk32080",
+          "Bản nâng đầu gắn cẩu gập",
+          "Xe nâng đầu Thaco C340 gắn cẩu Palfinger PK32080"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi khách mua xe nâng đầu hay hỏi trước khi xuống tiền",
+      "cau": [
+        [
+          "Xe nâng đầu chở máy công trình còn gọi bằng những tên nào?",
+          "Ngoài công trường anh em thường gọi là xe phooc chở máy, xe fooc nâng đầu hoặc xe chở máy công trình — đều chỉ dòng xe tải có cặp chân chống thủy lực phía trước nâng đầu sàn và cầu dẫn gập phía sau."
+        ],
+        [
+          "Máy xúc 55, 75, 120 hay 200 nên chọn xe nâng đầu mấy chân?",
+          "Máy 55–75 (khoảng 5–7,5 tấn) chọn xe 2 chân tải 6–8 tấn; máy 120–140 (11–13 tấn) chọn xe 3 chân; máy 140–200 (14–18 tấn) chọn xe 4 chân hoặc 5 chân tùy cân nặng thực tế kèm phụ kiện."
+        ],
+        [
+          "Xe nâng đầu khác gì sơ-mi rơ-moóc lùn chở máy?",
+          "Xe nâng đầu liền thân, gọn hơn, tự nâng sàn tạo dốc và quay đầu dễ ở đường hẹp, tải chở phổ biến 5,5–18,5 tấn. Sơ-mi rơ-moóc lùn cần đầu kéo riêng, tải chở lớn hơn (25–40 tấn trở lên) nhưng cồng kềnh khó vào công trường chật."
+        ],
+        [
+          "Xe nâng đầu có phải đăng kiểm riêng phần sàn chuyên dụng không?",
+          "Có. Xe nâng đầu là ô tô chuyên dùng nên bắt buộc có giấy chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường cho đúng thiết kế sàn nâng đầu, chân chống và tời trước khi đăng ký, đăng kiểm lưu hành."
+        ],
+        [
+          "Mua xe nâng đầu có hỗ trợ vay ngân hàng trả góp không?",
+          "Có. Chúng tôi hỗ trợ hoàn thiện hồ sơ vay ngân hàng hoặc thuê mua tài chính tới 70–80% giá trị xe, thời hạn tối đa 60 tháng tùy hồ sơ cá nhân hoặc doanh nghiệp."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần chọn đúng xe nâng đầu 2–5 chân theo chiếc máy anh chị đang chạy?",
+      "phu": "Nhắn tên máy công trình, cân nặng và tuyến đường hay đi qua Zalo. Chúng tôi đối chiếu tải cho phép trên giấy đăng kiểm và gửi báo giá chi tiết.",
+      "ngay": "29/12/2026",
+      "tags": "kinh nghiệm mua xe nâng đầu | xe nâng đầu chở máy công trình | xe phooc chở máy | xe nâng đầu 2 chân 3 chân 4 chân 5 chân | VietNhatCorp"
+    }
+  ]
+}

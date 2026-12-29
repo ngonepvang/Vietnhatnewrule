@@ -1,0 +1,235 @@
+{
+  "url": "/blogs/news/cau-tao-va-cach-van-hanh-cau-thap",
+  "type": "article",
+  "id": "1002905370",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/collections/cau-thap",
+      "Cẩu tháp"
+    ],
+    "Cấu tạo cẩu tháp và cách vận hành an toàn"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0006-1k-vietnhatcorp_e1686a25291f40b29a96521fb8a4f22e.jpg",
+        "alt": "Cấu tạo cẩu tháp làm việc trên công trường xây dựng nhà cao tầng"
+      },
+      "cau": "Hiểu đúng sáu cụm kết cấu và hai thông số Max Load – Tip Load để chọn và vận hành cẩu tháp không quá tải",
+      "so": [
+        [
+          "6",
+          "cụm chính",
+          "Móng · Thân · Mâm xoay · Cần · Đối trọng · Tời"
+        ],
+        [
+          "30 – 180+",
+          "m",
+          "Dải chiều cao làm việc phổ biến"
+        ],
+        [
+          "50 – 70+",
+          "m",
+          "Tầm với cần ngang phổ biến"
+        ],
+        [
+          "1 – 3",
+          "tấn",
+          "Tải đầu cần (Tip Load) cỡ thông dụng"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Cấu tạo cẩu tháp</strong> (cần trục tháp) gồm hai phần rõ rệt: phần cố định chịu toàn bộ tải đứng và mô-men lật (móng bê tông cốt thép, chân đế, các đốt thân tháp giàn thép) và phần quay 360° ở đỉnh tháp (mâm quay toa, cabin, cần chính có xe con chạy dọc, đuôi cần mang đối trọng và hệ tời nâng). Anh chị đang tìm thiết bị thực tế có thể xem trước danh mục <a href=\"/collections/cau-thap\" style=\"color:#1a3c6e;font-weight:bold;\">cẩu tháp</a> để đối chiếu thông số từng model.",
+        "Nắm chắc từng cụm kết cấu, cơ chế tự leo (self-climbing) và giới hạn an toàn gió – tải trọng giúp kỹ sư hiện trường tránh được hai lỗi tốn kém nhất: chọn nhầm tải đầu cần quá yếu ở mép công trình, hoặc dựng móng và neo tường sai quy chuẩn."
+      ],
+      "ten_hop": "Nên bố trí cẩu tháp cho công trường khi",
+      "hop": [
+        "Thi công nhà cao tầng, chung cư, khách sạn nơi chiều cao nâng vượt xa tầm với hiệu quả của cẩu bánh lốp",
+        "Mặt bằng công trường chật hẹp trong đô thị nhưng cần bao phủ tầm với 50–70 m liên tục suốt nhiều tháng",
+        "Công trình cầu lớn, đập thủy điện hoặc nhà máy công nghiệp yêu cầu cẩu chạy ray vận chuyển cốp-pha, thép, bê tông theo chu kỳ dày"
+      ],
+      "ten_khong": "Không nên dựng cẩu tháp nếu",
+      "khong": [
+        "Thời gian thi công ngắn vài tuần hoặc chỉ cẩu một số mã hàng siêu trọng cục bộ — lúc đó thuê cẩu bánh lốp hoặc cẩu bánh xích tiết kiệm hơn nhiều",
+        "Công trình thấp tầng, mặt bằng trải rộng nhưng không đủ điều kiện đổ móng bê tông chịu mô-men lớn"
+      ]
+    },
+    {
+      "loai": "tim",
+      "h2": "Max Load 10–12 tấn nhưng đầu cần chỉ nâng được 1–3 tấn: hiểu đúng mô-men lật của cẩu tháp",
+      "doan": "Người mới đọc catalogue cẩu tháp rất hay nhầm tải trọng tối đa (Max Load) gần tâm tháp với tải trọng đầu cần (Tip Load) ở vị trí xe con chạy ra xa nhất. Do nguyên lý cánh tay đòn, càng đưa xe con ra xa tâm tháp thì sức nâng cho phép càng giảm mạnh để không vượt mô-men lật.",
+      "thanh": [
+        {
+          "nhan": "Gần tâm tháp (Max Load phổ biến)",
+          "so": 12,
+          "chu": "Thường đạt 6–25 tấn (phổ biến 10–12 tấn) ở vùng bán kính ngắn gần thân tháp"
+        },
+        {
+          "nhan": "Giữa cần chính",
+          "so": 5.5,
+          "chu": "Sức nâng giảm theo đường cong biểu đồ tải khi xe con chạy ra giữa cần"
+        },
+        {
+          "nhan": "Đầu cần xa nhất (Tip Load phổ biến)",
+          "so": 2.5,
+          "chu": "Thường chỉ còn khoảng 1–3 tấn ở đầu cần 50–70 m (các siêu cẩu tháp như Zoomlion D800-42 nâng tối đa 42 tấn, đầu cần 80 m đạt 5,8 tấn)"
+        }
+      ],
+      "sau": [
+        "Vì vậy khi lập biện pháp thi công, kỹ sư phải kiểm đồng thời hai mã hàng: kiện nặng nhất đứng gần thân tháp (so với Max Load) và kiện nằm ở góc xa nhất công trình (so với Tip Load). Thiếu tải đầu cần là phải đổi sang cỡ cẩu mô-men lớn hơn hoặc bố trí thêm một cẩu thứ hai."
+      ],
+      "nguon": "Phân tích kỹ thuật cấu tạo cẩu tháp; thông số đối chứng siêu cẩu tháp trích từ hồ sơ Zoomlion D800-42 (800 tấn.m) tại VietNhatCorp."
+    },
+    {
+      "loai": "anh",
+      "h2": "Sáu bộ phận chính trong cấu tạo cẩu tháp",
+      "doan": "Từ mặt đất lên tới đỉnh cần, sáu cụm cơ khí – điện tử dưới đây phối hợp với nhau để giữ ổn định toàn bộ tháp cao hàng trăm mét:",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/2020-zoomlion-d800-42-42-ton-new_9d6dd76e43024cb2a745400de371536f.jpg",
+          "alt": "Cẩu tháp Zoomlion hạng nặng với hệ đốt thân giàn thép và đối trọng bê tông phía sau",
+          "h3": "1. Móng chân đế, thân tháp (Mast) và đối trọng đuôi cần",
+          "doan": "Chân đế neo chặt vào khối móng bê tông cốt thép thiết kế riêng theo tải trọng tối đa, chiều cao tháp, cấp gió và địa chất nền. Phía trên là thân tháp dạng giàn thép không gian lắp ghép từ các đốt module (thường 1,6×1,6 m trở lên) bằng bu-lông cường độ cao. Phía sau mâm xoay đặt các khối bê tông đối trọng (thường 10–20 tấn mỗi khối) tạo mô-men ngược cân bằng tải trọng ở cần chính."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/tc6520-10_8880d4864fd34effb70250e4ae80ed33.jpeg",
+          "alt": "Đầu tháp, mâm quay toa, cabin điều khiển và cần chính nằm ngang mang xe con của cẩu tháp",
+          "h3": "2. Mâm xoay (Slewing Unit), cần chính (Jib), xe con (Trolley) và hệ tời – cabin",
+          "doan": "Nằm trên đỉnh thân tháp là cụm mâm quay toa (vòng bi slewing ring, bánh răng, động cơ điện và phanh) giúp toàn bộ phần trên xoay 360°. Cần chính dài phổ biến 30–70 m (tới 80 m ở dòng siêu trọng) có xe con chạy dọc ray thay đổi bán kính từ gần 2 m tới đầu cần. Cabin gắn cạnh mâm xoay hiển thị trực tiếp tải trọng, tầm với và tốc độ gió, điều phối hệ tời nâng cáp và tời xe con."
+        }
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Phân loại cẩu tháp theo kiểu cần và cách lắp dựng",
+      "doan": "Chọn đúng chủng loại cẩu tháp ngay từ giai đoạn tổng mặt bằng giúp tránh vướng không phận tòa nhà lân cận và giảm chi phí thuê máy:",
+      "ten": "Các nhóm cẩu tháp phổ biến trên công trường xây dựng",
+      "cot": [
+        "Tiêu chí phân loại",
+        "Chủng loại",
+        "Đặc điểm vận hành",
+        "Công trình phù hợp"
+      ],
+      "hang": [
+        [
+          "Theo thiết kế cần",
+          "Cần nằm ngang (Hammerhead)",
+          "Cần ngang cố định, xe con chạy dọc ray thay đổi bán kính",
+          "Công trường thoáng, không vướng nhà cao tầng sát vách"
+        ],
+        [
+          "Theo thiết kế cần",
+          "Cần gật gù (Luffing Jib)",
+          "Nâng hạ góc nghiêng cần để đổi bán kính, đuôi gọn",
+          "Đô thị chật hẹp, nhiều cẩu đặt gần nhau hoặc giới hạn không phận"
+        ],
+        [
+          "Theo chân đế",
+          "Cố định (Fixed-base)",
+          "Neo chặt xuống móng bê tông cốt thép, nâng tầng bằng neo tường",
+          "Chung cư, cao ốc văn phòng, khách sạn cao tầng"
+        ],
+        [
+          "Theo chân đế",
+          "Chạy trên ray (Rail-mounted)",
+          "Đặt trên hệ đường ray thép di chuyển dọc công trường",
+          "Cầu lớn, đập thủy điện, bãi đúc cấu kiện trải dài"
+        ],
+        [
+          "Theo cách tăng cao",
+          "Tự leo (Self-climbing)",
+          "Lắp trong lồng thang máy hoặc ngoài kết cấu, dùng lồng thủy lực tự nâng",
+          "Nhà siêu cao tầng cần tăng chiều cao theo tiến độ đổ sàn"
+        ]
+      ],
+      "nguon": "Phân loại kỹ thuật phổ biến trên các thương hiệu Liebherr, Potain, Zoomlion, XCMG và Hyundai.",
+      "sau": "Về nguyên lý vận hành, người lái phối hợp ba chuyển động độc lập: nâng hạ móc (hoisting), quay 360° qua mâm quay toa (slewing) và chạy xe con dọc cần (trolleying). Khi tòa nhà lên tầng, cơ chế tự leo dùng hệ xi-lanh thủy lực trong lồng nâng (climbing cage) đẩy cả phần đầu tháp lên tạo khoảng trống để chèn thêm đốt thân tháp mới mà không cần gọi cẩu phụ cỡ lớn."
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần tư vấn mua cẩu tháp cũ, chọn mâm quay toa thay thế hoặc tính giải pháp nâng hạ cho công trình cao tầng? Nhắn Zalo để kỹ sư hỗ trợ.",
+      "zalo": "Hỏi kỹ thuật cẩu tháp qua Zalo"
+    },
+    {
+      "loai": "do",
+      "h2": "Quy tắc an toàn vận hành cẩu tháp tuyệt đối không thỏa hiệp",
+      "muc": [
+        "Không vận hành khi cảm biến giới hạn mô-men tải (LMI), cảm biến tốc độ gió, công tắc giới hạn hành trình hoặc hệ phanh kép đang báo lỗi hay bị đấu tắt.",
+        "Dừng cẩu ngay lập tức khi tốc độ gió vượt ngưỡng cho phép của nhà sản xuất, khi có dông sét, mưa lớn hoặc sương mù làm khuất tầm nhìn móc cẩu.",
+        "Chỉ người có chứng chỉ vận hành cẩu tháp hợp lệ và nắm rõ bảng tải trọng của đúng model máy mới được lên cabin điều khiển.",
+        "Tuyệt đối không kéo lê tải ngang trên mặt đất, không giật nhổ cọc hoặc nhấc vật đang còn neo dính vào kết cấu — lực xung kích có thể làm gãy cần hoặc phá răng mâm quay toa.",
+        "Tuân thủ lịch kiểm tra bu-lông thân tháp, cáp nâng, phanh tời và bôi trơn mâm quay toa định kỳ bởi đội kỹ thuật chuyên ngành, đối chiếu tiêu chuẩn an toàn hiện hành (như QCVN về an toàn thiết bị nâng và các chuẩn quốc tế OSHA/CPWR)."
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Thiết bị cẩu tháp, phụ tùng và thiết bị nâng hạ liên quan",
+      "link": [
+        [
+          "/collections/cau-thap",
+          "Danh mục chính",
+          "Cẩu tháp các cấp tải trọng tại VietNhatCorp"
+        ],
+        [
+          "/products/cau-thap-cu-zoomlion-d800-43",
+          "Siêu cẩu tháp 42 tấn · 800 t.m",
+          "Cẩu tháp cũ Zoomlion D800-42 đời 2019–2020"
+        ],
+        [
+          "/products/mam-quay-toa-cau-thap-zoomlion-tc7035-16",
+          "Phụ tùng mâm xoay cẩu tháp",
+          "Mâm quay toa cẩu tháp Zoomlion TC7035-16"
+        ],
+        [
+          "/pages/cau-banh-lop-cau-banh-xich",
+          "So sánh thiết bị nâng",
+          "Phân biệt cẩu bánh lốp và cẩu bánh xích"
+        ],
+        [
+          "/products/cau-xich-85-tan-xgc85",
+          "Phương án cẩu mặt đất 85T",
+          "Cẩu bánh xích 85 tấn XCMG XGC85"
+        ],
+        [
+          "/products/cau-lop-liugong-ltc550l5-55-tan",
+          "Cẩu lốp cơ động 55T",
+          "Cẩu bánh lốp LiuGong LTC550L5 55 tấn"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi kỹ sư công trường hay hỏi về cấu tạo và vận hành cẩu tháp",
+      "cau": [
+        [
+          "Cẩu tháp làm cách nào tự tăng chiều cao theo tiến độ nhà cao tầng?",
+          "Cẩu sử dụng cơ chế tự leo (self-climbing): hệ xi-lanh thủy lực gắn trên lồng nâng (climbing cage) đẩy toàn bộ phần đầu tháp lên cao tạo khoảng hở, sau đó kỹ thuật đưa đốt thân tháp mới vào bắt bu-lông cường độ cao rồi tiếp tục nâng lên."
+        ],
+        [
+          "Khi nào bắt buộc dùng cẩu tháp cần gật gù (Luffing Jib) thay cho cần ngang?",
+          "Khi công trường nằm giữa khu đô thị dày đặc nhà cao tầng, hoặc bố trí nhiều cẩu tháp đứng sát nhau khiến cần ngang không đủ bán kính quay tự do mà không quệt sang tòa nhà hay cẩu bên cạnh."
+        ],
+        [
+          "Bộ phận nào trên cẩu tháp cần kiểm tra mài mòn kỹ nhất?",
+          "Ngoài cáp thép, phanh tời và bu-lông neo móng/thân tháp, mâm quay toa (slewing ring) ở đỉnh tháp là cụm chịu tải mô-men lớn và làm việc liên tục nhất — cần kiểm tra độ rơ, lực siết bu-lông và tra mỡ cực áp định kỳ."
+        ],
+        [
+          "Gió mạnh dừng cẩu tháp thì để cần ở trạng thái nào?",
+          "Khi hết ca hoặc gặp gió lớn vượt ngưỡng cho phép, phải thu móc lên cao, nhả phanh quay (chế độ weathervaning theo hướng dẫn từng hãng) để cần tự xoay xuôi chiều gió, giảm lực cản gió lên thân tháp."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tư vấn cẩu tháp, mâm quay toa cẩu tháp hoặc phương án thiết bị nâng cho công trình?",
+      "phu": "Nhắn chiều cao công trình, tầm với yêu cầu và mã hàng nặng nhất qua Zalo để kỹ thuật hỗ trợ chọn đúng cấu hình.",
+      "ngay": "29/12/2026",
+      "tags": "cấu tạo cẩu tháp | vận hành cẩu tháp an toàn | cần trục tháp | nguyên lý tự leo cẩu tháp | mâm quay toa cẩu tháp | VietNhatCorp"
+    }
+  ]
+}

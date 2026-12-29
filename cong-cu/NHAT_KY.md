@@ -1,6 +1,21 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 29/12/2026 16:30 — Viết lại, chuẩn hoá & đăng 10 bài Blog hiển thị cao nhất (Lô Blog 1 & 2 — Antigravity)
+- **Yêu cầu:** Chủ web giao tiếp tục triển khai các lô Blog (`"Tiếp đi"`).
+- **Đã làm (10/10 bài `van-phong: ĐẠT`, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
+  1. `/blogs/news/xe-nang-dau` (943 imp) — đổi Title đưa `"Kinh Nghiệm Mua Xe Nâng Đầu"` lên đầu, gỡ đoạn boilerplate cẩu tự hành bị dán nhầm cuối bài.
+  2. `/blogs/news/bao-gia-thue-cau-banh-xich-100-500-tan` (498 imp) — giữ Title, cấu trúc lại bảng giá ca/tháng, 8 khoản mục làm chênh giá và 5 điều khoản hợp đồng.
+  3. `/blogs/news/xe-chua-chay-dongfeng` (453 imp) — bỏ `"Cứu Hỏa"` khỏi đầu Title tách Collection, đồng bộ thông số 4 bản 2,5–8 khối, cập nhật mốc Mẫu PC24 (01/3/2027), bỏ khách chưa xác nhận.
+  4. `/blogs/news/xe-cuu-hoa-chua-chay-do-thi` (448 imp) — đưa `"Kích Thước Xe Cứu Hỏa"` lên đầu Title đúng từ khoá chính (chống ăn thịt Pillar), bổ sung bảng kích thước D×R×C & chiều dài cơ sở 6 cỡ xe.
+  5. `/blogs/news/cau-tao-va-cach-van-hanh-cau-thap` (431 imp) — rút gọn Title, gắn anchor `"cẩu tháp"` về `/collections/cau-thap` ngay đoạn đầu, gỡ ảnh cẩu lốp lạc chủ đề và văn mẫu AI cũ.
+  6. `/blogs/news/cong-nghe-khoan-xi-mang-dat-giai-phap-thiet-bi-sunward-tai-viet-nam` (426 imp) — rút gọn Title còn 52 ký tự, sửa breadcrumb về nhóm máy khoan Sunward, thay ảnh đúng giàn khoan.
+  7. `/blogs/news/gia-cau-15-tan-cu` (362 imp) — thêm `"tự hành"` vào Title đúng truy vấn người mua, bỏ câu chuyện khách chưa xác nhận, bổ sung quy trình kiểm tra nóng 3 bước tại bãi.
+  8. `/blogs/news/su-khac-biet-giua-cau-thuoc-va-cau-gap-khuc` (306 imp) — rút gọn Title từ 101 xuống 58 ký tự, cắt đoạn kể lịch sử Ai Cập, bảng so 14 tiêu chí thực chiến.
+  9. `/blogs/news/bang-gia-xe-chua-chay-dongfeng-2-8-khoi` (301 imp) — giữ Title, bỏ chữ VAT & trích dẫn khách chưa xác nhận, làm rõ bước nhảy giá giữa nhóm 4×2 và 6×4.
+  10. `/blogs/news/ban-xe-cau-banh-lop-cu-25-4000-tan-toan-quoc` (234 imp) — giữ Title, gỡ 1 ảnh 404 hỏng (`stc55t-2019`), cấu trúc lại 4 phân khúc 25–500 tấn và 5 hạng mục kiểm định nóng.
+- **Kiểm tra live:** 10/10 bài HTTP 200, toàn bộ ảnh & link nội bộ HTTP 200, `kiem_tra.py repo: ĐẠT`, đã đồng bộ Google Drive, GitHub `ban-ngay-21` và gửi lại `sitemap.xml` lên GSC.
+
 ## 29/12/2026 16:05 — Hoàn tất dán tự động 5/57 Title SEO lỗi qua Haravan Admin (fb-profile)
 - **Yêu cầu:** Chủ web chốt phương án A — sửa 57 Title SEO bị cắt cụt, văn mẫu rác hoặc lỗi chính tả; giữ nguyên 43 trang đã ổn.
 - **Đã làm:** Chạy tự động qua profile đã đăng nhập `D:\fb-web-mcp-bridge\fb-profile` trên Haravan Admin (`admin.haravan.com/store/vietnhatauto/products/<id>`), chỉ sửa ô `Tiêu đề trang (SEO)` và bấm `Cập nhật`, không chạm nội dung/giá/URL.

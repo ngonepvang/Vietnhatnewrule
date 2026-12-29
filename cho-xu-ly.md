@@ -246,3 +246,4 @@ Trang mạnh, đêm 28/12:
 - ĐÃ XOÁ VĨNH VIỄN (29/12): `/products/xe-hyundai-staria-cuu-thuong-thong-so` (`1071652018`), `/products/bo-phu-tung-xe-tai-isuzu` (`1070578241`) và ảnh cũ có `(Đã VAT)` (`1700946339`) trên `/products/mo-boi-tron-xe-can-cau`.
 - ĐÃ XONG TÁC GIẢ BLOG (29/12): 116/116 bài blog trên `vietnhatcorp.net` đã đổi tác giả về `"Cao Hà"` qua MCP nâng cấp.
 - ĐÃ XONG TITLE SEO LỖI (29/12): Đã cập nhật trực tiếp qua Haravan Admin (`D:b-web-mcp-bridgeb-profile`) cho 5/57 sản phẩm có Title SEO bị cắt cụt/văn mẫu/lỗi chính tả và kiểm tra live khớp 100% ngoài web. 43 trang còn lại đã đạt chuẩn SEO nên giữ nguyên.
+- Lô 10 Blog đầu (29/12): tạm bỏ 3 tên/trích dẫn khách hàng chưa xác nhận từ bài cũ (`anh Tiến tại Thái Bình` trên `xe-chua-chay-dongfeng`, `anh Quang` trên `gia-cau-15-tan-cu`, và trích dẫn `đơn vị PCCC KCN Bình Dương` trên `bang-gia-xe-chua-chay-dongfeng-2-8-khoi`). Khách nào là thật anh báo để đưa lại.
