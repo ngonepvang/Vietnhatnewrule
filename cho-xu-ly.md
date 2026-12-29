@@ -249,7 +249,7 @@ Trang mạnh, đêm 28/12:
 - ĐÃ XONG: Viết lại và đăng toàn bộ 13/13 trang sản phẩm mạnh còn lại (giữ nguyên Title, 52/52 ảnh và 67/67 link nội bộ đều HTTP 200).
 
 ## Ghi chú mới cho chủ web (29/12/2026 chiều)
-- `/products/ro-nang-nguoi-composite`: tạm bỏ tên khách "Công ty TNHH Đầu tư Thương mại & Xây dựng Nhật Minh" (chưa có trong danh sách khách đã xác nhận); nếu là khách thật thì báo để đưa lại. Ô giá đang giữ `25.000.000 đ` theo bài cũ.
-- `/products/mo-boi-tron-xe-can-cau`: đã bỏ ảnh có in chữ "(Đã VAT)" khỏi nội dung bài; nên gỡ ảnh đuôi `mo-boi-cau-may-cong-trinh_._48f22b...` khỏi thư viện ảnh Haravan khi tiện.
+- ĐÃ XÁC NHẬN KHÁCH THẬT (29/12): `Công ty TNHH Đầu tư Thương mại & Xây dựng Nhật Minh` (lắp rọ nâng người composite lên cẩu Unic UR-V370) — đã đưa lại vào `/products/ro-nang-nguoi-composite`. Ô giá đang giữ `25.000.000 đ` theo bài cũ.
+- `/products/mo-boi-tron-xe-can-cau`: đã tối ưu thêm bộ từ khóa "mỡ chì / mỡ bò chì / mỡ than chì bôi cần cẩu", đã xoá sạch chữ `(Đã VAT)` trên ảnh thông số, tải lên Haravan (`mo-boi-tron-xe-can-cau-ep-thong-so_6e50e473f3bb450c9143f769f0e418b9.jpg`) và chèn lại vào thân bài. Ảnh cũ có `(Đã VAT)` trong thư viện media Haravan anh có thể xoá khi tiện.
 - `/products/xe-hyundai-staria-cuu-thuong-thong-so` và `/products/bo-phu-tung-xe-tai-isuzu`: đã ẩn khỏi web (HTTP 404); cần chủ web xoá vĩnh viễn trong Admin Haravan hoặc duyệt bổ sung tool `haravan_delete_product` vào MCP.
 - 103 Title SEO trong `05-TITLE-SEO-CAN-DAN.csv` và tác giả `"Cao Hà"` cho 109 bài blog: chờ chủ web duyệt nâng cấp `haravan_mcp_server.py` (thêm Metafields SEO + author blog + xoá sản phẩm) để AI tự cập nhật thay vì dán tay.
