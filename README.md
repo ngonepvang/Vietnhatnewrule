@@ -54,3 +54,4 @@
 | `mrtu-v6.5-dongyang.md` | Bản con 6.5 — Cụm cẩu Dongyang |
 | `mrtu-v6.6-cau-cu.md` | Bản con 6.6 — Cụm cẩu lốp / cẩu xích cũ |
 | `SKILL_Xe_Cuu_Hoa_Sitemap.md` | Sitemap cụm xe cứu hỏa |
+| `SKILL_May_Xuc_LiuGong_Sitemap.md` | Sitemap cụm máy xúc đào LiuGong (22–81 tấn), tách khỏi cụm cẩu lốp LiuGong |
