@@ -1,6 +1,16 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 29/12/2026, 12:39 tới 13:00. Kiểm kê hai máy để bàn giao
+- Chủ web báo sắp hết hạn mức, yêu cầu rà soát việc đã làm ở máy công ty và máy Megau, lưu vào `G:\My Drive\Claude AGent`.
+- Đã đối chiếu sổ với Haravan và mở 386 trang sản phẩm: đều mã 200. Đã viết 364 sản phẩm và 2 blog. Còn 14 sản phẩm, 109 blog, 67 danh mục, 32 trang tĩnh; 2 sản phẩm soạn xong chờ chủ web.
+- Không viết hay đăng bài nào trong lượt này. Chi tiết: `06-KIEM-KE-HAI-MAY.md`.
+
+## 28/12/2026, 22:31 tới 22:51. Trang mạnh
+- Đăng 22 trang: 5 máy nền móng, 6 cẩu XCMG và Sany (XGC50, XGC75, XCA300H, XCA1200, STC400E5, STC800), 6 cẩu cũ Nhật, 5 mâm quay toa (Komatsu, Sumitomo, Kobelco, Dongyang, Tadano Unic).
+- Sửa lỗi: Tadano GR-120NL-1 là 12 tấn, bài cũ xếp nhầm nhóm 100 tới 120 tấn.
+- Dở dang: 14 trang sản phẩm mạnh, đã đọc bài cũ, chưa viết.
+
 ## 28/12/2026, 22:26 tới 22:40. Tiếp "Làm luôn đi"
 - Đăng 33 trang: 10 đầu kéo gắn cẩu gập, 12 cẩu bánh xích cũ, 11 cẩu bánh lốp cũ. Đã mở trang thật kiểm: mã 200, link và ảnh không hỏng. Tên trang giữ nguyên.
 - Sửa Hino FM8JN7A gắn PK32080 theo catalogue Palfinger (8.500 kg cho dòng máy; bản C 8.100 kg ở 3,6 m, 6.600 kg ở 4,4 m), bỏ câu "12.000 kg ở 2,0 m".
