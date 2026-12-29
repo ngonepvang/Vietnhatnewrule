@@ -10,6 +10,7 @@ Viết lại và đăng toàn bộ bài trên vietnhatcorp.net (Haravan). Chủ 
 | --- | --- | --- |
 {{BANG}}
 
+- Kiểm kê hai máy và ghi chú cho 14 trang sản phẩm còn lại: `06-KIEM-KE-HAI-MAY.md`; từng trang: `07-KIEM-KE-TUNG-TRANG.csv`.
 - Danh sách từng trang còn lại, đã xếp thứ tự: `02-VIEC-CON-LAI.csv`.
 - Đã làm những gì, theo giờ: `01-NHAT-KY.md` (mục trên cùng là mới nhất, có việc dở dang).
 - Câu hỏi và số liệu chờ chủ web: `03-CHO-CHU-WEB.md`.
@@ -28,7 +29,7 @@ Viết lại và đăng toàn bộ bài trên vietnhatcorp.net (Haravan). Chủ 
 - **Không có tiện ích:** mở trang quản trị Haravan, vào sản phẩm, bấm "Mã HTML" ở ô mô tả, dán nguyên nội dung file `bai-dang/<slug>.html`, lưu.
 - Ô giá: Cao Hà không sửa được. Sửa trong trang quản trị, giá 0 thì web hiện "Liên hệ".
 - Title, Meta SEO: Cao Hà không sửa được, chủ web dán tay.
-- Mỗi lần đăng đều có bản sao lưu ở `C:\Users\ad\HaravanBackup` trên máy chủ web.
+- Bản sao lưu nằm ở máy đã đăng: máy công ty (DESKTOP-912GRS3) `C:\Users\ADMIN\HaravanBackup`, máy Megau `C:\Users\ad\HaravanBackup`. Cần khôi phục thì mở đúng máy.
 
 ## 5. Luật cứng
 - Không xoá, ẩn, chuyển hướng 301, đổi slug, đổi giá khi chủ web chưa duyệt đúng trang đó.
@@ -42,4 +43,4 @@ Viết lại và đăng toàn bộ bài trên vietnhatcorp.net (Haravan). Chủ 
 - Không ghi mật khẩu, token, khoá vào đây hay vào GitHub.
 
 ## 6. Xong việc thì ghi lại
-Thêm một mục trên cùng của `cong-cu/NHAT_KY.md`, chạy `python cong-cu/ban_giao.py <thư mục ra>`, chép kết quả vào `H:\My Drive\Claude AGent`.
+Thêm một mục trên cùng của `cong-cu/NHAT_KY.md`, chạy `python cong-cu/ban_giao.py <thư mục ra>`, chép kết quả vào `G:\My Drive\Claude AGent` (trên máy Megau là ổ H:, cùng một thư mục Google Drive).

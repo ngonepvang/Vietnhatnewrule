@@ -32,6 +32,7 @@ for f in('HUONG_DAN.md','GIAO_VIEC_TRO_LY.md','anh-chon.md','dung_bai.py','ban_g
 with open(ra+'/quy-tac/phan-vai-url.csv','w',encoding='utf-8-sig',newline='') as f:
     w=csv.DictWriter(f,fieldnames=[k for k in R[0] if k!='truy_van_dang_len'],extrasaction='ignore');w.writeheader();w.writerows(R)
 bang='\n'.join(f'| {l} | {s} | {n} |' for (l,s),n in sorted(D.items(),key=lambda k:(loai.get(k[0][0],9),k[0][1])))
+shutil.copy(d('cong-cu','KIEM_KE.md'),ra+'/06-KIEM-KE-HAI-MAY.md')
 gio=(datetime.datetime.utcnow()+datetime.timedelta(hours=7)).strftime('%d/%m/%Y %H:%M')
 t=open(d('cong-cu','BAN_GIAO_MAU.md'),encoding='utf-8').read().replace('{{GIO}}',gio).replace('{{BANG}}',bang)
 open(ra+'/00-DOC-TRUOC.md','w',encoding='utf-8').write(t)
