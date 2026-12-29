@@ -1,6 +1,14 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 29/12/2026 17:15 — Chuẩn hoá, cứu ảnh & dọn sạch kho File Haravan (`settings/files`, giảm ~1 GB host — Antigravity)
+- **Yêu cầu:** Rà soát toàn bộ `3.068` file (~1,07 GB) trong `settings/files`: nén ảnh to, đổi tên chuẩn SEO theo sản phẩm/bài viết, bổ sung ALT, tận dụng cứu các ảnh tốt bị bỏ không đưa lại vào bài thiếu ảnh, xong mới xoá ảnh rác/trùng lặp.
+- **Đã làm:**
+  1. **Tối ưu 298/298 ảnh đang dùng** (ảnh >300 KB hoặc tên lỗi/lăng nhăng): nén JPG chuẩn từ **107,34 MB → 38,99 MB** (−63,7%), đặt tên chuẩn `<slug>-hinh-<n>.jpg`, cập nhật **309 lượt thay URL** + chuẩn hoá ALT trên **131 trang live** (`0` lỗi) và đồng bộ **168 file** trong repo.
+  2. **Soi mắt & cứu ảnh tốt bị bỏ không:** Tự soi toàn bộ 15 bảng xem trước (231 ứng viên), chọn lọc **128 ảnh thật / bản vẽ thông số sắc nét, đúng mã xe** (nén **76,70 MB → 17,32 MB**, đặt tên `<slug>-thuc-te-<n>.jpg`), lọc trùng dấu vân tay ảnh (ngăn 3 ảnh trùng) và chèn bổ sung **125 ảnh giá trị** kèm ALT đầy đủ vào **63 sản phẩm & bài blog thiếu ảnh** (gồm nhiều trang trước đây thiếu ảnh thật như `XCA1200`, `XCA300H`, `STC800`, `RK500-2`, `XCA130`, `LTC450L5`, `HLC-15026`, `Hino 5,5 khối`, `Isuzu 4 khối`, `Sany SCC2000`, `Sumitomo SC1000`, `Mâm quay toa Soosan`, `Mâm quay toa Tadano/Unic`...).
+  3. **Dọn sạch kho File Haravan:** Quét lại toàn bộ site sau khi hoàn tất 2 bước trên; xuất bản sao lưu danh sách xoá vào `C:\Users\ADMIN\HaravanBackup\deleted_files_manifest_20261229.json`; xoá **2970/2970 file không còn sử dụng** (~**1052.79 MB**), thu gọn kho `settings/files` từ **3.068 file (~1.068 MB)** xuống còn **524 file sạch đang dùng (~71.5 MB)**.
+- **Kiểm tra live sau khi xoá:** **524/524 ảnh đang dùng HTTP 200 (0 ảnh vỡ)**; `kiem_tra.py repo: ĐẠT`.
+
 ## 29/12/2026 16:30 — Viết lại, chuẩn hoá & đăng 10 bài Blog hiển thị cao nhất (Lô Blog 1 & 2 — Antigravity)
 - **Yêu cầu:** Chủ web giao tiếp tục triển khai các lô Blog (`"Tiếp đi"`).
 - **Đã làm (10/10 bài `van-phong: ĐẠT`, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
