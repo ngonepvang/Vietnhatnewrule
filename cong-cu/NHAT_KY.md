@@ -1,6 +1,20 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 29/12/2026, 13:20 tới 14:15. Xong toàn bộ quyết định 29/12 và 13/13 trang sản phẩm mạnh (máy công ty, Antigravity + Haravan MCP)
+- Chủ web yêu cầu đọc `G:\My Drive\Claude AGent` và triển khai luôn qua `haravan-vietnhat` MCP sau khi cập nhật Haravan Access Token; hỏi giải pháp tự động dán Title/Meta SEO thay vì dán tay.
+- **Sao lưu trước khi ghi:** đã lưu bản JSON gốc toàn bộ 19 trang Nhóm 1 và 13 trang mạnh tại `C:\Users\ADMIN\HaravanBackup`.
+- **Đã xử lý xong 4 quyết định 29/12 + lỗi link nhỏ:**
+  - Đổi ô giá về `0` ("Liên hệ") cho đủ 12 trang mâm quay toa (`sany`, `tadano-unic-3-5-tan`, `dongyang`, `kanglim`, `caterpillar`, `doosan`, `hitachi`, `kato`, `kobelco`, `komatsu`, `sumitomo`, `css-hiab`).
+  - Hiện lại (`published: true`) và đăng bài chuẩn cho `xe-hut-tro-bay-nhiet-dien-giai-phap-hieu-qua-cho-nha-may-nhiet-dien`.
+  - Ẩn (`published: false`, trả HTTP 404 công khai) `xe-hyundai-staria-cuu-thuong-thong-so` và `bo-phu-tung-xe-tai-isuzu` (MCP hiện chưa có tool xoá vĩnh viễn). Quét toàn site (390 sản phẩm, 33 trang, 68 danh mục, 116 blog): 0 chỗ khác còn chữ "đại lý Isuzu"; đã gỡ 3 thẻ link chết trỏ `bo-phu-tung-xe-tai-isuzu` trên `huong-dan-su-dung-adblue-ford-motorcraft-madim`, `xe-isuzu-bon-cho-cam-13-khoi-fvr-e5`, `xe-tai-3-5-tan-isuzu-npr-400`.
+  - Sửa link hỏng trên `may-khoan-xi-mang-dat-sunward-swch650v-125m` sang `/blogs/news/xe-tai-gan-cau-co-khoan-hyundai-everdigm`.
+- **Đã viết lại và đăng đủ 13/13 trang sản phẩm mạnh (giữ nguyên Title, không chạm 7 trang máy xúc LiuGong tối 28/12):** `dau-keo-dien-sany-425`, `chan-chong-sau`, `binh-tuoi-lop-xe-tai`, `toi-phu-cho-cau`, `he-thong-can-phu-va-toi-phu-cho-xe-tai-gan-cau`, `ban-xe-cuu-ho-3-chuc-nang-howo`, `bom-thuy-luc-cho-xe-tai-cau-gan-cau`, `dung-dich-xu-ly-khi-thai-ure`, `ro-nang-nguoi-composite`, `ghe-ngoi-dieu-khien-tren-cao-cua-xe-tai-gan-cau`, `mo-boi-tron-xe-can-cau`, `xe-ban-tai-gan-cau-robot`, `xe-nang-dau-cho-may-chenglong-4-chan`.
+- **Các nội dung/ảnh cố ý lược bỏ theo Luật an toàn dữ liệu:** bỏ câu chưa có nguồn ("cảm biến từng chân", "từ 6 tấn phải có", Hyva "của Italia", bảng so sánh Isuzu/Hyundai và cột giá Mobil/Shell không nguồn); bỏ tên người ký GCN "Doãn Mạnh Hùng" và toàn bộ chữ VAT; bỏ tên khách chưa xác nhận "Công ty Nhật Minh" ở `ro-nang-nguoi-composite` và khẳng định rõ không dùng giỏ gắn cẩu làm việc gần đường dây đang mang điện khi chưa có phiếu thử cách điện cả hệ; bỏ ảnh logo hãng khác ở `bom-thuy-luc`, ảnh AI lỗi ở `dung-dich-xu-ly-khi-thai-ure`, ảnh có chữ "(Đã VAT)" ở `mo-boi-tron-xe-can-cau`; thay 3 link chết 404 (`gio-nang-nguoi-cho-xe-cau-tu-hanh`, `chan-chong-phu-cau-10-15-tan`, `xe-cuu-cau-3-tan-ex8-xcmg`) và chuẩn hoá link `/collections/nangdau/products/...` sang `/products/...`.
+- **Kết quả kiểm tra thật:** 13/13 trang mạnh + 5 trang sửa/hiện lại + 12 trang mâm quay toa đều HTTP 200; 13/13 bài mạnh đạt `van-phong: ĐẠT` (0 cảnh báo câu văn mẫu), số từ đạt 88%–543% bài cũ, 0 ảnh lặp, 0 chữ VAT; 52/52 ảnh và 67/67 link nội bộ đều HTTP 200; 2 trang ẩn trả HTTP 404.
+- **Hoàn tất 100% nhóm Sản phẩm cần làm trong sổ phân vai** (380 đã đăng, 3 bỏ qua/ẩn, còn 7 trang máy xúc LiuGong tạo tối 28/12 giữ nguyên không chạm theo chỉ đạo).
+- **Việc kế tiếp & chờ chủ web:** (1) Chờ duyệt nâng cấp `haravan_mcp_server.py` (thêm tool Metafields SEO để tự dán 103 Title SEO trong `05-TITLE-SEO-CAN-DAN.csv`, tool xoá vĩnh viễn Staria + phụ tùng Isuzu, và tham số `author: "Cao Hà"` cho bài blog); (2) Tiếp tục mục "Lượt sau làm sớm", 109 bài blog, 67 danh mục và 32 trang tĩnh.
+
 ## 29/12/2026, 12:48. Chủ web quyết 5 việc
 - Đã tắt lịch đêm. Bỏ giá mâm, xoá Staria và phụ tùng Isuzu, hiện xe hút tro bay: CHƯA làm vì hết hạn mức, xem cuối `06-KIEM-KE-HAI-MAY.md`.
 

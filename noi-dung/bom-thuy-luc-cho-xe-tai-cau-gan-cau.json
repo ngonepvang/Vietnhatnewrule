@@ -1,0 +1,274 @@
+{
+ "url": "/products/bom-thuy-luc-cho-xe-tai-cau-gan-cau",
+ "type": "product",
+ "id": "1047947218",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-phu-kien",
+   "Phụ tùng - phụ kiện"
+  ],
+  "Bơm thủy lực xe tải gắn cẩu"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Cần cẩu ra yếu hoặc kêu rít: đừng vội thay bơm lớn hơn — chọn sai lưu lượng và chiều quay PTO là hỏng ngay",
+   "so": [
+    [
+     "Piston",
+     "bơm áp cao",
+     "Parker, Casappa, Hyva"
+    ],
+    [
+     "Bánh răng",
+     "Gear Pump",
+     "Gọn nhẹ cho cẩu nhỏ"
+    ],
+    [
+     "CO/CQ",
+     "chính hãng",
+     "Kèm hóa đơn đầy đủ"
+    ],
+    [
+     "Đúng mã",
+     "theo tem",
+     "So lưu lượng & chiều quay"
+    ]
+   ],
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/bom_thuy_luc_cho_xe_tai_gan_cau__4__3751655957b740488d78cd638d949baa.jpg",
+    "alt": "Bơm thủy lực piston cho xe tải gắn cẩu tại kho VietNhatCorp"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Bơm thủy lực xe tải gắn cẩu</strong> (bơm thủy lực xe cẩu) là bộ phận nhận lực quay từ bộ trích công suất PTO trên hộp số xe tải, hút dầu từ thùng chứa rồi nén đẩy qua cụm van phân phối đến các xy lanh nâng cần, ra cần, quay toa và chân chống. Bơm yếu thì cẩu lên chậm, tụt áp lúc tải nặng; bơm thừa lưu lượng thì nóng dầu, giật tay trang và nhanh rách phớt.",
+    "Trên xe tải gắn cẩu ở Việt Nam phổ biến hai dòng chính: <strong>bơm thủy lực piston</strong> (như Parker, Casappa, Hyva) cho cẩu tải trung đến lớn cần áp suất cao, và <strong>bơm bánh răng (Gear Pump)</strong> nhỏ gọn cho cẩu tải nhẹ."
+   ],
+   "ten_hop": "Cần thay hoặc chọn bơm thủy lực mới khi",
+   "hop": [
+    "Cẩu nâng tải nặng bị chậm rõ rệt khi dầu nóng, đo áp tại van tổng không lên đủ mức thiết kế của cẩu",
+    "Bơm cũ rỉ dầu phớt trục liên tục, phát tiếng hú lạ hoặc có mạt kim loại trong dầu hồi",
+    "Đóng mới xe tải gắn cẩu cần chọn bơm piston hay bơm bánh răng khớp đúng model cẩu và bộ PTO",
+    "Muốn nâng cấp từ bơm bánh răng cũ sang bơm piston đồng bộ áp suất cao hơn cho cẩu lớn"
+   ],
+   "ten_khong": "Khoan vội mua bơm mới nếu chưa kiểm",
+   "khong": [
+    "Mức dầu thủy lực trong thùng đang thiếu hoặc lọc hút bị tắc gây xâm thực, kêu bơm",
+    "Van an toàn (van tràn) trên cụm tay trang bị kẹt bẩn hoặc tụt áp cài đặt",
+    "Lốp phớt bên trong xy lanh nâng cần bị lọt dầu (biểu hiện: cần tự tụt dù bơm vẫn đủ áp)",
+    "Chưa biết chiều quay của trục PTO (trái hay phải) và kiểu mặt bích bắt bơm trên xe"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Bơm piston và bơm bánh răng khác nhau ở đâu khi cẩu làm việc nặng?",
+   "doan": [
+    "Nhiều chủ xe thấy bơm bánh răng rẻ hơn phân nửa nên định lắp thay cho bơm piston trên cẩu 5–10 tấn. Nhìn vào bốn yếu tố vận hành dưới đây sẽ thấy vì sao mỗi loại có đúng chỗ đứng của nó:"
+   ],
+   "thanh": [
+    {
+     "so": 100,
+     "nhan": "Bơm thủy lực piston (Parker, Casappa, Hyva)",
+     "chu": "chịu áp suất làm việc cao, hiệu suất thể tích tốt, giữ áp ổn định khi dầu nóng"
+    },
+    {
+     "so": 65,
+     "nhan": "Bơm bánh răng (Gear Pump)",
+     "chu": "kích thước nhỏ gọn, chi phí đầu tư thấp, hợp cẩu tải nhẹ và vừa không đòi áp quá cao"
+    }
+   ],
+   "sau": [
+    "Trên cẩu 3 tấn trở xuống, áp suất làm việc vừa phải và không gian gầm hộp số chật hẹp nên bơm bánh răng là lựa chọn gọn, tiết kiệm và dễ thay thế.",
+    "Nhưng sang nhóm cẩu 5 tấn, 8 tấn đến 15 tấn phải ra cần dài và chịu áp lực cao suốt ca, bơm bánh răng rất nhanh tụt hiệu suất khi dầu nóng lên. Khi đó bơm piston tuy giá mua ban đầu cao hơn và thân bơm lớn hơn, nhưng bù lại cẩu nâng khỏe, thao tác đều tay và ít nóng dầu hơn hẳn."
+   ],
+   "nguon": "So sánh đặc tính kỹ thuật giữa bơm piston và bơm bánh răng (Gear Pump) theo tài liệu ứng dụng thủy lực xe tải gắn cẩu."
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp ảnh tem nhôm trên thân bơm cũ (hoặc tem cẩu + ảnh bộ PTO) gửi Zalo. Kỹ thuật đọc đúng lưu lượng, chiều quay và mặt bích rồi mới báo giá.",
+   "zalo": "Gửi ảnh tem bơm để tra mã"
+  },
+  {
+   "loai": "anh",
+   "h2": "Phân biệt bơm piston và bơm bánh răng thực tế tại xưởng",
+   "muc": [
+    {
+     "src": "https://file.hstatic.net/200000335365/file/bom_thuy_luc_cho_xe_tai_gan_cau__1__3b47dc2fef5542f6979bd21e268c1832_grande.jpg",
+     "alt": "Hình đối chiếu trực tiếp bơm bánh răng bên trái và bơm piston bên phải cho xe cẩu",
+     "h3": "Bơm bánh răng (trái) và bơm piston (phải)",
+     "doan": [
+      "Nhìn bên ngoài nhận ra ngay: bơm bánh răng có thân hộp ngắn gọn chứa cặp bánh răng ăn khớp, còn bơm piston có phần thân trục nghiêng hoặc thân trụ dài chứa cụm piston tạo áp suất cao. Cả hai đều phải khớp chính xác số then hoa trục và kiểu mặt bích (3 lỗ hay 4 lỗ) của PTO."
+     ]
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/bom_thuy_luc_cho_xe_tai_gan_cau__1__31b7d3bea68e4d71a76d4b0bbe5fd5de_grande.png",
+     "alt": "Cận cảnh bơm thủy lực piston thân gang màu đen gắn trực tiếp mặt bích PTO tại kho",
+     "h3": "Bơm piston cho cẩu tải trung và tải nặng",
+     "doan": [
+      "Các dòng bơm piston phổ biến tại Việt Nam gồm Parker, Casappa và Hyva chính hãng. VietNhatCorp cung cấp đầy đủ cả dòng bơm piston lẫn bơm bánh răng Hyva chính hãng với mức giá cạnh tranh, có CO/CQ đầy đủ."
+     ]
+    },
+    {
+     "src": "https://file.hstatic.net/200000335365/file/bom_thuy_luc_cho_xe_tai_gan_cau__3__6960e1f6f3994518a937c7e6364a95b8_grande.jpg",
+     "alt": "Bộ các mẫu bơm bánh răng thủy lực nhiều cỡ lưu lượng cho xe tải gắn cẩu nhỏ",
+     "h3": "Bơm bánh răng gọn nhẹ cho xe cẩu nhỏ và ứng dụng thủy lực nhẹ",
+     "doan": [
+      "Với cẩu nhỏ 2–3 tấn hoặc các mạch thủy lực áp vừa, bơm bánh răng có lợi thế rất rõ: thân gọn dễ bắt vào PTO ở gầm hẹp, kết cấu đơn giản, chi phí mua mới và bảo trì thấp."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "luoi",
+   "h2": "Bảng đối chiếu ưu nhược điểm hai loại bơm thủy lực xe cẩu",
+   "ten": "Bơm piston so với bơm bánh răng (Gear Pump)",
+   "cot": [
+    "Tiêu chí",
+    "Bơm thủy lực piston",
+    "Bơm bánh răng (Gear Pump)"
+   ],
+   "hang": [
+    [
+     "Áp suất làm việc",
+     "Cao, giữ lực nâng ổn định khi cẩu nặng",
+     "Thấp hơn, hợp tải nhẹ và trung bình"
+    ],
+    [
+     "Hiệu suất hoạt động",
+     "Cao, ít thất thoát khi dầu nóng",
+     "Thấp hơn, dễ hao công suất nếu chạy áp cao"
+    ],
+    [
+     "Độ ổn định thao tác",
+     "Êm, đều tay trang ở các nhịp cẩu chính xác",
+     "Ổn ở cẩu nhỏ, kém mượt khi quá áp"
+    ],
+    [
+     "Kích thước lắp đặt",
+     "Thân lớn hơn, cần kiểm khoảng trống cạnh hộp số",
+     "Nhỏ gọn, dễ lắp ở khoang gầm hẹp"
+    ],
+    [
+     "Chi phí đầu tư",
+     "Cao hơn theo phân khúc áp cao",
+     "Mềm hơn, tiết kiệm chi phí thay thế"
+    ],
+    [
+     "Thương hiệu hay gặp",
+     "Parker, Casappa, Hyva",
+     "Hyva và các dòng bánh răng theo cẩu"
+    ]
+   ],
+   "nguon": "Tổng hợp kỹ thuật lựa chọn bơm thủy lực cho xe tải gắn cẩu tại VietNhatCorp."
+  },
+  {
+   "loai": "chu",
+   "h2": "Chiều quay PTO và lưu lượng (cc/vòng): hai lỗi lắp nhầm tốn tiền nhất",
+   "doan": [
+    "Một chiếc bơm nhìn bên ngoài giống hệt nhau nhưng có bản quay trái (LH) và quay phải (RH). Trước khi đặt mua, thợ phải kiểm tra chiều quay của đầu ra bộ trích công suất PTO khi nhìn thẳng vào mặt bích lắp bơm (hoặc kiểm xem dòng bơm piston định mua có đảo chiều quay được không). Lắp ngược chiều quay không những không lên áp mà còn thổi bay phớt trục ngay khi đóng cóc.",
+    "Thứ hai là lưu lượng riêng (tính bằng cc/vòng). Nếu cẩu 5 tấn theo thiết kế cần lưu lượng dầu khoảng mức tiêu chuẩn của hãng mà anh chị lắp bơm quá to để \"cẩu cho nhanh\", dầu sẽ đi qua van chia với tốc độ quá cao gây giật cần, nóng dầu nhanh và hại toàn bộ gioăng phớt. Chọn đúng lưu lượng theo catalogue cẩu và tỷ số truyền PTO mới là cách chạy bền."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn thông tin cần gửi khi đặt mua bơm thủy lực xe cẩu",
+   "cau": [
+    "Ảnh chụp rõ tem nhôm trên thân bơm cũ (ghi mã bơm, lưu lượng cc/vòng, chiều quay).",
+    "Tên hãng và mã model cần cẩu đang lắp (hoặc dự định lắp) cùng áp suất làm việc yêu cầu.",
+    "Đời xe tải nền và loại hộp số / bộ PTO đang dùng (số then hoa trục và kiểu mặt bích 3 lỗ hay 4 lỗ).",
+    "Tình trạng hư hỏng hiện tại của hệ thống thủy lực (có mạt sắt trong dầu không, để chuẩn bị thay luôn lọc dầu và súc thùng dầu khi lắp bơm mới)."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn sai lầm làm cháy bơm thủy lực mới chỉ sau vài ngày",
+   "muc": [
+    "Lắp bơm mới vào hệ thống vẫn giữ nguyên dầu cũ đầy mạt sắt từ chiếc bơm hỏng trước đó.",
+    "Quên đổ mồi dầu sạch vào thân bơm piston trước khi khởi động (chạy khô vài giây đầu đã đủ xước mặt chà).",
+    "Không kiểm tra siết kín đường ống hút từ thùng dầu tới bơm — lọt khí vào cửa hút gây tiếng kêu rào rào và rỗ cánh bơm.",
+    "Thay bơm lưu lượng lớn hơn thiết kế cẩu mà không tính lại cỡ đường ống và tản nhiệt dầu."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Bộ trích công suất và phụ tùng thủy lực đi cùng bơm",
+   "link": [
+    [
+     "/products/bo-trich-cong-suat",
+     "Dẫn động trực tiếp cho bơm",
+     "Bộ trích công suất PTO xe tải"
+    ],
+    [
+     "/products/bo-trich-cong-suat-pto-hyva-isuzu",
+     "PTO cho nền xe Isuzu",
+     "Bộ trích công suất PTO Hyva xe Isuzu"
+    ],
+    [
+     "/products/chan-chong-sau",
+     "Cụm thủy lực đuôi xe",
+     "Chân chống sau xe cẩu tự hành"
+    ],
+    [
+     "/products/xylanh-thuy-luc-xe-tai-gan-cau",
+     "Chấp hành thủy lực",
+     "Xy lanh thủy lực xe tải gắn cẩu"
+    ],
+    [
+     "/collections/phu-tung-phu-kien",
+     "Xem cả nhóm",
+     "Danh mục phụ tùng - phụ kiện xe cẩu"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "Đối chiếu các hãng cẩu",
+     "So sánh cẩu tự hành Everdigm – Kanglim – Soosan – Dongyang"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ xe cẩu và xưởng sửa chữa hay hỏi về bơm thủy lực",
+   "cau": [
+    [
+     "Mất tem nhôm trên bơm cũ thì chọn bơm mới bằng cách nào?",
+     "Anh chị chụp ảnh bơm cũ, đo đường kính trục, đếm số then hoa, đo khoảng cách lỗ mặt bích và gửi kèm mã cẩu + đời hộp số xe qua Zalo 0918 666 480 để kỹ thuật tính ra cỡ bơm phù hợp."
+    ],
+    [
+     "Bơm piston Hyva có đắt hơn nhiều so với các loại bơm piston khác không?",
+     "VietNhatCorp cung cấp bơm piston và bơm bánh răng Hyva chính hãng với mức giá rất cạnh tranh so với mặt bằng bơm piston trên thị trường, có đầy đủ CO/CQ. Gọi 0918 666 480 để báo đúng theo mã lưu lượng."
+    ],
+    [
+     "Xe cẩu 3 tấn có cần lắp bơm piston không?",
+     "Phần lớn cẩu 3 tấn làm việc tốt với bơm bánh răng chuẩn lưu lượng, gọn gầm và tiết kiệm chi phí. Bơm piston phát huy lợi thế rõ hơn từ nhóm cẩu trung và lớn trở lên."
+    ],
+    [
+     "Thay bơm thủy lực mới có bắt buộc phải thay dầu thủy lực không?",
+     "Nếu bơm cũ hỏng do mài mòn sinh mạt kim loại thì bắt buộc phải xả sạch dầu cũ, vệ sinh thùng dầu và thay lọc mới trước khi lắp bơm mới; không làm bước này thì mạt cũ sẽ phá hỏng bơm mới rất nhanh."
+    ],
+    [
+     "Bơm thủy lực tại VietNhatCorp có giấy tờ CO/CQ và bảo hành không?",
+     "Có. Các dòng bơm chính hãng (Hyva, Parker, Casappa…) đều cấp đầy đủ CO/CQ, chứng từ theo quy định và bảo hành rõ ràng theo từng dòng bơm."
+    ],
+    [
+     "Có giao hàng đi tỉnh cho xưởng ngoài Hà Nội không?",
+     "Có. Sau khi chốt đúng mã bơm, chiều quay và mặt bích, chúng tôi đóng kiện giao toàn quốc qua chành xe hoặc chuyển phát nhanh."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Cẩu đang lên yếu hoặc cần tìm đúng mã bơm thủy lực thay thế?",
+   "phu": "Chụp ảnh tem bơm cũ, mã cẩu và bộ PTO gửi qua Zalo. Chúng tôi đối chiếu lưu lượng, chiều quay và báo giá bơm piston hoặc bơm bánh răng phù hợp.",
+   "ly_do": [
+    "Cung cấp bơm piston và bơm bánh răng chính hãng Hyva, Parker, Casappa",
+    "Kiểm tra đúng mã lưu lượng, chiều quay và mặt bích PTO trước khi giao",
+    "Đầy đủ chứng từ CO/CQ và chính sách bảo hành rõ ràng",
+    "Giao hàng toàn quốc, tư vấn lắp đặt và súc rửa hệ thống dầu"
+   ],
+   "tags": "bơm thủy lực xe cẩu | bơm thủy lực xe tải gắn cẩu | bơm piston Hyva | bơm Parker Casappa | bơm bánh răng gear pump",
+   "ngay": "29/12/2026"
+  }
+ ]
+}

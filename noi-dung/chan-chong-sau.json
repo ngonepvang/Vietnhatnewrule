@@ -1,0 +1,343 @@
+{
+ "url": "/products/chan-chong-sau",
+ "type": "product",
+ "id": "1055440593",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-phu-kien",
+   "Phụ tùng - phụ kiện"
+  ],
+  "Chân chống sau xe cẩu tự hành"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Thêm hai điểm tựa phía đuôi xe: đứng vững hơn khi cẩu vươn xa và lắp giỏ nâng người",
+   "so": [
+    [
+     "3–7",
+     "tấn",
+     "Cỡ cẩu phổ biến lắp thêm"
+    ],
+    [
+     "Tới 15",
+     "tấn",
+     "Gia công tùy chỉnh theo xe"
+    ],
+    [
+     "H / X",
+     "kiểu chân",
+     "Ra ngang và hạ thẳng đứng"
+    ],
+    [
+     "BLB",
+     "Italia",
+     "Van điều khiển thủy lực"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0004-1k-vietnhatcorp__1__f597b3ec1f61455ebe9b06402eb707f3.jpg",
+    "alt": "Các bộ chân chống sau xe cẩu tự hành gia công hoàn thiện tại xưởng"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Chân chống sau xe cẩu tự hành</strong> (chân chống sau cẩu) là bộ dầm và hai trụ thủy lực lắp ở đuôi khung sát-xi, tạo thành mặt phẳng tựa bốn điểm cùng cặp chân chống trước của cần cẩu. Nhiều cẩu 2–3 tấn nhập về Việt Nam vốn không kèm chân chống sau, hoặc bộ chân theo hãng có giá cao và khó khớp chiều cao đuôi thùng xe đã đóng.",
+    "VietNhatCorp nhận khảo sát, gia công cơ khí và lắp đặt trực tiếp chân chống sau tại xưởng cho xe nền từ 2 tấn đến 15 tấn, đi kèm hệ thống thủy lực dùng van tay BLB (Italia) hoặc kết cấu ra chân thủ công theo đúng nhu cầu khai thác thực tế của xe."
+   ],
+   "ten_hop": "Nên lắp chân chống sau khi",
+   "hop": [
+    "Xe cẩu 2–5 tấn mới chỉ có chân chống trước, hay bị nhấc bánh hoặc bồng bềnh đuôi khi vươn cần ngang sườn",
+    "Định gắn giỏ nâng người composite hoặc thép lên đầu cần để cắt tỉa cây, sửa điện, lắp biển quảng cáo",
+    "Cẩu thường xuyên đứng trên nền nghiêng, đường đê, nền công trường không phẳng",
+    "Cẩu 6–15 tấn bị cong gãy bộ chân sau cũ cần gia công mới đồng bộ lại khung đuôi"
+   ],
+   "ten_khong": "Chưa cần tốn tiền lắp nếu",
+   "khong": [
+    "Xe chỉ cẩu kiện hàng rất nhẹ sát thành thùng, tầm với ngắn và nền kho bê tông phẳng tuyệt đối",
+    "Khung sát-xi đuôi xe quá yếu, mục gỉ mà chưa gia cố lại dầm chính",
+    "Chủ xe muốn tăng tải trọng nâng vượt biểu đồ của hãng (chân chống giữ ổn định thân xe, không biến cẩu 3 tấn thành cẩu 5 tấn)",
+    "Xe chở hàng sát tải trọng cho phép mà không tính trước phần tự trọng bộ chân chống sau lắp thêm"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Đuôi xe lắc là do khung sát-xi vặn, không phải chỉ vì thiếu tải đối trọng",
+   "doan": [
+    "Khi cẩu quay ngang hông, phần đầu xe được cặp chân trước đỡ cứng, nhưng phần đuôi vẫn ngồi trên hai bó nhíp và lốp cao su có độ đàn hồi. Càng vươn cần xa, thân xe càng xoắn dọc theo khung sát-xi. So sánh điểm tựa giữa hai cấu hình:"
+   ],
+   "thanh": [
+    {
+     "so": 4,
+     "nhan": "4 điểm tựa cứng (chân trước + chân chống sau)",
+     "chu": "khóa cả đầu và đuôi sát-xi, hạn chế vặn khung và nhún nhíp"
+    },
+    {
+     "so": 2,
+     "nhan": "Chỉ 2 chân trước + bánh sau trên nhíp",
+     "chu": "đuôi xe lún theo độ nén lốp và nhíp, dễ nghiêng khi quay cần"
+    }
+   ],
+   "sau": [
+    "Đó là lý do người ngồi trong giỏ nâng người trên cao cảm nhận rất rõ sự khác biệt: không có chân chống sau, chỉ cần gió thổi hoặc thợ bước lệch trong giỏ là đầu cần rung theo nhịp nhún của nhíp sau.",
+    "Lắp chân chống sau đúng kỹ thuật còn chia bớt lực xoắn cho dầm chính sát-xi và giảm áp lực dồn cục bộ lên gối đỡ nhíp, vỏ cầu sau trong nhiều năm khai thác."
+   ],
+   "nguon": "Phân tích kết cấu chịu lực điển hình của xe tải gắn cẩu; yêu cầu bắt buộc lắp chân chống sau từng model cẩu cụ thể căn cứ theo catalogue hãng và hồ sơ thiết kế xe."
+  },
+  {
+   "loai": "goi",
+   "cau": "Chụp ảnh đuôi sát-xi, khoảng trống sau cầu cuối và tem model cẩu gửi qua Zalo. Xưởng đo tư vấn kiểu chân chữ H hay chữ X và báo giá gia công trọn gói.",
+   "zalo": "Gửi ảnh đuôi xe để báo giá"
+  },
+  {
+   "loai": "anh",
+   "h2": "Các kiểu chân chống sau và vị trí lắp thực tế trên xe tải gắn cẩu",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0002-1k-vietnhatcorp__1__dc9c134c0d63467897a95596a230400a.jpg",
+     "alt": "Một bộ chân chống sau xe cẩu tự hành gồm dầm hộp ngang và hai trụ đứng thủy lực",
+     "h3": "Kết cấu dầm hộp thép hợp kim cường độ cao",
+     "doan": [
+      "Khung hộp ngang và trụ chân gia công bằng thép hợp kim cường độ cao, cắt laser và hàn tự động ngay tại xưởng để kiểm soát độ thẳng ống lồng. Bên trong dầm ngang bố trí xy lanh kéo đẩy (với bản ra chân thủy lực) hoặc chốt khóa hành trình (với bản kéo tay)."
+     ]
+    },
+    {
+     "src": "https://product.hstatic.net/200000335365/product/dongfeng_b180_gan_soosan_scs624__1__febe80811a8b4f708c6df57658e8b375.jpg",
+     "alt": "Xe tải Dongfeng gắn cẩu Soosan có cả chân chống trước và chân chống sau đang hạ chạm đất",
+     "h3": "Tạo mặt phẳng cân bằng bốn điểm với chân trước",
+     "doan": [
+      "Chân chống sau lắp ngay phía sau cầu sau hoặc sát đuôi thùng tùy phân bố trọng tâm. Khi ra đủ cả bốn chân, toàn bộ khung sát-xi được nâng cân bằng, giảm hẳn độ nghiêng khi cẩu nâng hàng sang hông hoặc kéo vật nặng về phía sau thùng."
+     ]
+    },
+    {
+     "src": "https://product.hstatic.net/200000335365/product/chan_chong_sau_cau_tu_hanh__1__f221a1b419574c5ca63a1724796c596d.jpg",
+     "alt": "Xe tải gắn cẩu có giỏ nâng người và bộ chân chống sau màu đỏ đang hạ đỡ đuôi xe",
+     "h3": "Cấu hình quen thuộc khi gắn giỏ nâng người",
+     "doan": [
+      "Khi đưa người lên cao cắt cây hoặc sửa đèn đường, biên độ rung đầu cần phải thấp nhất có thể. Hạ chân chống sau kê thêm tấm lót gỗ hoặc thép dưới bàn chân giúp xe đứng êm, thao tác xoay cần chính xác hơn nhiều so với đứng trên lốp."
+     ]
+    },
+    {
+     "src": "https://product.hstatic.net/200000335365/product/chan_chong_sau_cau_tu_hanh__6__b6b446ff94a540618056723e4e6ba520.jpg",
+     "alt": "Cận cảnh bộ chân chống sau gắn gọn dưới gầm đuôi xe sát lốp dự phòng",
+     "h3": "Lắp gọn gầm đuôi, không vướng lốp dự phòng và đèn hậu",
+     "doan": [
+      "Khảo sát trước khi gia công là bước quyết định: xưởng phải đo khoảng sáng gầm, vị trí lốp dự phòng, bầu hơi phanh và bình dầu để bộ chân khi thu gọn không quẹt gờ giảm tốc và không cản trở thao tác hạ lốp dự phòng khi đi đường."
+     ]
+    },
+    {
+     "src": "https://product.hstatic.net/200000335365/product/dongfeng_b180_gan_soosan_scs624__7__d536f5e5359049c4be190c80c44c77d4.jpg",
+     "alt": "Góc nhìn từ đuôi xe tải gắn cẩu với chân chống sau thu gọn sát thành thùng",
+     "h3": "Thu gọn đúng khổ rộng thùng xe khi lưu thông",
+     "doan": [
+      "Khi đóng lại, hai trụ đứng nằm gọn trong khổ bề rộng thùng xe, khóa chốt cơ khí chắc chắn để chân không tự trượt ngang ra ngoài lúc xe vào cua hay đi qua đường xóc."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Thông số tiêu biểu bộ chân chống sau gia công tại xưởng VietNhatCorp",
+   "ten": "Chân chống sau xe cẩu tự hành (gia công theo xe)",
+   "nhom": [
+    [
+     "PHẠM VI TƯƠNG THÍCH",
+     [
+      [
+       "Dải cẩu phổ biến",
+       "3 tấn đến 7 tấn (nhận gia công tùy chỉnh tới cẩu 15 tấn)"
+      ],
+      [
+       "Kiểu chân chống",
+       "Chân chữ H (ra ngang + hạ đứng) hoặc chữ X theo không gian gầm"
+      ],
+      [
+       "Cỡ xe nền",
+       "Xe tải gắn cẩu từ 2 tấn đến 15 tấn các hãng Hino, Isuzu, Hyundai, Dongfeng, Chenglong, Howo"
+      ]
+     ]
+    ],
+    [
+     "KẾT CẤU & THỦY LỰC",
+     [
+      [
+       "Vật liệu khung dầm",
+       "Thép hợp kim cường độ cao, sơn chống gỉ công nghiệp"
+      ],
+      [
+       "Công nghệ chế tạo",
+       "Cắt laser, hàn kết cấu và lắp hoàn thiện tại xưởng"
+      ],
+      [
+       "Kiểu điều khiển",
+       "Ra chân ngang bằng tay + hạ đứng thủy lực, hoặc thủy lực toàn phần (tùy chọn tín hiệu điện)"
+      ],
+      [
+       "Van điều khiển thủy lực",
+       "Van tay thủy lực BLB (Italia), điều chỉnh độc lập từng chân"
+      ],
+      [
+       "Cụm thủy lực đi kèm",
+       "Bơm (hoặc trích dầu từ hệ cẩu), ống tuy-ô cao áp, xy lanh thủy lực, van chống tụt"
+      ]
+     ]
+    ],
+    [
+     "LẮP ĐẶT & BÀN GIAO",
+     [
+      [
+       "Khảo sát trước chế tạo",
+       "Đo bản vẽ khung sát-xi, vị trí lốp dự phòng, khoảng sáng gầm"
+      ],
+      [
+       "Thử nghiệm tại xưởng",
+       "Kiểm tra kín dầu thủy lực, thử ổn định tĩnh và động trước khi giao xe"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Thông số tiêu biểu tại xưởng VietNhatCorp. Kích thước dầm ngang, hành trình xy lanh và tải thiết kế chốt theo từng hồ sơ xe cụ thể."
+  },
+  {
+   "loai": "luoi",
+   "h2": "Nên chọn chân chống sau kéo tay hay thủy lực toàn phần?",
+   "ten": "So sánh hai phương án vận hành chân chống sau",
+   "cot": [
+    "Tiêu chí",
+    "Kéo ngang bằng tay + hạ thủy lực",
+    "Thủy lực toàn phần (ra ngang + hạ đứng)"
+   ],
+   "hang": [
+    [
+     "Cấu tạo xy lanh",
+     "2 xy lanh đứng, chốt khóa kéo ngang",
+     "4 xy lanh (2 ngang + 2 đứng)"
+    ],
+    [
+     "Thao tác của thợ",
+     "Mở chốt, rút dầm ngang bằng tay rồi gạt cần hạ chân",
+     "Đứng tại bộ van BLB gạt cần ra chân và hạ chân"
+    ],
+    [
+     "Chi phí đầu tư",
+     "Tiết kiệm hơn, ít đầu tuy-ô và phớt",
+     "Cao hơn do thêm hai xy lanh ngang và đường dầu"
+    ],
+    [
+     "Khối lượng lắp thêm",
+     "Nhẹ hơn, đỡ ăn tải chở thùng xe",
+     "Nặng hơn, hợp xe 3–4 chân dầm lớn"
+    ],
+    [
+     "Cỡ cẩu phù hợp nhất",
+     "Cẩu 2–5 tấn, không gian đuôi xe gọn",
+     "Cẩu 5–15 tấn, cẩu làm nhiều điểm mỗi ngày"
+    ]
+   ],
+   "nguon": "Đánh giá thực tế lắp đặt tại xưởng VietNhatCorp."
+  },
+  {
+   "loai": "so",
+   "h2": "Quy trình 4 bước gia công và lắp chân chống sau tại xưởng",
+   "cau": [
+    "Khảo sát thực tế chiếc xe: đo tiết diện dầm sát-xi, khoảng sáng gầm sau, kiểm tra lưu lượng dầu từ bơm cẩu hiện tại để chọn cỡ xy lanh và kiểu chân chữ H hay chữ X.",
+    "Thiết kế và gia công cơ khí: cắt thép, hàn hộp dầm, lắp pát bắt bu lông cường độ cao liên kết vào khung sát-xi (hạn chế hàn cắt bừa bãi gây yếu dầm chính).",
+    "Đấu nối thủy lực và van BLB Italia: đi gọn hệ tuy-ô dọc khung tránh cọ xát vào cầu và trục các-đăng, lắp van chống tụt ở mỗi trụ đứng và bộ van tay đặt vị trí dễ quan sát hai bên.",
+    "Chạy thử và kiểm tra tải: kiểm tra rò rỉ dầu dưới áp lực, thử ra vào độc lập từng chân trên nền nghiêng, kiểm tra khóa an toàn khi thu gọn rồi mới bàn giao kèm hướng dẫn bảo dưỡng."
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Một điểm hay quên: gỗ kê chân xe cẩu và hồ sơ đăng kiểm",
+   "doan": [
+    "Nhiều anh tìm luôn cụm \"gỗ kê chân xe cẩu\" khi hỏi lắp chân chống sau — và đó là thói quen rất đúng nghề. Đế bàn chân chống tiếp xúc mặt đất trên diện tích nhỏ; đặt thẳng lên nền đất mới san, nhựa đường nắng nóng hay mép cống thì chân rất dễ lún lệch. Luôn mang sẵn tối thiểu hai tấm gỗ cứng hoặc tấm thép dày gác trên giá dưới thùng để tăng diện tích tiếp đất mỗi khi chống chân.",
+    "Về mặt giấy tờ, gắn thêm bộ chân chống sau làm thay đổi tự trọng bản thân của xe. Nếu xe đã ra biển số và đang chạy đăng kiểm định kỳ, hãy trao đổi trước với kỹ thuật về khối lượng bộ chân và thủ tục hồ sơ thiết kế cải tạo (nếu cần) để tránh vướng khi đi đăng kiểm."
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn lỗi nguy hiểm khi lắp hoặc dùng chân chống sau",
+   "muc": [
+    "Hàn chết dầm chân chống trực tiếp cắt ngang gân chịu lực sát-xi thay vì bắt bu lông và táp gia cường đúng kỹ thuật.",
+    "Hạ chân chống sau trên nắp cống, mép rãnh thoát nước hoặc nền đất mềm mà không lót tấm kê chân.",
+    "Quên cài chốt khóa cơ khí sau khi thu chân ngang, khiến thanh dầm trượt ra ngoài khi xe ôm cua trên đường.",
+    "Nghĩ rằng có chân chống sau thì muốn cẩu bao nhiêu cũng được — luôn tuân theo biểu đồ tải của cẩu ở từng bán kính."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Phụ tùng và thiết bị hay lắp cùng chân chống sau",
+   "link": [
+    [
+     "/products/ro-nang-nguoi-composite",
+     "Gắn đầu cần làm việc trên cao",
+     "Rọ nâng người composite gắn xe cẩu"
+    ],
+    [
+     "/products/ro-nang-nguoi-bang-thep",
+     "Phương án tiết kiệm",
+     "Rọ nâng người bằng thép gắn xe cẩu"
+    ],
+    [
+     "/products/dieu-khien-tu-xa-xe-cau",
+     "Đứng xa quan sát góc cẩu",
+     "Bộ điều khiển từ xa cho xe tải gắn cẩu"
+    ],
+    [
+     "/products/bom-thuy-luc-cho-xe-tai-cau-gan-cau",
+     "Nguồn dầu cho hệ thủy lực",
+     "Bơm thủy lực xe tải gắn cẩu"
+    ],
+    [
+     "/collections/phu-tung-phu-kien",
+     "Xem cả nhóm",
+     "Danh mục phụ tùng - phụ kiện xe cẩu"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ xe cẩu hay hỏi trước khi lắp chân chống sau",
+   "cau": [
+    [
+     "Xe cẩu 2–3 tấn có lắp thêm chân chống sau được không?",
+     "Lắp rất phổ biến. Phần lớn cẩu 2–3 tấn nhập về chỉ có chân trước, lắp thêm bộ chân chống sau gọn kéo tay hoặc thủy lực giúp xe đứng vững hẳn khi vươn xa hoặc gắn giỏ nâng người."
+    ],
+    [
+     "Chân chống sau trích dầu từ bơm của cẩu hay phải lắp bơm riêng?",
+     "Thông thường trích qua van chia từ hệ thống thủy lực sẵn có của cẩu, dùng bộ van tay BLB Italia điều khiển riêng. Kỹ thuật sẽ kiểm tra áp suất và lưu lượng bơm đang lắp trên xe trước khi đấu nối."
+    ],
+    [
+     "Gia công và lắp đặt mất bao lâu tại xưởng?",
+     "Tùy xe có sẵn bộ dầm phôi hay phải đo chế tạo riêng theo khung sát-xi. Liên hệ 0918 666 480 kèm ảnh đuôi xe để xưởng báo lịch và thời gian xe nằm xưởng."
+    ],
+    [
+     "Mỗi chân chống sau có điều khiển lên xuống riêng được không?",
+     "Có. Bộ van tay thủy lực chia từng ngăn độc lập giúp anh chị căn chỉnh riêng từng bên chân khi xe đỗ trên mặt đường nghiêng hoặc dốc nhẹ."
+    ],
+    [
+     "Lắp chân chống sau có tăng sức nâng của cẩu không?",
+     "Không tăng sức nâng vượt thiết kế của cẩu. Chân chống sau giúp tăng độ ổn định chống lật và giảm vặn khung sát-xi để xe khai thác an toàn đúng biểu đồ tải của nhà sản xuất."
+    ],
+    [
+     "Báo giá bộ chân chống sau tính theo những yếu tố nào?",
+     "Giá phụ thuộc tải trọng cẩu (3–7 tấn hay 10–15 tấn), kiểu kéo tay hay thủy lực toàn phần và mức độ gia cố đuôi khung xe. Gọi 0918 666 480 để nhận báo giá theo đúng xe."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Xe cẩu của anh chị đang thiếu chân chống sau hoặc cần làm lại bộ chân cũ?",
+   "phu": "Gửi ảnh đuôi gầm xe và tên cẩu qua Zalo. Xưởng tại Long Biên, Hà Nội báo phương án chữ H hay chữ X, thời gian làm và chi phí trọn gói.",
+   "ly_do": [
+    "Khảo sát đúng khung sát-xi từng xe trước khi cắt thép",
+    "Gia công trực tiếp tại xưởng, dùng van thủy lực BLB Italia",
+    "Thử kín dầu và thử ổn định trước khi bàn giao xe",
+    "Hỗ trợ lắp đồng bộ cùng giỏ nâng người, điều khiển từ xa"
+   ],
+   "tags": "chân chống sau xe cẩu tự hành | chân chống sau cẩu | gia công chân chống sau | gỗ kê chân xe cẩu | phụ tùng xe tải gắn cẩu",
+   "ngay": "29/12/2026"
+  }
+ ]
+}

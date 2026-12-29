@@ -60,10 +60,12 @@ Giữ tên trang, giữ cụm từ khách đang tìm, bài mới từ 55% số c
 - Hàm dựng bài và bài đã viết của các trang mạnh: `cong-cu/manh/` trên GitHub (`lib.py`, `a1.py` tới `a7.py`).
 - Lịch tự viết mỗi đêm "Viết lại bài vietnhatcorp mỗi đêm" đang tạm ngưng vì máy vắng mặt, tự chạy lại khi máy bật. Nó dùng chung hạn mức Claude của chủ web.
 
-## Chủ web đã quyết, 29/12/2026 12:48 (AI sau làm theo, CHƯA ai làm)
-- Bỏ giá 12 trang mâm quay toa còn 12.000.000: sửa ô giá về 0 trong trang quản trị Haravan. Cao Hà không sửa được giá.
-- XOÁ trang `/products/xe-hyundai-staria-cuu-thuong-thong-so` (không có tìm kiếm, không phải thế mạnh). Không đăng bài đã soạn.
-- HIỆN trang `/products/xe-hut-tro-bay-nhiet-dien-giai-phap-hieu-qua-cho-nha-may-nhiet-dien`, rồi đăng bài đã soạn sẵn trên GitHub.
-- Công ty KHÔNG phải đại lý Isuzu. XOÁ trang `/products/bo-phu-tung-xe-tai-isuzu`. Bỏ chữ "đại lý Isuzu" nếu còn ở trang khác.
-- Lịch tự viết mỗi đêm đã TẮT hẳn (12:53).
-- 13 trang mạnh còn lại (bỏ phụ tùng Isuzu): AI sau viết theo ghi chú trong `06-KIEM-KE-HAI-MAY.md`.
+## Chủ web đã quyết, 29/12/2026 12:48 — ĐÃ THỰC HIỆN (29/12 chiều)
+- [ĐÃ XONG] Bỏ giá 12 trang mâm quay toa còn 12.000.000: đã sửa ô giá về 0 qua Haravan MCP; 12/12 trang đã hiển thị "Liên hệ".
+- [ĐÃ ẨN — chờ xoá vĩnh viễn] `/products/xe-hyundai-staria-cuu-thuong-thong-so`: đã chuyển `published: false` (HTTP 404), không đăng bài nháp.
+- [ĐÃ XONG] HIỆN trang `/products/xe-hut-tro-bay-nhiet-dien-giai-phap-hieu-qua-cho-nha-may-nhiet-dien` và đăng bài mới (HTTP 200).
+- [ĐÃ ẨN — chờ xoá vĩnh viễn] `/products/bo-phu-tung-xe-tai-isuzu`: đã chuyển `published: false` (HTTP 404), rà toàn web 0 chỗ khác còn "đại lý Isuzu", dọn link chết ở 3 trang liên quan.
+- [ĐÃ XONG] Sửa link hỏng trên `may-khoan-xi-mang-dat-sunward-swch650v-125m` sang `/blogs/news/xe-tai-gan-cau-co-khoan-hyundai-everdigm`.
+- [ĐÃ XONG] Lịch tự viết mỗi đêm đã TẮT hẳn (12:53).
+- [ĐÃ XONG] 13/13 trang sản phẩm mạnh còn lại (bỏ phụ tùng Isuzu) đã viết lại, kiểm văn phòng & số liệu, giữ nguyên Title và đăng live toàn bộ (378/378 sản phẩm hợp lệ đã hoàn tất).
+- Việc tiếp theo: mục "Lượt sau làm sớm", 109 bài blog, 67 danh mục, 32 trang tĩnh (và tự động cập nhật 103 Title SEO nếu chủ web duyệt nâng cấp MCP).

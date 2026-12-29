@@ -241,10 +241,15 @@ Trang mạnh, đêm 28/12:
 - Mâm Komatsu, Sumitomo, Kobelco chỉ có ảnh ghép chữ, cần ảnh hàng thật.
 - Cẩu XGC75, XCA300H, XCA1200, STC800: chủ yếu là ảnh minh họa, cần ảnh thật.
 
-## Chủ web đã quyết, 29/12/2026 12:48 (AI sau làm theo, CHƯA ai làm)
-- Bỏ giá 12 trang mâm quay toa còn 12.000.000: sửa ô giá về 0 trong trang quản trị Haravan. Cao Hà không sửa được giá.
-- XOÁ trang `/products/xe-hyundai-staria-cuu-thuong-thong-so` (không có tìm kiếm, không phải thế mạnh). Không đăng bài đã soạn.
-- HIỆN trang `/products/xe-hut-tro-bay-nhiet-dien-giai-phap-hieu-qua-cho-nha-may-nhiet-dien`, rồi đăng bài đã soạn sẵn trên GitHub.
-- Công ty KHÔNG phải đại lý Isuzu. XOÁ trang `/products/bo-phu-tung-xe-tai-isuzu`. Bỏ chữ "đại lý Isuzu" nếu còn ở trang khác.
-- Lịch tự viết mỗi đêm đã TẮT hẳn (12:53).
-- 13 trang mạnh còn lại (bỏ phụ tùng Isuzu): AI sau viết theo ghi chú trong `06-KIEM-KE-HAI-MAY.md`.
+## Kết quả thực hiện quyết định ngày 29/12/2026 (chiều 29/12)
+- ĐÃ XONG: Đổi giá 12 trang mâm quay toa về `0` (hiển thị "Liên hệ") qua Haravan MCP; đã kiểm trang thật hết `12.000.000`.
+- ĐÃ XONG: Hiện lại và đăng bài mới cho `/products/xe-hut-tro-bay-nhiet-dien-giai-phap-hieu-qua-cho-nha-may-nhiet-dien` (HTTP 200).
+- ĐÃ ẨN (chờ xoá vĩnh viễn): `/products/xe-hyundai-staria-cuu-thuong-thong-so` và `/products/bo-phu-tung-xe-tai-isuzu` đã chuyển `published: false` (trả HTTP 404 công khai), đã rà toàn bộ 390 sản phẩm + 33 trang + 68 danh mục + 116 blog xác nhận 0 chỗ khác còn chữ "đại lý Isuzu", đã gỡ link trỏ sang `bo-phu-tung-xe-tai-isuzu` ở 3 trang (`adblue-ford`, `bon-cho-cam-fvr`, `isuzu-npr-400`). Chờ xoá vĩnh viễn trong Admin hoặc khi bổ sung tool xoá cho MCP.
+- ĐÃ XONG: Sửa link hỏng trên `may-khoan-xi-mang-dat-sunward-swch650v-125m` sang `/blogs/news/xe-tai-gan-cau-co-khoan-hyundai-everdigm`.
+- ĐÃ XONG: Viết lại và đăng toàn bộ 13/13 trang sản phẩm mạnh còn lại (giữ nguyên Title, 52/52 ảnh và 67/67 link nội bộ đều HTTP 200).
+
+## Ghi chú mới cho chủ web (29/12/2026 chiều)
+- `/products/ro-nang-nguoi-composite`: tạm bỏ tên khách "Công ty TNHH Đầu tư Thương mại & Xây dựng Nhật Minh" (chưa có trong danh sách khách đã xác nhận); nếu là khách thật thì báo để đưa lại. Ô giá đang giữ `25.000.000 đ` theo bài cũ.
+- `/products/mo-boi-tron-xe-can-cau`: đã bỏ ảnh có in chữ "(Đã VAT)" khỏi nội dung bài; nên gỡ ảnh đuôi `mo-boi-cau-may-cong-trinh_._48f22b...` khỏi thư viện ảnh Haravan khi tiện.
+- `/products/xe-hyundai-staria-cuu-thuong-thong-so` và `/products/bo-phu-tung-xe-tai-isuzu`: đã ẩn khỏi web (HTTP 404); cần chủ web xoá vĩnh viễn trong Admin Haravan hoặc duyệt bổ sung tool `haravan_delete_product` vào MCP.
+- 103 Title SEO trong `05-TITLE-SEO-CAN-DAN.csv` và tác giả `"Cao Hà"` cho 109 bài blog: chờ chủ web duyệt nâng cấp `haravan_mcp_server.py` (thêm Metafields SEO + author blog + xoá sản phẩm) để AI tự cập nhật thay vì dán tay.

@@ -1,0 +1,322 @@
+{
+ "url": "/products/he-thong-can-phu-va-toi-phu-cho-xe-tai-gan-cau",
+ "type": "product",
+ "id": "1047937529",
+ "breadcrumb": [
+  [
+   "/collections/phu-tung-phu-kien",
+   "Phụ tùng - phụ kiện"
+  ],
+  "Cần phụ xe tải gắn cẩu 12–15 tấn"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Đưa kiện hàng nhẹ vươn qua mép mái nhà xưởng — nhưng tính kỹ trọng lượng treo đầu cần trước khi lắp",
+   "so": [
+    [
+     "12–15",
+     "tấn",
+     "Cỡ cẩu lắp cần phụ"
+    ],
+    [
+     "Sub Boom",
+     "Jib",
+     "Cần nối đầu cần chính"
+    ],
+    [
+     "Gập dọc",
+     "thân cần",
+     "Xếp gọn khi di chuyển"
+    ],
+    [
+     "Hàn Quốc",
+     "",
+     "Kanglim, Soosan, Dongyang, CSS, Everdigm"
+    ]
+   ],
+   "anh": {
+    "src": "https://product.hstatic.net/200000335365/product/toi_phu_2_1905b300ffca4798929a82f7ab59b99b.jpg",
+    "alt": "Cụm thiết bị tời và phụ kiện lắp bổ sung trên thân xe tải gắn cẩu 12–15 tấn"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Cần phụ xe tải gắn cẩu 12–15 tấn</strong> (Sub Boom Assembly / Jib) là đoạn cần nối gắn tiếp vào đầu cần chính bằng bản lề và chốt khóa, cho phép chỉnh góc nghiêng để nối dài chiều cao và tầm vươn xa qua chướng ngại vật như mái tôn hay dầm nhà xưởng. Trên thực tế khai thác, bộ cần phụ thường đi kèm tời phụ để luân chuyển xà gồ, quạt thông gió, sứ điện trên cao thuận tiện nhất.",
+    "Khác với việc chỉ lắp riêng tời phụ để tăng tốc kéo cáp (xem trang <a href=\"/products/toi-phu-cho-cau\" style=\"color:#1a3c6e;font-weight:bold;\">tời phụ xe cẩu 10–15 tấn</a>), quyết định gắn thêm cần phụ đòi hỏi chủ xe tính kỹ bài toán kết cấu: cần phụ cho thêm mét vươn trên cao, nhưng bản thân nó treo ngay ở điểm xa nhất của cần chính."
+   ],
+   "ten_hop": "Cần lắp bộ cần phụ (Jib) khi",
+   "hop": [
+    "Xe cẩu 12–15 tấn chuyên nhận gói lắp dựng nhà thép tiền chế, đặt xà gồ và thiết bị mái vượt chiều cao cần chính",
+    "Thi công trạm điện, dựng trụ đèn, lắp phụ kiện trên ngọn cột cao mà cần chính vươn chưa tới hoặc bị cấn góc",
+    "Muốn nâng cấp xe cẩu Hàn Quốc nhập tiêu chuẩn (bị cắt option Jib lúc mua mới) để trúng thêm gói thầu cho thuê ca/tháng",
+    "Muốn tìm bộ cần phụ + tời phụ bãi Hàn Quốc đồng bộ, đã kiểm tra kết cấu để giảm chi phí đầu tư"
+   ],
+   "ten_khong": "Không nên gắn cần phụ cố định nếu",
+   "khong": [
+    "Cẩu dưới 8 tấn: xác cần phụ ăn mạnh vào tải đầu cần và giảm tải thùng chở hàng trong khi rất ít khi mở ra dùng",
+    "Công việc chỉ cần nâng vật nặng sát xe (cần phụ chỉ nâng được tải nhỏ theo bảng tải phụ)",
+    "Xe chở hàng đường dài thường xuyên qua trạm cân sát tổng tải trọng trên giấy đăng kiểm"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Mỗi tạ thép treo ở đầu cần là một tạ tải bị trừ thẳng ở tầm với xa",
+   "doan": [
+    "Người mới dùng cần phụ hay nghĩ khi nào mở Jib ra mới tốn tải. Thực tế, ngay cả khi gập dọc bên hông cần chính, trọng lượng bộ cần phụ vẫn làm tăng tự trọng xe; còn khi bung thẳng ra làm việc ở tầm vươn tối đa, sức nâng cho phép giảm sâu theo nguyên lý đòn bẩy mô-men:"
+   ],
+   "thanh": [
+    {
+     "so": 100,
+     "nhan": "Cần chính ở bán kính gần (100% dải tải thiết kế)",
+     "chu": "dành cho kiện hàng nặng 6–15 tấn sát thân xe"
+    },
+    {
+     "so": 35,
+     "nhan": "Đầu cần chính ở tầm với xa (tải giảm mạnh theo tầm với)",
+     "chu": "nơi bắt đầu lắp chốt bản lề của đoạn cần phụ"
+    },
+    {
+     "so": 15,
+     "nhan": "Làm việc trên cần phụ (tải nhỏ, ưu tiên chiều cao & góc vượt mái)",
+     "chu": "dành cho xà gồ, tôn, sứ điện, quạt mái nhẹ — theo bảng tải phụ của hãng"
+    }
+   ],
+   "sau": [
+    "Nói thẳng điều này để anh chị chọn đúng: cần phụ sinh ra để mua thêm chiều cao và góc với qua mép mái cho hàng nhẹ, không phải để cẩu hàng nặng ở tầm xa. Nhờ có chốt bản lề chỉnh góc nghiêng, đầu cần phụ bẻ gập xuống giúp móc đi qua đỉnh kèo thép dễ hơn hẳn việc cố dựng thẳng cả cây cần chính.",
+    "Đó cũng là lý do nhiều xe cẩu mới nhập về Việt Nam bị lược bỏ sẵn bộ cần phụ để giữ giá mua ban đầu gọn và giữ tải chở trên giấy đăng kiểm; tới khi có hợp đồng lắp dựng nhà xưởng dài hơi, chủ xe mới lắp bổ sung đúng model."
+   ],
+   "nguon": "Tỷ lệ minh họa xu hướng giảm tải theo bán kính trên cẩu tự hành. Sức nâng thực tế trên cần phụ bắt buộc đọc đúng bảng tải phụ của từng model cẩu."
+  },
+  {
+   "loai": "goi",
+   "cau": "Gửi mã cẩu 12–15 tấn (Kanglim, Soosan, Dongyang, CSS, Everdigm) và chiều cao mái xưởng anh chị hay làm. Chúng tôi tra bộ cần phụ + tời phụ tương thích.",
+   "zalo": "Hỏi bộ cần phụ đúng mã cẩu"
+  },
+  {
+   "loai": "anh",
+   "h2": "Chi tiết cụm tời phụ đi kèm và kết cấu đồng bộ cho cẩu 12–15 tấn",
+   "muc": [
+    {
+     "src": "https://product.hstatic.net/200000335365/product/toi_phu_3_476f6d01844a4cf78ff67e22559b511b.jpg",
+     "alt": "Tang tời phụ thủy lực đồng bộ lắp kèm bộ cần phụ cho xe tải gắn cẩu Hàn Quốc",
+     "h3": "Đi cặp với tời phụ để khai thác hết cần phụ",
+     "doan": [
+      "Khi bung cần phụ vươn lên cao vượt mái xưởng, xỏ lại móc chính nhiều nhánh cáp lên đầu Jib rất nặng và rườm rà. Vì vậy hệ cần phụ trên cẩu 12–15 tấn gần như luôn kết hợp với tời phụ cáp đơn và móc quả dọi để kéo vật tư nhẹ lên đỉnh mái nhanh gọn."
+     ]
+    },
+    {
+     "src": "https://product.hstatic.net/200000335365/product/toi_phu_7521532da5454bd9afec1e15210af129.jpg",
+     "alt": "Cận cảnh cụm mô-tơ thủy lực và cáp thép tời phụ đã kiểm tra tại xưởng VietNhatCorp",
+     "h3": "Đấu đường dầu và kiểm định kết cấu trước khi giao",
+     "doan": [
+      "Với các bộ cần phụ và tời phụ đã qua sử dụng tuyển chọn từ Hàn Quốc, xưởng VietNhatCorp kiểm tra kỹ độ thẳng của thân cần phụ, chốt bản lề, bạc lót, puly đầu cần, phớt thủy lực và phanh hãm tời, sau đó đi hoàn chỉnh đường ống tuy-ô và tay trang điều khiển tại xưởng."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Hạng mục kỹ thuật trong bộ cần phụ & tời phụ 12–15 tấn",
+   "ten": "Hệ thống cần phụ (Sub Boom) và tời phụ đồng bộ",
+   "nhom": [
+    [
+     "PHẦN CẦN PHỤ (SUB BOOM / JIB)",
+     [
+      [
+       "Vị trí lắp đặt",
+       "Gắn nối tiếp đầu cần chính bằng bản lề và chốt khóa chịu lực"
+      ],
+      [
+       "Cơ chế làm việc",
+       "Điều chỉnh góc nghiêng vượt chướng ngại vật, gập xếp dọc thân cần chính khi di chuyển"
+      ],
+      [
+       "Cụm cơ khí đi kèm",
+       "Thân cần phụ, chốt bản lề, giá gập dọc thân cần, puly đầu cần phụ"
+      ],
+      [
+       "Điều khiển (tùy cấu hình)",
+       "Gập/bung cơ khí cài chốt hoặc hỗ trợ xi-lanh thủy lực theo từng dòng cẩu"
+      ]
+     ]
+    ],
+    [
+     "PHẦN TỜI PHỤ ĐI KÈM (NẾU LẮP TRỌN BỘ)",
+     [
+      [
+       "Cụm tời phụ",
+       "Mô-tơ thủy lực, hộp giảm tốc, phanh giữ tải, tang cuốn cáp thép"
+      ],
+      [
+       "Móc cẩu phụ",
+       "Móc đơn quả dọi đồng bộ theo đường cáp phụ"
+      ],
+      [
+       "Lắp đặt tại xưởng",
+       "Đấu tuy-ô thủy lực, bổ sung tay trang điều khiển và thử tải an toàn"
+      ]
+     ]
+    ],
+    [
+     "TƯƠNG THÍCH & NGUỒN HÀNG",
+     [
+      [
+       "Cỡ cẩu phù hợp",
+       "Xe tải gắn cẩu 12 tấn, 13 tấn, 15 tấn trở lên"
+      ],
+      [
+       "Thương hiệu tương thích",
+       "Kanglim, Soosan, Dongyang, CSS, Hyundai Everdigm"
+      ],
+      [
+       "Tình trạng",
+       "Bộ mới hoặc bộ tháo cẩu qua sử dụng đã kiểm định kỹ thuật (tồn kho thay đổi theo đợt)"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: Hồ sơ phụ tùng cần phụ và tời phụ tại VietNhatCorp. Chiều dài đoạn cần phụ và tải nâng phụ tra riêng theo từng mã cẩu."
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn hạng mục công việc khai thác tốt nhất bộ cần phụ 12–15 tấn",
+   "the": [
+    [
+     "Lắp dựng nhà thép tiền chế",
+     "Cần phụ vươn qua đỉnh kèo thép để hạ xà gồ, tấm lợp, máng xối và quạt thông gió mà xe không cần di chuyển sát chân tường."
+    ],
+    [
+     "Xây lắp trạm điện và cột cao",
+     "Đưa sứ cách điện, xà đỡ, hộp thiết bị lên ngọn cột nhanh và gọn, giảm thời gian cắt điện thi công."
+    ],
+    [
+     "Dịch vụ cho thuê cẩu ca/tháng",
+     "Xe cẩu 15 tấn có sẵn đủ cần phụ và hai tời dễ trúng các gói lắp máy, lắp kết cấu công nghiệp yêu cầu tầm cao."
+    ],
+    [
+     "Nâng cấp xe cẩu nhập thiếu option",
+     "Bổ sung đúng bộ phụ kiện theo thiết kế ban đầu của hãng để khai thác hết tiềm năng khung cẩu 12–15 tấn."
+    ]
+   ]
+  },
+  {
+   "loai": "chu",
+   "h2": "Tháo lắp cần phụ và chuyện đăng kiểm cần tính trước",
+   "doan": [
+    "Lắp thêm bộ cần phụ lên thân cần làm tăng tự trọng cẩu (và có thể thay đổi chiều dài nhô ra ở đầu cần nếu gập không gọn). Trước khi chốt gắn cố định cho xe hay đi đường liên tỉnh, anh chị nên kiểm tra hồ sơ thiết kế và tự trọng xe ghi trên giấy đăng kiểm. Nhiều đội xe chọn phương án làm bộ gá chốt chuẩn để chỉ lắp cần phụ khi nhận công trình nhà xưởng, còn lúc chạy chở hàng đường dài thì tháo để ở bãi nhằm giữ tải chở tối đa.",
+    "Khi xem hàng bãi qua sử dụng, hãy nhìn kỹ bốn vết hay tố cáo cần phụ từng bị quá tải: tai bản lề bị ô-van lỗ chốt, thân cần phụ có vết hàn vá hoặc cong nhẹ khi ngắm dọc gân thép, rãnh puly bị mòn lệch một bên, và thanh giằng chỉnh góc bị rơ chốt."
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu tự kiểm trước khi đặt bộ cần phụ cho cẩu 12–15 tấn",
+   "cau": [
+    "Xe đang lắp cẩu hãng nào, mã gì (như Kanglim KS3105/KS5206, Soosan SCS1015LS/SCS1516S, Dongyang SS3506, Atom1506, Taekang TSK-1506)?",
+    "Đầu cần chính hiện tại đã có tai bắt bản lề chờ cho cần phụ, và thân cẩu có hốc chờ tời phụ + ngăn van thủy lực chưa?",
+    "Công việc của anh chị chỉ cần kéo cáp đơn nhanh (lắp riêng tời phụ cho nhẹ xe) hay thật sự cần vươn cao qua mái (lắp cả Jib + tời phụ)?",
+    "Anh chị muốn báo giá bộ mới nhập hãng hay bộ qua sử dụng tuyển chọn từ Hàn Quốc để thu hồi vốn nhanh hơn?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Bốn nguyên tắc an toàn bắt buộc khi dùng cần phụ",
+   "muc": [
+    "Tuyệt đối không dùng bảng tải của cần chính để nâng hàng trên đầu cần phụ — phải đọc riêng bảng tải phụ của nhà sản xuất.",
+    "Luôn kiểm tra đủ chốt khóa bản lề, chốt định vị góc nghiêng và chốt chống tuột trước khi nâng cần lên cao.",
+    "Khi bung cần phụ, chiều cao tổng của đầu cần tăng thêm nhiều mét: đo khoảng cách đường dây điện trần và kiểm tra tốc độ gió trước mỗi ca.",
+    "Không kéo lê, kéo xiên kiện hàng bằng đầu cần phụ vì đoạn cần nối rất nhạy với lực uốn ngang."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "Cẩu 15 tấn và phụ kiện liên quan",
+   "link": [
+    [
+     "/products/toi-phu-cho-cau",
+     "Chỉ cần kéo cáp đơn nhanh",
+     "Tời phụ cho cẩu 10–15 tấn"
+    ],
+    [
+     "/collections/xe-tai-gan-cau-15-tan",
+     "Xem các xe cẩu lớn",
+     "Danh mục xe tải gắn cẩu 15 tấn"
+    ],
+    [
+     "/pages/xe-tai-gan-cau",
+     "Kiến thức nền",
+     "Tổng quan các thương hiệu xe tải gắn cẩu"
+    ],
+    [
+     "/collections/mam-quay-toa-xe-tai-gan-cau",
+     "Phụ tùng chịu tải lớn",
+     "Mâm quay toa xe tải gắn cẩu"
+    ],
+    [
+     "/products/xe-cau-tu-hanh-15-tan-chenglong-atom1506",
+     "Cẩu 15 tấn 6 đốt",
+     "Chenglong gắn cẩu 15 tấn Atom1506"
+    ],
+    [
+     "/products/xe-tai-gan-cau-ud-15-tan-teakang-tsk-1506",
+     "Cẩu 15 tấn Hàn Quốc",
+     "UD gắn cẩu 15 tấn Taekang TSK-1506"
+    ],
+    [
+     "/products/ghe-ngoi-dieu-khien-tren-cao-cua-xe-tai-gan-cau",
+     "Quan sát khi vươn mái",
+     "Ghế ngồi điều khiển trên cao xe tải gắn cẩu"
+    ],
+    [
+     "/blogs/news/so-sanh-cau-tu-hanh",
+     "Đối chiếu các hãng",
+     "So sánh cẩu tự hành Everdigm – Kanglim – Soosan – Dongyang"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ xe cẩu 12–15 tấn hay hỏi về hệ thống cần phụ",
+   "cau": [
+    [
+     "Tại sao xe cẩu mới nhập về Việt Nam thường không có sẵn cần phụ?",
+     "Do chi phí đặt kèm từ hãng khá cao và khối lượng gắn thêm làm giảm tải hàng trên giấy đăng kiểm, nhiều chủ xe mua cấu hình 1 tời tiêu chuẩn trước rồi mới lắp thêm cần phụ khi có việc nhà xưởng."
+    ],
+    [
+     "Cẩu 8 tấn có lắp cần phụ được không?",
+     "Kỹ thuật có thể tính lắp cho một số model, nhưng trên cẩu dưới 8 tấn cần phụ làm nặng đầu cần, giảm tải chở thùng trong khi nhu cầu vươn mái không dày. Hiệu quả nhất vẫn là nhóm 12–15 tấn trở lên."
+    ],
+    [
+     "VietNhatCorp có cần phụ cho những hãng cẩu nào?",
+     "Chúng tôi cung cấp và lắp đặt cho các dòng cẩu Hàn Quốc phổ biến gồm Kanglim, Soosan, Dongyang, CSS và Hyundai Everdigm, có cả hàng mới và bộ qua sử dụng tuyển chọn."
+    ],
+    [
+     "Bộ cần phụ qua sử dụng có an toàn không?",
+     "Mỗi bộ trước khi giao đều được kiểm tra độ thẳng kết cấu thép, tai bản lề, chốt khóa, puly, cùng mô-tơ và phanh tời (nếu lấy trọn bộ kèm tời phụ) và thử tải thực tế."
+    ],
+    [
+     "Chỉ lắp tời phụ mà chưa lắp cần phụ có được không?",
+     "Được. Nếu chỉ cần tốc độ nâng hàng nhẹ nhanh mà chưa cần vươn cao qua mái, anh chị xem trang tời phụ cho cẩu 10–15 tấn để tối ưu chi phí và giữ nhẹ đầu cần."
+    ],
+    [
+     "Cần gửi gì để kiểm tra tồn kho và nhận báo giá đúng mã?",
+     "Gửi ảnh tem model cẩu, ảnh đầu cần chính và hốc chờ tời qua Zalo 0918 666 480. Tồn kho bộ qua sử dụng thay đổi theo từng đợt nhập nên kỹ thuật sẽ đối chiếu thực tế trước khi báo giá."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đang cần nối thêm tầm vươn cao cho xe cẩu 12–15 tấn?",
+   "phu": "Gửi ảnh tem cẩu và đầu cần chính qua Zalo. Chúng tôi kiểm kho bộ cần phụ (Jib) và tời phụ đồng bộ, báo rõ hàng mới và hàng bãi tuyển chọn.",
+   "ly_do": [
+    "Đối chiếu đúng bản lề đầu cần và chân đế theo từng mã cẩu Hàn Quốc",
+    "Có lựa chọn bộ qua sử dụng kiểm định kỹ giúp nhanh thu hồi vốn",
+    "Hỗ trợ lắp đặt, đi đường dầu và thử tải hoàn thiện tại xưởng Hà Nội",
+    "Tư vấn rõ giới hạn tải phụ và lưu ý tự trọng khi đăng kiểm"
+   ],
+   "tags": "cần phụ xe tải gắn cẩu 12–15 tấn | cần phụ cẩu tự hành | Sub Boom Jib | tời phụ Kanglim Soosan Dongyang | phụ tùng cẩu Hàn Quốc",
+   "ngay": "29/12/2026"
+  }
+ ]
+}

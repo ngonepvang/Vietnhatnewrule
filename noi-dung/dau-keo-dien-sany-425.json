@@ -1,0 +1,348 @@
+{
+ "url": "/products/dau-keo-dien-sany-425",
+ "type": "product",
+ "id": "1074058845",
+ "breadcrumb": [
+  [
+   "/collections/xe-tai-dien-viet-nam",
+   "Xe tải điện"
+  ],
+  "Đầu kéo điện Sany 425 EVJL425CG64"
+ ],
+ "khoi": [
+  {
+   "loai": "hero",
+   "cau": "Pin 423 kWh, cắm hai súng 400A trong 50 phút để chạy tiếp ca container 49 tấn",
+   "so": [
+    [
+     "423",
+     "kWh",
+     "Dung lượng pin"
+    ],
+    [
+     "405",
+     "kW",
+     "Cực đại (543 HP)"
+    ],
+    [
+     "49.000",
+     "kg",
+     "Tổng khối lượng tối đa"
+    ],
+    [
+     "≤ 50",
+     "phút",
+     "Sạc 20%–80% súng kép"
+    ]
+   ],
+   "anh": {
+    "src": "https://cdn.hstatic.net/products/200000335365/xe-dau-keo-dien-425-kwh-1k__1__169f7dad2cbf4c64ab2bc4945b6d90c8.jpg",
+    "alt": "Đầu kéo điện Sany 425 EVJL425CG64 màu xanh kéo rơ-moóc tại bãi cảng"
+   }
+  },
+  {
+   "loai": "mo",
+   "doan": [
+    "<strong>Đầu kéo điện Sany 425</strong> (mã EVJL425CG64) là xe đầu kéo 6×4 chạy thuần điện, tổng khối lượng cho phép 49.000 kg, tự trọng 11.700 kg, lắp động cơ cực đại 405 kW (543 HP) và mô-men xoắn 2.400 N.m. Xe sinh ra cho đội chạy container tuyến cố định cảng – ICD – khu công nghiệp, nơi bãi có sẵn điện ba pha kéo trụ sạc nhanh DC.",
+    "Nhiều chủ xe gọi hỏi ngay \"xe đầu kéo điện Sany giá bao nhiêu\" trước khi đo cung đường. Với xe điện hạng nặng, giá xe mới là nửa đầu của bài toán; nửa sau nằm ở cự ly khứ hồi, trạm sạc súng kép 400A và số ca chạy mỗi ngày để tiền chênh điện – dầu bù lại tiền pin."
+   ],
+   "ten_hop": "Chạy ra tiền khi",
+   "hop": [
+    "Tuyến lặp đi lặp lại giữa cảng biển, ICD, kho ngoại quan và nhà máy trong tầm quay vòng của gói pin 423 kWh",
+    "Bãi xe có điện ba pha để đặt trụ sạc DC công suất lớn, cắm sạc trong lúc chờ làm hàng",
+    "Chủ hàng FDI yêu cầu giảm phát thải Scope 3 để giữ hợp đồng vận tải dài hạn",
+    "Xe chạy đều hai ca mỗi ngày, đủ số km để tiền điện rẻ hơn dầu diesel bù chi phí đầu tư"
+   ],
+   "ten_khong": "Khoan đầu tư nếu",
+   "khong": [
+    "Chạy Bắc – Nam tự do, nhận hàng vãng lai ở tỉnh chưa có trụ sạc DC hạng nặng",
+    "Kéo quá tải thường xuyên vượt ngưỡng thiết kế 49.000 kg",
+    "Muốn đổi pin 5 phút thay vì chờ cắm sạc (khi đó xem bản SANY MTB 588)",
+    "Mỗi ngày xe chỉ chạy vài chục km rồi đậu, rất lâu mới hòa vốn chênh lệch so với đầu kéo dầu"
+   ]
+  },
+  {
+   "loai": "tim",
+   "h2": "Pin 423 kWh đi được bao nhiêu km? Đừng lấy tổng pin mà chia",
+   "doan": [
+    "Hồ sơ kỹ thuật ghi mức tiêu thụ năng lượng đầy tải ≤ 170 kWh/100 km. Người mới tính xe điện hay lấy cả 423 kWh chia cho 170, nhưng chạy thực tế ít ai xả pin về 0% và sạc nhanh thường dùng khoảng 20% đến 80% để giữ tuổi thọ pin và tận dụng tốc độ sạc ≤ 50 phút. Đặt hai phép tính cạnh nhau để hình dung:"
+   ],
+   "thanh": [
+    {
+     "so": 248,
+     "nhan": "Khoảng 248 km (ước tính 100% pin)",
+     "chu": "423 kWh ÷ 170 kWh/100 km, chỉ là mức lý thuyết không chừa dự phòng"
+    },
+    {
+     "so": 199,
+     "nhan": "Khoảng 199 km (ước tính dùng 80% pin)",
+     "chu": "dải 10%–90% cho chuyến đầu ngày xuất phát đầy pin"
+    },
+    {
+     "so": 149,
+     "nhan": "Khoảng 149 km (ước tính dải 20%–80%)",
+     "chu": "253,8 kWh nạp trong ≤ 50 phút giữa hai ca chạy"
+    }
+   ],
+   "sau": [
+    "Nhìn vào vạch 149 km là thấy ngay cách tổ chức ca chạy cho đầu kéo điện Sany 425: nếu một vòng cảng – nhà máy – cảng nằm gọn trong 100 đến 140 km, tài xế về bãi cắm hai súng 400A lúc ăn cơm hoặc chờ phiếu container là đủ điện chạy vòng tiếp theo.",
+    "Chiều về kéo moóc rỗng, đường bằng và dùng phanh tái tạo năng lượng đúng cách thì mức ăn điện sẽ thấp hơn 170 kWh/100 km; ngược lại, tắc đường lâu, bật điều hòa suốt ca, leo cầu cảng nhiều hoặc hàng nặng sát 49 tấn sẽ rút ngắn quãng đường."
+   ],
+   "nguon": "Các con số km trên là phép tính ước lượng từ dung lượng pin 423 kWh và mức tiêu thụ đầy tải ≤ 170 kWh/100 km trong bảng thông số EVJL425CG64-80(VN), không phải tầm chạy cam kết cố định của hãng."
+  },
+  {
+   "loai": "goi",
+   "cau": "Nhắn cự ly một vòng chạy, số tấn container và công suất trạm biến áp ở bãi. Chúng tôi gửi bảng dự toán điện – dầu và báo giá đầu kéo điện Sany 425 theo đợt.",
+   "zalo": "Hỏi giá & tính bài toán tuyến"
+  },
+  {
+   "loai": "anh",
+   "h2": "Nhìn kỹ thân xe, khung gầm và trụ sạc súng kép",
+   "muc": [
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-dau-keo-dien-425-kwh-1k__2__50a3bde19249466b894f7c499723bd3b.jpg",
+     "alt": "Đầu kéo điện Sany 425 chạy qua trạm thu phí cao tốc nhìn chính diện",
+     "h3": "Cabin trần cao sàn phẳng, đề-pa 0–30 km/h dưới 4 giây",
+     "doan": [
+      "Động cơ điện đạt mô-men xoắn cực đại 2.400 N.m ngay từ vòng tua thấp nên xe rời trạm thu phí và lên dốc cầu cảng ≥ 30% không bị ì máy như đầu kéo dầu. Trong cabin có sàn phẳng, ghế lái bóng hơi, gương sấy điện, điều hòa tự động và hai màn hình 12 inch (đồng hồ full LCD 12 inch + màn hình giải trí 12 inch)."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/xe-dau-keo-dien-425-kwh-1k__3__1f0a9b5fd5304c0abaa0d0efc833a604.jpg",
+     "alt": "Đầu kéo điện Sany 425 nhìn góc ba phần tư phía trước cho thấy bộ pin đặt sau cabin",
+     "h3": "Tự trọng 11.700 kg và khung 300×80×(8+5) mm",
+     "doan": [
+      "Gói pin 423 kWh có bộ làm mát độc lập xếp gọn sau lưng cabin, giữ trọng lượng hoạt động ở mức 11.700 kg. Khung chassis thép cường độ cao 300×80×(8+5) mm đi cùng mâm kéo loại 50#, tải trọng trục trước 7 tấn và hai cầu sau 13 tấn / 13 tấn, dùng cỡ lốp 12R22.5 phổ biến dễ mua thay thế."
+     ]
+    },
+    {
+     "src": "https://cdn.hstatic.net/products/200000335365/z7432062463161_b506e6eb30aa7b7b6311e66aff0e80e0_2bedbd168e0a46eabeabc384aa085dc0.jpg",
+     "alt": "Trụ sạc nhanh DC súng kép dùng cho đầu kéo điện Sany",
+     "h3": "Súng sạc kép 400A: rút thời gian đậu bãi xuống ≤ 50 phút",
+     "doan": [
+      "Cắm một súng thường tốn gần gấp đôi thời gian chờ. Sany 425 hỗ trợ cắm đồng thời hai súng 400A để đẩy pin từ 20% lên 80% trong tối đa 50 phút. Trước khi chốt mua xe, đội kỹ thuật điện của bãi cần kiểm tra lại công suất trạm biến áp hiện có để chọn số trụ sạc phù hợp số đầu xe."
+     ]
+    }
+   ]
+  },
+  {
+   "loai": "bang",
+   "h2": "Bảng thông số kỹ thuật đầu kéo điện Sany 425 EVJL425CG64",
+   "ten": "Sany EVJL425CG64-80(VN) · Pin 423 kWh",
+   "nhom": [
+    [
+     "THÔNG SỐ XE HOÀN CHỈNH",
+     [
+      [
+       "Kích thước tổng thể (D × R × C)",
+       "7.345 × 2.500 × 3.715 mm"
+      ],
+      [
+       "Trọng lượng hoạt động (tự trọng)",
+       "11.700 kg"
+      ],
+      [
+       "Tổng khối lượng tối đa",
+       "49.000 kg"
+      ],
+      [
+       "Tốc độ tối đa",
+       "89 km/h"
+      ],
+      [
+       "Khả năng leo dốc tối đa",
+       "≥ 30%"
+      ],
+      [
+       "Tăng tốc 0–30 km/h",
+       "Dưới 4 giây"
+      ]
+     ]
+    ],
+    [
+     "ĐỘNG CƠ ĐIỆN – PIN – SẠC",
+     [
+      [
+       "Dung lượng pin",
+       "423 kWh, có bộ quản lý nhiệt làm mát độc lập"
+      ],
+      [
+       "Chế độ sạc nhanh",
+       "Súng sạc kép 400A, 20%–80% trong ≤ 50 phút"
+      ],
+      [
+       "Công suất / Mô-men định mức",
+       "270 kW (362 HP) / 1.150 N.m"
+      ],
+      [
+       "Công suất / Mô-men cực đại",
+       "405 kW (543 HP) / 2.400 N.m"
+      ],
+      [
+       "Hộp số & điều khiển",
+       "Hộp số J4S240, hệ thống quản lý xe VCU, phanh tái tạo năng lượng"
+      ],
+      [
+       "Tiêu thụ năng lượng đầy tải",
+       "≤ 170 kWh/100 km"
+      ]
+     ]
+    ],
+    [
+     "KHUNG GẦM – LỐP – AN TOÀN",
+     [
+      [
+       "Chiều dài cơ sở",
+       "3.800 + 1.350 mm"
+      ],
+      [
+       "Khung chassis",
+       "300 × 80 × (8+5) mm"
+      ],
+      [
+       "Tải trọng trục trước / sau",
+       "7 tấn / 13 tấn / 13 tấn"
+      ],
+      [
+       "Lốp xe & mâm kéo",
+       "12R22.5 · Mâm kéo loại 50#"
+      ],
+      [
+       "An toàn chủ động",
+       "ABS, ESC, FCW (cảnh báo va chạm trước), LDW (cảnh báo chệch làn), cảnh báo mòn má phanh, cảnh báo rẽ và lùi"
+      ],
+      [
+       "Trợ lực lái & cabin",
+       "Bơm trợ lực lái nguồn kép 3.000 W, màn hình LCD 12 inch + màn hình giải trí 12 inch, ghế hơi, gương sấy điện, điều hòa tự động"
+      ]
+     ]
+    ]
+   ],
+   "nguon": "Nguồn: Bảng thông số kỹ thuật Đầu kéo điện Sany EVJL425CG64-80(VN) tại VietNhatCorp."
+  },
+  {
+   "loai": "chu",
+   "h2": "Xe đầu kéo điện Sany giá bao nhiêu? Các khoản phải cộng trước khi ký",
+   "doan": [
+    "Giá bán đầu kéo điện Sany 425 thay đổi theo tỷ giá, cấu hình pin và thời điểm nhập nên chúng tôi không niêm yết một con số cố định trên web. Khi nhận báo giá, anh chị nên tách riêng ba nhóm chi phí: tiền đầu kéo Sany 425, tiền đầu tư trụ sạc DC súng kép cùng nâng cấp trạm biến áp (nếu bãi chưa đủ công suất), và chi phí lăn bánh đăng ký – đăng kiểm.",
+    "Một điểm hay bị bỏ sót là biểu giá điện giờ cao điểm và giờ thấp điểm. Bố trí lịch sạc chính vào khung giờ thấp điểm ban đêm hoặc sạc bổ sung nhanh giữa ca giúp chi phí năng lượng mỗi 100 km thấp hơn đáng kể so với tính theo đơn giá giờ cao điểm. VietNhatCorp hỗ trợ hồ sơ vay ngân hàng 70–80% tới 60 tháng và hoàn tất đăng ký – đăng kiểm trọn gói 7–15 ngày."
+   ]
+  },
+  {
+   "loai": "the",
+   "h2": "Bốn bài toán vận tải hợp nhất với gói pin 423 kWh",
+   "the": [
+    [
+     "Trung chuyển cảng biển – ICD",
+     "Kéo container 40 feet giữa cảng Hải Phòng, Cát Lái, Cái Mép và các khu công nghiệp gần cảng. Bến bãi cố định nên dễ đặt trụ sạc 400A."
+    ],
+    [
+     "Chuỗi cung ứng nhà máy FDI",
+     "Phục vụ các nhà máy điện tử, dệt may, hàng xuất khẩu đang siết chỉ tiêu phát thải carbon trong khâu logistics nội địa."
+    ],
+    [
+     "Kho ngoại quan và trung tâm phân phối",
+     "Xe chạy êm, không khói xả khi vào khu kho kín ban đêm. Tận dụng 50 phút bốc dỡ để nạp lại dải pin 20%–80%."
+    ],
+    [
+     "Chở sắt thép, vật liệu tuyến ngắn",
+     "Mô-men 2.400 N.m kéo khỏe khi đề-pa có tải; phanh tái tạo năng lượng giúp giảm mòn má phanh trên tuyến dừng đỗ nhiều."
+    ]
+   ]
+  },
+  {
+   "loai": "so",
+   "h2": "Bốn câu tự kiểm trước khi đặt cọc đầu kéo điện Sany",
+   "cau": [
+    "Tổng cự ly khứ hồi một vòng hàng có nằm trong ngưỡng tính toán của gói pin 423 kWh (ước tính khoảng 149 km cho dải sạc nhanh 20%–80%) không?",
+    "Bãi xe hoặc điểm bốc hàng có sẵn nguồn điện ba pha đủ lắp trụ sạc DC hỗ trợ súng kép 400A chưa?",
+    "Tổng trọng lượng rơ-moóc cộng hàng hóa có giữ trong giới hạn thiết kế 49.000 kg (trừ tự trọng đầu kéo 11.700 kg còn 37.300 kg cho moóc + hàng)?",
+    "Nên chọn sạc nhanh cố định 423 kWh của Sany 425 hay nâng lên bản đổi pin 5 phút SANY MTB 588 để chạy liên tục ba ca?"
+   ]
+  },
+  {
+   "loai": "do",
+   "h2": "Giới hạn cần nhìn thẳng trước khi xuống tiền",
+   "muc": [
+    "Không hỗ trợ đổi pin 5 phút như bản SANY MTB 588; lịch xe phụ thuộc trực tiếp vào thời gian chờ tại trụ sạc DC.",
+    "Chi phí trạm biến áp và trụ sạc công suất lớn là khoản đầu tư đi kèm, đội chỉ mua 1–2 xe cần tính kỹ suất đầu tư hạ tầng.",
+    "Kéo quá tải vượt 49.000 kg làm tăng dòng xả, giảm nhanh tầm hoạt động và ảnh hưởng tuổi thọ khối pin.",
+    "Tránh chạy cạn kiệt pin thường xuyên; hãy quy định mức tối thiểu về bãi sạc cho tài xế ngay từ tuần đầu khai thác."
+   ]
+  },
+  {
+   "loai": "link",
+   "h2": "So sánh các mẫu đầu kéo điện và tài liệu nền",
+   "link": [
+    [
+     "/pages/xe-tai-dien",
+     "Bài tổng hợp pin & chi phí",
+     "Xe tải điện là gì? Phân loại, pin và cách chọn"
+    ],
+    [
+     "/collections/xe-tai-dien-viet-nam",
+     "Xem cả nhóm",
+     "Danh mục xe tải điện VietNhatCorp"
+    ],
+    [
+     "/products/dau-keo-dien-sany-mtb-588",
+     "Pin 588 kWh, đổi pin 5 phút",
+     "Đầu kéo điện SANY MTB 588"
+    ],
+    [
+     "/products/dau-keo-dien-xcmg-ex700s",
+     "Cực đại 520 kW, pin tới 801,24 kWh",
+     "Đầu kéo điện XCMG EX700S"
+    ],
+    [
+     "/products/dau-keo-dien-byd-2026",
+     "Cùng phân khúc container",
+     "Đầu kéo điện BYD"
+    ]
+   ]
+  },
+  {
+   "loai": "faq",
+   "h2": "Chủ đội xe container hỏi về đầu kéo điện Sany 425",
+   "cau": [
+    [
+     "Đầu kéo điện Sany 425 sạc bao lâu đầy?",
+     "Dùng súng sạc kép 400A, thời gian sạc từ 20% lên 80% là ≤ 50 phút. Đoạn từ 80% lên 100% luôn chậm hơn để bảo vệ pin, nên giữa ca thường chỉ sạc tới 80%."
+    ],
+    [
+     "Một lần sạc đầy Sany 425 chạy được bao nhiêu km?",
+     "Theo phép tính ước lượng từ pin 423 kWh và mức ăn điện đầy tải ≤ 170 kWh/100 km, mức lý thuyết hết pin khoảng 248 km và dải sạc nhanh 20%–80% khoảng 149 km. Thực tế thay đổi theo tải hàng, độ dốc, tắc đường và cách chạy phanh tái tạo."
+    ],
+    [
+     "Tự trọng 11.700 kg thì kéo được bao nhiêu tấn hàng?",
+     "Tổng khối lượng tối đa là 49.000 kg. Trừ tự trọng đầu kéo 11.700 kg còn 37.300 kg cho cả sơ-mi rơ-moóc và hàng hóa (phải tuân theo giới hạn tải trục và giấy đăng kiểm rơ-moóc)."
+    ],
+    [
+     "Động cơ Sany 425 khỏe cỡ nào so với xe dầu?",
+     "Công suất định mức 270 kW (362 HP), cực đại 405 kW (543 HP), mô-men xoắn cực đại 2.400 N.m, leo dốc ≥ 30% và tăng tốc 0–30 km/h dưới 4 giây."
+    ],
+    [
+     "Xe có những trang bị an toàn gì trên cao tốc?",
+     "Xe có phanh ABS kết hợp cân bằng điện tử ESC, cảnh báo va chạm trước FCW, cảnh báo chệch làn LDW, cảnh báo mòn má phanh, cảnh báo rẽ/lùi và bơm trợ lực lái nguồn kép 3.000 W."
+    ],
+    [
+     "Xe đầu kéo điện Sany giá bao nhiêu và có vay ngân hàng được không?",
+     "Giá phụ thuộc đợt nhập và phương án trụ sạc; gọi 0918 666 480 để nhận bảng báo giá theo tuyến chạy. VietNhatCorp hỗ trợ vay 70–80% tới 60 tháng và đăng ký – đăng kiểm 7–15 ngày."
+    ]
+   ]
+  },
+  {
+   "loai": "chot",
+   "cau": "Đang tính chuyển đội đầu kéo sang chạy điện?",
+   "phu": "Gửi cự ly tuyến, số chuyến mỗi ngày và ảnh hiện trạng nguồn điện tại bãi. Chúng tôi tính bài toán Sany 425 trước khi báo giá.",
+   "ly_do": [
+    "Tư vấn chọn giữa Sany 425 sạc nhanh và Sany MTB 588 đổi pin",
+    "Hỗ trợ tính cấu hình trụ sạc DC súng kép 400A",
+    "Hỗ trợ vay 70–80% tới 60 tháng, đăng ký – đăng kiểm 7–15 ngày",
+    "Đào tạo tài xế vận hành phanh tái tạo năng lượng và bảo dưỡng"
+   ],
+   "tags": "đầu kéo điện sany 425 | xe đầu kéo điện sany giá bao nhiêu | đầu kéo điện sany | sany evjl425cg64 | đầu kéo điện 423 kwh",
+   "ngay": "29/12/2026"
+  }
+ ]
+}
