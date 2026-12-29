@@ -94,19 +94,12 @@
 - Ảnh dấu 'Minh Hải Auto' được dùng (28/12): thêm lại biểu đồ tải, bản vẽ vào HLC-15026 và các trang đã bỏ vì dấu này.
 - Chenglong H5 gắn Atom1506: ảnh cũ là cabin H5 nên dùng lại được, trừ ảnh lộ giấy số tạm.
 - Chữa cháy Isuzu 2,8 khối: chủ web gửi 8 ảnh thật, chờ tải lên Haravan rồi chèn.
-- `/collections/xe-mt`: ghi xe phun nước 2–17 khối, đang bán tới 21 khối.
-- `/pages/xe-tuoi-nuoc-rua-duong`: ảnh Isuzu 13,4 khối lặp tiền tố https://cdn…, xem có vỡ không.
-- `/pages/cau-lop-liugong`: ghi nhóm 35–55 tấn là 3 trục, tài liệu hãng ghi 4 trục.
 - `/products/chenglong-gan-kanglim-ks2056t-s`: ghi 6x2, các trang Chenglong LZ1250 khác ghi 6x4, đối chiếu giấy.
 - `/products/xe-phun-nuoc-rua-duong-howo-12-5-khoi`: áp suất bơm 8 MPa và 1.880 vòng/phút vô lý; ghi hai mã máy WP10.350E53 và D10.34-50; tự trọng + tải = 23.850 kg, tổng tải 24.000 kg.
 - Bài pháp lý và các trang xe chữa cháy khác: nhiều chỗ ghi kê khai lưu thông (Mẫu PC24) bắt buộc từ 15/9/2026. Khoản 2 Điều 41 Nghị định 347/2026 cho phần này hiệu lực theo mốc khác. Rà lại khi viết.
 - Các trang khác dùng PK18500: rà số 2.117 kg và 4 đốt (bản với 14,6 m nặng 2.490 kg, 5 đốt). Trang TM-ZE306MH ghi cần ngũ giác, hãng ghi thất giác.
 - Soosan: `mrtu-v6.2` và blog SCS1516S ghi móc 28,5 m (đúng 27,5 m; 28,5 m là đầu cần), 200 kgf/cm², thùng dầu 200 lít (Spec Sheet 220 và 250). Hino FM8JW8A, Isuzu FVM gắn SCS746L còn ghi 8.500 kg (đúng 8.000). Blog SCS746L và /pages/cau-soosan nhắc xe N270 đã 301.
 - `/blogs/news/cau-kanglim-ks2825-12-tan`: UD ghi chở 10.500 kg, thùng 8,0 m (đúng 9.400 kg, 7,1 m), số L315, Chenglong, 5 chân cũng lệch; lặp mục lục, lặp khối chốt; tác giả Hải.
-- `/blogs/news/cau-kanglim-15-tan-ks5206`: dòng Hyundai HD320 link nhầm sang Chenglong LZ1340; tác giả Vietnhat. `/blogs/news/kanglim-ks1256g-ii-6-tan`: tác giả Hải.
-- `/blogs/news/cau-hyundai-everdigm-5-tan-hlc-5014`: tác giả còn là Hải, lộ câu nháp DỰ ÁN THỰC TẾ, có đường dẫn trong dấu backtick, hai khối chốt.
-- `/blogs/news/cau-gap-sieu-trong-40-220-tan`: "120 tấn ở 9,9 m" là độ cao đẩy cần, dễ hiểu nhầm thành tầm với.
-- `/collections/cau-gap-sieu-trong`: kiểm link kiểu /products/sunhunk-h3480, mục H8280 trỏ nhầm H7280.
 - `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: LTC550L5 đúng là 80 km/h, 40.800 kg, ra cần 95 giây; breadcrumb trỏ nhầm sang Cẩu Soosan.
 - `/blogs/news/quy-dinh-dang-kiem-va-mua-xe-phun-nuoc-rua-duong-tra-gop`: đoạn bằng lái C1/C chưa rõ, đối chiếu luật hiện hành.
 - `/collections/xe-hyundai`: chưa có nội dung.
@@ -141,7 +134,6 @@ Cần chủ web xử lý, đợt hai chiều 28/12:
 - Nên gỡ khỏi thư viện: ảnh cho thuê cẩu có số điện thoại đơn vị khác (QY55V), ảnh MAX LOAD 2500KG (RK250-7), logo JCT (7120), logo Quocteviet Auto (Howo 12,5), ảnh có người mặc áo đơn vị khác (xe 6 thùng rác).
 
 Lượt sau làm sớm:
-- /blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong: thêm Thông báo 418/TB-VPCP ngày 10/8/2026, đổi tác giả sang Cao Hà.
 
 Cần chủ web xử lý, nhóm mâm quay (28/12):
 - Ô giá 12.000.000 đ trên trang mâm Kanglim, CAT, Sany: trong bài ghi báo giá theo mã. Giữ hay để Liên hệ?
@@ -251,5 +243,6 @@ Trang mạnh, đêm 28/12:
 ## Ghi chú mới cho chủ web (29/12/2026 chiều)
 - ĐÃ XÁC NHẬN KHÁCH THẬT (29/12): `Công ty TNHH Đầu tư Thương mại & Xây dựng Nhật Minh` (lắp rọ nâng người composite lên cẩu Unic UR-V370) — đã đưa lại vào `/products/ro-nang-nguoi-composite`. Ô giá đang giữ `25.000.000 đ` theo bài cũ.
 - `/products/mo-boi-tron-xe-can-cau`: đã tối ưu thêm bộ từ khóa "mỡ chì / mỡ bò chì / mỡ than chì bôi cần cẩu", đã xoá sạch chữ `(Đã VAT)` trên ảnh thông số, tải lên Haravan (`mo-boi-tron-xe-can-cau-ep-thong-so_6e50e473f3bb450c9143f769f0e418b9.jpg`) và chèn lại vào thân bài. Ảnh cũ có `(Đã VAT)` trong thư viện media Haravan anh có thể xoá khi tiện.
-- `/products/xe-hyundai-staria-cuu-thuong-thong-so` và `/products/bo-phu-tung-xe-tai-isuzu`: đã ẩn khỏi web (HTTP 404); cần chủ web xoá vĩnh viễn trong Admin Haravan hoặc duyệt bổ sung tool `haravan_delete_product` vào MCP.
-- 103 Title SEO trong `05-TITLE-SEO-CAN-DAN.csv` và tác giả `"Cao Hà"` cho 109 bài blog: chờ chủ web duyệt nâng cấp `haravan_mcp_server.py` (thêm Metafields SEO + author blog + xoá sản phẩm) để AI tự cập nhật thay vì dán tay.
+- ĐÃ XOÁ VĨNH VIỄN (29/12): `/products/xe-hyundai-staria-cuu-thuong-thong-so` (`1071652018`), `/products/bo-phu-tung-xe-tai-isuzu` (`1070578241`) và ảnh cũ có `(Đã VAT)` (`1700946339`) trên `/products/mo-boi-tron-xe-can-cau`.
+- ĐÃ XONG TÁC GIẢ BLOG (29/12): 116/116 bài blog trên `vietnhatcorp.net` đã đổi tác giả về `"Cao Hà"` qua MCP nâng cấp.
+- TITLE SEO (`05-TITLE-SEO-CAN-DAN.csv`): đã đẩy `global.title_tag` cho toàn bộ 103/103 sản phẩm qua Haravan Metafields API; kiểm tra live có 3/103 trang đổi `<title>` ngay (`cau-xcmg-8-tan-sqs200-6`, `cau-banh-lop-220-tan-xcmg`, `xe-nang-nguoi-18m-xcmg`), 100/103 trang còn lại vẫn bị ô SEO nội bộ trong Haravan Admin ghi đè (API công khai Haravan không ghi đè được ô này, giữ chính xác 100 dòng còn lại trong `05-TITLE-SEO-CAN-DAN.csv`).

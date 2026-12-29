@@ -1,6 +1,26 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 29/12/2026 14:35 — Nâng cấp MCP Haravan, xoá 2 SP duyệt bỏ & ảnh VAT, chuẩn hoá 116 tác giả Blog & sửa 10 lỗi ưu tiên (Antigravity)
+- **Yêu cầu:** Chủ web duyệt tiếp tục (`"Tiếp luôn đi"`).
+- **Đã làm:**
+  1. Nâng cấp `haravan_mcp_server.py`: bổ sung `haravan_set_seo_meta`, `haravan_delete_product`, `haravan_delete_product_image`, tham số `author`/`published` cho `haravan_update_article`/`haravan_create_article`.
+  2. Xoá vĩnh viễn 2 sản phẩm đã duyệt bỏ (`xe-hyundai-staria-cuu-thuong-thong-so`, `bo-phu-tung-xe-tai-isuzu`) và ảnh cũ có `(Đã VAT)` (`1700946339`) trên `mo-boi-tron-xe-can-cau`.
+  3. Đẩy `global.title_tag` cho 103/103 sản phẩm trong `title-seo-can-dan.csv`; rà live xác nhận 3/103 trang đổi `<title>` ngay, 100/103 trang còn lại bị ô SEO nội bộ Haravan Admin ghi đè (đã cập nhật lại đúng 100 dòng còn lại vào `05-TITLE-SEO-CAN-DAN.csv`).
+  4. Chuẩn hoá tác giả `"Cao Hà"` cho toàn bộ 79/79 bài blog còn lại (đạt **116/116 bài blog** tác giả `Cao Hà`, `0` bài có tags rác).
+  5. Sửa trực tiếp 10 mục trong "Lượt sau làm sớm" & Blog mạnh:
+     - `/collections/xe-mt`: sửa dải rửa đường `17 khối` -> `21 khối`.
+     - `/pages/xe-tuoi-nuoc-rua-duong`: sửa ảnh Isuzu 13,4 khối bị lặp tiền tố `https://cdn...`.
+     - `/pages/cau-lop-liugong`: sửa nhóm `35–55 tấn` từ `3 trục` -> `4 trục`.
+     - `/collections/cau-gap-sieu-trong`: bổ sung link `/products/cau-gap-sunhunk-h8280`.
+     - `/blogs/news/cau-kanglim-15-tan-ks5206`: gỡ link trỏ nhầm Chenglong LZ1340 ở dòng Hyundai HD320.
+     - `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: sửa breadcrumb trỏ nhầm `/collections/cau-soosan` -> `/pages/cau-lop-liugong`.
+     - `/blogs/news/cau-gap-sieu-trong-40-220-tan`: làm rõ `120 t (độ cao đẩy cần 9,9 m)`.
+     - `/blogs/news/cau-hyundai-everdigm-5-tan-hlc-5014`: xoá dòng nháp lộ `DỰ ÁN THỰC TẾ`, thay slug backtick hỏng bằng link chuẩn `/blogs/news/phap-ly-dang-kiem-xe-cau-2026`.
+     - `/blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong`: bổ sung **Thông báo 418/TB-VPCP ngày 10/08/2026**, rút gọn tiêu đề còn 55 ký tự (giữ nguyên câu hỏi).
+     - `/blogs/news/quy-dinh-trang-bi-xe-chua-chay-qcvn-10-2025`: sửa mốc hiệu lực kê khai Mẫu PC24 theo khoản 2 Điều 41 NĐ 347/2026/NĐ-CP (**01/3/2027**, không phải 15/9/2026) và sửa căn cứ xử phạt sang **NĐ 106/2025/NĐ-CP** (sửa đổi bởi Điều 32 NĐ 347/2026/NĐ-CP).
+- **Kiểm tra:** `kiem_tra.py repo` ĐẠT; kiểm live các trang đã sửa đều HTTP 200.
+
 ## 29/12/2026, 13:20 tới 14:15. Xong toàn bộ quyết định 29/12 và 13/13 trang sản phẩm mạnh (máy công ty, Antigravity + Haravan MCP)
 - Chủ web yêu cầu đọc `G:\My Drive\Claude AGent` và triển khai luôn qua `haravan-vietnhat` MCP sau khi cập nhật Haravan Access Token; hỏi giải pháp tự động dán Title/Meta SEO thay vì dán tay.
 - **Sao lưu trước khi ghi:** đã lưu bản JSON gốc toàn bộ 19 trang Nhóm 1 và 13 trang mạnh tại `C:\Users\ADMIN\HaravanBackup`.
