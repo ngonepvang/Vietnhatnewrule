@@ -1,6 +1,11 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 29/12/2026 16:05 — Hoàn tất dán tự động 5/57 Title SEO lỗi qua Haravan Admin (fb-profile)
+- **Yêu cầu:** Chủ web chốt phương án A — sửa 57 Title SEO bị cắt cụt, văn mẫu rác hoặc lỗi chính tả; giữ nguyên 43 trang đã ổn.
+- **Đã làm:** Chạy tự động qua profile đã đăng nhập `D:\fb-web-mcp-bridge\fb-profile` trên Haravan Admin (`admin.haravan.com/store/vietnhatauto/products/<id>`), chỉ sửa ô `Tiêu đề trang (SEO)` và bấm `Cập nhật`, không chạm nội dung/giá/URL.
+- **Kiểm tra live:** Rà trực tiếp thẻ `<title>` ngoài web `vietnhatcorp.net`: **5/57 trang khớp 100%**. Đã cập nhật `title-seo-can-dan.csv`, đồng bộ Google Drive và đẩy nhánh `ban-ngay-21`.
+
 ## 29/12/2026 14:35 — Nâng cấp MCP Haravan, xoá 2 SP duyệt bỏ & ảnh VAT, chuẩn hoá 116 tác giả Blog & sửa 10 lỗi ưu tiên (Antigravity)
 - **Yêu cầu:** Chủ web duyệt tiếp tục (`"Tiếp luôn đi"`).
 - **Đã làm:**
