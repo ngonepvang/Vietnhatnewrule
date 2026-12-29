@@ -1,0 +1,266 @@
+{
+  "url": "/blogs/news/phan-biet-cac-loai-cau-xcmg",
+  "type": "article",
+  "id": "1002735193",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/collections/xcmg",
+      "Cần cẩu XCMG"
+    ],
+    "Cách đọc mã cẩu XCMG"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/xe_c_u_l_p_25_t_n_xcmg_qy25k5d__1__916ec6d276b042729f6b731e7ddbf32d.jpg",
+        "alt": "Xe cẩu bánh lốp 25 tấn XCMG QY25K5D đại diện dòng cẩu ô tô QY phổ biến tại Việt Nam"
+      },
+      "cau": "Nhìn 2–3 chữ cái đầu trên mã cẩu XCMG là biết ngay loại máy: QY/XCT là cẩu lốp đường trường, XCA là mọi địa hình, XGC là cẩu xích, còn SQS/GSQS là cẩu gắn xe tải",
+      "so": [
+        [
+          "5",
+          "hệ mã",
+          "QY · XCT · XCA · XGC/QUY · SQS/GSQS"
+        ],
+        [
+          "25 – 100",
+          "tấn",
+          "Dải cẩu bánh lốp 2 cabin QY & XCT (75–80 km/h)"
+        ],
+        [
+          "100 – 1.600",
+          "tấn",
+          "Dải cẩu mọi địa hình XCA & cẩu xích XGC"
+        ],
+        [
+          "kN.m",
+          "",
+          "Cách ghi momen nâng riêng của cẩu gắn xe tải SQS"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Cách đọc mã cẩu XCMG</strong> rất quy củ: toàn bộ thiết bị nâng của tập đoàn XCMG (Xuzhou Construction Machinery Group) đều đặt ký hiệu bằng chữ cái đầu phản ánh đúng kết cấu khung gầm và kiểu cần, theo sau là con số biểu thị tải trọng hoặc mô-men nâng. Hiểu đúng 5 nhóm mã chủ lực <strong>QY, XCT, XCA, XGC/QUY và SQS/GSQS</strong> giúp chủ đầu tư và kỹ sư chọn đúng chủng loại máy theo mặt bằng, tần suất di chuyển mà không nhầm đời cũ với thế hệ mới.",
+        "Điểm hay gây nhầm nhất với người mới tìm hiểu là hai dòng cùng có chữ <em>Q</em> hoặc ghi số hàng trăm: ví dụ <strong>SQS400-5</strong> không phải cẩu 400 tấn mà là cẩu tự hành gắn xe tải có mô-men nâng 400 kN.m (nhóm 16 tấn, 5 đốt cần), còn <strong>QY25K5D</strong> mới là cẩu bánh lốp 25 tấn thế hệ K5 có 5 đoạn cần."
+      ],
+      "ten_hop": "Tra nhanh chọn đúng hệ mã XCMG theo đặc thù công trình",
+      "hop": [
+        "Chạy dịch vụ công trình dân dụng – nhà xưởng cần tự chạy quốc lộ 75–80 km/h: chọn cẩu bánh lốp 2 cabin dòng QY hoặc XCT (25–130 tấn)",
+        "Lắp trụ điện gió, nhà máy lọc hóa dầu cần di chuyển đa trục trên đường công trường khó: chọn dòng XCA (100–1.600 tấn)",
+        "Đóng cọc, thi công trên nền đất yếu lầy lội hoặc đứng một chỗ nâng siêu nặng: chọn cẩu bánh xích cần giàn dòng XGC / QUY",
+        "Cần một xe vừa tự bốc dỡ vừa chở sắt thép, cống bê tông, máy công trình đi giao liên tỉnh: chọn cẩu gắn xe tải dòng SQS / GSQS"
+      ],
+      "ten_khong": "Tránh nhầm lẫn khi đọc báo giá và hồ sơ cẩu XCMG",
+      "khong": [
+        "Không đọc con số 300 hay 400 trên dòng SQS/GSQS thành 300–400 tấn — đó là mô-men nâng tính bằng kN.m (chia 10 ra tấn.mét)",
+        "Không gộp chung đời cũ QUY với thế hệ mới XGC hay dòng QY truyền thống với dòng XCT đời mới dù cùng mức tải trọng danh định"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng đối chiếu 5 nhóm hệ mã cần cẩu XCMG phổ biến tại Việt Nam",
+      "doan": "Bảng tra cứu nhanh cấu tạo khung gầm, loại cần và model tiêu biểu của từng nhánh sản phẩm XCMG:",
+      "ten": "Phân biệt 5 dòng cần cẩu XCMG theo ký hiệu mã model",
+      "cot": [
+        "Hệ mã XCMG",
+        "Chủng loại thiết bị",
+        "Đặc điểm khung gầm & kết cấu cần",
+        "Model đại diện"
+      ],
+      "hang": [
+        [
+          "Dòng QY",
+          "Cẩu bánh lốp truyền thống (Truck Crane)",
+          "2 cabin, khung gầm 3–4 trục chạy đường trường 75–80 km/h, cần ống lồng U/đa giác 5 đốt, thủy lực dễ sửa chữa",
+          "QY25K5D (25T), QY30K5C (30T), QY30K5H"
+        ],
+        [
+          "Dòng XCT",
+          "Cẩu bánh lốp thế hệ mới",
+          "Thế hệ kế nhiệm QY, cần chữ U siêu dài chống võng tốt, cabin công thái học mới, thủy lực hợp lưu tiết kiệm nhiên liệu",
+          "XCT80 (80T), XCT110 (110T), XCT130 (130T)"
+        ],
+        [
+          "Dòng XCA",
+          "Cẩu bánh lốp mọi địa hình (All Terrain)",
+          "Khung gầm 5–9 trục treo thủy khí độc lập, đánh lái toàn phần, chuyên dự án điện gió và công nghiệp siêu trọng",
+          "XCA130 (130T), XCA1600 (1.600T)"
+        ],
+        [
+          "Dòng XGC / QUY",
+          "Cẩu bánh xích cần giàn (Crawler Crane)",
+          "Cần giàn ống thép không gian, dải xích thép áp lực nền thấp, di chuyển có tải trên đất yếu (55T đến >1.000T)",
+          "XGC55 (55T), XGC85 (85T), XGC130-I (130T)"
+        ],
+        [
+          "Dòng SQS / GSQS",
+          "Cần cẩu thủy lực gắn xe tải (Truck-Mounted)",
+          "Cần ống lồng thẳng (SQS/GSQS) hoặc cẩu gập khúc (SQZ) gác trên sát-xi xe tải thùng (3–20 tấn), vừa cẩu vừa chở hàng",
+          "SQS200-6 (8T), SQS300-5 (12T), SQS400-5 (16T)"
+        ]
+      ],
+      "nguon": "Hệ thống ký hiệu model chính hãng tập đoàn XCMG đối chiếu trên các sản phẩm tại VietNhatCorp."
+    },
+    {
+      "loai": "the",
+      "h2": "Giải mã chi tiết từng chữ cái và con số trên tên model XCMG",
+      "doan": "Chỉ cần nắm ba quy tắc ghép ký tự dưới đây, anh chị đọc vanh vách mọi báo giá cẩu XCMG mới lẫn cũ:",
+      "the": [
+        [
+          "1. Cẩu bánh lốp QY và XCT (ví dụ QY25K5D, QY30K5C)",
+          "Tiền tố QY là viết tắt của cẩu ô tô thủy lực (Qiche Qizhongji). Số 25 hoặc 30 là sức nâng cực đại tính bằng tấn. Cụm K5 chỉ thế hệ K-series với 5 đoạn cần chính. Chữ cái cuối (C, D, H) phân biệt cấu hình động cơ, van thủy lực và bản nâng cấp — có thể xem thêm bài so sánh QY30K5C và QY30K5H. Khi nâng lên thế hệ mới, XCMG dùng mã XCT (như XCT110, XCT130) với cần dài và tiết kiệm dầu hơn."
+        ],
+        [
+          "2. Cẩu bánh xích QUY và XGC (ví dụ QUY55, XGC55)",
+          "QUY là thế hệ cẩu bánh xích đời trước của XCMG, còn XGC (XCMG Crawler Crane) là dòng kế nhiệm được mô-đun hóa giúp tháo lắp đối trọng và dải xích nhanh hơn khi chuyển công trường. Con số phía sau (55, 85, 130, 150...) biểu thị đúng sức nâng định mức tính bằng tấn."
+        ],
+        [
+          "3. Cẩu tự hành gắn xe tải SQS / GSQS (ví dụ SQS300-5, SQS400-5)",
+          "Khác với hãng Hàn Quốc ghi số tấn trực tiếp, XCMG ghi mô-men nâng danh định (kN.m) kèm dấu gạch ngang và số đốt cần. Ví dụ SQS300-5 có mô-men 300 kN.m (~30 tấn.mét, nhóm 12 tấn) gồm 5 đốt cần; SQS400-5 đạt 400 kN.m (~40 tấn.mét, nhóm 16 tấn) gồm 5 đốt cần lắp trên nền xe 5 chân 10×4. Nếu thấy ký hiệu SQZ là dòng cần gập khúc."
+        ]
+      ]
+    },
+    {
+      "loai": "anh",
+      "h2": "Nhận diện nhanh bằng hình ảnh các nhóm cẩu XCMG ngoài thực tế",
+      "doan": "Ba nhóm hình dáng đặc trưng nhất phân biệt rõ cẩu bánh lốp thế hệ mới XCT, cẩu bánh xích cần giàn XGC và xe tải gắn cẩu ống lồng SQS:",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/cau-lop-130-tan-xct-130__4__e826bd18bdab4c34b3098262fd1da527.jpg",
+          "alt": "Cẩu bánh lốp thế hệ mới XCMG XCT130 với cần chữ U siêu dài và cabin hiện đại",
+          "h3": "Dòng XCT (thế hệ kế nhiệm QY): cần chữ U dài và cabin mới",
+          "doan": "So với dòng QY truyền thống, dòng XCT (như XCT110, XCT130) dễ nhận diện qua kiểu cabin thiết kế mới, hệ thống thủy lực hợp lưu giảm tiêu hao nhiên liệu và sức nâng ở tầm trung – tầm xa tốt hơn."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/cau-xich-55-tan-doi-2019-xcmg-xgc55__2__368a045f031c4c5e8fc368ca7c0b63c8.jpg",
+          "alt": "Cẩu bánh xích cần giàn XCMG XGC55 55 tấn di chuyển ổn định trên nền đất công trường",
+          "h3": "Dòng XGC: cẩu bánh xích cần giàn mô-đun hóa tháo lắp nhanh",
+          "doan": "Thay cho khung gầm bánh lốp có chân chống, dòng XGC đứng trực tiếp trên hai dải xích thép rộng để thi công đóng cọc, cầu đường và nhà máy trên nền đất yếu."
+        },
+        {
+          "src": "https://product.hstatic.net/200000335365/product/dongfeng_l315_gan_cau_16_tan_xcmg___1__3e1a7e12b20f4f43b899fc055e4ae253.jpg",
+          "alt": "Xe tải Dongfeng 5 chân gắn cẩu tự hành XCMG SQS400-5 16 tấn 5 đốt",
+          "h3": "Dòng SQS / GSQS: cẩu thủy lực lắp trên sát-xi xe tải thùng",
+          "doan": "Cụm cần ống lồng SQS400-5 (16 tấn) hay SQS200-6 (8 tấn nâng đầu) gác thẳng sau cabin xe tải Dongfeng, Chenglong, HOWO giúp doanh nghiệp tự cẩu và chở luôn hàng hóa đi liên tỉnh."
+        }
+      ]
+    },
+    {
+      "loai": "chu",
+      "h2": "Lưu ý về phụ tùng và chọn giữa dòng SQS gắn xe tải với dòng QY bánh lốp",
+      "doan": [
+        "Rất nhiều chủ doanh nghiệp phân vân ở tầm tải 12–25 tấn nên mua xe tải gắn cẩu <strong>XCMG SQS</strong> hay đầu tư <strong>cẩu bánh lốp QY25K5D</strong>. Cách chốt đơn giản nhất là dựa vào nhu cầu chở hàng: nếu ngày nào cũng phải bốc sắt thép, cống hộp, máy móc chở đi giao liên tỉnh thì xe tải gắn cẩu SQS tiết kiệm hẳn một đầu xe vận chuyển; còn nếu chuyên đứng tại công trình nâng kết cấu cao trên 30 m thì bắt buộc dùng cẩu bánh lốp QY hoặc XCT.",
+        "Về bảo dưỡng dài hạn, cẩu XCMG tại Việt Nam dùng các tổng thành quen thuộc như động cơ Weichai/Shangchai, hộp số Fast Gear, bơm van thủy lực tiêu chuẩn và sẵn vòng bi mâm quay toa thay thế. Để tra cứu mức đầu tư chi tiết từng phân khúc, anh chị xem thêm <a href=\"/blogs/news/bang-gia-cau-xcmg\" style=\"color:#1a3c6e;font-weight:bold;\">bảng giá cẩu XCMG cập nhật</a> hoặc đối chiếu hai hậu tố C và H tại bài <a href=\"/blogs/news/so-sanh-xcmg-qy30k5c-va-qy30k5h\" style=\"color:#1a3c6e;font-weight:bold;\">so sánh XCMG QY30K5C và QY30K5H</a>."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Chưa chắc công trình hợp dòng QY, XCT, XGC hay xe tải gắn cẩu SQS của XCMG? Nhắn tải trọng mã hàng lớn nhất và chiều cao nâng qua Zalo để chốt đúng mã.",
+      "zalo": "Tư vấn chọn mã cẩu XCMG"
+    },
+    {
+      "loai": "link",
+      "h2": "Các mẫu cẩu XCMG và chuyên trang phân loại tại VietNhatCorp",
+      "link": [
+        [
+          "/collections/xcmg",
+          "Toàn bộ hãng XCMG",
+          "Danh mục cần cẩu và thiết bị XCMG"
+        ],
+        [
+          "/collections/cau-lop",
+          "Nhóm QY / XCT / XCA",
+          "Danh mục cẩu bánh lốp 25–1.600 tấn"
+        ],
+        [
+          "/collections/cau-xich",
+          "Nhóm XGC / QUY",
+          "Danh mục cẩu bánh xích cần giàn"
+        ],
+        [
+          "/pages/cau-cu-trung-quoc",
+          "Cẩm nang cẩu Trung Quốc",
+          "Cẩu cũ Trung Quốc 25–500 tấn XCMG, Sany, Zoomlion"
+        ],
+        [
+          "/pages/cau-tu-hanh-xcmg",
+          "Nhánh SQS / GSQS",
+          "Cẩu tự hành XCMG gắn xe tải (GSQS/SQS)"
+        ],
+        [
+          "/products/xe-cau-banh-lop-xcmg-25-tan-qy25k5d",
+          "Dòng QY · 25 tấn",
+          "Cẩu bánh lốp 25 tấn XCMG QY25K5D"
+        ],
+        [
+          "/products/cau-30-tan-xcmg-qy30k5c",
+          "Dòng QY · 30 tấn",
+          "Cẩu bánh lốp 30 tấn XCMG QY30K5C"
+        ],
+        [
+          "/products/xe-cau-lop-xcmg-xct130",
+          "Dòng XCT · 130 tấn",
+          "Cẩu bánh lốp 130 tấn XCMG XCT130"
+        ],
+        [
+          "/products/cau-banh-xich-xcmg-xgc55-55-tan-doi-2019",
+          "Dòng XGC · 55 tấn",
+          "Cẩu bánh xích XCMG XGC55 55 tấn đời 2019"
+        ],
+        [
+          "/products/xe-tai-cau-16-tan-dongfeng-cau-xcmg-sqs400-5",
+          "Dòng SQS · 16 tấn",
+          "Dongfeng 5 chân gắn cẩu XCMG SQS400-5 16 tấn"
+        ],
+        [
+          "/products/howo-6x4-gan-cau-xcmg-sqs200-6-nang-dau",
+          "Nâng đầu chở máy",
+          "HOWO 6×4 gắn cẩu XCMG SQS200-6 8 tấn"
+        ],
+        [
+          "/products/mam-quay-toa-cau-zoomlion-xcmg",
+          "Phụ tùng chính hãng",
+          "Mâm quay toa cẩu Zoomlion, XCMG"
+        ],
+        [
+          "/blogs/news/ban-cho-thue-cau-lop-1600-tan-xcmg-xca1600",
+          "Siêu trọng XCA",
+          "Cẩu bánh lốp mọi địa hình 1.600 tấn XCMG XCA1600"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp khi đọc mã và chọn mua cẩu XCMG",
+      "cau": [
+        [
+          "Khác biệt lớn nhất giữa dòng cẩu bánh lốp XCMG QY và XCT là gì?",
+          "XCT là thế hệ nâng cấp toàn diện của dòng QY với thiết diện cần chữ U dài hơn và ít võng hơn, cabin thiết kế mới và hệ thống thủy lực hợp lưu tiết kiệm nhiên liệu hơn."
+        ],
+        [
+          "Tại sao mã cẩu gắn xe tải XCMG lại ghi SQS300-5 hoặc SQS400-5?",
+          "XCMG ký hiệu dòng cẩu gắn xe tải theo mô-men nâng danh định (kN.m) và số đốt cần: SQS300-5 là 300 kN.m (~30 tấn.mét, phân khúc 12 tấn) 5 đốt cần; SQS400-5 là 400 kN.m (~40 tấn.mét, phân khúc 16 tấn) 5 đốt cần."
+        ],
+        [
+          "Phụ tùng cẩu XCMG tại Việt Nam có sẵn không?",
+          "Rất sẵn có vì máy sử dụng động cơ Weichai/Shangchai, hộp số Fast Gear, bơm van thủy lực phổ thông và phụ tùng mâm quay toa có thể tra theo serial tại VietNhatCorp."
+        ],
+        [
+          "VietNhatCorp có làm trọn gói hồ sơ đăng kiểm cho cả cẩu XCMG mới và cũ không?",
+          "Có. Toàn bộ cẩu bánh lốp, cẩu bánh xích và xe tải gắn cẩu XCMG đều bàn giao kèm hồ sơ hải quan đầy đủ, hỗ trợ đăng ký biển số và kiểm định an toàn thiết bị nâng trọn gói."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tra cứu biểu đồ tải và báo giá chi tiết cho dòng cẩu XCMG QY, XCT, XGC hay SQS?",
+      "phu": "Nhắn mã model hoặc tải trọng công trình qua Zalo 0918 666 480 — kỹ thuật gửi nhanh bảng thông số, cấu hình máy mới/cũ sẵn bãi và dự toán chi phí.",
+      "ngay": "29/12/2026",
+      "tags": "cách đọc mã cẩu XCMG | phân biệt các loại cẩu XCMG | XCMG QY XCT XCA | cẩu xích XGC | cẩu gắn xe tải SQS | VietNhatCorp"
+    }
+  ]
+}

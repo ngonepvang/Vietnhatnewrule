@@ -1,6 +1,21 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 29/12/2026 17:30 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 3 & 4 — Antigravity)
+- **Yêu cầu:** Chủ web duyệt triển khai tiếp Lô Blog 3 & 4 (`"Ok triển luôn đi"`).
+- **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
+  1. `/blogs/news/cau-dongyang-co-tot-khong` (219 imp) — xoá chuỗi cấm `"đang được cập nhật"`, bổ sung 3 ảnh xe Dongyang thật (1→4 ảnh), giữ trọn công nghệ & lịch sử DY Hàn Quốc.
+  2. `/blogs/news/kanglim-ks1256g-ii-6-tan` (198 imp) — chốt thống nhất 1 nhãn tải `6,6 tấn theo biểu đồ tải gốc (6.600 kg @ 2,5 m) — xếp nhóm thương mại 7 tấn`, gỡ khối chốt bị lặp 2 lần.
+  3. `/blogs/news/mua-phu-tung-mo-boi-tron-xe-can-cau-ship-toan-quoc` (187 imp) — đổi Title sang `"Cách Chọn Mỡ Bôi Trơn (Mỡ Chì EP) & Phụ Tùng Xe Cần Cẩu"` (bỏ `"Mua Phụ Tùng"` giẫm Collection), thay ảnh cũ có `(Đã VAT)` bằng ảnh thông số sạch, gỡ toàn bộ chữ VAT và chuẩn hoá từ khoá `"mỡ chì"`.
+  4. `/blogs/news/cau-lop-25-tan-kato-kr25h-v6-phan-tich-jib` (179 imp) — rút gọn Title từ 85 xuống 63 ký tự, giữ trọn đối chiếu Manual Jib (`541-74501000`) vs Power Jib (`541-74602000`), quy tắc cấm nội suy và trừ 1.200 kg.
+  5. `/blogs/news/bang-gia-xe-cau-3-tan` (172 imp) — thêm `"tự hành"` vào Title (`53 ký tự`), bổ sung 4 ảnh xe cẩu 3 tấn thật (từ 0 ảnh) kèm đủ 8 link sản phẩm.
+  6. `/blogs/news/tong-hop-gia-ban-gia-thue-cau-xich-tham-khao` (166 imp) — bỏ hoàn toàn phần cho thuê (chỉ dẫn link sang bài thuê), dựng bảng đối chiếu giá cẩu bánh xích cũ 50 / 80 / 100 / 120–250 tấn Nhật vs Trung Quốc, đổi Title chuẩn.
+  7. `/blogs/news/quy-trinh-lap-dat-bao-duong-mam-quay-toa-cau` (165 imp) — chuẩn hoá 7 bước lắp đặt & bảo dưỡng mâm quay toa (6 ảnh sơ đồ, siết chéo 30–60–100%, khe hở răng 0,03–0,04 × module, 6 dấu hiệu thay).
+  8. `/blogs/news/xe-tai-gan-cau-co-khoan-hyundai-everdigm` (165 imp) — gỡ breadcrumb/khối chốt bị lặp đôi và chuỗi `"đang chờ catalogue"`, bổ sung 2 ảnh thật (2→4 ảnh) và 4 link sản phẩm Everdigm (từ 0 link SP).
+  9. `/blogs/news/phan-biet-cac-loai-cau-xcmg` (153 imp) — đưa `"Cách Đọc Mã Cẩu XCMG"` lên đầu Title, bổ sung 3 ảnh thật (XCT130, XGC55, SQS400-5 — từ 1→4 ảnh), loại link 404.
+  10. `/blogs/news/tong-quan-cac-doi-xe-cau-kato-50-tan` (146 imp) — sửa lỗi Title bị cắt cụt `"Khung Giá Nh"` trong Admin, bổ sung 3 ảnh 50 tấn thật (1→4 ảnh), giữ trọn thông số KR-500 & 3 khung giá 1995–2012.
+- **Kiểm tra live:** **10/10 bài HTTP 200**, **10/10 `<title>` ngoài web khớp 100%** (đã sửa trực tiếp 8/8 ô Tiêu đề trang & Mô tả SEO bị ghi đè trong Haravan Admin), **46/46 ảnh & 82/82 link nội bộ HTTP 200** (0 ảnh trùng, 0 chữ VAT), `kiem_tra.py repo: ĐẠT`. Tổng lũy kế Blog đã xong: **22/115 bài** (còn 80 bài không mạnh + 13 bài mạnh).
+
 ## 29/12/2026 17:15 — Chuẩn hoá, cứu ảnh & dọn sạch kho File Haravan (`settings/files`, giảm ~1 GB host — Antigravity)
 - **Yêu cầu:** Rà soát toàn bộ `3.068` file (~1,07 GB) trong `settings/files`: nén ảnh to, đổi tên chuẩn SEO theo sản phẩm/bài viết, bổ sung ALT, tận dụng cứu các ảnh tốt bị bỏ không đưa lại vào bài thiếu ảnh, xong mới xoá ảnh rác/trùng lặp.
 - **Đã làm:**

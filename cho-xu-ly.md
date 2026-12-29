@@ -247,3 +247,4 @@ Trang mạnh, đêm 28/12:
 - ĐÃ XONG TÁC GIẢ BLOG (29/12): 116/116 bài blog trên `vietnhatcorp.net` đã đổi tác giả về `"Cao Hà"` qua MCP nâng cấp.
 - ĐÃ XONG TITLE SEO LỖI (29/12): Đã cập nhật trực tiếp qua Haravan Admin (`D:b-web-mcp-bridgeb-profile`) cho 5/57 sản phẩm có Title SEO bị cắt cụt/văn mẫu/lỗi chính tả và kiểm tra live khớp 100% ngoài web. 43 trang còn lại đã đạt chuẩn SEO nên giữ nguyên.
 - Lô 10 Blog đầu (29/12): tạm bỏ 3 tên/trích dẫn khách hàng chưa xác nhận từ bài cũ (`anh Tiến tại Thái Bình` trên `xe-chua-chay-dongfeng`, `anh Quang` trên `gia-cau-15-tan-cu`, và trích dẫn `đơn vị PCCC KCN Bình Dương` trên `bang-gia-xe-chua-chay-dongfeng-2-8-khoi`). Khách nào là thật anh báo để đưa lại.
+- Lô Blog 3 & 4 (29/12): đã gỡ chuỗi chờ dữ liệu trên `cau-dongyang-co-tot-khong` và `xe-tai-gan-cau-co-khoan-hyundai-everdigm`; riêng `HLC-8026` khi có catalogue chi tiết (bán kính nâng max, tự trọng cẩu, lưu lượng bơm) anh gửi để bổ sung vào bảng so sánh.

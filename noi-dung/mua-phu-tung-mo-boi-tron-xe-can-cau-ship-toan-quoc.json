@@ -1,0 +1,238 @@
+{
+  "url": "/blogs/news/mua-phu-tung-mo-boi-tron-xe-can-cau-ship-toan-quoc",
+  "type": "article",
+  "id": "1003116844",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/collections/phu-tung-phu-kien",
+      "Phụ tùng & Phụ kiện"
+    ],
+    "Cách chọn mỡ bôi trơn & phụ tùng xe cẩu"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/mo_59c75c79bd1b43adb2743c0d9e4547fc.jpg",
+        "alt": "Thùng mỡ chì bôi trơn xe cần cẩu chuyên dụng EP 20 lít sẵn hàng tại kho VietNhatCorp"
+      },
+      "cau": "Đừng lấy mỡ bò vàng đa dụng quét lên đốt cần — chọn đúng mỡ chì EP (NLGI 2–3, tải hàn ≥ 315 kg) và dự trữ đúng nhóm phụ tùng hay mòn để xe không phải nằm bãi chờ hàng",
+      "so": [
+        [
+          "≥ 315",
+          "kg",
+          "Tải hàn 4 bi cực áp EP chống xước mặt cần"
+        ],
+        [
+          "NLGI",
+          "2 – 3",
+          "Cấp 2 cho ổ bi mâm · Cấp 3 bám mặt đốt cần"
+        ],
+        [
+          "100 – 250",
+          "giờ",
+          "Chu kỳ tra mỡ theo cường độ công trường"
+        ],
+        [
+          "2,8",
+          "triệu/thùng",
+          "Thùng mỡ chì EP 20 lít tham khảo"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Cách chọn mỡ bôi trơn xe cẩu</strong> đúng kỹ thuật bắt đầu từ việc phân biệt rõ <strong>mỡ chì chuyên dụng chịu cực áp EP</strong> (mỡ than chì / mỡ bò chì chứa phụ gia rắn Graphite và MoS₂) với mỡ bò vàng đa dụng bán ở tiệm tạp hóa cơ khí. Phần lớn tình trạng đốt cần ra vào kêu ken két, giật cục (Stick-Slip) hay tróc sạch mỡ sau vài trận mưa trên cẩu XCMG, Sany, Zoomlion đều xuất phát từ việc dùng sai loại mỡ hoặc tra chồng hai loại mỡ khác gốc lên nhau.",
+        "Bên cạnh mỡ bôi trơn, xe cẩu dừng việc giữa công trường thường do thiếu đột xuất một chi tiết hao mòn như mâm quay toa, bơm thủy lực, bộ trích công suất PTO hay xi-lanh thủy lực. Bài viết này chốt gọn cách chọn đúng cấp mỡ NLGI, lịch tra mỡ theo giờ máy và cách tra mã phụ tùng để đặt một lần trúng ngay, giao nhanh tới công trường."
+      ],
+      "ten_hop": "Bài hướng dẫn này dành cho",
+      "hop": [
+        "Chủ xe và đội trưởng kỹ thuật đang vận hành cẩu bánh lốp, cẩu bánh xích, cẩu tháp (XCMG, Sany, Zoomlion) hoặc xe tải gắn cẩu",
+        "Đội bảo trì cầu trục – cổng trục nhà xưởng muốn chọn đúng mỡ chì EP kháng nước, bám mặt đứng",
+        "Đơn vị cần lập danh mục vật tư tiêu hao và phụ tùng dễ mòn dự trữ sẵn trong kho để không bị gián đoạn tiến độ"
+      ],
+      "ten_khong": "Lưu ý giới hạn khi đặt vật tư",
+      "khong": [
+        "Các bộ điều khiển từ xa cẩu rất đa dạng theo từng đời hãng, cần đối chiếu mã model thực tế trước khi đặt chứ không dùng chung đại trà",
+        "Mâm quay toa là kiện thép nặng cần vận chuyển bằng xe tải chuyên dụng, thời gian giao tới tỉnh xa khác với hàng gọn như thùng mỡ 20 lít hay dung dịch AdBlue"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Cách chọn mỡ chì bôi trơn xe cẩu theo cấp NLGI và vị trí làm việc",
+      "doan": "Anh em thợ cẩu hay gọi là <strong>mỡ chì</strong>, <strong>mỡ bò chì</strong> hay <strong>mỡ than chì</strong> vì màu xám đen đặc trưng của phụ gia rắn <strong>Graphite / MoS₂</strong> (không phải chì kim loại). Khi chọn mỡ cho xe cẩu, cần khớp đồng thời 4 chỉ tiêu: chịu cực áp EP (tải hàn 4 bi ≥ 315 kg), điểm nhỏ giọt ≥ 180°C–250°C, độ nhớt dầu gốc 220–460 cSt và đúng cấp độ đặc NLGI theo từng cụm chi tiết:",
+      "ten": "Chọn đúng cấp độ đặc NLGI và chỉ tiêu mỡ bôi trơn cho từng cụm trên xe cẩu",
+      "cot": [
+        "Vị trí cần bôi trơn",
+        "Cấp độ đặc phù hợp",
+        "Yêu cầu kỹ thuật bắt buộc"
+      ],
+      "hang": [
+        [
+          "Ổ bi mâm quay toa, chốt cần, trục puly, khớp nối chân chống",
+          "NLGI 2",
+          "Đủ mềm để bơm nhẹ qua vú mỡ bằng súng bơm áp suất thấp, len sâu vào rãnh bi chịu tải xoay"
+        ],
+        [
+          "Mặt trượt đốt cần (tấm đại tí) nằm ngang và đứng",
+          "NLGI 3 (hoặc dải NLGI 2–3 chuyên dụng)",
+          "Độ bám dính cao, không bị văng bắn khi ra vào cần nhanh và không trôi sạch khi làm việc ngoài trời mưa"
+        ],
+        [
+          "Ray trượt cầu trục, cổng trục nhà xưởng & bản lề góc cần",
+          "NLGI 2–3 có MoS₂ / Graphite",
+          "Chịu cực áp tải nặng, giảm ma sát trượt và dứt hiện tượng rung giật Stick-Slip"
+        ]
+      ],
+      "nguon": "Thông số đối chiếu từ dòng mỡ chì EP chuyên dụng thùng 20 lít (gốc Lithium Complex / Calcium Sulfonate, giá tham khảo 2.800.000đ/thùng) tại VietNhatCorp.",
+      "sau": "Xem bảng thông số đầy đủ và bảng so sánh với mỡ đa dụng tại trang <a href=\"/products/mo-boi-tron-xe-can-cau\" style=\"color:#1a3c6e;font-weight:bold;\">mỡ bôi trơn xe cần cẩu chuyên dụng EP thùng 20 lít</a>."
+    },
+    {
+      "loai": "luoi",
+      "h2": "Chu kỳ tra mỡ bôi trơn xe cẩu theo số giờ vận hành thực tế",
+      "doan": "Thay vì đợi cần kêu mới quét mỡ, đội kỹ thuật nên ấn định lịch bổ sung theo cường độ ca máy mỗi ngày. Với xe cẩu 25–50 tấn, một thùng mỡ chì EP 20 lít thường đáp ứng khoảng 2–4 lần bảo dưỡng toàn bộ xe:",
+      "ten": "Lịch tra mỡ khuyến nghị theo cường độ hoạt động công trường",
+      "cot": [
+        "Cường độ làm việc của cẩu",
+        "Chu kỳ bổ sung mỡ",
+        "Điểm cần kiểm tra kèm theo"
+      ],
+      "hang": [
+        [
+          "Nhẹ (dưới 4 giờ/ngày)",
+          "Mỗi 6 tháng",
+          "Kiểm tra lớp màng mỡ trên mặt trượt đốt cần định kỳ mỗi 3 tháng"
+        ],
+        [
+          "Trung bình (4–8 giờ/ngày)",
+          "Mỗi 3 tháng hoặc mỗi 250 giờ máy",
+          "Bổ sung mỡ ngay sau các đợt mưa lớn kéo dài ngoài công trường"
+        ],
+        [
+          "Nặng (trên 8 giờ/ngày, chạy liên tục)",
+          "Mỗi 1,5 tháng hoặc mỗi 100 giờ máy",
+          "Soi màu mỡ cũ tràn ra ở phớt xem có lẫn cát bụi hay mạt kim loại bất thường không"
+        ]
+      ],
+      "nguon": "Khuyến nghị bảo dưỡng định kỳ vật tư tiêu hao cho xe cẩu bánh lốp, bánh xích và cẩu tự hành tại VietNhatCorp."
+    },
+    {
+      "loai": "anh",
+      "h2": "Vật tư mỡ chì EP và nhóm phụ tùng hao mòn cần biết cách chọn đúng",
+      "doan": "Ngoài thùng mỡ chì 20 lít dùng định kỳ, các đội cẩu chuyên nghiệp thường kiểm soát trước nguồn cung của mâm quay toa, bơm thủy lực, PTO, xi-lanh và rọ nâng người:",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/mo-boi-tron-xe-can-cau-ep-thong-so_6e50e473f3bb450c9143f769f0e418b9.jpg",
+          "alt": "Bảng thông số kỹ thuật mỡ chì bôi trơn xe cần cẩu chuyên dụng EP thùng 20 lít",
+          "h3": "1. Mỡ chì EP chuyên dụng cho cẩu XCMG, Sany, Zoomlion và cầu trục",
+          "doan": "Cấp độ đặc NLGI 2–3, tải hàn 4 bi ≥ 315 kg, dải nhiệt làm việc -20°C đến +150°C, gốc làm đặc Lithium Complex / Calcium Sulfonate kết hợp MoS₂ / Graphite giúp bám chắc đốt cần đứng và kháng nước mưa hiệu quả."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/mo-can-cau_f3805007597646ed8455b2fd0d82d0ce.jpg",
+          "alt": "Quy cách đóng thùng 20 lít mỡ chì bôi trơn xe cần cẩu chuyên dụng EP",
+          "h3": "2. Quy cách thùng 20 lít tiện cất trên kho bãi và xe bảo dưỡng",
+          "doan": "Đóng thùng kín 20 lít giúp đội xe chủ động chia lẻ mang ra công trường, tránh tình trạng lấy từng ống nhỏ tốn kém hoặc mua phải mỡ không rõ gốc làm đặc dọc đường."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/ket-qua-0005-1k-vietnhatcorp_85b8c784ab714553b9760c9bc02ae8c7.jpg",
+          "alt": "Mâm quay toa chính hãng dùng cho các dòng cẩu Tadano, Unic, Soosan, Kanglim, XCMG",
+          "h3": "3. Mâm quay toa (slewing bearing) — chi tiết gây nằm bãi lâu nhất nếu hỏng",
+          "doan": "Tương thích các dòng Tadano, Unic, Soosan, Kanglim, Kobelco, Sany, Zoomlion, XCMG, CSS/Hiab. Khi cần đặt thay, chụp rõ tên hãng cẩu, model/tải trọng và số serial khắc trên vành mâm cũ gửi qua Zalo để kỹ thuật đối chiếu đúng mã trong khoảng 15 phút."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/ro-nang-nguoi-lam-viec-tren-cao__2__c266dc7c7e4142b6be2e53c19f9878f0.jpg",
+          "alt": "Rọ nâng người composite lắp đầu cần xe tải gắn cẩu thi công điện lực và đô thị",
+          "h3": "4. Bơm thủy lực, bộ trích công suất PTO, xi-lanh, AdBlue và rọ nâng người",
+          "doan": "Nhóm phụ kiện – vật tư hay đi kèm theo đơn bảo dưỡng gồm bơm thủy lực Hyva, bộ trích công suất PTO cho xe Isuzu/Hino, xi-lanh thủy lực nhiều quy cách, dung dịch xử lý khí thải AdBlue cho xe Euro 4–5 và rọ nâng người thép/composite."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần kiểm tra đúng cấp mỡ chì EP hay gửi ảnh số serial vành mâm quay toa để tra mã miễn phí trong 15 phút? Nhắn trực tiếp qua Zalo kỹ thuật.",
+      "zalo": "Tra mã mỡ & phụ tùng qua Zalo"
+    },
+    {
+      "loai": "do",
+      "h2": "Bốn sai lầm tốn tiền nhất khi chọn mỡ và đặt phụ tùng xe cẩu",
+      "muc": [
+        "Trộn lẫn mỡ mới với mỡ cũ khác gốc làm đặc (Lithium, Calcium, Polyurea): hai gốc làm đặc xung khắc dễ gây tách dầu, hóa lỏng và mất hẳn màng bôi trơn. Bắt buộc lau sạch lớp mỡ cũ và cát bụi trên mặt đốt cần trước khi đổi loại mỡ.",
+        "Dùng chung một loại mỡ bò vàng phổ thông cho cả ổ bi lẫn mặt trượt đốt cần đứng: mỡ dễ chảy khi phơi nắng và trôi sạch sau mưa, khiến tấm trượt đại tí mòn nhanh và đốt cần giật cục.",
+        "Đặt mua mâm quay toa hoặc bơm thủy lực chỉ bằng tên xe tải mà thiếu hãng cẩu, model cẩu và số serial chi tiết cũ: rất dễ lệch số răng, đường kính vòng lỗ bu-lông khiến phải đổi trả mất nhiều ngày dừng máy.",
+        "Đợi mâm quay kêu lạo xạo hoặc cháy bơm rồi mới tìm hàng: với các đội xe chạy tiến độ gấp, luôn nên dự trữ sẵn mỡ chì EP và lưu trước mã phụ tùng hao mòn của từng chiếc xe trong đội."
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Xem chi tiết mỡ chì EP và các nhóm phụ tùng cẩu tại VietNhatCorp",
+      "link": [
+        [
+          "/collections/phu-tung-phu-kien",
+          "Danh mục chính",
+          "Toàn bộ phụ tùng & phụ kiện xe cẩu, xe chuyên dùng"
+        ],
+        [
+          "/products/mo-boi-tron-xe-can-cau",
+          "Thùng 20 lít · 2,8 triệu",
+          "Mỡ bôi trơn xe cần cẩu chuyên dụng EP (mỡ chì)"
+        ],
+        [
+          "/pages/mam-quay-toa-can-cau",
+          "Kiến thức mâm quay",
+          "Cẩm nang mâm quay toa cần cẩu & cách chọn đúng mã"
+        ],
+        [
+          "/products/mam-quay-toa-cau-tadano-unic-3-5-tan",
+          "Cẩu Nhật 3–5 tấn",
+          "Mâm quay toa cẩu Tadano, Unic 3–5 tấn Shinil Hàn Quốc"
+        ],
+        [
+          "/products/mam-quay-toa-kanglim",
+          "Cẩu Hàn Quốc",
+          "Mâm quay toa cẩu Kanglim chính hãng"
+        ],
+        [
+          "/products/bom-thuy-luc-cho-xe-tai-cau-gan-cau",
+          "Hệ thủy lực",
+          "Bơm thủy lực cho xe tải gắn cẩu"
+        ],
+        [
+          "/products/ro-nang-nguoi-composite",
+          "Phụ kiện đầu cần",
+          "Rổ nâng người Composite gắn đầu cần cẩu"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp khi chọn mỡ chì và đặt phụ tùng xe cẩu",
+      "cau": [
+        [
+          "Mỡ chì bôi cần cẩu khác gì mỡ bò thông thường?",
+          "Mỡ chì thực chất là mỡ cực áp EP có phụ gia rắn Graphite và MoS₂ tạo màu xám đen, chịu tải hàn 4 bi ≥ 315 kg, bám chắc trên mặt trượt đốt cần đứng và kháng nước mưa tốt hơn hẳn mỡ bò vàng đa dụng."
+        ],
+        [
+          "Nên chọn cấp NLGI 2 hay NLGI 3 cho xe cần cẩu?",
+          "NLGI 2 bơm dễ vào ổ bi mâm quay, chốt cần và khớp nối; NLGI 3 bám chắc hơn trên mặt trượt đốt cần ngang – đứng để không văng bắn khi co duỗi. Dòng mỡ chì EP chuyên dụng đáp ứng dải NLGI 2–3 cho đồng bộ cả hai nhóm vị trí này."
+        ],
+        [
+          "Làm sao xác nhận đúng mã mâm quay toa hoặc phụ tùng trước khi đặt?",
+          "Chụp rõ ba thông tin gồm tên hãng cẩu, model/tải trọng và số serial khắc trên vành mâm hoặc vỏ chi tiết cũ gửi qua Zalo 0918 666 480; kỹ thuật viên kiểm tra và xác nhận đúng mã trong khoảng 15 phút."
+        ],
+        [
+          "Có bán lẻ 1 thùng mỡ 20 lít hoặc 1 chi tiết phụ tùng và giao đi tỉnh không?",
+          "Có. VietNhatCorp bán lẻ từng thùng mỡ chì EP 20 lít và từng chi tiết phụ tùng, hỗ trợ gửi hàng toàn quốc qua chành xe hoặc xe tải chuyên dụng đối với hàng nặng như mâm quay toa."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần chọn đúng mỡ chì EP hoặc tra nhanh mã mâm quay toa, bơm thủy lực cho xe đang dừng việc?",
+      "phu": "Gửi ảnh chi tiết cũ và model cẩu qua Zalo 0918 666 480 — kỹ thuật xác nhận mã nhanh và sắp xếp giao hàng tới công trường toàn quốc.",
+      "ngay": "29/12/2026",
+      "tags": "cách chọn mỡ bôi trơn xe cẩu | mỡ chì bôi cần cẩu | mỡ EP NLGI 2 3 | phụ tùng xe cần cẩu | mâm quay toa cẩu | VietNhatCorp"
+    }
+  ]
+}
