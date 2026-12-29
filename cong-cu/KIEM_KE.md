@@ -59,3 +59,11 @@ Giữ tên trang, giữ cụm từ khách đang tìm, bài mới từ 55% số c
 ## 6. Công cụ
 - Hàm dựng bài và bài đã viết của các trang mạnh: `cong-cu/manh/` trên GitHub (`lib.py`, `a1.py` tới `a7.py`).
 - Lịch tự viết mỗi đêm "Viết lại bài vietnhatcorp mỗi đêm" đang tạm ngưng vì máy vắng mặt, tự chạy lại khi máy bật. Nó dùng chung hạn mức Claude của chủ web.
+
+## Chủ web đã quyết, 29/12/2026 12:48 (AI sau làm theo, CHƯA ai làm)
+- Bỏ giá 12 trang mâm quay toa còn 12.000.000: sửa ô giá về 0 trong trang quản trị Haravan. Cao Hà không sửa được giá.
+- XOÁ trang `/products/xe-hyundai-staria-cuu-thuong-thong-so` (không có tìm kiếm, không phải thế mạnh). Không đăng bài đã soạn.
+- HIỆN trang `/products/xe-hut-tro-bay-nhiet-dien-giai-phap-hieu-qua-cho-nha-may-nhiet-dien`, rồi đăng bài đã soạn sẵn trên GitHub.
+- Công ty KHÔNG phải đại lý Isuzu. XOÁ trang `/products/bo-phu-tung-xe-tai-isuzu`. Bỏ chữ "đại lý Isuzu" nếu còn ở trang khác.
+- Lịch tự viết mỗi đêm đã TẮT hẳn (12:53).
+- 13 trang mạnh còn lại (bỏ phụ tùng Isuzu): AI sau viết theo ghi chú trong `06-KIEM-KE-HAI-MAY.md`.

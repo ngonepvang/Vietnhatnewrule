@@ -1,6 +1,9 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 29/12/2026, 12:48. Chủ web quyết 5 việc
+- Đã tắt lịch đêm. Bỏ giá mâm, xoá Staria và phụ tùng Isuzu, hiện xe hút tro bay: CHƯA làm vì hết hạn mức, xem cuối `06-KIEM-KE-HAI-MAY.md`.
+
 ## 29/12/2026, 12:39 tới 13:00. Kiểm kê hai máy để bàn giao
 - Chủ web báo sắp hết hạn mức, yêu cầu rà soát việc đã làm ở máy công ty và máy Megau, lưu vào `G:\My Drive\Claude AGent`.
 - Đã đối chiếu sổ với Haravan và mở 386 trang sản phẩm: đều mã 200. Đã viết 364 sản phẩm và 2 blog. Còn 14 sản phẩm, 109 blog, 67 danh mục, 32 trang tĩnh; 2 sản phẩm soạn xong chờ chủ web.
