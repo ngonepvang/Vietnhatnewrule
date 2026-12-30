@@ -1,6 +1,19 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 09:38 — Hoàn tất 100% nhóm Blog không mạnh: 8 bài Lô Blog 19 (Antigravity)
+- **Yêu cầu:** Hoàn thiện 8 bài Blog không mạnh cuối cùng trước khi chuyển sang 12 bài Blog trang mạnh.
+- **Đã làm (8/8 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
+  1. `/blogs/news/cau-dongyang-ss2036-va-ss2037-8-tan` — sửa Title Admin cũ cắt cụt `"Bảng T"`, tăng 2→4 ảnh thật, đồng bộ tốc độ ra cần `SS2037` `17,8 m / 36s` & đối chiếu tải 22,6 m (`280 / 250 kg`).
+  2. `/blogs/news/cau-dongyang-ss2725lb-12-tan` — tăng 2→4 ảnh thật, bổ sung đối chiếu VIPEC (`12T @ 2 m`) vs hãng (`10T @ 3 m`), đủ 3 xe nền 8×4.
+  3. `/blogs/news/cau-soosan-scs746l-8-tan` — **đóng phần Blog của mục `cho-xu-ly.md`**: xác nhận `8.000 kg @ 2,0 m`, giữ rõ `Dongfeng N270` bán song song `KL270`, 4 ảnh & 8 link SP.
+  4. `/blogs/news/cau-soosan-scs1516s-15-tan` — **đóng dứt điểm lỗi thông số Spec Sheet trong `cho-xu-ly.md`**: sửa chiều cao nâng móc `28,5 m` → `27,5 m` (đầu cần `28,5 m`), áp suất `200` → `220 kgf/cm²`, thùng dầu `200` → `250 lít`, sửa ảnh thiếu `https://`, tăng 2→4 ảnh.
+  5. `/blogs/news/bang-gia-may-xuc-dao-liugong` — chuẩn hoá khung `dung_bai.py`, tăng 1→4 ảnh thật máy xúc LiuGong 922E–975F, giữ nguyên Title & số liệu catalogue PDF.
+  6. `/blogs/news/cach-chon-may-xuc-dao-liugong-theo-co-gau` — chuẩn hoá khung `dung_bai.py`, tăng 1→4 ảnh thật, giữ trọn bảng 7 model 1,0–5,6 m³.
+  7. `/blogs/news/so-sanh-may-xuc-dao-liugong-dong-e-va-f` — chuẩn hoá khung `dung_bai.py`, tăng 2→4 ảnh thật, giữ trọn đối chiếu `952EHD` vs `965F / 975F`.
+  8. `/blogs/news/bao-duong-may-xuc-dao-liugong-dong-co-cummins` — chuẩn hoá khung `dung_bai.py`, tăng 1→4 ảnh thật, giữ trọn bảng dung tích bảo dưỡng 7 model Cummins.
+- **Kiểm tra live:** **8/8 bài HTTP 200**, **8/8 `<title>` khớp chính xác 100%** (sửa trực tiếp 3/3 ô SEO Admin bị ghi đè/cắt cụt), **32/32 ảnh & 47/47 link nội bộ HTTP 200**, `kiem_tra.py repo: ĐẠT`. Tổng lũy kế Blog: **101 xong** · **3 bỏ qua** · **0 bài không mạnh còn lại** · còn đúng **12 bài trang mạnh** (tổng 116).
+
 ## 30/12/2026 09:32 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 17 & 18 — Antigravity)
 - **Yêu cầu:** Tiếp tục chuỗi triển khai toàn bộ bài Blog còn lại.
 - **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
