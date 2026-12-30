@@ -1,0 +1,235 @@
+{
+  "url": "/blogs/news/so-sanh-may-xuc-dao-liugong-dong-e-va-f",
+  "type": "article",
+  "id": "1003294434",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/collections/may-xuc-dao-liugong",
+      "Máy xúc đào LiuGong"
+    ],
+    "So sánh dòng E và dòng F"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-liugong-939e-bua-pha-da-2_7bf8cbbe6a0243d49d4e58c89fe04794.jpg",
+        "alt": "Máy xúc đào LiuGong dòng E đại diện 939E làm việc tại công trình hạ tầng và mỏ vừa"
+      },
+      "cau": "Giữa 952EHD (49,5 tấn · dòng E) và 965F (66 tấn · dòng F), công suất Cummins nhảy gấp đôi từ 280 kW lên 563 kW — đây là ranh giới giữa công trường xây dựng với khai thác mỏ công nghiệp quy mô lớn",
+      "so": [
+        [
+          "280 vs 563",
+          "kW",
+          "Công suất định mức nhảy gấp đôi từ 952EHD sang 965F/975F"
+        ],
+        [
+          "2,6 vs 4,1–5,6",
+          "m³",
+          "Cỡ gầu chuẩn từ đỉnh dòng E lên dòng F khai thác mỏ"
+        ],
+        [
+          "380 vs 540",
+          "L/phút ×2",
+          "Lưu lượng bơm đôi: 2×380 (952EHD) vs 2×510 / 2×540 (dòng F)"
+        ],
+        [
+          "1.898 vs 3.000",
+          "N·m",
+          "Mô-men xoắn Cummins QSM11 (10,8L) so với QSM15 (14,5L)"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>So sánh máy xúc LiuGong dòng E và F</strong> không dừng ở một chữ cái cuối mã: đứng ở điểm giao giữa <strong>952EHD (49,5 tấn)</strong> với <strong>965F (66 tấn) / 975F (81 tấn)</strong>, công suất động cơ Cummins tăng gấp đôi (280 → 563 kW), dung tích bình dầu và thủy lực tăng mạnh, kéo theo sự thay đổi toàn diện về cỡ xe ben đón liệu và phương án vận chuyển tháo lắp.",
+        "Bài viết đặt thẳng thông số catalogue PDF của 952EHD cạnh 965F và 975F, đồng thời nói rõ điểm yếu thật của từng dòng để chủ mỏ tránh mua thừa hoặc thiếu cỡ. Xem thêm <a href=\"/pages/may-xuc-dao-liugong\" style=\"color:#1a3c6e;font-weight:bold;\">cách đọc mã máy xúc đào LiuGong</a> và <a href=\"/blogs/news/bang-gia-may-xuc-dao-liugong\" style=\"color:#1a3c6e;font-weight:bold;\">giá máy xúc đào LiuGong</a>."
+      ],
+      "ten_hop": "Kết luận nhanh chọn dòng E hay dòng F",
+      "hop": [
+        "Chọn dòng E (922E – 952EHD) cho xây dựng hạ tầng, đào hố móng hoặc mỏ đá vừa dùng xe ben 4 chân, cần tốc độ quay toa nhanh (8,5–10,5 v/ph) và chi phí bảo dưỡng gọn",
+        "Chọn dòng F (965F – 975F) cho khai thác mỏ đá/mỏ than sản lượng lớn chạy nhiều ca liên tục, đã có sẵn đoàn xe ben mỏ 35–60 tấn và trạm cấp dầu tại chỗ"
+      ],
+      "ten_khong": "Điểm yếu thật của từng dòng cần cân nhắc trước khi chốt",
+      "khong": [
+        "Điểm yếu dòng E khi đưa vào mỏ lớn: bóc hàng triệu khối đá nổ mìn nạp ben mỏ lớn bằng gầu 2,6 m³ (bơm 2×380 L/phút) khiến xe chờ lâu hơn dòng F và tăng dầu trên mỗi mét khối đá",
+        "Điểm yếu dòng F khi làm công trình ngắn ngày: thân rộng 3.490–4.252 mm, cao tới 4.305 mm và nặng 66–81 tấn khiến mỗi lần dời bãi tốn nhiều chi phí tháo lắp siêu trường; tốc độ quay toa chậm hơn (6,8–7,5 v/ph)"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng so sánh trực diện 952EHD (Dòng E) với 965F và 975F (Dòng F)",
+      "doan": "Đối chiếu 9 chỉ tiêu cốt lõi từ catalogue PDF gốc của ba model cận biên giữa hai dòng E và F:",
+      "ten": "Thông số kỹ thuật LiuGong 952EHD vs 965F vs 975F",
+      "cot": [
+        "Hạng mục",
+        "952EHD (Dòng E)",
+        "965F (Dòng F)",
+        "975F (Dòng F)"
+      ],
+      "hang": [
+        [
+          "Trọng lượng vận hành",
+          "49.500 kg",
+          "66.000 kg",
+          "81.000 kg"
+        ],
+        [
+          "Gầu tiêu chuẩn",
+          "2,6 m³",
+          "4,1 m³",
+          "4,6 – 5,6 m³"
+        ],
+        [
+          "Động cơ Cummins",
+          "QSM11 (10,8 L)",
+          "QSM15 (14,5 L)",
+          "QSM15 77C (14,5 L)"
+        ],
+        [
+          "Công suất định mức",
+          "280 kW (375 hp)",
+          "563 kW (755 hp)",
+          "563 kW"
+        ],
+        [
+          "Mô-men xoắn cực đại",
+          "1.898 N·m",
+          "3.000 N·m",
+          "3.000 N·m"
+        ],
+        [
+          "Lưu lượng bơm chính",
+          "2 × 380 L/phút",
+          "2 × 510 L/phút",
+          "2 × 540 L/phút"
+        ],
+        [
+          "Áp suất xả chính",
+          "34,3 MPa",
+          "35 MPa",
+          "35 MPa"
+        ],
+        [
+          "Lực đào gầu / tay cần (ISO)",
+          "290 / 268 kN",
+          "360 / 310 kN",
+          "384 / 350 kN"
+        ],
+        [
+          "Bình nhiên liệu / Tổng thủy lực",
+          "650 L / 470 L",
+          "965 L / 600 L",
+          "1.100 L / 680 L"
+        ]
+      ],
+      "nguon": "Catalogue kỹ thuật PDF chính hãng LiuGong 952EHD, 965F, 975F."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh đối chiếu thực tế dòng E và dòng F trong khai thác",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-liugong-952ehd-2_2ed6d92718bd46bbaaee8414abc1d5ef.jpg",
+          "alt": "Máy xúc đào LiuGong 952EHD 49,5 tấn đỉnh dòng E dùng động cơ Cummins QSM11",
+          "h3": "1. Dòng E Heavy Duty (933EHD · 952EHD): linh hoạt hơn cho mỏ vừa",
+          "doan": "Hai bản Heavy Duty của dòng E (33,6 tấn và 49,5 tấn) gia cường xích, cần và gầu đá cho mỏ quy mô vừa; khi mỏ phải tách nhiều gương khai thác hoặc cần máy sửa đường thì chạy hai máy dòng E linh hoạt hơn một máy lớn."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-liugong-965f-ngang_6f488b87ce564b72806e74cbe86872cb.jpg",
+          "alt": "Máy xúc đào khai thác mỏ LiuGong 965F 66 tấn gầu 4,1 m3 động cơ QSM15 563 kW",
+          "h3": "2. LiuGong 965F (66 tấn · 4,1 m³): nạp nhanh đoàn ben mỏ 35–60 tấn",
+          "doan": "Dù tốc độ quay toa chậm hơn dòng E, mỗi gầu 4,1 m³ của 965F lớn gấp ~1,6 lần 952EHD giúp giảm số gầu nạp đầy thùng ben mỏ và tiết kiệm một suất tài xế nếu gương mỏ tập trung."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-liugong-975f-2_babb17ea38474a6393bb37b4ff0e4168_grande.jpg",
+          "alt": "Siêu máy xúc đào LiuGong 975F 81 tấn bơm 2x540 L mỗi phút cho mỏ đá nổ mìn",
+          "h3": "3. LiuGong 975F (81 tấn · 4,6–5,6 m³): tối đa sản lượng siêu mỏ",
+          "doan": "Dùng chung dung tích 14,5 L (563 kW, 3.000 N·m) với 965F nhưng 975F nâng khổ xích rộng hơn, bơm 2×540 L/phút và lực đào gầu 384 kN cho các mỏ đá nổ mìn sản lượng cực lớn."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần đối chiếu bài toán đầu tư giữa 952EHD (dòng E) với 965F/975F (dòng F) theo đúng sản lượng mỏ hàng tháng?",
+      "zalo": "So sánh 952EHD và 965F/975F"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem sản phẩm dòng E, dòng F và tài liệu bảo dưỡng – báo giá LiuGong",
+      "link": [
+        [
+          "/products/may-xuc-dao-liugong-952ehd",
+          "Đỉnh dòng E · 49,5T",
+          "Máy xúc đào LiuGong 952EHD"
+        ],
+        [
+          "/products/may-xuc-dao-liugong-965f",
+          "Dòng F · 66T · 4,1 m³",
+          "Máy xúc đào LiuGong 965F"
+        ],
+        [
+          "/products/may-xuc-dao-liugong-975f",
+          "Dòng F · 81T · 4,6–5,6 m³",
+          "Máy xúc đào LiuGong 975F"
+        ],
+        [
+          "/products/may-xuc-dao-liugong-933ehd",
+          "33,6T · EHD",
+          "Máy xúc đào LiuGong 933EHD"
+        ],
+        [
+          "/collections/may-xuc-dao-liugong",
+          "Danh mục chính",
+          "Toàn bộ 7 model máy xúc đào LiuGong"
+        ],
+        [
+          "/pages/may-xuc-dao-liugong",
+          "Cẩm nang đọc mã",
+          "Cách đọc mã máy xúc đào LiuGong"
+        ],
+        [
+          "/blogs/news/bang-gia-may-xuc-dao-liugong",
+          "Cách đọc báo giá",
+          "Giá máy xúc đào LiuGong 22–81 tấn"
+        ],
+        [
+          "/blogs/news/bao-duong-may-xuc-dao-liugong-dong-co-cummins",
+          "Bảo dưỡng Cummins",
+          "Bảng dung tích bảo dưỡng động cơ Cummins & thủy lực"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về máy xúc LiuGong dòng E và F",
+      "cau": [
+        [
+          "Dòng E của LiuGong có mẫu nào chuyên làm mỏ đá không?",
+          "Có hai phiên bản Heavy Duty gia cường là 933EHD (33,6 tấn, gầu 1,6 m³) và 952EHD (49,5 tấn, gầu 2,6 m³) dành riêng cho đất đá nặng và mỏ đá vừa."
+        ],
+        [
+          "LiuGong 965F và 975F khác nhau những điểm nào?",
+          "Cùng dung tích động cơ 14,5 L (563 kW, 3.000 N·m), nhưng 975F dùng bản QSM15 77C kết hợp khung xích rộng hơn, bơm lớn hơn (2×540 vs 2×510 L/phút), trọng lượng 81 tấn và gầu 4,6–5,6 m³."
+        ],
+        [
+          "Tốc độ quay toa của dòng F chậm hơn có làm giảm năng suất khai thác không?",
+          "Không. Mỗi gầu của 965F/975F lớn gần gấp đôi 952EHD (4,1–5,6 m³ so với 2,6 m³), nên sản lượng m³/giờ vượt trội miễn là bố trí góc quay đổ ben mỏ hợp lý."
+        ],
+        [
+          "Nên đầu tư 1 máy 965F hay 2 máy 933EHD cho mỏ đá?",
+          "Gương mỏ tập trung với xe ben mỏ lớn chọn 1 máy 965F để giảm 1 suất tài xế và nạp nhanh; mỏ phải chia nhiều gương khai thác hoặc cần máy cơ động làm đường chọn 2 máy 933EHD linh hoạt hơn."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tư vấn chọn máy xúc đào LiuGong dòng E hay dòng F sát sản lượng và đội xe mỏ thực tế?",
+      "phu": "Thông số đối chiếu trực tiếp từ catalogue PDF gốc · Tư vấn trung thực theo bài toán khai thác · Hỗ trợ phụ tùng toàn quốc",
+      "tags": "so sánh máy xúc LiuGong dòng E và F | LiuGong 952EHD và 965F | máy xúc đào mỏ đá LiuGong 975F",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

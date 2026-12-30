@@ -1,6 +1,21 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 09:32 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 17 & 18 — Antigravity)
+- **Yêu cầu:** Tiếp tục chuỗi triển khai toàn bộ bài Blog còn lại.
+- **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
+  1. `/blogs/news/so-sanh-xe-thu-gom-rac-dien-va-xang-nen-mua-gi-2026` — sửa lỗi `"inox 206"` → `"Inox 201"`, bỏ `"leo dốc 25°"`, gỡ khối CTA lặp đôi & tag nhầm `"xe tải gắn cẩu"`, tăng 2→4 ảnh thật Mingma.
+  2. `/blogs/news/so-sanh-dau-keo-dien-sany-va-xcmg-ex700s` — sửa Title Admin bị cắt cụt `"Nên Chọn Dò"` về đúng 57 ký tự (`PV_DX`), chuẩn hoá bảng đối chiếu 3 đầu kéo điện Sany 425 / MTB 588 / EX700S.
+  3. `/blogs/news/ha-tang-tram-sac-dc-va-doi-pin-xe-tai-dien` — rút gọn Title 72→52 ký tự, hệ thống 3 cấp hạ tầng nạp điện & 4 bước khảo sát bãi xe, 4 ảnh & 6 link SP.
+  4. `/blogs/news/so-sanh-chi-phi-van-hanh-xe-tai-dien-va-xe-dau-diesel` — sửa Title Admin bị cắt cụt `"Bài Toán Hoàn Vố"` về 52 ký tự, làm rõ CAPEX/OPEX, phanh tái tạo >36% & điều kiện nên giữ xe Diesel.
+  5. `/blogs/news/bang-gia-xe-tai-gan-cau-soosan` — đồng bộ `SCS524/525` (`5.300 kg @ 2,0 m` / `10 t·m`, ghi chú Spec Sheet `7.000 kgf`) & `SCS746L` (`8.000 kg @ 2,0 m`), tăng 2→4 ảnh thật & 7 link SP.
+  6. `/blogs/news/cau-soosan-cua-nuoc-nao-co-tot-khong` — sửa URL ảnh thiếu `https://`, tăng 2→4 ảnh, đồng bộ bảng 8 model 3–15 tấn & ghi rõ 4 ưu điểm + 3 giới hạn thực tế.
+  7. `/blogs/news/chon-xe-tai-gan-cau-theo-so-chan-6x2-6x4-8x4` — sửa URL ảnh thiếu `https://`, gỡ khối Soosan lạc đề & chu kỳ bơm mỡ `40–50h`, tăng 2→4 ảnh & 7 link SP.
+  8. `/blogs/news/bieu-do-tai-cau-dongyang` — gỡ tiêu đề H2 trùng lặp, bổ sung 3 ảnh thật Dongyang (1→4 ảnh), giữ trọn bảng tải VIPEC–DY cho cả 6 model `SS1416–SS3506` kèm đối chiếu tài liệu hãng.
+  9. `/blogs/news/bang-gia-xe-cau-5-tan` — sửa Title Admin bị cắt cụt `"SCS524, KS1"`, gỡ 2 chữ `"năm 2027"`, đồng bộ `SCS524/525`, tăng 1→4 ảnh thật & 6 link SP.
+  10. `/blogs/news/bang-gia-xe-tai-gan-cau-kanglim` — gỡ chữ `"VAT"` & sửa URL ảnh thiếu `https://`, tăng 2→4 ảnh, giữ đủ bảng 11 cấu hình `1,85–3,45 tỷ` và 3 cảnh báo trước khi cọc.
+- **Kiểm tra live:** **10/10 bài HTTP 200**, **10/10 `<title>` khớp chính xác 100%** (cập nhật trực tiếp 9/9 ô SEO Admin bị ghi đè/cắt cụt), **34/34 ảnh & 69/69 link nội bộ HTTP 200**, `kiem_tra.py repo: ĐẠT`. Tổng lũy kế Blog: **93 xong** · **3 bỏ qua** · còn **8 bài không mạnh** + **12 bài mạnh** (tổng 116).
+
 ## 30/12/2026 09:24 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 15 & 16 — Antigravity)
 - **Yêu cầu:** Tiếp tục chuỗi triển khai toàn bộ bài Blog còn lại.
 - **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**

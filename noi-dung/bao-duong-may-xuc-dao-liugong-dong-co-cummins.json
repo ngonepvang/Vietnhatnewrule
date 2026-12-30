@@ -1,0 +1,241 @@
+{
+  "url": "/blogs/news/bao-duong-may-xuc-dao-liugong-dong-co-cummins",
+  "type": "article",
+  "id": "1003294435",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/collections/may-xuc-dao-liugong",
+      "Máy xúc đào LiuGong"
+    ],
+    "Bảo dưỡng động cơ Cummins & thủy lực"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://theme.hstatic.net/200000335365/1001128209/14/may-xuc-dao-liugong-dong-co-cummins.jpg?v=161",
+        "alt": "Động cơ Cummins 6 xi-lanh đồng nhất trên dải máy xúc đào LiuGong 922E đến 975F"
+      },
+      "cau": "Máy xúc xuống cấp nhanh ở công trường thường do dùng sai cấp dầu, quên xả nước lọc nhiên liệu hoặc bụi bít két làm mát — bảng dung tích bảo dưỡng gốc cho cả 7 model LiuGong (922E–975F) giúp chuẩn bị đủ lít vật tư mỗi kỳ",
+      "so": [
+        [
+          "4 dòng",
+          "Cummins",
+          "QSB7 (6,7L) · L9PLUST3 (8,9L) · QSM11 (10,8L) · QSM15 (14,5L)"
+        ],
+        [
+          "23 – 52",
+          "lít",
+          "Dung tích dầu động cơ (933EHD là 23 L, 965F/975F là 52 L)"
+        ],
+        [
+          "266 – 680",
+          "lít",
+          "Tổng dung tích hệ thủy lực (áp suất xả 34,3 – 35 MPa)"
+        ],
+        [
+          "4 bước",
+          "đầu ca",
+          "Thăm dầu nước · Xả lọc tách nước · Xịt két mát · Soi rò phớt"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Bảo dưỡng máy xúc đào LiuGong</strong> đúng dung tích và đúng cấp dầu là cách trực tiếp nhất bảo vệ turbo động cơ Cummins và cặp bơm đôi thủy lực áp suất cao (34,3–35 MPa). Cả 7 model từ 922E (22 tấn) đến 975F (81 tấn) đều dùng nền động cơ Cummins 6 xi-lanh, giúp đội máy lớn chuẩn hóa kho lọc theo nhóm rất gọn.",
+        "Tuy nhiên ngay trong cùng nhóm dùng chung mã động cơ (như 922E/925E với 933EHD, hay 965F với 975F), dung tích dầu động cơ, nước làm mát và bình thủy lực vẫn có chênh lệch rõ — tuyệt đối châm theo bảng catalogue và thước thăm thay vì đổ theo thói quen. Xem thêm danh mục <a href=\"/collections/may-xuc-dao-liugong\" style=\"color:#1a3c6e;font-weight:bold;\">máy xúc đào LiuGong</a> và <a href=\"/pages/may-xuc-dao-liugong\" style=\"color:#1a3c6e;font-weight:bold;\">cách đọc mã máy xúc đào LiuGong</a>."
+      ],
+      "ten_hop": "Bốn việc kiểm tra đầu ca trước khi nổ máy xúc LiuGong",
+      "hop": [
+        "Kiểm tra mức dầu động cơ, nước làm mát và mắt thăm bình thủy lực khi máy đỗ trên mặt bằng phẳng",
+        "Xả nước đọng đáy lọc nhiên liệu (lọc tách nước) mỗi sáng để bảo vệ hệ kim phun Cummins khỏi dầu công trường bị đọng ẩm",
+        "Xịt sạch bụi bám mặt két nước và két dầu thủy lực — bắt buộc tại công trường đất đỏ và mỏ đá nổ mìn",
+        "Soi vết ẩm rò rỉ quanh phớt xi-lanh cần, tay gầu, gầu và các đầu cút ống thủy lực áp suất 34,3–35 MPa"
+      ],
+      "ten_khong": "Hai điểm lệch dung tích dễ đổ nhầm trong đội máy hỗn hợp",
+      "khong": [
+        "Nhóm 22–33,6 tấn cùng dùng QSB7 (6,7 L) nhưng dầu động cơ 933EHD ghi 23 L (so với 25 L ở 922E/925E) còn nước làm mát tăng lên 35 L",
+        "Nhóm mỏ lớn cùng dùng QSM15 (14,5 L, 52 L nhớt máy) nhưng nước làm mát 975F cần tới 72 L (nhiều hơn 965F 26,5 L) và tổng dầu thủy lực đạt 680 L"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng dung tích dầu mỡ bảo dưỡng 7 model máy xúc đào LiuGong",
+      "doan": "Trích chuẩn từng con số từ catalogue kỹ thuật PDF gốc (đơn vị: lít):",
+      "ten": "Dung tích nhiên liệu, dầu động cơ, nước làm mát & thủy lực LiuGong 922E–975F",
+      "cot": [
+        "Model",
+        "Động cơ Cummins",
+        "Nhiên liệu",
+        "Dầu động cơ",
+        "Nước mát",
+        "Bình / Tổng thủy lực"
+      ],
+      "hang": [
+        [
+          "922E",
+          "QSB7 (6,7 L)",
+          "400 L",
+          "25 L",
+          "25 L",
+          "128 L / 266 L"
+        ],
+        [
+          "925E",
+          "QSB7 (6,7 L)",
+          "470 L",
+          "25 L",
+          "25 L",
+          "210 L / 330 L"
+        ],
+        [
+          "933EHD",
+          "QSB7 (6,7 L)",
+          "520 L",
+          "23 L",
+          "35 L",
+          "195 L / 360 L"
+        ],
+        [
+          "939E",
+          "L9PLUST3 (8,9 L)",
+          "620 L",
+          "30 L",
+          "37 L",
+          "240 L / 450 L"
+        ],
+        [
+          "952EHD",
+          "QSM11 (10,8 L)",
+          "650 L",
+          "37,8 L",
+          "50 L",
+          "290 L / 470 L"
+        ],
+        [
+          "965F",
+          "QSM15 (14,5 L)",
+          "965 L",
+          "52 L",
+          "45,5 L",
+          "425 L / 600 L"
+        ],
+        [
+          "975F",
+          "QSM15 77C (14,5 L)",
+          "1.100 L",
+          "52 L",
+          "72 L",
+          "360 L / 680 L"
+        ]
+      ],
+      "nguon": "Catalogue kỹ thuật PDF chính hãng LiuGong (922E – 975F). Luôn đối chiếu lại thước thăm dầu và sổ tay vận hành kèm máy."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh các cụm cần kiểm tra định kỳ trên máy xúc đào LiuGong",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-liugong-925e-xuong_a3cebe40d5c5414da472b30e8618d286_grande.jpg",
+          "alt": "Kiểm tra khoang động cơ QSB7 và hệ lọc bảo dưỡng trên máy xúc đào LiuGong 925E",
+          "h3": "1. Nhóm động cơ QSB7 (922E · 925E · 933EHD): giữ sạch lọc tách nước",
+          "doan": "Nhiên liệu lưu trong thùng phuy hoặc bồn công trường rất dễ ngưng tụ hơi ẩm do chênh nhiệt ngày đêm. Xả van đáy lọc tách nước đầu mỗi ca ngăn hỏng đầu béc kim phun và tụt công suất đột ngột."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-liugong-933ehd-2_a954b83fdb454bc089b2c6fd7fe8787a_grande.jpg",
+          "alt": "Kiểm tra xi-lanh thủy lực cần và tay gầu trên máy xúc đào LiuGong 933EHD",
+          "h3": "2. Phân biệt dung tích bình chứa và tổng hệ thống thủy lực",
+          "doan": "Bình chứa thủy lực (128–425 L) là lượng dầu xả thay khi bảo dưỡng két và lọc; còn tổng hệ thống (266–680 L) tính cả lượng dầu nằm trong bơm, van, đường ống và toàn bộ xi-lanh. Khi dầu chuyển màu trắng đục (lẫn nước) hoặc có mạt kim loại ở đáy lọc, phải dừng máy gọi kỹ thuật ngay."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-liugong-975f-3_6a60d36ed162419cb9f2f6b09b57be57_grande.jpg",
+          "alt": "Bảo dưỡng sạch bụi cụm két làm mát và thủy lực 680 lít trên siêu máy xúc LiuGong 975F",
+          "h3": "3. Mỏ đá bụi mịn (952EHD · 965F · 975F): thay dầu sạch bụi và thông két mỗi ca",
+          "doan": "Tại mỏ đá nổ mìn, bụi đá bám dày lên két nước và két dầu thủy lực là nguyên nhân số một gây quá nhiệt, bó turbo và rỗ bơm đôi. Mọi thao tác xả nạp dầu phải che chắn sạch bụi tuyệt đối."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần tra mã lọc động cơ Cummins, lọc thủy lực hoặc tài liệu bảo dưỡng theo đúng số khung máy xúc đào LiuGong?",
+      "zalo": "Tra phụ tùng lọc LiuGong"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem các model máy xúc đào LiuGong và bài hướng dẫn liên quan",
+      "link": [
+        [
+          "/collections/may-xuc-dao-liugong",
+          "Danh mục chính",
+          "Toàn bộ 7 model máy xúc đào LiuGong"
+        ],
+        [
+          "/pages/may-xuc-dao-liugong",
+          "Cẩm nang đọc mã",
+          "Cách đọc mã máy xúc đào LiuGong"
+        ],
+        [
+          "/products/may-xuc-dao-liugong-922e",
+          "QSB7 · 25 L nhớt",
+          "Máy xúc đào LiuGong 922E"
+        ],
+        [
+          "/products/may-xuc-dao-liugong-925e",
+          "QSB7 · 25 L nhớt",
+          "Máy xúc đào LiuGong 925E"
+        ],
+        [
+          "/products/may-xuc-dao-liugong-933ehd",
+          "QSB7 · 23 L nhớt",
+          "Máy xúc đào LiuGong 933EHD"
+        ],
+        [
+          "/products/may-xuc-dao-liugong-965f",
+          "QSM15 · 52 L nhớt",
+          "Máy xúc đào LiuGong 965F"
+        ],
+        [
+          "/products/may-xuc-dao-liugong-975f",
+          "QSM15 77C · 72 L mát",
+          "Máy xúc đào LiuGong 975F"
+        ],
+        [
+          "/blogs/news/so-sanh-may-xuc-dao-liugong-dong-e-va-f",
+          "So dòng E và F",
+          "So sánh máy xúc đào LiuGong dòng E và dòng F"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về bảo dưỡng máy xúc LiuGong",
+      "cau": [
+        [
+          "Bình chứa thủy lực và tổng dung tích thủy lực trong bảng khác nhau ở đâu?",
+          "Bình chứa là lượng dầu trong két (mức cần chuẩn bị khi thay lọc và xả két), còn tổng dung tích tính cả lượng dầu nằm trong bơm đôi, ngăn kéo, đường ống và các xi-lanh cần – tay gầu – gầu."
+        ],
+        [
+          "Vì sao sáng nào cũng nên xả nước đáy lọc nhiên liệu trên máy Cummins?",
+          "Dầu diesel trữ trong thùng phuy hoặc bồn công trường dễ đọng ẩm; nước lọt vào kim phun Cummins làm hỏng nhanh đầu béc và gây tụt công suất máy."
+        ],
+        [
+          "Có dùng chung một loại nhớt động cơ cho cả 922E và 965F được không?",
+          "Chỉ dùng chung khi cấp chất lượng dầu đáp ứng đồng thời khuyến nghị của cả động cơ QSB7 lẫn QSM15 trong sổ tay vận hành hãng; luôn kiểm mã dầu đúng đời máy."
+        ],
+        [
+          "Dấu hiệu nào phải dừng máy gọi thợ kỹ thuật ngay thay vì tự xử lý?",
+          "Dừng máy ngay khi thấy áp suất xả thủy lực tụt bất thường, dầu thủy lực đổi màu trắng đục do lẫn nước hoặc phát hiện mạt kim loại bám đáy cốc lọc."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tài liệu bảo dưỡng chuẩn hãng hoặc tư vấn tra phụ tùng lọc Cummins & thủy lực máy xúc LiuGong?",
+      "phu": "Thông số đối chiếu trực tiếp từ catalogue PDF gốc · Hỗ trợ tra phụ tùng động cơ, lọc & thủy lực toàn quốc",
+      "tags": "bảo dưỡng máy xúc đào LiuGong | động cơ Cummins máy xúc | dung tích dầu thủy lực LiuGong | bảo dưỡng QSB7 QSM15",
+      "ngay": "30/12/2026"
+    }
+  ]
+}
