@@ -1,0 +1,292 @@
+{
+  "breadcrumb": [
+    [
+      "/pages/may-xuc-dien-liugong",
+      "Máy xúc điện LiuGong"
+    ],
+    [
+      "/collections/may-xuc-dien",
+      "Máy xúc lật điện"
+    ],
+    "Máy Xúc Lật Điện LiuGong 856HE-MAX"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-856he-max_bbf07260c1a5464c9cf160c25517405a.jpg",
+        "alt": "Máy Xúc Lật Điện LiuGong 856HE-MAX (Gầu 3,5 m³, Pin LFP 350 kWh)"
+      },
+      "cau": "Xúc lật điện 3,5 m³ hai mô-tơ 160 kW, tích hợp thu hồi năng lượng thông minh và sạc ≤ 75 phút",
+      "so": [
+        [
+          "19.971",
+          "kg",
+          "Trọng lượng vận hành"
+        ],
+        [
+          "350",
+          "kWh",
+          "Pin LFP 580 V · IP67"
+        ],
+        [
+          "160 + 160",
+          "kW",
+          "Mô-tơ chạy + thủy lực"
+        ],
+        [
+          "≤ 75",
+          "phút",
+          "Sạc trụ DC 300 kW"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>LiuGong 856HE-MAX</strong> là phiên bản nâng cấp hiệu suất truyền động và quản lý năng lượng trong họ 856HE, có trọng lượng vận hành 19.971 kg, gầu tiêu chuẩn 3,5 m³, bộ pin LFP 350 kWh (580 V) và hai mô-tơ công suất lớn nhất 160 kW cho truyền động và thủy lực.",
+        "Máy tích hợp hộp số điện chuyển số êm (2 tiến / 1 lùi), hệ thống <strong>thu hồi năng lượng thông minh</strong> tự sạc lại pin khi giảm tốc/hạ tải và quạt điện điều tốc độc lập nhằm kéo dài thời lượng vận hành thực tế trên mỗi lần sạc."
+      ],
+      "hop": [
+        "Bãi vật liệu, trạm trộn và cảng hàng rời chạy nhịp xúc lặp đi lặp lại cần hệ thu hồi năng lượng để giảm kWh tiêu thụ",
+        "Đơn vị có trụ sạc công suất cao 240–300 kW muốn nạp pin 350 kWh gọn trong ≤ 75 phút",
+        "Doanh nghiệp ưu tiên độ êm cabin, sang số điện mượt và chuẩn chống bụi nước IP67 cho toàn bộ dây dẫn, pin"
+      ],
+      "khong": [
+        "Bãi vật liệu nhẹ cần gầu lớn 4,2–5,8 m³ (nên xem LiuGong 860HE hoặc 870HE)",
+        "Mỏ đá nặng cần phiên bản pin 423 kWh và lực đào 187 kN (xem 856HE bản 423 kWh hoặc 870HE)"
+      ]
+    },
+    {
+      "loai": "tim",
+      "h2": "Hai mô-tơ 160 kW, thủy lực biến thiên toàn điện và thu hồi năng lượng tái tạo",
+      "doan": [
+        "Trong một ca xúc lật, máy liên tục phanh đảo chiều và hạ gầu — trên máy dầu năng lượng này mất đi dưới dạng nhiệt phanh. 856HE-MAX thu hồi phần động năng đó nạp ngược về pin 350 kWh, đồng thời giữ chu trình nâng 5,2 giây, đổ 1,5 giây và hạ 2,3 giây (tổng 9,0 giây).",
+        "Tải lật không tải khi máy thẳng đạt 16.400 kg (14.480 kg khi xoay tối đa) và lực xúc gầu 162 kN, đi cùng dây dẫn chuẩn IP67 bảo vệ ổn định trong điều kiện mưa ẩm."
+      ],
+      "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "bang",
+      "h2": "Bảng thông số kỹ thuật chi tiết Máy Xúc Lật Điện LiuGong 856HE-MAX",
+      "ten": "Thông số kỹ thuật Máy Xúc Lật Điện LiuGong 856HE-MAX",
+      "nhom": [
+        [
+          "Thông số vận hành",
+          [
+            [
+              "Trọng lượng vận hành",
+              "19.971 kg"
+            ],
+            [
+              "Dung tích gầu",
+              "3,5 m³"
+            ],
+            [
+              "Tải trọng không tải lúc đổ vật liệu (máy thẳng)",
+              "16.400 kg"
+            ],
+            [
+              "Tải trọng không tải lúc đổ vật liệu (xoay tối đa)",
+              "14.480 kg"
+            ],
+            [
+              "Thời gian nâng",
+              "5,2 s"
+            ],
+            [
+              "Thời gian đổ",
+              "1,5 s"
+            ],
+            [
+              "Thời gian hạ gầu",
+              "2,3 s"
+            ],
+            [
+              "Lực xúc của gầu",
+              "162 kN"
+            ],
+            [
+              "Nguồn dự trữ định mức",
+              "350 kWh"
+            ],
+            [
+              "Cấp bảo vệ",
+              "IP67"
+            ],
+            [
+              "Thương hiệu",
+              "LiuGong"
+            ],
+            [
+              "Cần số tiến/lùi",
+              "2/1"
+            ],
+            [
+              "Kiểu dẫn động",
+              "Di chuyển, sang số"
+            ]
+          ]
+        ],
+        [
+          "Động cơ",
+          [
+            [
+              "Công suất lớn nhất (động cơ truyền động)",
+              "160 kW"
+            ],
+            [
+              "Công suất lớn nhất (động cơ thủy lực)",
+              "160 kW"
+            ]
+          ]
+        ],
+        [
+          "Hệ thống điện",
+          [
+            [
+              "Thời gian sạc (trạm sạc 300kW)",
+              "≤75 phút"
+            ],
+            [
+              "Loại pin",
+              "LFP"
+            ],
+            [
+              "Điện áp định mức",
+              "580 V"
+            ],
+            [
+              "Điện áp hệ thống",
+              "DC24 V"
+            ]
+          ]
+        ]
+      ],
+      "nguon": "Thông số trích từ tài liệu kỹ thuật chính hãng LiuGong; cấu hình thực tế chốt theo hợp đồng và bộ công tác đặt mua."
+    },
+    {
+      "loai": "the",
+      "h2": "Ứng dụng thực tế theo ngành nghề",
+      "the": [
+        [
+          "Trạm trộn bê tông & bãi cát đá",
+          "Hiệu suất thu hồi năng lượng phát huy rõ nhất trong chu kỳ tiến – lùi ngắn lặp lại liên tục."
+        ],
+        [
+          "Nhà máy xi măng & vật liệu rời",
+          "Hoạt động sạch sẽ trong kho liệu kín, quạt làm mát điện tử điều khiển độc lập theo nhiệt độ."
+        ],
+        [
+          "Cảng nội địa & kho nông sản",
+          "Tổng chu trình 9,0 giây tăng số lượt xe nạp trong ca, giảm tiếng ồn cho lái máy."
+        ],
+        [
+          "Khu công nghiệp vận hành 2 ca",
+          "Sạc nhanh ≤ 75 phút trên trụ 300 kW giúp tận dụng trọn vẹn thời gian nghỉ giao ca."
+        ]
+      ]
+    },
+    {
+      "loai": "so",
+      "h2": "Bốn câu hỏi tự kiểm tra trước khi chốt cấu hình",
+      "cau": [
+        "Trạm biến áp của bạn có đủ công suất cấp cho trụ sạc nhanh 240–300 kW không?",
+        "Bạn ưu tiên cỡ gầu 3,5 m³ (856HE-MAX) hay cỡ gầu 4,2–5,2 m³ (860HE)?",
+        "Đặc thù bãi có chu kỳ chạy ngắn, phanh đảo chiều liên tục (phát huy mạnh hệ thu hồi năng lượng) không?",
+        "Lực xúc 162 kN đã đáp ứng vật liệu tại bãi (cát, đá mi, than, clinker) chưa?"
+      ]
+    },
+    {
+      "loai": "do",
+      "h2": "Giới hạn vận hành cần lưu ý",
+      "muc": [
+        "Mốc sạc nhanh ≤ 75 phút theo thông số hãng đạt được khi phối hợp trạm sạc công suất 300 kW.",
+        "Cấu hình gầu tiêu chuẩn 3,5 m³; với vật liệu nhẹ thể tích lớn cần đặt loại gầu dung tích riêng."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần nhận báo giá Máy Xúc Lật Điện LiuGong 856HE-MAX kèm gói trụ sạc và bảng tính TCO theo giờ chạy thực tế?",
+      "zalo": "Nhận báo giá & bảng tính TCO qua Zalo"
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về Máy Xúc Lật Điện LiuGong 856HE-MAX",
+      "cau": [
+        [
+          "Máy xúc lật điện LiuGong 856HE-MAX giá bao nhiêu?",
+          "Giá bán để Liên hệ theo cấu hình gầu và công suất trụ sạc đi kèm. Gọi 0918 666 480 để nhận báo giá."
+        ],
+        [
+          "Điểm khác biệt chính của 856HE-MAX là gì?",
+          "856HE-MAX kết hợp hộp số điện êm, hệ thủy lực biến thiên toàn điện, hệ thống thu hồi năng lượng sạc ngược về pin và hai mô-tơ 160 kW + 160 kW."
+        ],
+        [
+          "Thời gian sạc của 856HE-MAX mất bao lâu?",
+          "Với trạm sạc nhanh 300 kW, pin LFP 350 kWh của máy sạc trong khoảng ≤ 75 phút."
+        ],
+        [
+          "Chu trình nâng – đổ – hạ của 856HE-MAX là bao nhiêu giây?",
+          "Thời gian nâng 5,2 giây, thời gian đổ 1,5 giây và thời gian hạ gầu 2,3 giây (tổng 9,0 giây)."
+        ],
+        [
+          "Hệ thống điện và pin 856HE-MAX có chống nước tốt không?",
+          "Toàn bộ bộ pin LFP 580 V và dây dẫn điện áp cao đạt cấp bảo vệ IP67."
+        ],
+        [
+          "Nên chọn 856HE-MAX hay 860HE?",
+          "Chọn 856HE-MAX khi bãi cần gầu 3,5 m³; chọn 860HE khi cần tải trọng định mức 6 tấn, gầu lớn 4,2–5,2 m³ và chiều cao đổ 3,34 m."
+        ]
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Tài liệu liên quan và cấu hình cùng phân khúc",
+      "link": [
+        [
+          "/pages/may-xuc-dien-liugong",
+          "Chuyên trang trụ cột",
+          "Máy xúc điện LiuGong là gì? Phân loại 17 dòng xúc đào & xúc lật điện"
+        ],
+        [
+          "/collections/may-xuc-dien",
+          "Danh mục sản phẩm",
+          "Toàn bộ danh mục máy xúc điện tại VietNhatCorp"
+        ],
+        [
+          "/blogs/news/so-sanh-may-xuc-dien-pin-lfp-va-dien-3-pha",
+          "So sánh kỹ thuật",
+          "So sánh máy xúc điện bản pin LFP và bản điện 3 pha cắm lưới"
+        ],
+        [
+          "/blogs/news/bai-toan-hoan-von-may-xuc-lat-dien-860he-va-862h",
+          "Phân tích TCO",
+          "Bài toán hoàn vốn xúc lật điện 860HE so với xúc lật dầu"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-856he",
+          "Cùng dải 3,5 m³, có bản 423 kWh",
+          "Máy xúc lật điện LiuGong 856HE"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-860he",
+          "Nâng lên 6 tấn, gầu 4,2 m³",
+          "Máy xúc lật điện LiuGong 860HE"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Nhận báo giá Máy Xúc Lật Điện LiuGong 856HE-MAX và tư vấn hạ tầng sạc từ VietNhatCorp",
+      "phu": "Giá bán theo cấu hình gầu, dung lượng pin và trụ sạc DC — hỗ trợ khảo sát lưới điện 3 pha và tính toán TCO miễn phí",
+      "ly_do": [
+        "Cung cấp máy xúc điện LiuGong chính hãng, hồ sơ CO/CQ và bảo hành tiêu chuẩn hãng",
+        "Tư vấn ghép đúng bản pin LFP hay điện 3 pha 380V/690V và công suất trụ sạc DC",
+        "Bàn giao kỹ thuật, đào tạo thợ vận hành và cung cấp phụ tùng chuẩn theo số khung máy toàn quốc"
+      ],
+      "tags": "máy xúc lật điện liugong 856he-max | xúc lật điện 350 kwh | xúc lật điện gầu 3.5 m3",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

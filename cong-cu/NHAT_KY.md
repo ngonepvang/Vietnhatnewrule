@@ -1,6 +1,19 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 16:50 — Xây dựng & xuất bản trọn bộ cụm Máy Xúc Điện LiuGong (22 URL mới — Phương án 3, Antigravity)
+- **Yêu cầu:** Nghiên cứu và triển khai trọn bộ Phương án 3 cho cụm Máy xúc điện LiuGong trên `vietnhatcorp.net` từ `D:\ECOAUTO` và thông số hãng; bỏ hoàn toàn thương hiệu/thông tin ECO AUTO, giá bán để `"Liên hệ"`, ẩn danh khách hàng trong bảng TCO (`Cảng Sơn Tây` → bài toán mẫu cảng bốc xếp hàng rời), giữ mốc hoàn vốn `~6 tháng`.
+- **Đã tạo mới & xuất bản 22 URL chuẩn SEO (giá `0đ` = Liên hệ, `inventory_management: null`, tác giả Blog `Cao Hà`, `tags: ""`, 0 cảnh báo `van-phong`):**
+  - **1 Collection:** `/collections/may-xuc-dien` (`id=1004923781`, gắn đủ 17 model điện LiuGong + `may-xuc-dao-dien-xcmg-xe215ev` = 18 SP).
+  - **1 Pillar Page:** `/pages/may-xuc-dien-liugong` (`id=1004561597`, `2.669 từ`, bảng so sánh 12 tiêu chí máy điện vs máy dầu, bảng phân dải 17 model, khối thẻ sản phẩm `H4.17` `72×54px` đủ 17 mẫu, 19/19 ảnh độc lập).
+  - **17 trang Product (9 xúc đào/gắp liệu điện + 8 xúc lật điện):** `9018FE`, `9027FE`, `906FE`, `922FE bản pin`, `922FE điện 3 pha`, `924FE`, `939FE điện 3 pha`, `953FEMH`, `960FE`, `820TE`, `838TE`, `848TE`, `856HE`, `856HE-MAX`, `860HE`, `870HE`, `8110TE` — xử lý và upload **38 ảnh chuẩn 4:3 (`1200×900`)** sạch logo lên CDN Haravan, đã hiệu đính chéo lỗi nguồn (`838TE` 120 kW & trụ sạc 160 kW; `860HE` thùng dầu thủy lực 230 L & tùy chọn pin 350/423 kWh; ghi rõ chênh lệch trọng lượng bản catalogue cho `820TE`, `860HE`, `9027FE`).
+  - **3 bài Blog chuyên sâu (mỗi bài 4 ảnh CDN độc lập & 5–11 link `/products/...`):**
+    1. `/blogs/news/so-sanh-may-xuc-dien-pin-lfp-va-dien-3-pha` (`1.492 từ`)
+    2. `/blogs/news/bai-toan-hoan-von-may-xuc-lat-dien-860he-va-862h` (`1.824 từ` — ẩn danh cảng hàng rời, giữ mốc hoàn vốn ~6 tháng, `42 kWh/h` vs `20 L/h`, giảm `81,3%` năng lượng & `33,5%` bảo dưỡng)
+    3. `/blogs/news/cach-chon-may-xuc-dien-theo-co-gau-va-tram-sac` (`1.617 từ` — ma trận cỡ gầu & công suất trụ sạc DC `20–360 kW`)
+- **Liên kết nội bộ 2 chiều & SEO Title Admin:** Đã chèn liên kết trỏ sang cụm mới từ `/pages/xe-tai-dien`, `/pages/may-xuc-dao-liugong` và `/collections/xe-tai-dien-viet-nam`; cập nhật trực tiếp 22/22 ô SEO Title & Meta Description trong Haravan Admin qua Playwright.
+- **Kiểm tra live & đồng bộ:** **22/22 URL HTTP 200**, **22/22 `<title>` khớp chính xác 100%**, **0/22 chữ cấm** (`ECO AUTO` / `Cảng Sơn Tây` / `VAT`), **38/38 ảnh CDN & 32/32 link nội bộ HTTP 200**, `kiem_tra.py repo: ĐẠT` (`629 URL`, `622 từ khoá chính`), đã đồng bộ Drive `G:\My Drive\Claude AGent`, push Git `ban-ngay-21` và gửi lại Sitemap lên GSC.
+
 ## 30/12/2026 11:20 — Hoàn tất 100% mảng Collections (63/63) & Pages (33/33) trên vietnhatcorp.net (Antigravity)
 - **Yêu cầu:** Chuẩn hóa, xuất bản, cập nhật SEO Title Haravan Admin và nghiệm thu toàn bộ 63 Collections đang hoạt động cùng 33 Pages (sao lưu bản cũ đầy đủ tại `C:\Users\ADMIN\HaravanBackup`).
 - **Đã làm mảng Collections (63/63 danh mục hoạt động — 5 danh mục hệ thống/theme `frontpage`, `onsale`, `hot-products`, `san-pham-moi-nhat`, `cac-xe-khac` giữ nguyên theo quy tắc):**

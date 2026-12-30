@@ -1,0 +1,438 @@
+{
+  "breadcrumb": [
+    [
+      "/pages/may-xuc-dien-liugong",
+      "Máy xúc điện LiuGong"
+    ],
+    [
+      "/collections/may-xuc-dien",
+      "Máy xúc đào điện"
+    ],
+    "Máy Xúc Đào Điện LiuGong 922FE Điện 3 Pha"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-922fe-3-pha_a61d0bd500a24fdcb7933f6d5e0ef658.jpg",
+        "alt": "Máy Xúc Đào Điện LiuGong 922FE Điện 3 Pha (24 Tấn, 115 kW)"
+      },
+      "cau": "Máy xúc đào cắm điện 3 pha 380V hạng 24 tấn, chạy liên tục nhiều ca không cần dừng sạc pin",
+      "so": [
+        [
+          "24.100",
+          "kg",
+          "Trọng lượng vận hành"
+        ],
+        [
+          "115",
+          "kW",
+          "Động cơ IPMSM 380V"
+        ],
+        [
+          "≤ 50",
+          "m",
+          "Phạm vi làm việc cáp"
+        ],
+        [
+          "153",
+          "kN",
+          "Lực đào gầu (gầu 1,0 m³)"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>LiuGong 922FE điện 3 pha</strong> là biến thể cấp nguồn trực tiếp qua cáp 3 pha 380 V ±10% của dòng máy xúc đào điện 24 tấn, dùng động cơ IPMSM công suất định mức 115 kW, gầu tiêu chuẩn 1,0 m³ và lưu lượng bơm chính 2 × 224 L/phút.",
+        "Nhờ loại bỏ khối pin lưu trữ đắt tiền và nhận điện trực tiếp từ lưới 3 pha công nghiệp qua cuộn cáp 35 m / 45 m (tháp cáp cao 4,5 m), 922FE điện 3 pha có chi phí đầu tư nhẹ hơn đáng kể so với bản pin và vận hành xuyên suốt 2–3 ca mỗi ngày không tốn thời gian chờ sạc."
+      ],
+      "hop": [
+        "Trạm nghiền đá, mỏ vật liệu, bãi than, nhà máy xi măng và xưởng thép có vị trí xúc cố định trong phạm vi ≤ 50 m",
+        "Doanh nghiệp chạy 2–3 ca liên tục cần tối đa hóa số giờ máy/ngày mà không dừng sạc pin",
+        "Đơn vị đã có sẵn tủ điện công nghiệp 3 pha 380 V và muốn mức đầu tư ban đầu thấp hơn bản pin LFP"
+      ],
+      "khong": [
+        "Công trình phải di chuyển máy xa hơn 50 m liên tục trên mặt bằng rộng (nên chọn LiuGong 922FE bản pin 423 kWh)",
+        "Bãi thi công chưa có nguồn điện 3 pha 380 V ổn định hoặc cáp điện dễ bị xe tải hạng nặng cán qua nếu không treo tháp cáp"
+      ]
+    },
+    {
+      "loai": "tim",
+      "h2": "Cấp điện 3 pha 380V qua tháp cáp 4,5 m — chạy 24/24 không hao mòn pin",
+      "doan": [
+        "Thay vì quản lý chu kỳ sạc và khấu hao pin sau nhiều năm, 922FE điện 3 pha lấy điện trực tiếp từ lưới 380 V ±10% VAC qua cáp tiết diện khuyến nghị ≥ 50 mm² (cuộn cáp 35 m hoặc 45 m, bố trí cáp gần thấp hoặc dưới gầm kèm tháp cáp 4,5 m).",
+        "So với bản pin, bán kính quay đuôi thu gọn còn 2.970 mm (so với 3.130 mm), chiều dài vận chuyển gọn 9.750 mm và vẫn giữ nguyên lực kéo 220 kN, lực đào gầu 153 kN, tầm với 9.890 mm cùng độ sâu đào 6.700 mm."
+      ],
+      "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh kỹ thuật và phạm vi làm việc 922FE điện 3 pha",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-922fe-3-pha-2_bb875b1266e04ddaa500b21af6a6a1eb.jpg",
+          "alt": "Biểu đồ phạm vi làm việc LiuGong 922FE điện 3 pha",
+          "h3": "Biểu đồ phạm vi làm việc LiuGong 922FE điện 3 pha",
+          "doan": [
+            "Cần 5.710 mm và tay cần 2.915 mm giữ trọn tầm với 9.890 mm, độ sâu đào 6.700 mm và chiều cao đổ tải 7.020 mm tương đương bản pin và bản dầu 922E."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-922fe-3-pha-3_005ccbd6cc9249e9a63e688c8a07d617.jpg",
+          "alt": "Bản vẽ kích thước tổng thể LiuGong 922FE điện 3 pha",
+          "h3": "Bản vẽ kích thước tổng thể LiuGong 922FE điện 3 pha",
+          "doan": [
+            "Thiết kế thân trên gọn 2.760 mm và bán kính quay đuôi chỉ 2.970 mm giúp máy xoay trở linh hoạt tại đầu phễu nghiền đá hoặc bãi liệu hẹp."
+          ]
+        }
+      ]
+    },
+    {
+      "loai": "bang",
+      "h2": "Bảng thông số kỹ thuật chi tiết Máy Xúc Đào Điện LiuGong 922FE Điện 3 Pha",
+      "ten": "Thông số kỹ thuật Máy Xúc Đào Điện LiuGong 922FE Điện 3 Pha",
+      "nhom": [
+        [
+          "Thông số vận hành",
+          [
+            [
+              "Trọng lượng vận hành",
+              "24.100 kg"
+            ],
+            [
+              "Dung tích gầu tiêu chuẩn",
+              "1,0 m³"
+            ],
+            [
+              "Tốc độ di chuyển tối đa",
+              "5,7 km/h"
+            ],
+            [
+              "Tốc độ quay toa",
+              "10,5 vòng/phút"
+            ],
+            [
+              "Lực kéo",
+              "220 kN"
+            ],
+            [
+              "Lực đào gầu (ISO)",
+              "153 kN"
+            ],
+            [
+              "Lực đào tay cần (ISO)",
+              "105 kN"
+            ]
+          ]
+        ],
+        [
+          "Hệ thống điện",
+          [
+            [
+              "Loại động cơ",
+              "IPMSM"
+            ],
+            [
+              "Công suất định mức",
+              "115 kW"
+            ],
+            [
+              "Điện áp đầu vào làm việc",
+              "380 V ±10% VAC"
+            ],
+            [
+              "Phạm vi làm việc khuyến nghị",
+              "≤ 50 m"
+            ],
+            [
+              "Đường kính cáp khuyến nghị",
+              "≥ 50 mm²"
+            ],
+            [
+              "Chiều dài cáp cuộn",
+              "35m / 45 m"
+            ],
+            [
+              "Phương thức cấp cáp",
+              "Cáp gần thấp / gần dưới gầm"
+            ],
+            [
+              "Chiều cao tháp cáp",
+              "4,5m"
+            ]
+          ]
+        ],
+        [
+          "Hệ thống gầm",
+          [
+            [
+              "Số tấm xích mỗi bên",
+              "49"
+            ],
+            [
+              "Số con lăn dưới mỗi bên",
+              "8"
+            ],
+            [
+              "Số con lăn trên mỗi bên",
+              "2"
+            ]
+          ]
+        ],
+        [
+          "Kích thước",
+          [
+            [
+              "A. Chiều dài vận chuyển",
+              "9.750 mm"
+            ],
+            [
+              "B. Chiều cao vận chuyển",
+              "3.050 mm"
+            ],
+            [
+              "C. Khoảng cách hai dải xích",
+              "2.390 mm"
+            ],
+            [
+              "D. Chiều rộng gầm",
+              "2.990 mm"
+            ],
+            [
+              "E. Khoảng cách tâm con lăn",
+              "3.650 mm"
+            ],
+            [
+              "F. Chiều dài dải xích",
+              "4.440 mm"
+            ],
+            [
+              "G. Chiều rộng phần thân trên",
+              "2.760 mm"
+            ],
+            [
+              "H. Bán kính quay đuôi",
+              "2.970 mm"
+            ],
+            [
+              "I. Khoảng sáng gầm đối trọng",
+              "1.040 mm"
+            ],
+            [
+              "J. Chiều cao tổng thể cabin",
+              "2.980 mm"
+            ],
+            [
+              "K. Khoảng sáng gầm nhỏ nhất",
+              "470 mm"
+            ]
+          ]
+        ],
+        [
+          "Phạm vi làm việc",
+          [
+            [
+              "Chiều dài cần",
+              "5.710 mm"
+            ],
+            [
+              "Chiều dài tay cần",
+              "2.915 mm"
+            ],
+            [
+              "A. Tầm với đào tối đa",
+              "9.890 mm"
+            ],
+            [
+              "B. Tầm với đào tối đa trên mặt đất",
+              "9.720 mm"
+            ],
+            [
+              "C. Độ sâu đào lớn nhất",
+              "6.700 mm"
+            ],
+            [
+              "D. Độ sâu đào tối đa, mức 2,44 m",
+              "6.540 mm"
+            ],
+            [
+              "E. Độ sâu đào thẳng đứng tối đa",
+              "5.140 mm"
+            ],
+            [
+              "F. Chiều cao cắt tối đa",
+              "9.750 mm"
+            ],
+            [
+              "G. Chiều cao đổ tải tối đa",
+              "7.030 mm"
+            ],
+            [
+              "H. Bán kính quay trước nhỏ nhất",
+              "3.155 mm"
+            ]
+          ]
+        ],
+        [
+          "Hệ thống thủy lực",
+          [
+            [
+              "Tổng lưu lượng bơm chính",
+              "2 x 224 L/phút"
+            ],
+            [
+              "Áp suất xả (chính)",
+              "34,3 MPa"
+            ],
+            [
+              "Áp suất xả (tăng áp)",
+              "37,3 MPa"
+            ]
+          ]
+        ],
+        [
+          "Dung tích bảo dưỡng",
+          [
+            [
+              "Hệ thống làm mát",
+              "25 L"
+            ],
+            [
+              "Thùng dầu thủy lực",
+              "112 L"
+            ],
+            [
+              "Tổng dung tích hệ thống thủy lực",
+              "220 L"
+            ]
+          ]
+        ]
+      ],
+      "nguon": "Thông số trích từ tài liệu kỹ thuật chính hãng LiuGong; cấu hình thực tế chốt theo hợp đồng và bộ công tác đặt mua."
+    },
+    {
+      "loai": "the",
+      "h2": "Ứng dụng thực tế theo ngành nghề",
+      "the": [
+        [
+          "Trạm nghiền đá & sàng tuyển",
+          "Cấp đá liên tục vào phễu hàm nghiền 16–20 giờ/ngày với tiền điện rẻ hơn rất nhiều so với dầu diesel."
+        ],
+        [
+          "Bãi than & nhà máy nhiệt điện",
+          "Xúc và vun đống than gần khu vực băng tải cố định có sẵn nguồn 3 pha 380 V."
+        ],
+        [
+          "Nhà máy thép & bãi phế liệu",
+          "Gắn gầu đào hoặc bộ công tác gắp phế liệu trong khu xưởng cố định không phát thải."
+        ],
+        [
+          "Cảng nội địa & bãi cát đá",
+          "Hoạt động ổn định tại cầu cảng bốc dỡ xà lan lên băng tải hoặc xe ben ra vào theo tuyến cố định."
+        ]
+      ]
+    },
+    {
+      "loai": "so",
+      "h2": "Bốn câu hỏi tự kiểm tra trước khi chốt cấu hình",
+      "cau": [
+        "Điểm đặt tủ điện 3 pha 380 V tới tâm vị trí đào có nằm trong bán kính ≤ 50 m không?",
+        "Lưới điện 3 pha tại bãi có chịu tải khởi động và vận hành liên tục cho động cơ 115 kW (dây cáp ≥ 50 mm²) không?",
+        "Mặt bằng có bố trí được hành lang dây cáp hoặc tháp treo cáp cao 4,5 m tránh xe ben cán qua không?",
+        "Nhu cầu gầu 1,0 m³ đã khớp năng suất dây chuyền hay cần lên máy lớn hơn (LiuGong 939FE 3 pha gầu 2,0 m³)?"
+      ]
+    },
+    {
+      "loai": "do",
+      "h2": "Giới hạn vận hành cần lưu ý",
+      "muc": [
+        "Phạm vi di chuyển bị giới hạn bởi chiều dài cáp cuộn 35 m / 45 m (khuyến nghị ≤ 50 m tính từ tủ cấp nguồn).",
+        "Khi di chuyển máy giữa các khu vực xa không có lưới 380 V cần xe sàn thấp hoặc máy phát điện công suất phù hợp."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần nhận báo giá Máy Xúc Đào Điện LiuGong 922FE Điện 3 Pha kèm gói trụ sạc và bảng tính TCO theo giờ chạy thực tế?",
+      "zalo": "Nhận báo giá & bảng tính TCO qua Zalo"
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về Máy Xúc Đào Điện LiuGong 922FE Điện 3 Pha",
+      "cau": [
+        [
+          "Máy xúc đào điện LiuGong 922FE điện 3 pha giá bao nhiêu?",
+          "Giá bán để Liên hệ theo cấu hình cuộn cáp (35 m hay 45 m), tháp cáp và bộ công tác đi kèm. Liên hệ 0918 666 480 để nhận báo giá chi tiết."
+        ],
+        [
+          "922FE điện 3 pha cần nguồn điện và tiết diện cáp bao nhiêu?",
+          "Máy sử dụng lưới 3 pha 380 V ±10% VAC cho động cơ 115 kW, đường kính/tiết diện cáp khuyến nghị ≥ 50 mm², chiều dài cáp cuộn 35 m hoặc 45 m."
+        ],
+        [
+          "Bản 922FE điện 3 pha khác gì bản 922FE chạy pin?",
+          "Bản 3 pha không mang pin 423 kWh nên không phải dừng sạc, đầu tư ban đầu nhẹ hơn và đuôi máy gọn hơn (bán kính quay đuôi 2.970 mm so với 3.130 mm), đổi lại phạm vi di chuyển giới hạn ≤ 50 m."
+        ],
+        [
+          "Sức đào của bản điện 3 pha có bằng bản pin không?",
+          "Giống nhau: cùng trọng lượng 24.100 kg, công suất 115 kW, gầu 1,0 m³, lực đào gầu 153 kN, lực tay cần 105 kN và lực kéo 220 kN."
+        ],
+        [
+          "Làm sao để dây cáp 3 pha không bị xe ben cán hỏng tại bãi?",
+          "LiuGong trang bị phương án tháp cáp cao 4,5 m hoặc cấp cáp phía gầm kèm tủ bảo vệ điện, kết hợp phân luồng đường chạy xe ben tách khỏi hướng cấp cáp."
+        ],
+        [
+          "922FE điện 3 pha có thể chạy liên tục 2–3 ca mỗi ngày không?",
+          "Có. Động cơ IPMSM làm mát bằng chất lỏng và cấp nguồn lưới trực tiếp cho phép máy vận hành liên tục nhiều ca chỉ dừng kiểm tra bảo dưỡng định kỳ."
+        ]
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Tài liệu liên quan và cấu hình cùng phân khúc",
+      "link": [
+        [
+          "/pages/may-xuc-dien-liugong",
+          "Chuyên trang trụ cột",
+          "Máy xúc điện LiuGong là gì? Phân loại 17 dòng xúc đào & xúc lật điện"
+        ],
+        [
+          "/collections/may-xuc-dien",
+          "Danh mục sản phẩm",
+          "Toàn bộ danh mục máy xúc điện tại VietNhatCorp"
+        ],
+        [
+          "/blogs/news/so-sanh-may-xuc-dien-pin-lfp-va-dien-3-pha",
+          "So sánh kỹ thuật",
+          "So sánh máy xúc điện bản pin LFP và bản điện 3 pha cắm lưới"
+        ],
+        [
+          "/blogs/news/bai-toan-hoan-von-may-xuc-lat-dien-860he-va-862h",
+          "Phân tích TCO",
+          "Bài toán hoàn vốn xúc lật điện 860HE so với xúc lật dầu"
+        ],
+        [
+          "/products/may-xuc-dao-dien-liugong-922fe-pin",
+          "Cùng cỡ 24T, chạy pin cơ động",
+          "Máy xúc đào điện LiuGong 922FE bản pin (423 kWh)"
+        ],
+        [
+          "/products/may-xuc-dao-dien-liugong-939fe-3-pha",
+          "Cỡ mỏ 41,5 tấn, 3 pha",
+          "Máy xúc đào điện LiuGong 939FE điện 3 pha (250 kW)"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Nhận báo giá Máy Xúc Đào Điện LiuGong 922FE Điện 3 Pha và tư vấn hạ tầng sạc từ VietNhatCorp",
+      "phu": "Giá bán theo cấu hình gầu, dung lượng pin và trụ sạc DC — hỗ trợ khảo sát lưới điện 3 pha và tính toán TCO miễn phí",
+      "ly_do": [
+        "Cung cấp máy xúc điện LiuGong chính hãng, hồ sơ CO/CQ và bảo hành tiêu chuẩn hãng",
+        "Tư vấn ghép đúng bản pin LFP hay điện 3 pha 380V/690V và công suất trụ sạc DC",
+        "Bàn giao kỹ thuật, đào tạo thợ vận hành và cung cấp phụ tùng chuẩn theo số khung máy toàn quốc"
+      ],
+      "tags": "máy xúc đào điện liugong 922fe 3 pha | máy xúc cắm điện 380v | máy xúc điện 24 tấn",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

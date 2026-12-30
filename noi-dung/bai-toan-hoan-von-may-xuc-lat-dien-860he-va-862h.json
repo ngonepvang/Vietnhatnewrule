@@ -1,0 +1,307 @@
+{
+  "breadcrumb": [
+    [
+      "/pages/may-xuc-dien-liugong",
+      "Máy xúc điện LiuGong"
+    ],
+    [
+      "/collections/may-xuc-dien",
+      "Máy xúc điện"
+    ],
+    "Bài toán hoàn vốn xúc lật điện 860HE"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-860he_a963a88f25e94c809ecc217fc2f54a0c.jpg",
+        "alt": "Máy xúc lật điện LiuGong 860HE bốc xếp vật liệu rời tại bãi"
+      },
+      "cau": "Cường độ 3.600 giờ/năm: xúc lật điện 860HE giảm 81,3% tiền năng lượng và hoàn vốn chênh lệch sau khoảng 6 tháng",
+      "so": [
+        [
+          "-81,3",
+          "%",
+          "Chi phí năng lượng/giờ"
+        ],
+        [
+          "~6,0",
+          "tháng",
+          "Hoàn vốn chênh lệch đầu tư"
+        ],
+        [
+          "+34,7",
+          "%",
+          "Năng suất xúc (tấn/giờ)"
+        ],
+        [
+          ">11",
+          "tỷ đ",
+          "Tiết kiệm TCO 25.000 giờ"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "Rào cản lớn nhất khiến các chủ cảng hàng rời, bãi than và nhà máy xi măng chần chừ trước máy xúc lật điện là <strong>vốn mua ban đầu cao hơn máy dầu</strong>. Câu hỏi thực tế cần trả lời bằng con số là: chạy bao nhiêu giờ mỗi năm thì khoản tiết kiệm điện và bảo dưỡng bù hết phần chênh lệch đó?",
+        "Bài phân tích dưới đây bóc tách mô hình Tổng chi phí sở hữu (TCO) trong điều kiện thực tế tại một <strong>đơn vị cảng bốc xếp hàng rời</strong> (than, đá, cát, nông sản; mặt bằng ngang, làm việc 10 giờ/ngày × 30 ngày/tháng = <strong>3.600 giờ/năm</strong>, vòng đời định mức 25.000 giờ ≈ 6,94 năm), đối chiếu trực tiếp giữa <a href=\"/products/may-xuc-lat-dien-liugong-860he\" style=\"color:#1a3c6e;font-weight:bold;\">máy xúc lật điện LiuGong 860HE</a> và máy xúc lật dầu 6 tấn hộp số ZF cùng phân khúc."
+      ],
+      "ten_hop": "Cường độ giúp hoàn vốn nhanh (khoảng 6–12 tháng)",
+      "hop": [
+        "Bãi cảng, trạm trộn lớn hoặc nhà máy chạy đều 250–300 giờ/tháng (3.000–3.600 giờ/năm)",
+        "Đơn vị tiếp cận giá điện sản xuất 3 pha ổn định quanh 2.000–2.500 đ/kWh",
+        "Nhu cầu tăng năng suất giải phóng xe ben nhờ chu trình xúc nhanh hơn của mô-tơ điện"
+      ],
+      "ten_khong": "Trường hợp chưa nên chuyển sang máy điện ngay",
+      "khong": [
+        "Máy dự phòng hoặc bãi nhỏ chạy dưới 1.000 giờ/năm (thời gian hoàn vốn kéo dài 2–3 năm)",
+        "Khu vực chưa có trạm biến áp 3 pha 380 V và chi phí kéo lưới hạ trạm mới quá lớn cho 1 đầu máy lẻ"
+      ]
+    },
+    {
+      "loai": "tim",
+      "h2": "Vì sao chi phí mỗi giờ chạy của 860HE giảm tới 72,2% so với xúc lật dầu?",
+      "doan": [
+        "Ở mặt bằng ngang xúc hàng rời, xúc lật dầu 6 tấn tiêu thụ trung bình <strong>20 lít diesel/giờ</strong> (ở đơn giá tham chiếu 28.000 đ/lít tương đương <strong>560.000 đ/giờ</strong>). Cùng tải công việc đó, <a href=\"/products/may-xuc-lat-dien-liugong-860he\" style=\"color:#1a3c6e;font-weight:bold;\">LiuGong 860HE</a> tiêu thụ khoảng <strong>42 kWh/giờ</strong> (ở đơn giá điện 2.500 đ/kWh chỉ tốn <strong>105.000 đ/giờ</strong>) — tiết kiệm ngay <strong>455.000 đồng mỗi giờ chạy máy</strong>."
+      ],
+      "thanh": [
+        {
+          "nhan": "Chi phí năng lượng xúc lật dầu 6 tấn (20 lít × 28.000 đ)",
+          "chu": "560.000 đ/giờ (2,016 tỷ/năm)",
+          "so": 560
+        },
+        {
+          "nhan": "Chi phí năng lượng xúc lật điện 860HE (42 kWh × 2.500 đ)",
+          "chu": "105.000 đ/giờ (378 triệu/năm · giảm 81,3%)",
+          "so": 105
+        }
+      ],
+      "sau": [
+        "Cộng thêm khoản bảo dưỡng định kỳ giảm từ 135,12 triệu/năm xuống 89,84 triệu/năm (-33,5% do bỏ toàn bộ dầu động cơ và các bộ lọc máy dầu), tổng chi phí vận hành (OPEX) mỗi năm giảm hơn <strong>1,68 tỷ đồng</strong>."
+      ],
+      "nguon": "Bài toán tham chiếu mô hình cảng bốc xếp hàng rời 3.600 giờ/năm (giả định điện 2.500 đ/kWh, dầu 28.000 đ/lít)."
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng bóc tách chi phí vận hành hàng năm (OPEX) và TCO vòng đời 25.000 giờ",
+      "doan": [
+        "Lưu ý: Giá mua máy thực tế phụ thuộc cấu hình pin (350 kWh hay 423 kWh), dung tích gầu và gói trụ sạc từng thời điểm (Liên hệ 0918 666 480). Bảng dưới lấy giả định chênh lệch vốn đầu tư ban đầu giữa cấu hình máy điện và máy dầu để minh họa rõ cơ chế hoàn vốn:"
+      ],
+      "ten": "Đối chiếu OPEX hàng năm (3.600 giờ) và TCO 25.000 giờ — 860HE vs Xúc lật dầu 6 tấn",
+      "cot": [
+        "Chỉ tiêu kinh tế",
+        "Xúc lật điện 860HE",
+        "Xúc lật dầu 6 tấn (ZF)",
+        "Chênh lệch / Tiết kiệm"
+      ],
+      "hang": [
+        [
+          "Lương lái xe (15 tr/tháng)",
+          "180.000.000 đ/năm",
+          "180.000.000 đ/năm",
+          "0 đ (như nhau)"
+        ],
+        [
+          "Định mức tiêu thụ / giờ",
+          "42 kWh/giờ",
+          "20 lít/giờ",
+          "Đơn giá 2.500 đ vs 28.000 đ"
+        ],
+        [
+          "Chi phí năng lượng / giờ",
+          "105.000 đ/giờ",
+          "560.000 đ/giờ",
+          "-455.000 đ/giờ (-81,3%)"
+        ],
+        [
+          "Chi phí năng lượng / tháng (300h)",
+          "31.500.000 đ/tháng",
+          "168.000.000 đ/tháng",
+          "-136.500.000 đ/tháng"
+        ],
+        [
+          "Chi phí năng lượng / năm (3.600h)",
+          "378.000.000 đ/năm",
+          "2.016.000.000 đ/năm",
+          "-1.638.000.000 đ/năm"
+        ],
+        [
+          "Chi phí bảo dưỡng định kỳ / năm",
+          "89.840.000 đ/năm",
+          "135.120.000 đ/năm",
+          "-45.280.000 đ/năm (-33,5%)"
+        ],
+        [
+          "Tổng OPEX hàng năm (3.600h)",
+          "647.840.000 đ/năm",
+          "2.331.120.000 đ/năm",
+          "-1.683.280.000 đ/năm (-72,2%)"
+        ],
+        [
+          "OPEX 3 năm đầu (10.800h)",
+          "1.943.520.000 đ",
+          "6.993.360.000 đ",
+          "-5.049.840.000 đ"
+        ],
+        [
+          "Năng suất xúc bốc thực tế",
+          "219,7 tấn/giờ",
+          "163,1 tấn/giờ",
+          "+56,6 tấn/giờ (+34,7%)"
+        ],
+        [
+          "Sản lượng hàng năm (3.600h)",
+          "790.848 tấn/năm",
+          "586.980 tấn/năm",
+          "+203.868 tấn/năm"
+        ],
+        [
+          "Chi phí vận hành / tấn hàng",
+          "819 đ/tấn",
+          "3.971 đ/tấn",
+          "-3.152 đ/tấn (-79,4%)"
+        ],
+        [
+          "Chi phí vận hành / giờ máy",
+          "179.956 đ/giờ",
+          "647.533 đ/giờ",
+          "-467.578 đ/giờ (-72,2%)"
+        ],
+        [
+          "Thời gian hoàn vốn chênh lệch",
+          "Khoảng 6,0 tháng",
+          "—",
+          "Bắt đầu sinh lãi ròng từ tháng 7"
+        ],
+        [
+          "Tiết kiệm TCO trọn đời (25.000h)",
+          "Giảm 61% tổng TCO",
+          "—",
+          "Tiết kiệm > 11,1 tỷ đồng"
+        ]
+      ],
+      "nguon": "Mô hình tính toán TCO tại cảng bốc xếp hàng rời 3.600 giờ/năm. Mốc hoàn vốn khoảng 6 tháng tính theo cấu hình cơ sở bao gồm pin và hạ tầng trụ sạc 240 kW."
+    },
+    {
+      "loai": "anh",
+      "h2": "Vì sao máy điện còn tăng thêm 34,7% năng suất xúc bốc?",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-860he-2_d76615ec3f0e4d13b943fb5dd35117d0.jpg",
+          "alt": "Bản vẽ bán kính quay vòng linh hoạt của máy xúc lật điện LiuGong 860HE",
+          "h3": "Mô-men xoắn tức thì rút ngắn từng chu kỳ vào đống và nâng đổ",
+          "doan": [
+            "Động cơ diesel cần độ trễ tăng vòng tua khi đạp ga vào đống hàng và chuyển số qua biến mô thủy lực. Hai mô-tơ điện 160 kW độc lập trên 860HE cấp lực kéo tức thì ngay khi vào đống, giữ tổng chu trình nâng – đổ – hạ chỉ 9,0 giây, đẩy năng suất thực tế từ 163,1 tấn/giờ lên 219,7 tấn/giờ (+34,7%).",
+            "Điều đó giúp chi phí vận hành trên mỗi tấn hàng giảm từ 3.971 đ/tấn (xe dầu) xuống còn 819 đ/tấn (giảm gần 80%)."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-870he_5de825ed879c472fb978b8470a09ae1c.jpg",
+          "alt": "Máy xúc lật điện hạng nặng LiuGong 870HE pin 423 kWh cho cảng và mỏ lớn",
+          "h3": "Mở rộng quy mô đội xe: từ 838TE (2,0 m³) lên 860HE (4,2 m³) và 870HE (4,7 m³)",
+          "doan": [
+            "Cùng cơ chế tiết kiệm điện trên, các bãi có sản lượng lớn hơn có thể xét <a href=\"/products/may-xuc-lat-dien-liugong-870he\" style=\"color:#1a3c6e;font-weight:bold;\">LiuGong 870HE (7,5 tấn, pin 423 kWh)</a> hoặc <a href=\"/products/may-xuc-lat-dien-liugong-8110te\" style=\"color:#1a3c6e;font-weight:bold;\">8110TE (11 tấn)</a>; còn trạm trộn quy mô vừa phù hợp <a href=\"/products/may-xuc-lat-dien-liugong-838te\" style=\"color:#1a3c6e;font-weight:bold;\">838TE (2,0 m³)</a> hoặc <a href=\"/products/may-xuc-lat-dien-liugong-856he\" style=\"color:#1a3c6e;font-weight:bold;\">856HE (3,5 m³)</a>."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-838te_341a11d8034744fe9f5698c294f6080e.jpg",
+          "alt": "Máy xúc lật điện LiuGong 838TE gầu 2,0 m³ cho trạm trộn và nhà xưởng",
+          "h3": "Bố trí lịch sạc 75 phút không ảnh hưởng tiến độ ca",
+          "doan": [
+            "Với trụ sạc nhanh DC 240 kW, thời gian sạc từ 12% lên 95% của 860HE chỉ ≤ 75 phút. Khi bố trí cắm sạc vào khung nghỉ trưa hoặc giao ca, thời gian chết thực tế gần như bằng không trong lịch làm việc 10 giờ/ngày."
+          ]
+        }
+      ]
+    },
+    {
+      "loai": "do",
+      "h2": "Ba yếu tố làm sai lệch bảng tính hoàn vốn nếu không kiểm tra trước",
+      "muc": [
+        "<strong>Số giờ chạy thực tế thấp hơn kế hoạch:</strong> Nếu bãi chỉ chạy 1.800 giờ/năm (bằng nửa mô hình 3.600 giờ/năm), thời gian hoàn vốn sẽ kéo dài gấp đôi (khoảng 12 tháng) — vẫn hiệu quả nhưng cần tính đúng dòng tiền.",
+        "<strong>Chi phí nâng cấp trạm biến áp:</strong> Nếu bãi chưa có dư công suất 240 kW trên trạm biến áp sẵn có, phải cộng thêm chi phí nâng trạm vào vốn đầu tư ban đầu khi tính hoàn vốn cho chiếc máy đầu tiên.",
+        "<strong>Biểu giá điện giờ cao điểm:</strong> Nếu tổ chức sạc trùng giờ thấp điểm hoặc giờ bình thường, đơn giá điện còn thấp hơn mức 2.500 đ/kWh; ngược lại sạc hoàn toàn vào giờ cao điểm sẽ làm tăng chi phí điện mỗi giờ."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Muốn chạy bảng tính TCO riêng theo đúng số giờ chạy/tháng và đơn giá điện tại bãi của bạn?",
+      "zalo": "Nhận file tính TCO miễn phí qua Zalo"
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về bài toán hoàn vốn máy xúc lật điện",
+      "cau": [
+        [
+          "Chạy bao nhiêu giờ một năm thì nên đầu tư máy xúc lật điện?",
+          "Từ 1.800–2.000 giờ/năm trở lên, chênh lệch tiền điện và dầu đã đủ rút thời gian hoàn vốn về quanh 1 năm; ở mức 3.000–3.600 giờ/năm, mốc hoàn vốn chỉ khoảng 6 tháng."
+        ],
+        [
+          "Tại sao chi phí bảo dưỡng máy xúc lật điện lại giảm 33,5%?",
+          "Máy điện không còn dầu động cơ, lọc nhớt, lọc nhiên liệu, lọc tách nước, lọc gió, kim phun hay turbo; hạng mục bảo dưỡng tập trung vào dầu thủy lực, dầu cầu, hộp số, phanh và mỡ bôi trơn."
+        ],
+        [
+          "Định mức 42 kWh/giờ trên 860HE có thay đổi theo vật liệu không?",
+          "Có. Mức 42 kWh/giờ áp dụng cho điều kiện xúc hàng rời mặt bằng ngang tiêu chuẩn; nếu xúc đá hộc nặng hoặc leo dốc nhiều, tiêu thụ điện sẽ cao hơn nhưng máy dầu tương ứng cũng tăng tiêu hao nhiên liệu tương đương."
+        ],
+        [
+          "Giá mua máy xúc lật điện 860HE hiện tại là bao nhiêu?",
+          "Giá bán để Liên hệ theo cấu hình dung lượng pin (350 kWh hay 423 kWh), cỡ gầu (4,2–5,2 m³) và chính sách trụ sạc tại thời điểm đặt hàng. Gọi 0918 666 480 để nhận báo giá chính xác."
+        ]
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Xem chi tiết sản phẩm xúc lật điện và hướng dẫn liên quan",
+      "link": [
+        [
+          "/pages/may-xuc-dien-liugong",
+          "Chuyên trang trụ cột",
+          "Tổng quan 17 dòng máy xúc điện LiuGong"
+        ],
+        [
+          "/collections/may-xuc-dien",
+          "Danh mục sản phẩm",
+          "Danh mục máy xúc đào điện & xúc lật điện"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-860he",
+          "Model trong bài toán TCO",
+          "Máy xúc lật điện LiuGong 860HE (6 tấn, gầu 4,2 m³)"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-870he",
+          "Phân khúc 7,5 tấn",
+          "Máy xúc lật điện LiuGong 870HE (pin 423 kWh)"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-856he",
+          "Phân khúc 5,8 tấn",
+          "Máy xúc lật điện LiuGong 856HE (gầu 3,5 m³)"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-838te",
+          "Phân khúc 2,0 m³",
+          "Máy xúc lật điện LiuGong 838TE (pin 193 kWh)"
+        ],
+        [
+          "/blogs/news/so-sanh-may-xuc-dien-pin-lfp-va-dien-3-pha",
+          "So sánh kỹ thuật",
+          "So sánh máy xúc điện bản pin LFP và bản điện 3 pha"
+        ],
+        [
+          "/blogs/news/cach-chon-may-xuc-dien-theo-co-gau-va-tram-sac",
+          "Hướng dẫn chọn máy",
+          "Cách chọn máy xúc điện theo cỡ gầu & hạ tầng sạc"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần bảng tính TCO theo đúng số giờ chạy, giá điện và cỡ gầu của bến bãi?",
+      "phu": "Kỹ sư VietNhatCorp lập bảng so sánh hoàn vốn chi tiết và báo giá cấu hình xúc lật điện 820TE – 8110TE miễn phí",
+      "tags": "hoàn vốn máy xúc lật điện | tco liugong 860he | chi phí vận hành xúc lật điện",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "breadcrumb": [
+    [
+      "/pages/may-xuc-dien-liugong",
+      "Máy xúc điện LiuGong"
+    ],
+    [
+      "/collections/may-xuc-dien",
+      "Máy xúc đào điện"
+    ],
+    "Máy Xúc Đào Điện LiuGong 924FE"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-924fe_b2c4389a67ec4e7eb75339a2090fca99.jpg",
+        "alt": "Máy Xúc Đào Điện LiuGong 924FE (25 Tấn, Pin LFP 423/528 kWh)"
+      },
+      "cau": "Máy xúc điện 25 tấn khung gầm gia cường, tùy chọn pin tới 528 kWh và cabin nâng cao 2,5 m",
+      "so": [
+        [
+          "25.300",
+          "kg",
+          "Bản tiêu chuẩn (tới 28,1T)"
+        ],
+        [
+          "423/528",
+          "kWh",
+          "Tùy chọn pin LFP lớn"
+        ],
+        [
+          "115",
+          "kW",
+          "Động cơ IPMSM"
+        ],
+        [
+          "2,5",
+          "m",
+          "Tùy chọn nâng cao cabin"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>LiuGong 924FE</strong> là dòng máy xúc đào bánh xích điện hạng 25 tấn được LiuGong gia cường toàn diện phần cần, tay cần và khung gầm mở rộng, hướng tới các môi trường làm việc cường độ cao như bốc xếp công nghiệp, bãi phế liệu, cảng và khai thác vật liệu.",
+        "Điểm khác biệt hiếm có của 924FE là cung cấp <strong>3 cấu hình cabin</strong> (cabin tiêu chuẩn 25.300 kg, cabin lật 26.500 kg và cabin nâng cao 2,5 m nặng 28.100 kg) cùng tùy chọn gói pin mở rộng lên tới <strong>528 kWh</strong> để kéo dài thời lượng hoạt động mỗi lần sạc."
+      ],
+      "hop": [
+        "Bãi phế liệu, cảng hàng rời, nhà máy tái chế cần cabin nâng cao 2,5 m hoặc cabin lật quan sát trực tiếp thùng xe/phễu cao",
+        "Đơn vị cần thời gian vận hành mỗi ca dài hơn bản 423 kWh nhờ tùy chọn bộ pin lớn 528 kWh",
+        "Công trường cường độ nặng cần kết cấu cần – tay cần gia cường và sẵn mạch thủy lực phụ lắp nhiều bộ công tác"
+      ],
+      "khong": [
+        "Đào đất hạ tầng tiêu chuẩn không cần cabin nâng hay pin 528 kWh (chọn LiuGong 922FE bản pin tối ưu chi phí hơn)",
+        "Vị trí cố định dưới 50 m chạy 3 ca liên tục (chọn 922FE hoặc 939FE bản điện 3 pha)"
+      ]
+    },
+    {
+      "loai": "tim",
+      "h2": "Ba cấu hình cabin linh hoạt và tùy chọn pin LFP 528 kWh kéo dài ca chạy",
+      "doan": [
+        "Ở cấu hình tiêu chuẩn, 924FE nặng 25.300 kg (khung gầm rộng 3.050 mm) và cho phép nâng cấp gói pin từ 423 kWh lên 528 kWh — tăng thêm 25% trữ lượng năng lượng so với mặt bằng máy 24 tấn thông thường.",
+        "Bản cabin lật (26.500 kg) và cabin nâng cao 2,5 m (28.100 kg) vẫn giữ trọn lực đào gầu 153 kN, lực tay cần 105 kN, lực kéo 220 kN và tầm với đào 9.890 mm, giúp thợ lái quan sát an toàn khi xúc tải vào thành thùng xe cao hoặc toa tàu."
+      ],
+      "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "bang",
+      "h2": "Bảng thông số kỹ thuật chi tiết Máy Xúc Đào Điện LiuGong 924FE",
+      "ten": "Thông số kỹ thuật Máy Xúc Đào Điện LiuGong 924FE",
+      "nhom": [
+        [
+          "Thông số vận hành",
+          [
+            [
+              "Trọng lượng vận hành (924FE - Cabin tiêu chuẩn)",
+              "25.300 kg"
+            ],
+            [
+              "Trọng lượng vận hành (924FE - Cabin lật)",
+              "26.500 kg"
+            ],
+            [
+              "Trọng lượng vận hành (924FE - Cabin nâng cao)",
+              "28.100 kg"
+            ],
+            [
+              "Dung tích gầu tiêu chuẩn (924FE - Cabin tiêu chuẩn)",
+              "1,0 m³"
+            ],
+            [
+              "Dung tích gầu tiêu chuẩn (924FE - Cabin lật)",
+              "1,0 m³"
+            ],
+            [
+              "Dung tích gầu tiêu chuẩn (924FE - Cabin nâng cao)",
+              "1,0 m³"
+            ],
+            [
+              "Lực đào của gầu (924FE - Cabin tiêu chuẩn)",
+              "153 kN"
+            ],
+            [
+              "Lực đào của gầu (924FE - Cabin lật)",
+              "153 kN"
+            ],
+            [
+              "Lực đào của gầu (924FE - Cabin nâng cao)",
+              "153 kN"
+            ],
+            [
+              "Lực đào của tay cần (924FE - Cabin tiêu chuẩn)",
+              "105 kN"
+            ],
+            [
+              "Lực kéo (924FE - Cabin tiêu chuẩn)",
+              "220 kN"
+            ],
+            [
+              "Lực đào của tay cần (924FE - Cabin lật)",
+              "105 kN"
+            ],
+            [
+              "Lực kéo (924FE - Cabin lật)",
+              "220 kN"
+            ],
+            [
+              "Lực đào của tay cần (924FE - Cabin nâng cao)",
+              "105 kN"
+            ],
+            [
+              "Lực kéo (924FE - Cabin nâng cao)",
+              "220 kN"
+            ]
+          ]
+        ],
+        [
+          "Động cơ",
+          [
+            [
+              "Công suất định mức",
+              "115 kW"
+            ],
+            [
+              "Công suất định mức của mô tơ (924FE - Cabin lật)",
+              "115 kW"
+            ],
+            [
+              "Công suất định mức của mô tơ (924FE - Cabin nâng cao)",
+              "115 kW"
+            ]
+          ]
+        ],
+        [
+          "Phạm vi làm việc",
+          [
+            [
+              "Chiều cao nâng cabin tối đa",
+              "2,5m"
+            ],
+            [
+              "Tầm với đào tối đa (924FE - Cabin tiêu chuẩn)",
+              "9.870 mm"
+            ],
+            [
+              "Chiều cao đổ tải tối đa (924FE - Cabin tiêu chuẩn)",
+              "7.000 mm"
+            ],
+            [
+              "Tầm với đào tối đa (924FE - Cabin lật)",
+              "9.890 mm"
+            ],
+            [
+              "Chiều cao đổ tải tối đa (924FE - Cabin lật)",
+              "7.020 mm"
+            ],
+            [
+              "Tầm với đào tối đa (924FE - Cabin nâng cao)",
+              "9.890 mm"
+            ],
+            [
+              "Chiều cao đổ tải tối đa (924FE - Cabin nâng cao)",
+              "7.020 mm"
+            ]
+          ]
+        ],
+        [
+          "Hệ thống điện",
+          [
+            [
+              "Dung lượng lưu trữ định mức (924FE - Cabin tiêu chuẩn)",
+              "423/528 kWh"
+            ],
+            [
+              "Dung lượng lưu trữ định mức (924FE - Cabin lật)",
+              "423 kWh"
+            ],
+            [
+              "Dung lượng lưu trữ định mức (924FE - Cabin nâng cao)",
+              "423 kWh"
+            ]
+          ]
+        ],
+        [
+          "Kích thước",
+          [
+            [
+              "Kích thước vận chuyển D×R×C (924FE - Cabin tiêu chuẩn)",
+              "9.910*3.050*3.050 mm"
+            ],
+            [
+              "Kích thước vận chuyển D×R×C (924FE - Cabin lật)",
+              "9.910*2.990*3.450 mm"
+            ],
+            [
+              "Kích thước vận chuyển D×R×C (924FE - Cabin nâng cao)",
+              "9.910*2.990*3.450 mm"
+            ]
+          ]
+        ]
+      ],
+      "nguon": "Thông số trích từ tài liệu kỹ thuật chính hãng LiuGong; cấu hình thực tế chốt theo hợp đồng và bộ công tác đặt mua."
+    },
+    {
+      "loai": "the",
+      "h2": "Ứng dụng thực tế theo ngành nghề",
+      "the": [
+        [
+          "Cảng & ga hàng rời",
+          "Bản cabin nâng 2,5 m giúp quan sát rõ bên trong hầm xà lan, thùng container hở và toa tàu hỏa."
+        ],
+        [
+          "Bãi phế liệu & tái chế thép",
+          "Kết cấu cần gia cường và mạch thủy lực phụ lắp kẹp gắp phế liệu, kéo cắt sắt chạy êm không khói."
+        ],
+        [
+          "Nhà máy xi măng & vật liệu",
+          "Gói pin 528 kWh giảm số lần dừng sạc trong ngày ở các ca xúc cấp liệu kéo dài."
+        ],
+        [
+          "Mỏ vật liệu & công trình nặng",
+          "Khung gầm mở rộng tăng độ ổn định ngang khi vươn hết tầm 9,89 m với gầu đầy 1,0 m³."
+        ]
+      ]
+    },
+    {
+      "loai": "so",
+      "h2": "Bốn câu hỏi tự kiểm tra trước khi chốt cấu hình",
+      "cau": [
+        "Công việc của bạn cần cabin tiêu chuẩn, cabin lật hay cabin nâng cao 2,5 m để quan sát miệng thùng/phễu?",
+        "Ca vận hành thực tế cần gói pin 423 kWh tiêu chuẩn hay cần nâng lên 528 kWh?",
+        "Bề rộng vận chuyển 2.990–3.050 mm và chiều cao 3.050–3.450 mm (bản cabin lật/nâng) có phù hợp phương án vận chuyển và mái xưởng không?",
+        "Máy lắp gầu đào 1,0 m³ hay cần thêm mạch thủy lực phụ cho kẹp gắp/búa phá?"
+      ]
+    },
+    {
+      "loai": "do",
+      "h2": "Giới hạn vận hành cần lưu ý",
+      "muc": [
+        "Bản cabin lật và cabin nâng có chiều cao vận chuyển 3.450 mm và trọng lượng 26,5–28,1 tấn, cần kiểm tra độ cao cửa nhà xưởng và cầu đường khi di chuyển.",
+        "Gói pin 528 kWh đòi hỏi công suất trạm sạc DC lớn tương ứng nếu muốn giữ thời gian sạc ngắn trong giờ nghỉ ca."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần nhận báo giá Máy Xúc Đào Điện LiuGong 924FE kèm gói trụ sạc và bảng tính TCO theo giờ chạy thực tế?",
+      "zalo": "Nhận báo giá & bảng tính TCO qua Zalo"
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về Máy Xúc Đào Điện LiuGong 924FE",
+      "cau": [
+        [
+          "Máy xúc đào điện LiuGong 924FE giá bao nhiêu?",
+          "Giá bán để Liên hệ vì phụ thuộc lớn vào lựa chọn cấu hình cabin (tiêu chuẩn / lật / nâng 2,5 m) và dung lượng pin (423 kWh hay 528 kWh). Gọi 0918 666 480 để nhận cấu hình cụ thể."
+        ],
+        [
+          "LiuGong 924FE khác gì so với 922FE bản pin?",
+          "924FE nặng hơn (25,3–28,1 tấn so với 24,1 tấn), gia cường khung gầm – cần – tay cần, có tùy chọn pin lớn 528 kWh và có thêm phiên bản cabin lật / cabin nâng cao 2,5 m."
+        ],
+        [
+          "Cabin nâng cao 2,5 m trên 924FE dùng cho công việc gì?",
+          "Phù hợp khi bốc xếp lên xe thành cao, phễu băng tải cao, xà lan hoặc bãi phế liệu nơi cabin tiêu chuẩn bị khuất tầm nhìn."
+        ],
+        [
+          "Cả ba phiên bản 924FE có dùng chung mô-tơ 115 kW không?",
+          "Đúng. Cả ba cấu hình đều sử dụng động cơ đồng bộ nam châm vĩnh cửu công suất định mức 115 kW, lực đào gầu 153 kN, lực tay cần 105 kN và lực kéo 220 kN."
+        ],
+        [
+          "Tùy chọn pin 528 kWh áp dụng cho phiên bản nào?",
+          "Theo thông số hãng LiuGong, bản 924FE Cabin tiêu chuẩn hỗ trợ hai tùy chọn 423 kWh và 528 kWh; bản cabin lật và cabin nâng dùng gói pin 423 kWh."
+        ],
+        [
+          "924FE có sẵn mạch thủy lực phụ lắp kẹp gắp không?",
+          "Có. Máy trang bị mạch thủy lực phụ tiêu chuẩn để lắp đa dạng bộ công tác như kẹp gắp, gầu ngoạm hoặc búa phá."
+        ]
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Tài liệu liên quan và cấu hình cùng phân khúc",
+      "link": [
+        [
+          "/pages/may-xuc-dien-liugong",
+          "Chuyên trang trụ cột",
+          "Máy xúc điện LiuGong là gì? Phân loại 17 dòng xúc đào & xúc lật điện"
+        ],
+        [
+          "/collections/may-xuc-dien",
+          "Danh mục sản phẩm",
+          "Toàn bộ danh mục máy xúc điện tại VietNhatCorp"
+        ],
+        [
+          "/blogs/news/so-sanh-may-xuc-dien-pin-lfp-va-dien-3-pha",
+          "So sánh kỹ thuật",
+          "So sánh máy xúc điện bản pin LFP và bản điện 3 pha cắm lưới"
+        ],
+        [
+          "/blogs/news/bai-toan-hoan-von-may-xuc-lat-dien-860he-va-862h",
+          "Phân tích TCO",
+          "Bài toán hoàn vốn xúc lật điện 860HE so với xúc lật dầu"
+        ],
+        [
+          "/products/may-xuc-dao-dien-liugong-922fe-pin",
+          "Bản 24 tấn gọn nhẹ",
+          "Máy xúc đào điện LiuGong 922FE bản pin (423 kWh)"
+        ],
+        [
+          "/products/may-gap-vat-lieu-dien-liugong-953femh",
+          "Chuyên gắp liệu tầm với 17,5 m",
+          "Máy gắp vật liệu điện LiuGong 953FEMH (53 tấn)"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Nhận báo giá Máy Xúc Đào Điện LiuGong 924FE và tư vấn hạ tầng sạc từ VietNhatCorp",
+      "phu": "Giá bán theo cấu hình gầu, dung lượng pin và trụ sạc DC — hỗ trợ khảo sát lưới điện 3 pha và tính toán TCO miễn phí",
+      "ly_do": [
+        "Cung cấp máy xúc điện LiuGong chính hãng, hồ sơ CO/CQ và bảo hành tiêu chuẩn hãng",
+        "Tư vấn ghép đúng bản pin LFP hay điện 3 pha 380V/690V và công suất trụ sạc DC",
+        "Bàn giao kỹ thuật, đào tạo thợ vận hành và cung cấp phụ tùng chuẩn theo số khung máy toàn quốc"
+      ],
+      "tags": "máy xúc đào điện liugong 924fe | máy xúc điện 25 tấn | máy xúc điện pin 528 kwh",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "breadcrumb": [
+    [
+      "/pages/may-xuc-dien-liugong",
+      "Máy xúc điện LiuGong"
+    ],
+    [
+      "/collections/may-xuc-dien",
+      "Máy xúc điện"
+    ],
+    "So sánh bản pin LFP và bản điện 3 pha"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-922fe-pin_5ad11f1486e44bd7bdd8a20200544a9c.jpg",
+        "alt": "Máy xúc đào điện LiuGong 922FE bản pin LFP 423 kWh"
+      },
+      "cau": "Cùng một khung máy 24 tấn, chọn bản pin LFP hay cắm điện 3 pha quyết định thẳng tốc độ hoàn vốn",
+      "so": [
+        [
+          "423",
+          "kWh",
+          "Bản pin 922FE · sạc ≤ 90p"
+        ],
+        [
+          "380",
+          "VAC",
+          "Bản 3 pha chạy 24/24"
+        ],
+        [
+          "50–100",
+          "m",
+          "Bán kính cáp 922FE / 939FE"
+        ],
+        [
+          "310",
+          "kW",
+          "Bản Hybrid 960FE (690V+Dầu)"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "Khi tìm hiểu máy xúc đào điện cho mỏ đá, trạm nghiền hay cảng bốc xếp, nhiều chủ doanh nghiệp mặc định máy điện nào cũng chạy bằng pin và lo ngại thời gian dừng sạc cũng như chi phí thay pin sau vài năm.",
+        "Thực tế, trên cùng hệ sinh thái LiuGong, máy xúc đào điện có đủ <strong>ba phương án cấp nguồn</strong>: bản <strong>pin LFP cơ động</strong> (<a href=\"/products/may-xuc-dao-dien-liugong-922fe-pin\" style=\"color:#1a3c6e;font-weight:bold;\">922FE bản pin</a>, <a href=\"/products/may-xuc-dao-dien-liugong-924fe\" style=\"color:#1a3c6e;font-weight:bold;\">924FE</a>), bản <strong>cắm điện lưới 3 pha 380 V trực tiếp</strong> (<a href=\"/products/may-xuc-dao-dien-liugong-922fe-3-pha\" style=\"color:#1a3c6e;font-weight:bold;\">922FE 3 pha</a>, <a href=\"/products/may-xuc-dao-dien-liugong-939fe-3-pha\" style=\"color:#1a3c6e;font-weight:bold;\">939FE 3 pha</a>, <a href=\"/products/may-gap-vat-lieu-dien-liugong-953femh\" style=\"color:#1a3c6e;font-weight:bold;\">953FEMH</a>) và bản <strong>Hybrid nguồn kép</strong> (<a href=\"/products/may-xuc-dao-dien-liugong-960fe\" style=\"color:#1a3c6e;font-weight:bold;\">960FE</a>). Chọn đúng ngay từ đầu giúp tránh đầu tư dư pin hoặc mua nhầm bản cáp bị kẹt di chuyển."
+      ],
+      "ten_hop": "Chọn bản pin LFP khi",
+      "hop": [
+        "Máy phải di chuyển rộng trên bãi dài, đổi vị trí xúc liên tục giữa nhiều lô hàng",
+        "Công trường có giờ nghỉ giao ca 60–90 phút đủ sạc nhanh trên trụ DC 240 kW",
+        "Đường xe ben chạy đan xen khắp bãi khiến việc kéo cáp 3 pha khó bố trí an toàn"
+      ],
+      "ten_khong": "Chọn bản điện 3 pha cắm lưới khi",
+      "khong": [
+        "Vị trí đứng máy cố định tại đầu phễu nghiền đá, băng tải than hoặc cầu cảng trong bán kính ≤ 50–100 m",
+        "Khai thác cường độ 2–3 ca liên tục 16–24 giờ/ngày, muốn vốn đầu tư nhẹ hơn và không lo khấu hao pin"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng đối chiếu trực diện LiuGong 922FE bản pin vs 922FE điện 3 pha",
+      "doan": [
+        "Đặt hai biến thể cùng khung 24 tấn của LiuGong cạnh nhau giúp thấy rõ những điểm giống nhau về sức đào và khác biệt cốt lõi về hạ tầng, kích thước đuôi và chế độ làm việc:"
+      ],
+      "ten": "So sánh thông số kỹ thuật LiuGong 922FE bản pin và 922FE điện 3 pha",
+      "cot": [
+        "Hạng mục so sánh",
+        "LiuGong 922FE bản pin",
+        "LiuGong 922FE điện 3 pha"
+      ],
+      "hang": [
+        [
+          "Trọng lượng vận hành",
+          "24.100 kg",
+          "24.100 kg"
+        ],
+        [
+          "Động cơ & công suất",
+          "IPMSM · 115 kW",
+          "IPMSM · 115 kW"
+        ],
+        [
+          "Nguồn cấp năng lượng",
+          "Pin LFP 423 kWh (618 V)",
+          "Lưới 3 pha 380 V ±10% VAC"
+        ],
+        [
+          "Gầu chuẩn / Lực đào gầu",
+          "1,0 m³ / 153 kN (kéo 220 kN)",
+          "1,0 m³ / 153 kN (kéo 220 kN)"
+        ],
+        [
+          "Tổng lưu lượng bơm chính",
+          "2 × 228 L/phút (34,3 MPa)",
+          "2 × 224 L/phút (34,3 MPa)"
+        ],
+        [
+          "Phạm vi di chuyển",
+          "Tự do toàn công trường",
+          "Khuyến nghị ≤ 50 m (cáp 35/45 m)"
+        ],
+        [
+          "Thời gian dừng nạp năng lượng",
+          "≤ 90 phút (trụ DC 240 kW)",
+          "0 phút — chạy liên tục nhiều ca"
+        ],
+        [
+          "Hạ tầng điện yêu cầu",
+          "Trụ sạc nhanh DC 240 kW",
+          "Tủ điện 380 V, cáp ≥ 50 mm², tháp cáp 4,5 m"
+        ],
+        [
+          "Bán kính quay đuôi",
+          "3.130 mm",
+          "2.970 mm (gọn hơn 160 mm)"
+        ],
+        [
+          "Khấu hao khối pin sau nhiều năm",
+          "Có theo chu kỳ sạc – xả",
+          "Không dùng pin lưu trữ"
+        ]
+      ],
+      "nguon": "Đối chiếu trực tiếp từ bảng thông số chính hãng LiuGong 922FE."
+    },
+    {
+      "loai": "anh",
+      "h2": "Ba cấu hình điện 3 pha và Hybrid chuyên trị mỏ đá, cảng biển",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-922fe-3-pha_a61d0bd500a24fdcb7933f6d5e0ef658.jpg",
+          "alt": "Máy xúc đào điện LiuGong 922FE bản điện 3 pha 380V",
+          "h3": "LiuGong 922FE điện 3 pha (24,1 tấn) — gọn đuôi cho đầu phễu trạm nghiền",
+          "doan": [
+            "Với bán kính quay đuôi 2.970 mm và tháp cáp cao 4,5 m (hoặc cấp cáp phía gầm), 922FE 3 pha xoay trở gọn ngay cạnh phễu hàm nghiền đá hoặc băng tải than, tiết kiệm đáng kể chi phí mua khối pin 423 kWh."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-939fe-3-pha_d64561ab330b4fa68b1b9c6469a24a8b.jpg",
+          "alt": "Máy xúc đào điện LiuGong 939FE điện 3 pha 41,5 tấn",
+          "h3": "LiuGong 939FE điện 3 pha (41,5 tấn) — mở rộng tầm cáp lên 100 m cho mỏ đá lớn",
+          "doan": [
+            "Động cơ IPMSM 250 kW, gầu 2,0 m³ và lực đào 290 kN biến 939FE thành lựa chọn trực tiếp thay máy dầu 40 tấn tại mỏ đá vôi và cảng biển. Tuyến cáp 3 × 120 mm² + 1 × 50 mm² dài tới 100 m mở rộng diện tích gương xúc đáng kể."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-960fe-2_a8df5d30a2df44168e82173a951e5440.jpg",
+          "alt": "Máy xúc đào Hybrid Điện-Diesel LiuGong 960FE 55 tấn tại hiện trường",
+          "h3": "LiuGong 960FE Hybrid (55 tấn) — giải bài toán nổ mìn tại đại mỏ",
+          "doan": [
+            "Kết hợp mô-tơ điện 310 kW (nguồn 690 VAC / 50 Hz, cáp 40 m) và động cơ diesel Cummins 264 kW giúp máy xúc bằng điện giá rẻ suốt ca, rồi tự chuyển sang diesel chạy ra vùng an toàn mỗi lần nổ mìn hoặc chuyển tầng mỏ."
+          ]
+        }
+      ]
+    },
+    {
+      "loai": "so",
+      "h2": "Bốn câu hỏi chốt nhanh giữa bản Pin LFP và bản Điện 3 pha",
+      "cau": [
+        "Máy đứng cố định trong vòng bán kính 50–100 m hay phải di chuyển đổi vị trí liên tục khắp bãi?",
+        "Cường độ khai thác là 1–2 ca có giờ nghỉ trưa 60–90 phút hay chạy thông 3 ca 24/24?",
+        "Mặt bằng có bố trí được tuyến cáp treo trên tháp 4,5 m (hoặc rãnh cáp an toàn) tránh xe tải cán qua không?",
+        "Khu vực khai thác có nổ mìn định kỳ đòi hỏi máy tự di chuyển xa lưới điện (nên xét bản Hybrid 960FE) không?"
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần kỹ sư khảo sát sơ đồ mặt bằng, tủ điện 380V/690V và tính bài toán đầu tư bản Pin vs 3 pha?",
+      "zalo": "Gửi mặt bằng bãi nhận tư vấn qua Zalo"
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về máy xúc điện pin LFP và điện 3 pha",
+      "cau": [
+        [
+          "Bản điện 3 pha rẻ hơn bản pin LFP nhiều không?",
+          "Do không phải đầu tư khối pin LFP 423–528 kWh và trụ sạc nhanh DC 240 kW, vốn mua ban đầu của bản 3 pha nhẹ hơn rõ rệt; giá cụ thể liên hệ 0918 666 480 theo cấu hình cáp và gầu."
+        ],
+        [
+          "Cáp điện 3 pha có dễ hỏng khi làm việc ở mỏ đá không?",
+          "Các bản 922FE 3 pha và 939FE 3 pha dùng cáp động lực bọc cao su chịu mài mòn đi qua giá đỡ gầm hoặc tháp treo cao 4,5 m, kết hợp phân luồng đường xe ben để bảo vệ dây cáp an toàn."
+        ],
+        [
+          "Khi mất điện lưới thì bản 3 pha xử lý thế nào?",
+          "Bản thuần điện 3 pha dừng theo lưới điện; nếu khu vực hay cắt điện đột xuất hoặc phải tự chạy tránh nổ mìn, nên cân nhắc bản pin 922FE/924FE hoặc bản Hybrid nguồn kép 960FE."
+        ],
+        [
+          "Máy xúc lật điện LiuGong có bản cắm cáp 3 pha không?",
+          "Không. Do đặc thù xúc lật bánh lốp phải chạy tiến – lùi liên tục với cự ly dài và tốc độ tới 40 km/h, toàn bộ 8 dòng xúc lật điện (820TE đến 8110TE) đều dùng pin LFP sạc nhanh DC."
+        ]
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Xem thông số các dòng máy và bài phân tích liên quan",
+      "link": [
+        [
+          "/pages/may-xuc-dien-liugong",
+          "Chuyên trang trụ cột",
+          "Tổng quan 17 dòng máy xúc điện LiuGong"
+        ],
+        [
+          "/collections/may-xuc-dien",
+          "Danh mục sản phẩm",
+          "Toàn bộ máy xúc đào điện & xúc lật điện"
+        ],
+        [
+          "/products/may-xuc-dao-dien-liugong-922fe-pin",
+          "Bản pin 423 kWh",
+          "Máy xúc đào điện LiuGong 922FE bản pin 24 tấn"
+        ],
+        [
+          "/products/may-xuc-dao-dien-liugong-922fe-3-pha",
+          "Bản điện 3 pha 380V",
+          "Máy xúc đào điện LiuGong 922FE điện 3 pha 24 tấn"
+        ],
+        [
+          "/products/may-xuc-dao-dien-liugong-939fe-3-pha",
+          "Bản 3 pha mỏ đá",
+          "Máy xúc đào điện LiuGong 939FE điện 3 pha 41,5 tấn"
+        ],
+        [
+          "/products/may-xuc-dao-dien-liugong-960fe",
+          "Bản Hybrid 55 tấn",
+          "Máy xúc đào Hybrid LiuGong 960FE (690V + Diesel)"
+        ],
+        [
+          "/blogs/news/bai-toan-hoan-von-may-xuc-lat-dien-860he-va-862h",
+          "Bài toán tài chính",
+          "Hoàn vốn xúc lật điện 860HE so với máy dầu 862H"
+        ],
+        [
+          "/blogs/news/cach-chon-may-xuc-dien-theo-co-gau-va-tram-sac",
+          "Hướng dẫn chọn máy",
+          "Cách chọn máy xúc điện theo cỡ gầu & trạm sạc"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần chốt giữa máy xúc điện bản pin LFP hay điện 3 pha cho công trường của bạn?",
+      "phu": "Nhận báo giá theo đúng cấu hình và tư vấn kỹ thuật cấp nguồn 380V / 690V / trụ sạc DC miễn phí",
+      "tags": "so sánh máy xúc điện pin và 3 pha | máy xúc điện 3 pha 380v | máy xúc đào điện liugong",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

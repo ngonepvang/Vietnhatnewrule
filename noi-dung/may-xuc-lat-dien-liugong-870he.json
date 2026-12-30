@@ -1,0 +1,554 @@
+{
+  "breadcrumb": [
+    [
+      "/pages/may-xuc-dien-liugong",
+      "Máy xúc điện LiuGong"
+    ],
+    [
+      "/collections/may-xuc-dien",
+      "Máy xúc lật điện"
+    ],
+    "Máy Xúc Lật Điện LiuGong 870HE"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-870he_5de825ed879c472fb978b8470a09ae1c.jpg",
+        "alt": "Máy Xúc Lật Điện LiuGong 870HE (7,5 Tấn, Gầu 4,7 m³, Pin 423 kWh)"
+      },
+      "cau": "Máy xúc lật điện 7,5 tấn gầu 4,7–5,8 m³, pin LFP 423 kWh điện áp 618 V cho mỏ đá và cảng lớn",
+      "so": [
+        [
+          "22.900",
+          "kg",
+          "Trọng lượng vận hành"
+        ],
+        [
+          "7.500",
+          "kg",
+          "Tải trọng định mức"
+        ],
+        [
+          "4,7–5,8",
+          "m³",
+          "Gầu chuẩn & hàng rời"
+        ],
+        [
+          "423",
+          "kWh",
+          "Pin LFP 618 V · ≤ 90 phút"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>LiuGong 870HE</strong> là dòng máy xúc lật điện hạng nặng 7,5 tấn (trọng lượng vận hành 22.882–22.900 kg), trang bị sẵn khối pin LFP điện áp 618 V dung lượng lớn 423 kWh, hai mô-tơ điện cực đại 160 kW + 160 kW và lốp lớn 26.5-25 PR28.",
+        "Với gầu tiêu chuẩn 4,7 m³ (mở rộng tới 5,8 m³ cho hàng nhẹ), lực xúc 200–221 kN, chiều cao xả tải 3.450 mm và tải lật thẳng 16.350 kg, 870HE đáp ứng các mỏ đá, cảng biển và nhà máy thép đòi hỏi sản lượng bốc xếp cao hơn hẳn phân khúc 5–6 tấn."
+      ],
+      "hop": [
+        "Cảng biển bốc xếp than, quặng, clinker và nông sản quy mô lớn cần gầu 4,7–5,8 m³ giải phóng xe nhanh",
+        "Mỏ đá, mỏ khoáng sản và nhà máy xi măng công suất lớn khai thác 2–3 ca/ngày",
+        "Đơn vị có trạm biến áp đáp ứng trụ sạc nhanh DC 240–360 kW (sạc SOC 12%–95% trong ≤ 90 phút)"
+      ],
+      "khong": [
+        "Trạm trộn cỡ vừa hoặc bãi hẹp chỉ cần gầu 2–3,5 m³ (nên chọn 838TE, 848TE hoặc 856HE để tránh dư công suất)",
+        "Cơ sở chưa có điện lưới 3 pha công suất lớn phục vụ sạc nhanh cho bộ pin 423 kWh"
+      ]
+    },
+    {
+      "loai": "tim",
+      "h2": "Tải trọng 7,5 tấn, xả cao 3.450 mm và pin 423 kWh chuyên trị cường độ mỏ – cảng",
+      "doan": [
+        "870HE nâng cấp toàn diện hệ khung cầu và thủy lực với áp suất bơm tổng 26 MPa, lốp 26.5-25 PR28 L-3 TT, chiều cao chốt bản lề tới 4.811 mm và chiều cao xả tải 3.450 mm — dễ dàng rót liệu qua thành thùng xe ben siêu nặng và phễu băng tải cao.",
+        "Hộp số điện tử 2 tiến / 2 lùi cho tốc độ di chuyển tới 40 km/h, kết hợp tổng chu trình nhanh 9,5 giây (nâng 5,2 s · hạ 1,3 s · đổ 3,0 s) và tải lật quay toàn phần 14.290 kg."
+      ],
+      "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh kỹ thuật và phạm vi làm việc 870HE",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-870he-2_4e16e16a4fa9483fae9f909e90e74167.jpg",
+          "alt": "Bản vẽ kích thước bên hông và chiều cao xả 3.450 mm của LiuGong 870HE",
+          "h3": "Bản vẽ kích thước bên hông và chiều cao xả 3.450 mm của LiuGong 870HE",
+          "doan": [
+            "Chiều dài tổng thể 9.167 mm, chiều dài cơ sở 3.640 mm, khoảng sáng gầm 424 mm và chiều cao xả tải tối đa 3.450 mm (tầm với xả 1.193 mm)."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-870he-3_36ed2b155357411f8f771ec8652d7694.jpg",
+          "alt": "Bản vẽ bán kính quay vòng và chiều rộng tổng thể LiuGong 870HE",
+          "h3": "Bản vẽ bán kính quay vòng và chiều rộng tổng thể LiuGong 870HE",
+          "doan": [
+            "Chiều rộng qua lốp 2.950 mm, góc quay 38° mỗi bên, bán kính quay ngoài lốp 6.441 mm và bán kính quay gầu 7.633 mm."
+          ]
+        }
+      ]
+    },
+    {
+      "loai": "bang",
+      "h2": "Bảng thông số kỹ thuật chi tiết Máy Xúc Lật Điện LiuGong 870HE",
+      "ten": "Thông số kỹ thuật Máy Xúc Lật Điện LiuGong 870HE",
+      "nhom": [
+        [
+          "Hệ thống pin",
+          [
+            [
+              "Loại pin",
+              "LFP"
+            ],
+            [
+              "Dung lượng pin định mức",
+              "423 kWh"
+            ],
+            [
+              "Điện áp danh định",
+              "618 V"
+            ],
+            [
+              "Điện áp hệ thống",
+              "DC 24 V"
+            ],
+            [
+              "Cấp độ bảo vệ",
+              "IP67"
+            ],
+            [
+              "Kiểu làm mát",
+              "Làm mát chất lỏng, kiểm soát nhiệt độ thông minh"
+            ],
+            [
+              "Công suất trạm sạc được đề xuất",
+              "320 kW"
+            ],
+            [
+              "Thời gian sạc",
+              "≤ 90 phút (SOC 12% -> 95%)"
+            ]
+          ]
+        ],
+        [
+          "Động cơ truyền động",
+          [
+            [
+              "Công suất cực đại",
+              "160 kW"
+            ],
+            [
+              "Cấp độ bảo vệ",
+              "IP67"
+            ],
+            [
+              "Nhiệt độ môi trường làm việc",
+              "-40 ~ 85°C"
+            ],
+            [
+              "Loại làm mát",
+              "Làm mát chất lỏng, kiểm soát nhiệt độ thông minh"
+            ],
+            [
+              "Độ cao",
+              "≤ 5,000 m"
+            ]
+          ]
+        ],
+        [
+          "Động cơ thủy lực",
+          [
+            [
+              "Công suất cực đại",
+              "160 kW"
+            ],
+            [
+              "Mức độ bảo vệ",
+              "IP67"
+            ],
+            [
+              "Nhiệt độ môi trường",
+              "-40 - 85°C"
+            ],
+            [
+              "Loại làm mát",
+              "Làm mát chất lỏng, kiểm soát nhiệt độ thông minh"
+            ],
+            [
+              "Độ cao",
+              "≤ 5,000 m"
+            ]
+          ]
+        ],
+        [
+          "Hộp số",
+          [
+            [
+              "Hãng sản xuất",
+              "LiuGong"
+            ],
+            [
+              "Số tiến/lùi",
+              "2/2"
+            ],
+            [
+              "Tốc độ tiến lớn nhất",
+              "40km/h"
+            ],
+            [
+              "Tốc độ lùi lớn nhất",
+              "13km/h"
+            ],
+            [
+              "Loại hộp số",
+              "Hộp số điện tử"
+            ]
+          ]
+        ],
+        [
+          "Cầu xe",
+          [
+            [
+              "Kiểu",
+              "Cầu khô LiuGong"
+            ],
+            [
+              "Dao động cầu",
+              "±9°"
+            ],
+            [
+              "Kích thước lốp",
+              "26.5-25PR28 L-3 TT"
+            ]
+          ]
+        ],
+        [
+          "Thủy lực",
+          [
+            [
+              "Hệ thống",
+              "Kết hợp lưu lượng bơm kép cố định/biến thiên"
+            ],
+            [
+              "Tay chang",
+              "Điều khiển điện"
+            ],
+            [
+              "Loại máy bơm",
+              "Bơm bánh răng"
+            ],
+            [
+              "Áp suất bơm tổng",
+              "26 MPa"
+            ]
+          ]
+        ],
+        [
+          "Hệ thống lái",
+          [
+            [
+              "Hệ thống",
+              "Khuếch đại lưu lượng"
+            ],
+            [
+              "Bơm lái",
+              "Bơm piston lưu lượng biến thiên"
+            ],
+            [
+              "Áp suất giảm lái",
+              "21 MPa"
+            ]
+          ]
+        ],
+        [
+          "Phanh",
+          [
+            [
+              "Loại phanh tổng",
+              "Phanh thủy lực toàn phần"
+            ],
+            [
+              "Điều khiển phanh",
+              "Phanh đĩa khô thủy lực"
+            ],
+            [
+              "Loại phanh đỗ xe",
+              "Tang trống"
+            ],
+            [
+              "Điều khiển phanh đỗ",
+              "Xi-lanh phanh thủy lực"
+            ]
+          ]
+        ],
+        [
+          "Thông số làm việc - gầu",
+          [
+            [
+              "Trọng lượng vận hành",
+              "22.900 kg"
+            ],
+            [
+              "Dung tích gầu",
+              "4,7 - 5,8 m³"
+            ],
+            [
+              "Tải trọng thẳng",
+              "16.350 kg"
+            ],
+            [
+              "Tải trọng quay toàn bộ",
+              "14.290 kg"
+            ],
+            [
+              "Thời gian nâng",
+              "5,2giây"
+            ],
+            [
+              "Thời gian đổ",
+              "1,3giây"
+            ],
+            [
+              "Thời gian vào tải",
+              "3,0giây"
+            ],
+            [
+              "Tổng thời gian 1 chu trình",
+              "9,5giây"
+            ],
+            [
+              "Lực kéo lớn nhất",
+              "200 kN"
+            ],
+            [
+              "A. Chiều cao tối đa tại chốt gầu",
+              "4.811 mm"
+            ],
+            [
+              "B. Chiều cao đổ lớn nhất",
+              "3.353 mm"
+            ],
+            [
+              "C. Cự ly xả tải",
+              "1.289 mm"
+            ],
+            [
+              "D. Độ sâu đào tối đa (mép gầu)",
+              "30 mm"
+            ],
+            [
+              "S1. Góc nghiêng gầu ở mặt đất",
+              "45,2°"
+            ],
+            [
+              "S2. Góc nghiêng gầu khi di chuyển",
+              "47,4°"
+            ],
+            [
+              "S3. Góc nghiêng gầu ở chiều cao tối đa",
+              "58,4°"
+            ],
+            [
+              "S4. Góc đổ lớn nhất ở chiều cao tối đa",
+              "45°"
+            ]
+          ]
+        ],
+        [
+          "Kích thước",
+          [
+            [
+              "E. Khoảng sáng gầm xe",
+              "424 mm"
+            ],
+            [
+              "G. Chiều dài cơ sở",
+              "3.640 mm"
+            ],
+            [
+              "H. Chiều cao cabin",
+              "3.550 mm"
+            ],
+            [
+              "J. Khoảng cách giữa 2 bánh xe",
+              "2.280 mm"
+            ],
+            [
+              "K. Chiều rộng với 2 mép ngoài lốp",
+              "2.950 mm"
+            ],
+            [
+              "L. Chiều dài khi gầu dưới mặt đất",
+              "9.310 mm"
+            ],
+            [
+              "M. Góc quay thân máy",
+              "38°"
+            ],
+            [
+              "P. Góc vát đuôi máy",
+              "28°"
+            ],
+            [
+              "R1. Bán kính quay tâm gầu",
+              "7.633 mm"
+            ],
+            [
+              "R2. Bán kính quay ngoài lốp",
+              "6.441 mm"
+            ],
+            [
+              "— Bề rộng gầu",
+              "3.360 mm"
+            ]
+          ]
+        ],
+        [
+          "Dung tích",
+          [
+            [
+              "Nước làm mát",
+              "45 L"
+            ],
+            [
+              "Thùng dầu thủy lực",
+              "284 L"
+            ],
+            [
+              "Cầu trước / sau",
+              "43 / 46 L"
+            ],
+            [
+              "Hộp số",
+              "23 L"
+            ]
+          ]
+        ]
+      ],
+      "nguon": "Thông số trích từ tài liệu kỹ thuật chính hãng LiuGong; cấu hình thực tế chốt theo hợp đồng và bộ công tác đặt mua."
+    },
+    {
+      "loai": "the",
+      "h2": "Ứng dụng thực tế theo ngành nghề",
+      "the": [
+        [
+          "Cảng biển & bến thủy lớn",
+          "Gầu 4,7–5,8 m³ nạp đầy xe ben 4 chân và sơ-mi rơ-moóc ben chỉ trong vài gầu xúc, rút ngắn thời gian chờ xe."
+        ],
+        [
+          "Khai thác mỏ & khoáng sản",
+          "Lực đào 200–221 kN và lốp 26.5-25 chịu tải tốt trên đường mỏ đá, vận hành ổn định tới độ cao 5.000 m."
+        ],
+        [
+          "Nhà máy xi măng & luyện kim",
+          "Bốc xúc clinker, đá vôi, xỉ thép nhiều ca không phát thải trực tiếp tại nhà xưởng."
+        ],
+        [
+          "Bãi tập kết than quy mô lớn",
+          "Pin 423 kWh kéo dài thời gian chạy mỗi ca, giảm số lần quay về trụ sạc trong ngày."
+        ]
+      ]
+    },
+    {
+      "loai": "so",
+      "h2": "Bốn câu hỏi tự kiểm tra trước khi chốt cấu hình",
+      "cau": [
+        "Sản lượng mỗi ca của cảng/mỏ có đủ lớn để khai thác hết lợi thế gầu 4,7–5,8 m³ và tải trọng 7,5 tấn không?",
+        "Bạn đã có nguồn điện 3 pha cho trụ sạc công suất 240–360 kW (sạc ≤ 90 phút) chưa?",
+        "Chiều rộng đường bãi và chiều cao cửa kho có thoáng cho thân máy rộng 2.950 mm, cao 3.550 mm không?",
+        "Cần cấu hình gầu đá 4,7 m³ hay gầu hàng rời thể tích lớn tới 5,8 m³?"
+      ]
+    },
+    {
+      "loai": "do",
+      "h2": "Giới hạn vận hành cần lưu ý",
+      "muc": [
+        "Để sạc pin 423 kWh trong ≤ 90 phút, nhà sản xuất khuyến nghị dùng trụ sạc công suất lớn (240–360 kW); trụ nhỏ hơn sẽ tăng thời gian chờ.",
+        "Chiều dài tổng thể 9.167 mm và tự trọng 22,9 tấn cần không gian quay trở rộng tại bến bãi."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần nhận báo giá Máy Xúc Lật Điện LiuGong 870HE kèm gói trụ sạc và bảng tính TCO theo giờ chạy thực tế?",
+      "zalo": "Nhận báo giá & bảng tính TCO qua Zalo"
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về Máy Xúc Lật Điện LiuGong 870HE",
+      "cau": [
+        [
+          "Máy xúc lật điện LiuGong 870HE giá bao nhiêu?",
+          "Giá bán để Liên hệ theo lựa chọn dung tích gầu (4,7–5,8 m³) và công suất trụ sạc DC đi kèm. Liên hệ 0918 666 480 để nhận báo giá."
+        ],
+        [
+          "LiuGong 870HE dùng pin dung lượng bao nhiêu và sạc mất bao lâu?",
+          "Máy trang bị pin LFP 423 kWh điện áp 618 V, cấp bảo vệ IP67; sạc từ 12% lên 95% trong ≤ 90 phút với trụ sạc nhanh công suất lớn (240–360 kW)."
+        ],
+        [
+          "Tải trọng định mức và tải lật của 870HE là bao nhiêu?",
+          "Tải trọng định mức 7.500 kg, tải lật khi máy thẳng 16.350 kg và khi quay toàn phần 14.290 kg."
+        ],
+        [
+          "Chiều cao xả tải của 870HE có đổ qua xe sơ-mi rơ-moóc tự đổ được không?",
+          "Được. Chiều cao chốt bản lề tối đa 4.811 mm và chiều cao xả tải tối đa 3.450 mm đáp ứng tốt xe ben 4 chân và sơ-mi rơ-moóc ben."
+        ],
+        [
+          "Dung tích dầu thủy lực và nước làm mát của 870HE là bao nhiêu?",
+          "Thùng dầu thủy lực 284 L, nước làm mát 45 L, dầu cầu trước/sau 43/46 L và hộp số 23 L."
+        ],
+        [
+          "Khi nào cần lên hẳn dòng 8110TE thay vì 870HE?",
+          "Khi mỏ đá/cảng quy mô siêu lớn cần tải định mức 11 tấn, gầu 6,2 m³ và khối pin 706 kWh (LiuGong 8110TE)."
+        ]
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Tài liệu liên quan và cấu hình cùng phân khúc",
+      "link": [
+        [
+          "/pages/may-xuc-dien-liugong",
+          "Chuyên trang trụ cột",
+          "Máy xúc điện LiuGong là gì? Phân loại 17 dòng xúc đào & xúc lật điện"
+        ],
+        [
+          "/collections/may-xuc-dien",
+          "Danh mục sản phẩm",
+          "Toàn bộ danh mục máy xúc điện tại VietNhatCorp"
+        ],
+        [
+          "/blogs/news/so-sanh-may-xuc-dien-pin-lfp-va-dien-3-pha",
+          "So sánh kỹ thuật",
+          "So sánh máy xúc điện bản pin LFP và bản điện 3 pha cắm lưới"
+        ],
+        [
+          "/blogs/news/bai-toan-hoan-von-may-xuc-lat-dien-860he-va-862h",
+          "Phân tích TCO",
+          "Bài toán hoàn vốn xúc lật điện 860HE so với xúc lật dầu"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-860he",
+          "Cỡ 6 tấn, gầu 4,2 m³",
+          "Máy xúc lật điện LiuGong 860HE (pin 350/423 kWh)"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-8110te",
+          "Cỡ siêu lớn 11 tấn",
+          "Máy xúc lật điện LiuGong 8110TE (pin 706 kWh)"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Nhận báo giá Máy Xúc Lật Điện LiuGong 870HE và tư vấn hạ tầng sạc từ VietNhatCorp",
+      "phu": "Giá bán theo cấu hình gầu, dung lượng pin và trụ sạc DC — hỗ trợ khảo sát lưới điện 3 pha và tính toán TCO miễn phí",
+      "ly_do": [
+        "Cung cấp máy xúc điện LiuGong chính hãng, hồ sơ CO/CQ và bảo hành tiêu chuẩn hãng",
+        "Tư vấn ghép đúng bản pin LFP hay điện 3 pha 380V/690V và công suất trụ sạc DC",
+        "Bàn giao kỹ thuật, đào tạo thợ vận hành và cung cấp phụ tùng chuẩn theo số khung máy toàn quốc"
+      ],
+      "tags": "máy xúc lật điện liugong 870he | xúc lật điện 7.5 tấn | xúc lật điện pin 423 kwh",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

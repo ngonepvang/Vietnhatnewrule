@@ -1,0 +1,558 @@
+{
+  "breadcrumb": [
+    [
+      "/pages/may-xuc-dien-liugong",
+      "Máy xúc điện LiuGong"
+    ],
+    [
+      "/collections/may-xuc-dien",
+      "Máy xúc lật điện"
+    ],
+    "Máy Xúc Lật Điện LiuGong 838TE"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-838te_341a11d8034744fe9f5698c294f6080e.jpg",
+        "alt": "Máy Xúc Lật Điện LiuGong 838TE (Gầu 2,0 m³, Pin LFP 193 kWh)"
+      },
+      "cau": "Máy xúc lật điện tầm trung 12,7 tấn, gầu 2,0 m³, pin 193 kWh sạc nhanh ≤ 60 phút",
+      "so": [
+        [
+          "12.760",
+          "kg",
+          "Trọng lượng vận hành"
+        ],
+        [
+          "193",
+          "kWh",
+          "Pin LFP 634 V · IP67"
+        ],
+        [
+          "2,0",
+          "m³",
+          "Gầu chuẩn · lực đào 100 kN"
+        ],
+        [
+          "120 + 95",
+          "kW",
+          "Mô-tơ chạy + thủy lực"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>LiuGong 838TE</strong> là dòng máy xúc lật điện hạng trung (12.760 kg, gầu tiêu chuẩn 2,0 m³), trang bị bộ pin LFP điện áp cao 634 V dung lượng 193 kWh, động cơ dẫn động 120 kW (theo catalogue thiết kế 11/2025) và động cơ thủy lực riêng 95 kW.",
+        "Sở hữu lực đào gầu 100 kN, tải lật khi thẳng 10.950 kg (quay hết lái 9.600 kg) và tốc độ tiến tối đa 40 km/h, 838TE là lựa chọn vừa tầm cho trạm trộn bê tông, nhà máy gạch không nung, xưởng gỗ dăm và bãi vật liệu xây dựng cỡ vừa."
+      ],
+      "hop": [
+        "Trạm trộn bê tông thương phẩm 60–120 m³/giờ và bãi vật liệu xây dựng cần gầu 2,0 m³ cơ động",
+        "Nhà máy gỗ, giấy, phân bón, thức ăn chăn nuôi công suất trung bình hoạt động 8–16 giờ/ngày",
+        "Đơn vị có lưới điện 3 pha lắp trụ sạc 120–240 kW (sạc trụ 160 kW chỉ ≤ 60 phút cho SOC 12%–95%)"
+      ],
+      "khong": [
+        "Cảng bốc xếp hàng rời hoặc mỏ đá lớn cần gầu 3,5–5,2 m³ (nên xem LiuGong 856HE hoặc 860HE)",
+        "Kho hẹp có cửa dưới 2,4 m hoặc trần thấp dưới 3,3 m (nên xem LiuGong 820TE)"
+      ]
+    },
+    {
+      "loai": "tim",
+      "h2": "Bộ đôi mô-tơ 120 kW + 95 kW, tải lật 10.950 kg và sạc ≤ 60 phút",
+      "doan": [
+        "Điểm nổi bật của 838TE là kiến trúc hai động cơ điện tách biệt: mô-tơ dẫn động 120 kW kết hợp hộp số điện tử 2 tiến / 1 lùi cho tốc độ di chuyển tới 40 km/h, còn mô-tơ thủy lực 95 kW (áp suất 25 MPa) cấp lực bứt phá 100 kN dứt khoát ngay khi vào đống liệu.",
+        "Khối pin LFP 193 kWh điện áp danh định 634 V có hệ làm mát chất lỏng điều nhiệt thông minh, cấp bảo vệ IP67 và sạc từ 12% đến 95% trong ≤ 60 phút với trụ sạc 160 kW (dải khuyến nghị 120–240 kW)."
+      ],
+      "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh kỹ thuật và phạm vi làm việc 838TE",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-838te-2_8ddc7531c2064052a27d41ae6dff89c4.jpg",
+          "alt": "Bản vẽ chiều cao xả tải và kích thước bên hông LiuGong 838TE",
+          "h3": "Bản vẽ chiều cao xả tải và kích thước bên hông LiuGong 838TE",
+          "doan": [
+            "Chiều cao chốt bản lề tối đa 3.801 mm, chiều cao xả tải tối đa 2.856 mm, tầm với xả tải 1.188 mm và khoảng sáng gầm 328 mm."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-838te-3_f3f6739d22544818972f2e92958a3f9e.jpg",
+          "alt": "Bản vẽ bán kính quay vòng và chiều rộng tổng thể LiuGong 838TE",
+          "h3": "Bản vẽ bán kính quay vòng và chiều rộng tổng thể LiuGong 838TE",
+          "doan": [
+            "Chiều dài cơ sở 3.020 mm, chiều rộng qua lốp 2.395 mm, chiều rộng qua gầu 2.460 mm và góc quay 40° mỗi bên cho bán kính quay ngoài lốp 5.540 mm."
+          ]
+        }
+      ]
+    },
+    {
+      "loai": "bang",
+      "h2": "Bảng thông số kỹ thuật chi tiết Máy Xúc Lật Điện LiuGong 838TE",
+      "ten": "Thông số kỹ thuật Máy Xúc Lật Điện LiuGong 838TE",
+      "nhom": [
+        [
+          "Pin động lực",
+          [
+            [
+              "Loại pin",
+              "LFP"
+            ],
+            [
+              "Năng lượng lưu trữ định mức",
+              "193 kWh"
+            ],
+            [
+              "Điện áp danh định",
+              "634 V"
+            ],
+            [
+              "Điện áp hệ thống",
+              "DC 24 V"
+            ],
+            [
+              "Cấp bảo vệ",
+              "IP67"
+            ],
+            [
+              "Kiểu làm mát",
+              "Điều khiển nhiệt độ thông minh, làm mát bằng chất lỏng"
+            ],
+            [
+              "Trụ sạc khuyến nghị",
+              "120 ~ 240 kW"
+            ],
+            [
+              "Thời gian sạc (trụ sạc 160 kW)",
+              "≤ 60 phút"
+            ],
+            [
+              "Phạm vi SOC khi sạc",
+              "SOC 12% ~ 95%"
+            ]
+          ]
+        ],
+        [
+          "Động cơ dẫn động",
+          [
+            [
+              "Công suất cực đại",
+              "120 kW"
+            ],
+            [
+              "Cấp bảo vệ",
+              "IP67"
+            ],
+            [
+              "Nhiệt độ môi trường",
+              "-40 ~ 85 ℃"
+            ],
+            [
+              "Kiểu làm mát",
+              "Điều khiển nhiệt độ thông minh, làm mát bằng chất lỏng"
+            ],
+            [
+              "Độ cao làm việc",
+              "≤ 5.000 m"
+            ]
+          ]
+        ],
+        [
+          "Động cơ thủy lực",
+          [
+            [
+              "Công suất cực đại",
+              "95 kW"
+            ],
+            [
+              "Cấp bảo vệ",
+              "IP67"
+            ],
+            [
+              "Nhiệt độ môi trường",
+              "-40 ~ 85 ℃"
+            ],
+            [
+              "Kiểu làm mát",
+              "Điều khiển nhiệt độ thông minh, làm mát bằng chất lỏng"
+            ],
+            [
+              "Độ cao làm việc",
+              "≤ 5.000 m"
+            ]
+          ]
+        ],
+        [
+          "Hộp số",
+          [
+            [
+              "Nhà sản xuất",
+              "LiuGong"
+            ],
+            [
+              "Số cấp số tiến / lùi",
+              "2/1"
+            ],
+            [
+              "Tốc độ di chuyển lớn nhất khi tiến",
+              "40 km/h"
+            ],
+            [
+              "Tốc độ di chuyển lớn nhất khi lùi",
+              "16,7 km/h"
+            ],
+            [
+              "Kiểu hộp số",
+              "Trục cố định, sang số điều khiển điện tử"
+            ]
+          ]
+        ],
+        [
+          "Cầu xe",
+          [
+            [
+              "Loại",
+              "Cầu khô LiuGong"
+            ],
+            [
+              "Góc dao động cầu",
+              "± 10°"
+            ],
+            [
+              "Kích thước lốp",
+              "17.5-25PR12 L-3 TT"
+            ]
+          ]
+        ],
+        [
+          "Hệ thống thủy lực công tác",
+          [
+            [
+              "Hệ thống",
+              "Bơm đơn cố định"
+            ],
+            [
+              "Điều khiển",
+              "Một cần điều khiển điện tử"
+            ],
+            [
+              "Bơm công tác",
+              "Bơm bánh răng"
+            ],
+            [
+              "Áp suất công tác",
+              "25 MPa"
+            ]
+          ]
+        ],
+        [
+          "Hệ thống thủy lực lái",
+          [
+            [
+              "Hệ thống",
+              "Hệ thống lái lưu lượng lớn"
+            ],
+            [
+              "Bơm lái",
+              "Bơm piston bánh răng"
+            ],
+            [
+              "Áp suất van an toàn hệ thống lái",
+              "17,2 MPa"
+            ]
+          ]
+        ],
+        [
+          "Phanh",
+          [
+            [
+              "Loại phanh khi làm việc",
+              "Phanh thủy lực toàn phần"
+            ],
+            [
+              "Cơ cấu tác động phanh công tác",
+              "Phanh khô thủy lực"
+            ],
+            [
+              "Loại phanh đỗ",
+              "Phanh tang trống"
+            ],
+            [
+              "Cơ cấu tác động phanh đỗ",
+              "Xi lanh phanh thủy lực"
+            ]
+          ]
+        ],
+        [
+          "Hiệu suất",
+          [
+            [
+              "Trọng lượng vận hành",
+              "12.760 kg"
+            ],
+            [
+              "Dung tích gầu",
+              "2,0 m³"
+            ],
+            [
+              "Tải lật khi máy thẳng",
+              "10.950 kg"
+            ],
+            [
+              "Tải lật khi quay hết lái",
+              "9.600 kg"
+            ],
+            [
+              "Thời gian nâng",
+              "5,3s"
+            ],
+            [
+              "Thời gian xả",
+              "1,6s"
+            ],
+            [
+              "Thời gian hạ nổi",
+              "2,8s"
+            ],
+            [
+              "Tổng thời gian chu kỳ nhanh nhất",
+              "9,7s"
+            ],
+            [
+              "Lực phá gầu",
+              "100 kN"
+            ],
+            [
+              "A. Chiều cao tối đa tại chốt gầu",
+              "3.801 mm"
+            ],
+            [
+              "B. Chiều cao đổ lớn nhất",
+              "2.856 mm"
+            ],
+            [
+              "C. Cự ly xả tải",
+              "1.188 mm"
+            ],
+            [
+              "D. Độ sâu đào tối đa (mép gầu)",
+              "52 mm"
+            ],
+            [
+              "S1. Góc nghiêng gầu ở mặt đất",
+              "40°"
+            ],
+            [
+              "S2. Góc nghiêng gầu khi di chuyển",
+              "48°"
+            ],
+            [
+              "S3. Góc nghiêng gầu ở chiều cao tối đa",
+              "53°"
+            ],
+            [
+              "S4. Góc đổ lớn nhất ở chiều cao tối đa",
+              "45°"
+            ]
+          ]
+        ],
+        [
+          "Kích thước",
+          [
+            [
+              "E. Khoảng sáng gầm xe",
+              "328 mm"
+            ],
+            [
+              "G. Chiều dài cơ sở",
+              "3.020 mm"
+            ],
+            [
+              "H. Chiều cao cabin",
+              "3.270 mm"
+            ],
+            [
+              "J. Vệt bánh xe",
+              "1.950 mm"
+            ],
+            [
+              "K. Chiều rộng qua lốp",
+              "2.395 mm"
+            ],
+            [
+              "L. Chiều dài khi hạ gầu",
+              "7.276 mm"
+            ],
+            [
+              "M. Góc lái sang mỗi bên",
+              "40°"
+            ],
+            [
+              "P. Góc thoát phía sau",
+              "28°"
+            ],
+            [
+              "R1. Bán kính quay khi mang gầu",
+              "6.013 mm"
+            ],
+            [
+              "R2. Bán kính quay phía ngoài lốp",
+              "5.540 mm"
+            ],
+            [
+              "W. Chiều rộng qua gầu",
+              "2.460 mm"
+            ]
+          ]
+        ],
+        [
+          "Dung tích dịch vụ",
+          [
+            [
+              "Dung dịch chống đông",
+              "45 L"
+            ],
+            [
+              "Bình dầu thủy lực",
+              "105 L"
+            ],
+            [
+              "Cầu trước / cầu sau",
+              "29/32 L"
+            ],
+            [
+              "Hộp số",
+              "16,5 L"
+            ]
+          ]
+        ]
+      ],
+      "nguon": "Thông số trích từ tài liệu kỹ thuật chính hãng LiuGong; cấu hình thực tế chốt theo hợp đồng và bộ công tác đặt mua."
+    },
+    {
+      "loai": "the",
+      "h2": "Ứng dụng thực tế theo ngành nghề",
+      "the": [
+        [
+          "Trạm trộn bê tông thương phẩm",
+          "Cấp cát đá vào phễu định lượng đều đặn, không xả khói vào khu vực văn phòng và nhà điều hành trạm."
+        ],
+        [
+          "Nhà máy gạch & vật liệu xây dựng",
+          "Xúc đá mạt, xi măng bao/rời, tro bay với lực phá 100 kN và chu trình nâng 5,3 giây."
+        ],
+        [
+          "Bãi gỗ dăm, mùn cưa & nông sản",
+          "Độ ồn thấp, mô-men tức thì giúp đầy gầu nhanh và giữ sạch nguyên liệu trong kho kín."
+        ],
+        [
+          "Khu công nghiệp & cảng nội địa vừa",
+          "Di chuyển nhanh tới 40 km/h giữa các bãi chứa, sạc gọn trong giờ nghỉ trưa."
+        ]
+      ]
+    },
+    {
+      "loai": "so",
+      "h2": "Bốn câu hỏi tự kiểm tra trước khi chốt cấu hình",
+      "cau": [
+        "Sản lượng cấp liệu mỗi giờ của trạm trộn/nhà máy đã khớp với gầu 2,0 m³ và chiều cao đổ 2.856 mm chưa?",
+        "Trạm biến áp của bạn có đáp ứng trụ sạc DC công suất 120–160 kW để nạp đầy pin 193 kWh trong 1 giờ không?",
+        "Bề rộng lối đi trong kho/bãi có tối thiểu 2,8 m cho gầu rộng 2.460 mm hoạt động an toàn không?",
+        "Thời gian khai thác trên 1.500–2.000 giờ/năm chưa để tối ưu tốc độ hoàn vốn so với xúc lật dầu 2 khối?"
+      ]
+    },
+    {
+      "loai": "do",
+      "h2": "Giới hạn vận hành cần lưu ý",
+      "muc": [
+        "Chiều cao xả tải tiêu chuẩn 2.856 mm phù hợp xe ben 2–3 chân và phễu trạm trộn phổ thông; nếu đổ xe thành rất cao cần kiểm tra thêm cấu hình cần dài hoặc lên dòng 856HE / 860HE.",
+        "Cần bố trí trụ sạc ≥ 120 kW (lý tưởng 160 kW) nếu chạy 2 ca liên tục để đảm bảo thời gian sạc ≤ 60 phút."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần nhận báo giá Máy Xúc Lật Điện LiuGong 838TE kèm gói trụ sạc và bảng tính TCO theo giờ chạy thực tế?",
+      "zalo": "Nhận báo giá & bảng tính TCO qua Zalo"
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về Máy Xúc Lật Điện LiuGong 838TE",
+      "cau": [
+        [
+          "Máy xúc lật điện LiuGong 838TE giá bao nhiêu?",
+          "Giá bán để Liên hệ theo cấu hình gầu và công suất trụ sạc (120–240 kW) đi kèm. Gọi 0918 666 480 để nhận báo giá và bảng tính TCO."
+        ],
+        [
+          "Công suất động cơ của LiuGong 838TE là bao nhiêu?",
+          "Theo catalogue kỹ thuật LiuGong 11/2025, 838TE trang bị động cơ dẫn động cực đại 120 kW và động cơ thủy lực cực đại 95 kW, cả hai đạt chuẩn IP67."
+        ],
+        [
+          "Pin 193 kWh của 838TE sạc mất bao lâu?",
+          "Với trụ sạc DC 160 kW (dải khuyến nghị 120–240 kW), thời gian sạc từ 12% lên 95% dung lượng đạt ≤ 60 phút."
+        ],
+        [
+          "Tải lật và lực đào của 838TE đạt bao nhiêu?",
+          "Tải lật tĩnh khi máy thẳng đạt 10.950 kg, khi quay hết lái đạt 9.600 kg và lực đào gầu tiêu chuẩn đạt 100 kN."
+        ],
+        [
+          "838TE có dùng được ở trạm trộn bê tông chạy 2 ca không?",
+          "Rất phù hợp. Chỉ cần bố trí trụ sạc 160 kW gần trạm và cắm sạc 45–60 phút vào giờ nghỉ giữa ca."
+        ],
+        [
+          "Bảo dưỡng định kỳ 838TE gồm những dầu mỡ gì?",
+          "Không cần thay dầu động cơ và lọc nhiên liệu; chỉ kiểm tra định kỳ thùng dầu thủy lực 105 L, dầu cầu trước/sau 29/32 L, hộp số 16,5 L và dung dịch làm mát 45 L."
+        ]
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Tài liệu liên quan và cấu hình cùng phân khúc",
+      "link": [
+        [
+          "/pages/may-xuc-dien-liugong",
+          "Chuyên trang trụ cột",
+          "Máy xúc điện LiuGong là gì? Phân loại 17 dòng xúc đào & xúc lật điện"
+        ],
+        [
+          "/collections/may-xuc-dien",
+          "Danh mục sản phẩm",
+          "Toàn bộ danh mục máy xúc điện tại VietNhatCorp"
+        ],
+        [
+          "/blogs/news/so-sanh-may-xuc-dien-pin-lfp-va-dien-3-pha",
+          "So sánh kỹ thuật",
+          "So sánh máy xúc điện bản pin LFP và bản điện 3 pha cắm lưới"
+        ],
+        [
+          "/blogs/news/bai-toan-hoan-von-may-xuc-lat-dien-860he-va-862h",
+          "Phân tích TCO",
+          "Bài toán hoàn vốn xúc lật điện 860HE so với xúc lật dầu"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-820te",
+          "Cỡ nhỏ hơn 1,2 m³",
+          "Máy xúc lật điện LiuGong 820TE (pin 70,5 kWh)"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-848te",
+          "Nâng lên 2,7 m³, 4,8T",
+          "Máy xúc lật điện LiuGong 848TE (pin 282 kWh)"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Nhận báo giá Máy Xúc Lật Điện LiuGong 838TE và tư vấn hạ tầng sạc từ VietNhatCorp",
+      "phu": "Giá bán theo cấu hình gầu, dung lượng pin và trụ sạc DC — hỗ trợ khảo sát lưới điện 3 pha và tính toán TCO miễn phí",
+      "ly_do": [
+        "Cung cấp máy xúc điện LiuGong chính hãng, hồ sơ CO/CQ và bảo hành tiêu chuẩn hãng",
+        "Tư vấn ghép đúng bản pin LFP hay điện 3 pha 380V/690V và công suất trụ sạc DC",
+        "Bàn giao kỹ thuật, đào tạo thợ vận hành và cung cấp phụ tùng chuẩn theo số khung máy toàn quốc"
+      ],
+      "tags": "máy xúc lật điện liugong 838te | xúc lật điện 2 khối | xúc lật điện 193 kwh",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

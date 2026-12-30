@@ -1,0 +1,464 @@
+{
+  "breadcrumb": [
+    [
+      "/pages/may-xuc-dien-liugong",
+      "Máy xúc điện LiuGong"
+    ],
+    [
+      "/collections/may-xuc-dien",
+      "Máy xúc đào điện"
+    ],
+    "Máy Xúc Đào Hybrid Điện-Diesel LiuGong 960FE"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-960fe_1e1d12074e774842b22280f542e0ff41.jpg",
+        "alt": "Máy Xúc Đào Hybrid Điện-Diesel LiuGong 960FE (55 Tấn, Gầu 3,6 m³)"
+      },
+      "cau": "Máy xúc đào Hybrid 55 tấn hai nguồn Điện 690V (310 kW) + Diesel Cummins, gầu lớn 3,6 m³",
+      "so": [
+        [
+          "55.000",
+          "kg",
+          "Trọng lượng vận hành"
+        ],
+        [
+          "310 / 264",
+          "kW",
+          "Điện IPMSM / Diesel Cummins"
+        ],
+        [
+          "3,6",
+          "m³",
+          "Gầu vun tiêu chuẩn"
+        ],
+        [
+          "300",
+          "kN",
+          "Lực đào gầu (kéo 410 kN)"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>LiuGong 960FE</strong> là dòng máy xúc đào bánh xích Hybrid hạng nặng 55 tấn (55.000 kg) trang bị đồng thời <strong>hai nguồn động lực</strong>: động cơ điện IPMSM công suất 310 kW (nguồn 690 VAC / 50 Hz, cáp cuộn 40 m) và động cơ diesel Cummins L9PLUST3 công suất 264 kW (mô-men cực đại 1.600 N·m @ 1.200 rpm).",
+        "Thiết kế nguồn kép giúp 960FE khai thác điện lưới giá rẻ với sức đào mạnh nhất (310 kW) khi xúc cố định tại gương mỏ, đồng thời tự chuyển sang diesel để di chuyển tránh nổ mìn, chuyển tầng mỏ hoặc tiếp tục làm việc khi mất điện lưới."
+      ],
+      "hop": [
+        "Mỏ đá lớn, mỏ khoáng sản và mỏ than cần máy 55 tấn gầu 3,6 m³ chạy điện tại gương xúc nhưng phải tự cơ động tránh nổ mìn",
+        "Dự án lớn muốn tiết kiệm chi phí dầu hàng tỷ đồng mỗi năm mà không lo gián đoạn tiến độ khi lưới điện bảo trì",
+        "Đơn vị đã có hoặc sẵn sàng lắp biến áp ra điện 690 VAC / 50 Hz tại khu vực khai thác"
+      ],
+      "khong": [
+        "Mỏ nhỏ chỉ cần gầu 1,0–2,0 m³ và chỉ có điện 380 V sẵn (nên chọn 922FE hoặc 939FE điện 3 pha 380 V)",
+        "Công trình nội đô yêu cầu tuyệt đối không có động cơ diesel"
+      ]
+    },
+    {
+      "loai": "tim",
+      "h2": "Hai nguồn Điện 690V (310 kW) + Cummins 264 kW: không sợ mất điện, tự chạy tránh nổ mìn",
+      "doan": [
+        "Điểm nghẽn lớn nhất của máy xúc mỏ cắm cáp thuần điện là khó di chuyển ra xa khi nổ mìn hoặc khi chuyển tầng khai thác. LiuGong 960FE giải quyết dứt điểm bài toán này bằng động cơ diesel Cummins 8,9 L (264 kW) đi kèm — vừa chủ động di chuyển, vừa dự phòng khi lưới gặp sự cố.",
+        "Khi cắm nguồn 690 VAC / 50 Hz, động cơ điện IPMSM 310 kW kéo cặp bơm chính lưu lượng tới 2 × 454 L/phút, tạo lực đào gầu 300 kN, lực tay cần 260 kN và lực kéo 410 kN cho gầu 3,6 m³."
+      ],
+      "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh kỹ thuật và phạm vi làm việc 960FE",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-960fe-2_a8df5d30a2df44168e82173a951e5440.jpg",
+          "alt": "Hình ảnh thực tế máy xúc đào Hybrid LiuGong 960FE tại bãi",
+          "h3": "Hình ảnh thực tế máy xúc đào Hybrid LiuGong 960FE tại bãi",
+          "doan": [
+            "Thân máy 55 tấn trang bị gầm xích 53 guốc mỗi bên (9 con lăn dưới, 3 con lăn trên), khoảng sáng gầm 590 mm và chiều rộng gầm 3.490 mm."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-960fe-3_ce46c619e767425d809d798d33ab67c9.jpg",
+          "alt": "Góc nhìn cụm rulo cáp điện phía đuôi và kết cấu gầm xích 960FE",
+          "h3": "Góc nhìn cụm rulo cáp điện phía đuôi và kết cấu gầm xích 960FE",
+          "doan": [
+            "Cụm rulo thu nhả cáp 40 m bố trí gọn phía sau thân máy, bảo vệ cáp an toàn khi xoay toa trong không gian mỏ."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-960fe-4_e0129d88bed1483d8eca4d33f999695a.jpg",
+          "alt": "Biểu đồ phạm vi làm việc 11,56 m của LiuGong 960FE",
+          "h3": "Biểu đồ phạm vi làm việc 11,56 m của LiuGong 960FE",
+          "doan": [
+            "Cần 7.060 mm kết hợp tay cần 2.900 mm đạt tầm đào lớn nhất 11.560 mm (11.360 mm trên mặt đất) và chiều sâu đào 7.340 mm."
+          ]
+        }
+      ]
+    },
+    {
+      "loai": "bang",
+      "h2": "Bảng thông số kỹ thuật chi tiết Máy Xúc Đào Hybrid Điện-Diesel LiuGong 960FE",
+      "ten": "Thông số kỹ thuật Máy Xúc Đào Hybrid Điện-Diesel LiuGong 960FE",
+      "nhom": [
+        [
+          "Thông số hiệu suất",
+          [
+            [
+              "Trọng lượng vận hành",
+              "55.000 kg"
+            ],
+            [
+              "Dung tích gầu vun tiêu chuẩn",
+              "3,6 m³"
+            ],
+            [
+              "Tốc độ di chuyển (Cao / Thấp)",
+              "5,1 / 3,2 km/h"
+            ],
+            [
+              "Tốc độ quay",
+              "8,8 rpm"
+            ],
+            [
+              "Lực kéo",
+              "410 kN"
+            ],
+            [
+              "Lực đào gầu (ISO)",
+              "300 kN"
+            ],
+            [
+              "Lực đào tay cần (ISO)",
+              "260 kN"
+            ]
+          ]
+        ],
+        [
+          "Động cơ",
+          [
+            [
+              "Nhà sản xuất",
+              "Cummins"
+            ],
+            [
+              "Model động cơ",
+              "L9PLUST3"
+            ],
+            [
+              "Công suất",
+              "264 kW"
+            ],
+            [
+              "Mô-men xoắn cực đại",
+              "1.600 N·m @ 1.200 rpm"
+            ],
+            [
+              "Dung tích xi lanh",
+              "8,9 L"
+            ]
+          ]
+        ],
+        [
+          "Hệ thống điện",
+          [
+            [
+              "Loại động cơ điện",
+              "IPMSM"
+            ],
+            [
+              "Công suất định mức động cơ điện",
+              "310 kW"
+            ],
+            [
+              "Điện áp đầu vào làm việc",
+              "690 VAC / 50 Hz"
+            ],
+            [
+              "Chiều dài cáp cuộn",
+              "40m"
+            ],
+            [
+              "Phương thức đưa cáp vào máy",
+              "Cáp lắp trên gầm máy"
+            ]
+          ]
+        ],
+        [
+          "Gầm xích",
+          [
+            [
+              "Số guốc xích mỗi bên",
+              "53"
+            ],
+            [
+              "Số con lăn dưới mỗi bên",
+              "9"
+            ],
+            [
+              "Số con lăn trên mỗi bên",
+              "3"
+            ]
+          ]
+        ],
+        [
+          "Kích thước",
+          [
+            [
+              "A. Chiều dài vận chuyển",
+              "12.540 mm"
+            ],
+            [
+              "B. Chiều cao vận chuyển",
+              "3.830 mm"
+            ],
+            [
+              "C. Khổ xích",
+              "2.890 mm"
+            ],
+            [
+              "D. Chiều rộng gầm xích",
+              "3.490 mm"
+            ],
+            [
+              "E. Chiều dài đến tâm con lăn",
+              "4.775 mm"
+            ],
+            [
+              "F. Chiều dài xích",
+              "5.800 mm"
+            ],
+            [
+              "G. Chiều rộng tổng thể kết cấu phía trên",
+              "2.995 mm"
+            ],
+            [
+              "H. Bán kính quay đuôi",
+              "4.015 mm"
+            ],
+            [
+              "I. Khoảng sáng gầm đối trọng",
+              "1.325 mm"
+            ],
+            [
+              "J. Chiều cao tổng thể cabin",
+              "3.490 mm"
+            ],
+            [
+              "K. Khoảng sáng gầm nhỏ nhất",
+              "590 mm"
+            ]
+          ]
+        ],
+        [
+          "Phạm vi làm việc",
+          [
+            [
+              "Chiều dài cần",
+              "7.060 mm"
+            ],
+            [
+              "Chiều dài tay cần",
+              "2.900 mm"
+            ],
+            [
+              "A. Tầm đào lớn nhất",
+              "11.560 mm"
+            ],
+            [
+              "B. Tầm đào lớn nhất trên mặt đất",
+              "11.360 mm"
+            ],
+            [
+              "C. Chiều sâu đào lớn nhất",
+              "7.340 mm"
+            ],
+            [
+              "D. Chiều sâu đào lớn nhất tại mặt bằng rộng 2.5 m",
+              "7.170 mm"
+            ],
+            [
+              "E. Chiều sâu đào thành đứng lớn nhất",
+              "5.650 mm"
+            ],
+            [
+              "F. Chiều cao đào lớn nhất",
+              "10.520 mm"
+            ],
+            [
+              "G. Chiều cao đổ lớn nhất",
+              "7.160 mm"
+            ],
+            [
+              "H. Bán kính quay phía trước nhỏ nhất",
+              "5.300 mm"
+            ]
+          ]
+        ],
+        [
+          "Hệ thống thủy lực",
+          [
+            [
+              "Tổng lưu lượng bơm chính",
+              "2 × 454 L/min"
+            ],
+            [
+              "Áp suất van an toàn chính",
+              "34,3 MPa"
+            ],
+            [
+              "Áp suất van an toàn khi tăng áp",
+              "37,2 MPa"
+            ]
+          ]
+        ],
+        [
+          "Dung tích dịch vụ",
+          [
+            [
+              "Hệ thống làm mát",
+              "50 L"
+            ],
+            [
+              "Bình dầu thủy lực",
+              "230 L"
+            ],
+            [
+              "Tổng dung tích hệ thống thủy lực",
+              "420 L"
+            ]
+          ]
+        ]
+      ],
+      "nguon": "Thông số trích từ tài liệu kỹ thuật chính hãng LiuGong; cấu hình thực tế chốt theo hợp đồng và bộ công tác đặt mua."
+    },
+    {
+      "loai": "the",
+      "h2": "Ứng dụng thực tế theo ngành nghề",
+      "the": [
+        [
+          "Mỏ đá xây dựng & đá vôi công suất lớn",
+          "Xúc đá nổ mìn bằng điện 690 V (310 kW), sau đó tự chạy diesel ra vùng an toàn trước mỗi đợt nổ mìn."
+        ],
+        [
+          "Khai thác khoáng sản & than lộ thiên",
+          "Gầu vun 3,6 m³ và lưu lượng thủy lực 2 × 454 L/phút nạp nhanh cho xe ben mỏ 40–70 tấn."
+        ],
+        [
+          "Cảng vật liệu rời quy mô lớn",
+          "Duy trì sản lượng bốc xúc cao liên tục, không phụ thuộc hoàn toàn vào một nguồn năng lượng duy nhất."
+        ],
+        [
+          "Dự án hạ tầng trọng điểm",
+          "Đào bóc tầng phủ khối lượng lớn ở khu vực có điện công nghiệp kết hợp đoạn chưa kéo lưới."
+        ]
+      ]
+    },
+    {
+      "loai": "so",
+      "h2": "Bốn câu hỏi tự kiểm tra trước khi chốt cấu hình",
+      "cau": [
+        "Trạm biến áp mỏ đã có hoặc có thể nâng cấp đầu ra 690 VAC / 50 Hz cho động cơ điện 310 kW chưa?",
+        "Mỏ có thường xuyên phải nổ mìn và di chuyển máy ra khỏi gương xúc không (lý do chính để chọn bản Hybrid)?",
+        "Đội xe ben chở đá tại mỏ có thùng tương xứng với gầu 3,6 m³ (thường là xe ben 3–4 chân hạng nặng hoặc xe tải mỏ)?",
+        "Bạn cần cấu hình gầu đá gia cường 3,6 m³ hay gầu dung tích khác theo tỷ trọng khoáng sản?"
+      ]
+    },
+    {
+      "loai": "do",
+      "h2": "Giới hạn vận hành cần lưu ý",
+      "muc": [
+        "Nguồn điện đầu vào chế độ điện yêu cầu 690 VAC / 50 Hz (không cắm trực tiếp lưới 380 V thông thường nếu chưa qua biến áp nâng).",
+        "Do mang cả hệ thống điện IPMSM 310 kW lẫn động cơ Cummins 264 kW, bảo dưỡng định kỳ vẫn bao gồm phần động cơ diesel theo giờ chạy dầu."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần nhận báo giá Máy Xúc Đào Hybrid Điện-Diesel LiuGong 960FE kèm gói trụ sạc và bảng tính TCO theo giờ chạy thực tế?",
+      "zalo": "Nhận báo giá & bảng tính TCO qua Zalo"
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về Máy Xúc Đào Hybrid Điện-Diesel LiuGong 960FE",
+      "cau": [
+        [
+          "Máy xúc đào Hybrid LiuGong 960FE giá bao nhiêu?",
+          "Giá bán để Liên hệ theo cấu hình gầu đá, hệ thống biến áp 690 V và điều kiện bàn giao tại mỏ. Liên hệ 0918 666 480 để nhận báo giá."
+        ],
+        [
+          "LiuGong 960FE chạy được những nguồn năng lượng nào?",
+          "Máy chạy song song hai chế độ: điện lưới 690 VAC / 50 Hz (mô-tơ IPMSM 310 kW, cáp 40 m) khi xúc tại gương và diesel Cummins L9PLUST3 (264 kW) khi di chuyển hoặc dự phòng."
+        ],
+        [
+          "Vì sao 960FE dùng điện 690 VAC thay vì 380 VAC?",
+          "Ở công suất 310 kW, điện áp 690 VAC giúp giảm cường độ dòng điện, giảm kích thước và trọng lượng dây cáp cuộn 40 m, đồng thời giảm tổn hao trên đường dây."
+        ],
+        [
+          "960FE xúc gầu bao nhiêu khối và lực đào bao nhiêu?",
+          "Gầu vun tiêu chuẩn 3,6 m³, lực đào gầu ISO 300 kN, lực tay cần 260 kN và lực kéo 410 kN."
+        ],
+        [
+          "Chiều dài cần và tầm với đào của 960FE là bao nhiêu?",
+          "Cần dài 7.060 mm, tay cần 2.900 mm cho tầm đào lớn nhất 11.560 mm và độ sâu đào lớn nhất 7.340 mm."
+        ],
+        [
+          "So với máy xúc dầu 52–65 tấn, 960FE có lợi thế kinh tế ra sao?",
+          "Khi khai thác phần lớn thời gian bằng chế độ điện 310 kW tại mỏ, tiền năng lượng mỗi giờ giảm sâu so với tiêu hao nhiên liệu của động cơ diesel 55 tấn, đồng thời vẫn giữ nguyên sự chủ động di chuyển."
+        ]
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Tài liệu liên quan và cấu hình cùng phân khúc",
+      "link": [
+        [
+          "/pages/may-xuc-dien-liugong",
+          "Chuyên trang trụ cột",
+          "Máy xúc điện LiuGong là gì? Phân loại 17 dòng xúc đào & xúc lật điện"
+        ],
+        [
+          "/collections/may-xuc-dien",
+          "Danh mục sản phẩm",
+          "Toàn bộ danh mục máy xúc điện tại VietNhatCorp"
+        ],
+        [
+          "/blogs/news/so-sanh-may-xuc-dien-pin-lfp-va-dien-3-pha",
+          "So sánh kỹ thuật",
+          "So sánh máy xúc điện bản pin LFP và bản điện 3 pha cắm lưới"
+        ],
+        [
+          "/blogs/news/bai-toan-hoan-von-may-xuc-lat-dien-860he-va-862h",
+          "Phân tích TCO",
+          "Bài toán hoàn vốn xúc lật điện 860HE so với xúc lật dầu"
+        ],
+        [
+          "/products/may-xuc-dao-dien-liugong-939fe-3-pha",
+          "Thuần điện 3 pha 380V",
+          "Máy xúc đào điện LiuGong 939FE điện 3 pha (41,5 tấn)"
+        ],
+        [
+          "/products/may-xuc-dao-liugong-952ehd",
+          "Bản dầu cùng phân khúc 52T",
+          "Máy xúc đào dầu LiuGong 952EHD (52 tấn)"
+        ],
+        [
+          "/products/may-xuc-dao-liugong-965f",
+          "Bản dầu cỡ 65T",
+          "Máy xúc đào dầu LiuGong 965F (65 tấn)"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Nhận báo giá Máy Xúc Đào Hybrid Điện-Diesel LiuGong 960FE và tư vấn hạ tầng sạc từ VietNhatCorp",
+      "phu": "Giá bán theo cấu hình gầu, dung lượng pin và trụ sạc DC — hỗ trợ khảo sát lưới điện 3 pha và tính toán TCO miễn phí",
+      "ly_do": [
+        "Cung cấp máy xúc điện LiuGong chính hãng, hồ sơ CO/CQ và bảo hành tiêu chuẩn hãng",
+        "Tư vấn ghép đúng bản pin LFP hay điện 3 pha 380V/690V và công suất trụ sạc DC",
+        "Bàn giao kỹ thuật, đào tạo thợ vận hành và cung cấp phụ tùng chuẩn theo số khung máy toàn quốc"
+      ],
+      "tags": "máy xúc đào điện liugong 960fe | máy xúc hybrid 55 tấn | máy xúc mỏ điện diesel",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

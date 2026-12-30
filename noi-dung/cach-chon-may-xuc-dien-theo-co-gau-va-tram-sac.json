@@ -1,0 +1,271 @@
+{
+  "breadcrumb": [
+    [
+      "/pages/may-xuc-dien-liugong",
+      "Máy xúc điện LiuGong"
+    ],
+    [
+      "/collections/may-xuc-dien",
+      "Máy xúc điện"
+    ],
+    "Cách chọn máy xúc điện theo cỡ gầu & trạm sạc"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-9018fe_9423cfdca0fb4e9484e1102150aff477.jpg",
+        "alt": "Máy xúc đào điện mini LiuGong 9018FE cho công trường đô thị"
+      },
+      "cau": "Chọn máy xúc điện đúng ngay từ đầu: khớp cỡ gầu với xe ben và khớp công suất trụ sạc với giờ nghỉ ca",
+      "so": [
+        [
+          "0,045–3,6",
+          "m³",
+          "Dải gầu xúc đào điện"
+        ],
+        [
+          "1,2–6,2",
+          "m³",
+          "Dải gầu xúc lật điện"
+        ],
+        [
+          "20–360",
+          "kW",
+          "Dải công suất trụ sạc DC"
+        ],
+        [
+          "≤ 55–90",
+          "phút",
+          "Thời gian nạp 12% → 95%"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "Khác với mua máy xúc dầu chỉ cần chọn đúng cỡ gầu và trọng lượng vận hành, khi đầu tư <strong>máy xúc đào điện</strong> hoặc <strong>máy xúc lật điện</strong>, bạn phải giải đồng thời hai bài toán: <em>chọn cỡ máy khớp sản lượng</em> và <em>chọn công suất trụ sạc DC (hoặc nguồn 3 pha) khớp thời gian nghỉ giữa ca</em>.",
+        "Nếu chọn trụ sạc quá nhỏ so với bộ pin (ví dụ dùng trụ 80 kW để sạc pin 423 kWh), thời gian chờ sạc sẽ kéo dài trên 4 giờ làm đứt nhịp sản xuất. Hướng dẫn này giúp bạn đối chiếu nhanh cả 17 dòng máy điện LiuGong theo từng kịch bản sử dụng."
+      ],
+      "ten_hop": "Quy trình 3 bước chọn đúng máy xúc điện",
+      "hop": [
+        "Bước 1: Chốt loại máy (xúc đào, gắp vật liệu hay xúc lật) và cỡ gầu theo kích thước thùng xe ben / phễu nạp",
+        "Bước 2: Chọn cấp nguồn (pin LFP di chuyển tự do hay cáp 3 pha 380V/690V đứng cố định chạy thông ca)",
+        "Bước 3: Đối chiếu công suất trạm biến áp sẵn có với công suất trụ sạc DC khuyến nghị để sạc gọn trong giờ nghỉ"
+      ],
+      "ten_khong": "Hai sai lầm phổ biến gây lãng phí khi đầu tư",
+      "khong": [
+        "Mua máy pin dung lượng lớn rồi dùng bộ sạc công suất nhỏ khiến không kịp nạp đầy giữa hai ca",
+        "Mua gầu quá lớn cho vật liệu đá nặng (làm quá tải lật) hoặc chọn máy quá to cho lối đi kho xưởng hẹp"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng tra nhanh cỡ gầu, công suất trụ sạc DC và thời gian nạp theo model",
+      "doan": [
+        "Dựa vào dung lượng pin LFP và công suất trụ sạc khuyến nghị của hãng, bảng dưới cho biết chính xác cấu hình điện cần chuẩn bị tại bãi cho từng phân khúc:"
+      ],
+      "ten": "Ma trận chọn model máy xúc điện LiuGong và công suất trạm sạc DC tương ứng",
+      "cot": [
+        "Phân khúc & Model",
+        "Cỡ gầu chuẩn",
+        "Dung lượng pin / Nguồn",
+        "Trụ sạc DC / Lưới khuyến nghị",
+        "Thời gian sạc (12%–95%)"
+      ],
+      "hang": [
+        [
+          "Xúc đào mini 9018FE / 9027FE",
+          "0,045 – 0,08 m³",
+          "Pin LFP 20,6 kWh",
+          "DC 20 kW (9027FE hỗ trợ cả AC 220V)",
+          "≤ 90 phút"
+        ],
+        [
+          "Xúc đào đô thị 906FE",
+          "0,09 – 0,28 m³",
+          "Thuần điện 50 kW",
+          "Nguồn 3 pha 380 V theo bộ sạc hãng",
+          "Theo cấu hình bộ sạc"
+        ],
+        [
+          "Xúc đào 24–25T: 922FE Pin / 924FE",
+          "1,0 m³",
+          "Pin LFP 423 / 528 kWh",
+          "Trụ sạc nhanh DC 240 kW",
+          "≤ 90 phút (bản 423 kWh)"
+        ],
+        [
+          "Xúc đào & gắp liệu 3 pha: 922FE / 939FE / 953FEMH",
+          "1,0 – 3,0 m³",
+          "Cáp 3 pha 380 V (115–250 kW)",
+          "Tủ điện 380 V + cáp 50–120 mm²",
+          "0 phút (chạy liên tục)"
+        ],
+        [
+          "Xúc đào mỏ Hybrid 960FE",
+          "3,6 m³",
+          "Điện 690 V (310 kW) + Diesel",
+          "Biến áp 690 VAC / 50 Hz + cáp 40 m",
+          "0 phút (chuyển nguồn linh hoạt)"
+        ],
+        [
+          "Xúc lật nhỏ 820TE",
+          "1,2 m³ (0,8–2,0)",
+          "Pin LFP 70,5 kWh",
+          "Trụ sạc DC ≤ 80 kW",
+          "≤ 55 phút"
+        ],
+        [
+          "Xúc lật trung 838TE",
+          "2,0 m³",
+          "Pin LFP 193 kWh",
+          "Trụ sạc DC 120–240 kW (chuẩn 160 kW)",
+          "≤ 60 phút"
+        ],
+        [
+          "Xúc lật 4,8T: 848TE",
+          "2,7 m³",
+          "Pin LFP 282 kWh",
+          "Trụ sạc nhanh DC 240 kW",
+          "≈ 60 phút"
+        ],
+        [
+          "Xúc lật 5,8–6T: 856HE / 856HE-MAX / 860HE",
+          "3,5 – 5,2 m³",
+          "Pin LFP 350 / 423 kWh",
+          "Trụ sạc nhanh DC 240–300 kW",
+          "≤ 75 phút (bản 350 kWh)"
+        ],
+        [
+          "Xúc lật nặng 870HE / 8110TE",
+          "4,7 – 6,2 m³",
+          "Pin LFP 423 / 706 kWh",
+          "Trụ sạc DC 320–360 kW (hoặc 2 súng)",
+          "≤ 90 phút (870HE)"
+        ]
+      ],
+      "nguon": "Tổng hợp theo tài liệu kỹ thuật chính hãng LiuGong 2025–2026."
+    },
+    {
+      "loai": "anh",
+      "h2": "Gợi ý ghép cấu hình mẫu theo 3 quy mô công trường phổ biến",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-906fe_e721ef09d0d94f119a4536605b2a0140.jpg",
+          "alt": "Máy xúc đào điện LiuGong 906FE 6,1 tấn thi công đô thị và xưởng",
+          "h3": "Kịch bản 1: Cải tạo đô thị, tầng hầm và nhà xưởng kín",
+          "doan": [
+            "Ưu tiên nhóm máy gọn không phát thải gồm <a href=\"/products/may-xuc-dao-dien-liugong-9018fe\" style=\"color:#1a3c6e;font-weight:bold;\">9018FE (gầm co giãn 980 mm)</a>, <a href=\"/products/may-xuc-dao-dien-liugong-9027fe\" style=\"color:#1a3c6e;font-weight:bold;\">9027FE (không đuôi, sạc được 220V)</a> hoặc <a href=\"/products/may-xuc-dao-dien-liugong-906fe\" style=\"color:#1a3c6e;font-weight:bold;\">906FE (6,1 tấn)</a>. Nhóm này chỉ cần hạ tầng điện gọn nhẹ, dễ di chuyển giữa các công trình."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-820te_70912d65d8ff4038b4bb93aa3e4f4946.jpg",
+          "alt": "Máy xúc lật điện LiuGong 820TE gom vật liệu trong bãi xưởng",
+          "h3": "Kịch bản 2: Nhà máy nông sản, xưởng gỗ và trạm trộn bê tông",
+          "doan": [
+            "Kho xưởng nhỏ dùng <a href=\"/products/may-xuc-lat-dien-liugong-820te\" style=\"color:#1a3c6e;font-weight:bold;\">820TE (gầu 1,2–2,0 m³, trụ 80 kW)</a>; trạm trộn 60–120 m³/giờ dùng <a href=\"/products/may-xuc-lat-dien-liugong-838te\" style=\"color:#1a3c6e;font-weight:bold;\">838TE (gầu 2,0 m³, trụ 160 kW)</a> hoặc <a href=\"/products/may-xuc-lat-dien-liugong-848te\" style=\"color:#1a3c6e;font-weight:bold;\">848TE (gầu 2,7 m³)</a>. Sạc tranh thủ 55–60 phút vào giờ ăn trưa đủ chạy suốt 2 ca."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-gap-vat-lieu-dien-liugong-953femh_cd6b291819084759b2bfd52448d21898.jpg",
+          "alt": "Máy gắp vật liệu điện LiuGong 953FEMH 53 tấn chuyên dùng cảng biển",
+          "h3": "Kịch bản 3: Cảng biển hàng rời, mỏ đá lớn và nhà máy xi măng",
+          "doan": [
+            "Phối hợp <a href=\"/products/may-gap-vat-lieu-dien-liugong-953femh\" style=\"color:#1a3c6e;font-weight:bold;\">máy gắp 953FEMH (17,5 m)</a> hoặc <a href=\"/products/may-xuc-dao-dien-liugong-939fe-3-pha\" style=\"color:#1a3c6e;font-weight:bold;\">939FE 3 pha</a> cố định tại cầu cảng/gương mỏ, đi cùng đội xúc lật <a href=\"/products/may-xuc-lat-dien-liugong-860he\" style=\"color:#1a3c6e;font-weight:bold;\">860HE (6 tấn)</a> hoặc <a href=\"/products/may-xuc-lat-dien-liugong-870he\" style=\"color:#1a3c6e;font-weight:bold;\">870HE (7,5 tấn)</a> chạy luân phiên sạc trên cụm trụ DC 240–320 kW."
+          ]
+        }
+      ]
+    },
+    {
+      "loai": "so",
+      "h2": "Mẹo xếp lịch sạc khi đội xe có 2–3 máy xúc điện dùng chung 1 trụ sạc",
+      "cau": [
+        "Bố trí giờ nghỉ trưa lệch ca 60–75 phút giữa các máy để 1 trụ DC 240 kW phục vụ luân phiên được 2–3 máy mà không phải đầu tư mỗi máy một trụ.",
+        "Ưu tiên nạp đầy qua đêm vào khung giờ điện thấp điểm (22h00–04h00) để hạ sâu giá thành mỗi kWh điện tiêu thụ.",
+        "Giữ dải sạc vận hành thường xuyên trong vùng SOC 15%–95% giúp bảo vệ tuổi thọ chu kỳ của bộ pin LFP.",
+        "Dự phòng trước dây cáp và aptomat tổng ở trạm biến áp nếu dự kiến mua thêm xe tải điện hoặc máy xúc điện thứ hai trong 1–2 năm tới."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần kỹ sư đối chiếu công suất trạm biến áp sẵn có để chọn đúng model và trụ sạc DC?",
+      "zalo": "Gửi thông số trạm biến áp qua Zalo"
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về chọn cỡ gầu và trạm sạc máy xúc điện",
+      "cau": [
+        [
+          "Một trụ sạc DC 240 kW sạc chung cho nhiều máy xúc điện được không?",
+          "Được. Chỉ cần bố trí lịch nghỉ ca so le 60–90 phút giữa các xe hoặc chọn trụ sạc hai súng phân bổ công suất, một trụ 240–320 kW có thể phục vụ tốt 2 đến 3 đầu máy."
+        ],
+        [
+          "Tại sao thông số thời gian sạc thường tính từ SOC 12% đến 95%?",
+          "Ở giai đoạn 95%–100%, hệ thống quản lý pin (BMS) giảm dòng để cân bằng tế bào pin nên sạc chậm hơn nhiều; thực tế vận hành chỉ cần nạp đến 95% là tối ưu thời gian và tuổi thọ pin."
+        ],
+        [
+          "Trạm sạc máy xúc điện có dùng chung cho đầu kéo điện Sany hoặc XCMG được không?",
+          "Nếu dùng chung chuẩn súng sạc nhanh DC (ví dụ GB/T) và dải điện áp tương thích (580–634 V), bãi xe hoàn toàn có thể quy hoạch trạm sạc dùng chung cho cả đội xe tải điện và máy xúc điện."
+        ],
+        [
+          "Nếu vật liệu nhẹ như dăm gỗ, nông sản thì nên chọn gầu lớn hơn thế nào?",
+          "Tùy tỷ trọng vật liệu (thường 0,4–0,8 tấn/m³ so với cát đá 1,6–1,8 tấn/m³), các dòng 820TE, 860HE, 870HE đều có tùy chọn gầu thể tích lớn (tới 2,0 / 5,2 / 5,8 m³) miễn tổng khối lượng không vượt tải định mức."
+        ]
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Tham khảo thêm chuyên trang và các dòng máy xúc điện",
+      "link": [
+        [
+          "/pages/may-xuc-dien-liugong",
+          "Chuyên trang trụ cột",
+          "Tổng quan 17 dòng máy xúc điện LiuGong"
+        ],
+        [
+          "/collections/may-xuc-dien",
+          "Danh mục sản phẩm",
+          "Danh mục toàn bộ máy xúc điện tại VietNhatCorp"
+        ],
+        [
+          "/blogs/news/ha-tang-tram-sac-dc-va-doi-pin-xe-tai-dien",
+          "Hạ tầng trạm sạc",
+          "Quy hoạch hạ tầng trạm sạc DC cho đội xe điện công nghiệp"
+        ],
+        [
+          "/blogs/news/so-sanh-may-xuc-dien-pin-lfp-va-dien-3-pha",
+          "So sánh cấp nguồn",
+          "So sánh máy xúc điện pin LFP và điện 3 pha cắm lưới"
+        ],
+        [
+          "/blogs/news/bai-toan-hoan-von-may-xuc-lat-dien-860he-va-862h",
+          "Bài toán TCO",
+          "Hoàn vốn xúc lật điện 860HE so với xúc lật dầu"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-820te",
+          "Xúc lật nhỏ 80 kW",
+          "Máy xúc lật điện LiuGong 820TE (1,2 m³)"
+        ],
+        [
+          "/products/may-xuc-lat-dien-liugong-860he",
+          "Xúc lật cảng 240 kW",
+          "Máy xúc lật điện LiuGong 860HE (6 tấn)"
+        ],
+        [
+          "/products/may-xuc-dao-dien-liugong-922fe-pin",
+          "Xúc đào 24T pin LFP",
+          "Máy xúc đào điện LiuGong 922FE bản pin (423 kWh)"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tư vấn chọn cỡ gầu, quy hoạch trụ sạc DC và nhận báo giá trọn gói máy xúc điện?",
+      "phu": "Đội kỹ thuật VietNhatCorp hỗ trợ tính công suất điện, lập lịch sạc theo ca và gửi báo giá chi tiết toàn quốc",
+      "tags": "cách chọn máy xúc điện | trạm sạc máy xúc điện | chọn cỡ gầu máy xúc lật điện",
+      "ngay": "30/12/2026"
+    }
+  ]
+}
