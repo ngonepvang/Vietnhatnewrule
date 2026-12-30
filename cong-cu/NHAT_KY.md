@@ -1,6 +1,21 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 08:35 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 7 & 8 — Antigravity)
+- **Yêu cầu:** Chủ web duyệt tiếp tục (`"Tiếp"`). Tạm giữ nguyên `/blogs/news/xe-cuu-hoa-khu-cong-nghiep-dongfeng` (chờ duyệt gộp + 301 về bài mạnh) và kéo bài kế tiếp `cac-loai-pin-acquy-xe-gom-rac-dien-3-banh` vào đủ 10 bài.
+- **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
+  1. `/blogs/news/huong-dan-chon-xe-tai-gan-cau-palfinger-2026` — bỏ năm 2026/2027 & chữ VAT, đồng bộ rõ thông số `PK/SPK32080` (tên thương mại 12 tấn vs catalogue hãng 8.500 kg, bản C 8.100 kg @ 3,6 m, 2.260 kg @ 12,2 m), 4 ảnh & 6 link sản phẩm.
+  2. `/blogs/news/kinh-nghiem-chon-mam-quay-toa-cau-tadano-unic-3-5-tan` — bỏ `"2027"` & đoạn boilerplate xe tải thừa, giữ đủ thông số `UR30V` (lỗ trơn φ18) vs `UR330` (ren M16×2), `UR500` cũ/mới/UV500 và quy trình đo 6 số (6 ảnh).
+  3. `/blogs/news/so-sanh-cau-soosan-va-kanglim` — phát hiện & sửa lỗi nặng ô Title Admin bị dán nhầm `"Bảng Giá Xe Cẩu 3 Tấn"`, bổ sung 4 ảnh thật (0→4 ảnh), đồng bộ số `SCS524/525` & `SCS1516S` (móc 27,5 m / đầu cần 28,5 m).
+  4. `/blogs/news/cau-kanglim-ks3105-13-tan` — chuẩn hoá URL ảnh `https://`, giữ nguyên thông số ĐKVN `12907/NVICC09-01/26-00` (13.000 kg @ 2,0–2,8 m, 22,5 m, cao 25,5–26,5 m), ghép xe 4 chân.
+  5. `/blogs/news/so-sanh-xe-phun-nuoc-9-khoi-chenglong-howo-dongfeng-foton` — bổ sung 5 ảnh thật (0→5 ảnh), sửa dải sản phẩm `"2–17 khối"` → `"2–21 khối"`, đối chiếu 4 nền xe Chenglong, Howo, Dongfeng, Foton.
+  6. `/blogs/news/cach-bao-duong-mam-quay-toa-may-xuc` — gỡ breadcrumb & đoạn mở bài nhầm `"Xe tải gắn cẩu"`, gỡ khối chốt lặp đôi, giữ trọn quy trình siết bu-lông chéo 3 bước & lịch bơm mỡ 100–150 giờ (5 ảnh).
+  7. `/blogs/news/quy-dinh-dang-kiem-va-mua-xe-phun-nuoc-rua-duong-tra-gop` — xử lý dứt điểm mục chờ trong `cho-xu-ly.md` về bằng lái `C1` (>3.500–7.500 kg) và `C` (>7.500 kg) theo Khoản 3 Điều 57 Luật 36/2024/QH15 (hiệu lực 01/01/2025), bổ sung 4 ảnh thật (0→4 ảnh), tách phần vay sang `/blogs/news/vay-mua-xe`.
+  8. `/blogs/news/cau-dongyang-ss3506-15-tan` — giữ đối chiếu minh bạch giữa VIPEC-DY (`15.000 kg @ 2,0 m`, `37,5 tấn.m`, `25,2 m`, `28,2 m`) và catalogue hãng (`3,0 m`), 4 ảnh & 5 link sản phẩm.
+  9. `/blogs/news/so-sanh-cau-15-tan-everdigm-kanglim-dy-soosan` — bổ sung 4 ảnh thật (0→4 ảnh), chuẩn hoá tầm với `SS3506` (`21,4 m` mốc 5 đốt vs `25,2 m` bản 6 đốt), bảng so 4 hãng Hàn Quốc.
+  10. `/blogs/news/cac-loai-pin-acquy-xe-gom-rac-dien-3-banh` — rút gọn Title từ 83 xuống 56 ký tự khớp `title_dx`, bổ sung 3 ảnh thật (1→4 ảnh), giữ trọn 6 mã pin Lithium (15–46 triệu) + 2 mã ắc quy chì & bài toán hoàn vốn 3 năm.
+- **Kiểm tra live:** **10/10 bài HTTP 200**, **10/10 `<title>` ngoài web khớp 100%** (đã sửa trực tiếp 10/10 ô SEO bị ghi đè trong Haravan Admin), **42/42 ảnh & 81/81 link nội bộ HTTP 200**, `kiem_tra.py repo: ĐẠT`. Tổng lũy kế Blog đã xong: **42/116 bài** (còn 60 bài không mạnh + 14 bài mạnh).
+
 ## 30/12/2026 08:15 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 5 & 6 — Antigravity)
 - **Yêu cầu:** Chủ web duyệt tiếp tục (`"Tiếp"`).
 - **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**

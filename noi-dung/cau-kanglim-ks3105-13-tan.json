@@ -1,0 +1,281 @@
+{
+  "url": "/blogs/news/cau-kanglim-ks3105-13-tan",
+  "type": "article",
+  "id": "1003192225",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/pages/cau-kanglim",
+      "Cẩu Kanglim"
+    ],
+    "Cẩu Kanglim KS3105 13 tấn"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/files/200000335365/file/cau-tu-hanh-kanglim-ks3105-1_5c1c9e702b534491b1f7133a051ccd59_master.jpg",
+        "alt": "Cần cẩu thủy lực tự hành Kanglim KS3105 13 tấn 5 đoạn lục giác vươn 22,5 m lắp trên xe 4 chân"
+      },
+      "cau": "Kanglim KS3105 13 tấn (5 đốt lục giác): vươn xa hơn KS2825 tới 2,2 m (đạt 22,5 m · cao 26,5 m) nhưng nhẹ xác hơn cẩu 15 tấn, giúp xe 4 chân giữ tải chở 8,9–10,5 tấn",
+      "so": [
+        [
+          "13.000",
+          "kg",
+          "Sức nâng max @ 2,0–2,8 m (ĐKVN 12907/NVICC09)"
+        ],
+        [
+          "22,5 / 26,5",
+          "m",
+          "Bán kính max (600–830 kg) / chiều cao làm việc"
+        ],
+        [
+          "70 + 70",
+          "L/phút",
+          "Bơm thủy lực đôi · áp suất 240 kg/cm² · dầu 200 L"
+        ],
+        [
+          "6,3",
+          "m",
+          "Chân chống 2 tầng thủy lực ngang bản 15 tấn"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Cẩu Kanglim KS3105</strong> là model cẩu tự hành cần ống lồng <strong>5 đoạn lục giác</strong> nhập khẩu Hàn Quốc, nằm đúng khoảng giao giữa <strong>KS2825 (12 tấn · vươn 20,3 m)</strong> và <strong>KS5206 (15 tấn · 6 đốt)</strong>. Theo Giấy chứng nhận ĐKVN số <code>12907/NVICC09-01/26-00</code> và hồ sơ thương mại tại Việt Nam, KS3105 đạt sức nâng tối đa <strong>13.000 kg tại 2,0–2,8 m</strong>, tầm với <strong>22,5 m</strong> (27,1 m khi gắn cần phụ Jib 4 m) và chiều cao làm việc <strong>26,5 m</strong> (30,3 m có Jib).",
+        "Lý do nhiều đội điện lực và xây lắp nhà thép tiền chế chọn KS3105 trên nền xe 4 chân (8×4) tổng tải 30 tấn rất thực tế: cẩu 12 tấn đôi khi hơi hụt tầm dựng cột cao 24–25 m, còn lên cẩu 15 tấn 6 đốt lại tăng tự trọng làm tải chở hàng trên xe 4 chân tụt xuống còn ~6,5–7,5 tấn — trong khi KS3105 vẫn giữ được tải chở hợp pháp <strong>8,9–10,5 tấn</strong> trên thùng dài trên 8,2 m."
+      ],
+      "ten_hop": "Nên chọn cẩu Kanglim KS3105 13 tấn khi",
+      "hop": [
+        "Thi công lưới điện, dựng cột ly tâm hoặc nhà thép tiền chế cần chiều cao 25,5–26,5 m, sức nâng 2,75 tấn @ 10,2 m và 1,81 tấn @ 14,3 m",
+        "Muốn lắp trên xe nền 4 chân (HOWO TX350 hoặc Dongfeng 4 chân 340HP, tầm đầu tư 3,11–3,14 tỷ) mà vẫn giữ tải chở thùng 8,9–10,5 tấn",
+        "Cần tốc độ ca cẩu nhanh nhờ bơm đôi 70 + 70 lít/phút, tời 2 cấp tốc độ (100 / 50 m/phút) và tùy chọn tời phụ 3–4 tấn hoặc giỏ nâng người"
+      ],
+      "ten_khong": "Giới hạn bắt buộc phải lưu ý trước khi chốt KS3105",
+      "khong": [
+        "Bắt buộc lắp trên nền xe 4 chân (8×4) tổng tải ≥ 30 tấn — không lắp lên xe 3 chân (6×4) vì không đủ tải cầu trước và chiều dài cơ sở chịu mô-men lật",
+        "Cần mặt bằng đủ rộng để ra hết 2 tầng chân chống 6,3 m; nếu đỗ đường hẹp không bung hết tầng 2 thì phải giảm tải sâu theo bảng tải gắn tại ghế lái"
+      ]
+    },
+    {
+      "loai": "bang",
+      "h2": "Bảng thông số kỹ thuật và các mốc tải trọng theo bán kính Kanglim KS3105",
+      "doan": "Lưu ý: một số tài liệu đời cũ ghi định danh 10.000 kg @ 3,0 m, còn bản thương mại nhập khẩu tại Việt Nam đăng kiểm chuẩn mức 13.000 kg @ 2,0–2,8 m — luôn đọc trực tiếp tem biểu đồ tải trên từng máy:",
+      "ten": "Thông số kỹ thuật & bảng tải tham chiếu — Kanglim KS3105 (13 tấn · 5 đoạn lục giác)",
+      "nhom": [
+        [
+          "THÔNG SỐ KỸ THUẬT CHUNG",
+          [
+            [
+              "Hãng sản xuất / Kết cấu cần",
+              "Kanglim Co., Ltd. (Hàn Quốc) · 5 đoạn cần ống lồng lục giác"
+            ],
+            [
+              "Sức nâng lớn nhất",
+              "13.000 kg @ 2,0–2,8 m (ĐKVN 12907/NVICC09-01/26-00)"
+            ],
+            [
+              "Bán kính làm việc tối đa",
+              "22,5 m (đạt 27,1 m khi gắn cần phụ Jib 4 m)"
+            ],
+            [
+              "Chiều cao nâng móc / làm việc max",
+              "25,5 m / 26,5 m (30,3 m khi gắn cần phụ Jib)"
+            ],
+            [
+              "Tốc độ vươn cần & góc nâng",
+              "17,2 m / 42 giây · góc dựng 0°–80° / 15 giây"
+            ],
+            [
+              "Bơm thủy lực / Áp suất / Thùng dầu",
+              "Bơm đôi 70 + 70 L/phút (1.200 v/p) · 240 kg/cm² · thùng dầu 200 lít"
+            ],
+            [
+              "Tời chính / Cáp thép / Quay toa",
+              "Tời 2 cấp (100 / 50 m/phút) · cáp Ø14 mm × 100 m · quay 360° (2,0 v/p)"
+            ],
+            [
+              "Khẩu độ chân chống thủy lực",
+              "2 tầng ra ngang mở rộng tối đa 6,3 m + chân chống phụ sau"
+            ]
+          ]
+        ],
+        [
+          "BẢNG TẢI TRỌNG THAM CHIẾU THEO BÁN KÍNH",
+          [
+            [
+              "Bán kính 2,0 – 2,8 m (thu gọn)",
+              "13.000 kg"
+            ],
+            [
+              "Bán kính 6,1 m (ra hết đốt 1)",
+              "5.200 – 5.710 kg"
+            ],
+            [
+              "Bán kính 10,1 – 10,2 m (ra hết đốt 2)",
+              "2.650 – 2.750 kg"
+            ],
+            [
+              "Bán kính 14,3 m (ra hết đốt 3)",
+              "1.700 – 1.810 kg"
+            ],
+            [
+              "Bán kính 18,4 – 18,5 m (ra hết đốt 4)",
+              "1.150 – 1.250 kg"
+            ],
+            [
+              "Bán kính 22,5 m (ra hết đốt 5)",
+              "600 – 830 kg (cần phụ 27,1 m nâng 300 kg)"
+            ]
+          ]
+        ]
+      ],
+      "nguon": "Giấy chứng nhận ĐKVN số 12907/NVICC09-01/26-00 & Catalogue Kanglim Co., Ltd. (Hàn Quốc)."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế xe 4 chân gắn cẩu Kanglim KS3105 và các bậc lân cận",
+      "doan": "Đối chiếu hai nền xe 4 chân chủ lực ghép KS3105 (HOWO TX350 và Dongfeng 340HP) cùng hai bậc liền kề KS2825 và KS5206:",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/xe-howo-tx350-gan-kanglim-ks3105-13-tan__3__26665351a5a6449d9b23fdd4ce2252be.jpg",
+          "alt": "Xe tải 4 chân HOWO TX350 gắn cẩu 13 tấn Kanglim KS3105 lòng thùng 8,2 m tải chở 8,9 tấn",
+          "h3": "HOWO TX350 4 chân gắn KS3105: động cơ công nghệ MAN MC07H 350HP",
+          "doan": "Cấu hình có tổng mức đầu tư quanh 3,11–3,14 tỷ đồng, lòng thùng 8,2 m, tải cho phép chở 8,9 tấn, cầu khỏe phù hợp thi công điện lực và công trình đường đèo dốc."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/dongfeng-gan-cau-kanglim-13-tan-2_103805e4d4cf4da3ab798f1ee2508e9b.jpg",
+          "alt": "Xe tải 4 chân Dongfeng DFH1310A3 340HP gắn cẩu Kanglim KS3105 13 tấn",
+          "h3": "Dongfeng 4 chân 340HP gắn KS3105: quen thợ máy và phụ tùng phổ thông",
+          "doan": "Đầu tư ngang tầm HOWO TX350 nhưng dùng nền Dongfeng DFH1310A3 340HP quen thuộc với các đội vận tải đường trường, dễ tìm phụ tùng bảo dưỡng khắp các tỉnh."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/xe-howo-tx350-gan-kanglim-ks3105-13-tan__2__de3cbb06cda74bcbb4368113f50816e5.jpg",
+          "alt": "Chân chống 2 tầng khẩu độ 6,3 m và hệ bơm đôi 70 cộng 70 lít mỗi phút trên KS3105",
+          "h3": "Chân chống 2 tầng 6,3 m & hệ bơm đôi 70 + 70 L/phút",
+          "doan": "Sải chân chống ngang bằng đàn anh 15 tấn KS5206 giúp xe đứng rất đầm khi nhấc 1,7–1,8 tấn ở tầm với 14,3 m, đồng thời tời 2 cấp tốc độ thu móc từ độ cao 25 m cực nhanh."
+        }
+      ]
+    },
+    {
+      "loai": "the",
+      "h2": "Bốn mảng công việc phát huy tối đa sức mạnh của Kanglim KS3105",
+      "doan": "Nhờ dung hòa được cả tầm vươn 22,5 m lẫn tải thùng 8,9–10,5 tấn, KS3105 chạy rất đều việc ở bốn nhóm dự án:",
+      "the": [
+        [
+          "Xây lắp lưới điện & dựng cột ly tâm",
+          "Chiều cao làm việc 26,5 m (30,3 m có Jib) kèm tùy chọn tời phụ 3–4 tấn và giỏ nâng người cho phép một xe vừa chở cột, xà sứ, máy biến áp vừa dựng cột ngoài tuyến."
+        ],
+        [
+          "Lắp dựng nhà xưởng thép tiền chế",
+          "Đạt 2,65–2,75 tấn tại 10,2 m và 1,7–1,81 tấn tại 14,3 m, dễ dàng dựng cột biên, lao vì kèo và cẩu tôn mái xưởng 1–2 tầng."
+        ],
+        [
+          "Vận chuyển máy công trình & thiết bị xưởng",
+          "Lực nâng sát xe 13 tấn cộng lòng thùng 8,2 m cho phép tự nhấc máy phát điện lớn, máy chấn tôn, máy xúc mini lên xe chạy liên tỉnh."
+        ],
+        [
+          "Cấu kiện bê tông đúc sẵn & cọc ống",
+          "Tự bốc dỡ cống hộp, hào kỹ thuật và bó thép hình dài 8 m tại công trình giao thông mà không phải thuê thêm cẩu lốp đi kèm."
+        ]
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần đối chiếu bảng tải gốc KS3105 với nền xe HOWO TX350 hay Dongfeng 4 chân và nhận báo giá lăn bánh? Nhắn Zalo kỹ thuật.",
+      "zalo": "Nhận báo giá xe cẩu KS3105 13 tấn"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem các mẫu xe lắp Kanglim KS3105 và bậc 12–15 tấn liên quan",
+      "link": [
+        [
+          "/pages/cau-kanglim",
+          "Chuyên trang hãng",
+          "Tổng quan cẩu Kanglim & hệ mã KS"
+        ],
+        [
+          "/pages/xe-tai-gan-cau",
+          "Cẩm nang trung tâm",
+          "Xe tải gắn cẩu: phân loại, cách chọn & giá"
+        ],
+        [
+          "/collections/xe-tai-gan-cau",
+          "Danh mục tổng",
+          "Toàn bộ xe tải gắn cẩu tự hành"
+        ],
+        [
+          "/collections/kanglim",
+          "Toàn bộ xe Kanglim",
+          "Danh mục xe tải gắn cẩu Kanglim"
+        ],
+        [
+          "/collections/xe-tai-gan-cau-10-13-tan",
+          "Phân khúc 10–13 tấn",
+          "Danh mục xe tải gắn cẩu 10–13 tấn"
+        ],
+        [
+          "/products/howo-tx350-kanglim-ks3105",
+          "HOWO TX350 · 350HP",
+          "HOWO TX350 4 chân gắn cẩu Kanglim KS3105 13 tấn"
+        ],
+        [
+          "/products/dongfeng-4-chan-cau-he-ks3105-13-tan",
+          "Dongfeng 4 chân · 340HP",
+          "Dongfeng 4 chân gắn cẩu Kanglim KS3105 13 tấn"
+        ],
+        [
+          "/products/xe-tai-gan-cau-chenglong-kanglim-12-tan-ks2825",
+          "Bậc 12 tấn liền kề",
+          "Chenglong LZ1310 gắn cẩu Kanglim KS2825 12 tấn"
+        ],
+        [
+          "/products/xe-cau-15-tan-kl340-gan-ks5206",
+          "Bậc 15 tấn liền kề",
+          "Dongfeng KL340 gắn cẩu Kanglim KS5206 15 tấn"
+        ],
+        [
+          "/blogs/news/bang-gia-xe-tai-gan-cau-kanglim",
+          "Mặt bằng giá Kanglim",
+          "Bảng giá xe tải gắn cẩu Kanglim cập nhật"
+        ],
+        [
+          "/blogs/news/phap-ly-dang-kiem-xe-cau-2026",
+          "Hồ sơ đăng kiểm",
+          "Pháp lý và quy định đăng kiểm xe tải gắn cẩu"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về cẩu Kanglim KS3105 13 tấn",
+      "cau": [
+        [
+          "Kanglim KS3105 khác gì so với Kanglim KS2825 (12 tấn)?",
+          "Cả hai đều dùng cần 5 đoạn lục giác, nhưng KS3105 có tầm với dài hơn 2,2 m (22,5 m so với 20,3 m), chiều cao làm việc 26,5 m (so với 22,5 m) và sức nâng định danh 13 tấn (so với 12 tấn)."
+        ],
+        [
+          "Ở đầu cần xa nhất 22,5 m, Kanglim KS3105 nâng được bao nhiêu kg?",
+          "Khi mở hết chân chống 6,3 m trên nền cứng, KS3105 nâng an toàn 600–830 kg tại bán kính 22,5 m tùy cấu hình đăng kiểm; nếu gắn thêm cần phụ Jib 4 m vươn tới 27,1 m thì nâng được 300 kg."
+        ],
+        [
+          "KS3105 có lắp thêm được tời phụ, cần phụ Jib và giỏ nâng người không?",
+          "Có. KS3105 hỗ trợ tùy chọn tời phụ 2 cấp tốc độ (3–4 tấn), cần phụ Jib 4 m, két làm mát dầu thủy lực và rổ nâng người — nên chốt đồng bộ ngay khi lập hồ sơ thiết kế."
+        ],
+        [
+          "Nên ghép KS3105 trên nền HOWO TX350 hay Dongfeng 4 chân 340HP?",
+          "Hai phương án có tầm giá sát nhau (khoảng 3,11–3,14 tỷ VNĐ). HOWO TX350 mạnh ở máy công nghệ MAN 350HP và cầu khỏe; Dongfeng DFH1310A3 340HP lại quen thuộc với gara tỉnh và phụ tùng phổ thông."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tư vấn kỹ thuật và báo giá xe 4 chân gắn cẩu Kanglim KS3105 13 tấn?",
+      "phu": "Nhắn cấu hình nền xe HOWO TX350 hay Dongfeng 4 chân qua Zalo 0918 666 480 — hỗ trợ vay 70–80% tới 60 tháng và đăng kiểm trọn gói 7–15 ngày.",
+      "ngay": "30/12/2026",
+      "tags": "cẩu Kanglim KS3105 | cẩu Kanglim 13 tấn | thông số KS3105 | HOWO TX350 gắn KS3105 | Dongfeng 4 chân gắn KS3105 | VietNhatCorp"
+    }
+  ]
+}
