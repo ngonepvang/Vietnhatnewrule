@@ -88,6 +88,7 @@
 - Isuzu FVM gắn HLC-8016: FVM60WE5 và WE5A có cùng cấu hình không; thùng, tải, tự trọng. Hino FM8JN7A gắn PK32080: giấy xe, khối lượng cẩu bản C. HOWO gắn S5506: giấy xe, giá, bảng tải đã trừ móc cáp chưa.
 - Cần ảnh sạch: Hino FM gắn HLC-8016 (ảnh hiện có tem DUCLONG AUTO), Hino gắn PK32080, UD gắn PK18500, Isuzu FVM và JAC N900 gắn Everdigm (đang dùng ảnh minh họa).
 - Ảnh xe thật cho: xe rác 6 khối Isuzu, 22 khối Hino, 22 khối Chenglong, Dongfeng cứu hộ (2 trang), Isuzu cứu hộ, Chenglong M3 sàn trượt, Chenglong L3, HOWO nâng đầu.
+- Xác nhận tên khách hàng/dự án đã tạm gỡ trong 3 bài Blog trang mạnh (30/12/2026): `/blogs/news/bang-gia-cau-xcmg` (trích dẫn `"Anh Nguyễn Văn Hùng, Công ty Xây dựng T&HB"` & tên đơn vị ngoài `"Công ty TNHH Máy và Thiết Bị XCMG Vietnam"`), `/blogs/news/quy-dinh-trang-bi-xe-chua-chay-qcvn-10-2025` (ví dụ `"KCN Trần Đề – Sóc Trăng"` & cụm `"hơn 30 tỉnh thành: ... Sóc Trăng"`), `/blogs/news/phap-ly-dang-kiem-ro-nang-nguoi-qcvn` (tạm khái quát `"MTV Môi trường đô thị Đông Anh, Đống Đa"` thành `"các đơn vị môi trường đô thị và cây xanh"`; giữ nguyên khách thật `Công ty TNHH Đầu tư Thương mại & Xây dựng Nhật Minh`). Nếu đúng khách thật báo lại để bổ sung.
 
 ## Lượt sau làm sớm (không cần hỏi)
 - `mrtu-v6.2`: SCS524/525 còn ghi 7.000 kg, 14 tấn.m (đúng 5.300 kg, 10 tấn.m); còn ghi N270 gắn SCS746L đã ẩn, thực tế đang mở và đã viết lại 28/12.
@@ -96,7 +97,7 @@
 - Chữa cháy Isuzu 2,8 khối: chủ web gửi 8 ảnh thật, chờ tải lên Haravan rồi chèn.
 - `/products/chenglong-gan-kanglim-ks2056t-s`: ghi 6x2, các trang Chenglong LZ1250 khác ghi 6x4, đối chiếu giấy.
 - `/products/xe-phun-nuoc-rua-duong-howo-12-5-khoi`: áp suất bơm 8 MPa và 1.880 vòng/phút vô lý; ghi hai mã máy WP10.350E53 và D10.34-50; tự trọng + tải = 23.850 kg, tổng tải 24.000 kg.
-- Bài pháp lý và các trang xe chữa cháy khác: nhiều chỗ ghi kê khai lưu thông (Mẫu PC24) bắt buộc từ 15/9/2026. Khoản 2 Điều 41 Nghị định 347/2026 cho phần này hiệu lực theo mốc khác. Rà lại khi viết.
+- Các trang xe chữa cháy khác (Page/Collection/Product còn lại): rà mốc kê khai lưu thông (Mẫu PC24) hiệu lực `01/3/2027` theo Khoản 2 Điều 41 Nghị định 347/2026 (**2 bài Blog pháp lý & đăng kiểm chữa cháy `/blogs/news/quy-dinh-trang-bi-xe-chua-chay-qcvn-10-2025` và `/blogs/news/xe-chua-chay-dongfeng-2-5-6-khoi-giao-toan-quoc-tron-goi` đã chốt xong 30/12**).
 - Các trang khác dùng PK18500: rà số 2.117 kg và 4 đốt (bản với 14,6 m nặng 2.490 kg, 5 đốt). Trang TM-ZE306MH ghi cần ngũ giác, hãng ghi thất giác.
 - Soosan: `mrtu-v6.2` ghi móc SCS1516S 28,5 m (đúng 27,5 m; 28,5 m là đầu cần), 200 kgf/cm², thùng dầu 200 lít (Spec Sheet 220 và 250) — **blog SCS1516S đã sửa xong 30/12**. Hino FM8JW8A, Isuzu FVM gắn SCS746L còn ghi 8.500 kg (đúng 8.000). `/pages/cau-soosan` còn nhắc xe N270 đã 301 (**blog SCS746L đã sửa xong 30/12**).
 - `/collections/xe-hyundai`: chưa có nội dung.

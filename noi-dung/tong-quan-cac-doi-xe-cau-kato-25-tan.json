@@ -1,0 +1,246 @@
+{
+  "url": "/blogs/news/tong-quan-cac-doi-xe-cau-kato-25-tan",
+  "type": "article",
+  "id": "1002833733",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/pages/cau-cu-nhat-ban",
+      "Cẩu cũ Nhật Bản"
+    ],
+    "Các đời xe cẩu Kato 25 tấn KR-25H & SR-250R"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/files/200000335365/file/tong-quan-cac-doi-xe-cau-kato-25-tan-hinh-1.jpg",
+        "alt": "Ba giai đoạn chuyển đổi công nghệ các đời xe cẩu bánh lốp Kato 25 tấn KR-25H và SR-250R"
+      },
+      "cau": "Phân biệt ba thế hệ cẩu bánh lốp Kato 25 tấn Nhật bãi (KR-25H-V2/V3, V5/V6 Power Jib và V7/SR-250R EJIB): khác biệt chân X vs H, cần phụ và 5 rủi ro cần kiểm tra tại bãi",
+      "so": [
+        [
+          "9,5–30,5 m",
+          "Cần chính 4 đoạn",
+          "Chiều cao móc ~31,2 m; đạt ~44,8 m khi lắp hết cần phụ 13 m"
+        ],
+        [
+          "X vs H",
+          "Mở chân tới 6,6 m",
+          "V3 phổ biến chân chéo X; V5/V6–SR250R dùng chân chữ H vững hơn"
+        ],
+        [
+          "Power Jib",
+          "Góc 5° – 45°",
+          "Bản V6 thủy lực & V7/SR250R EJIB bung cần phụ ngay trong cabin"
+        ],
+        [
+          "26.000 kg",
+          "Catalog Nhật V6",
+          "Gọi thương mại 25 tấn; tải định mức tối đa KR-25H-V6 đạt 26T @ 3,3 m"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "Trên thị trường xe cẩu Nhật bãi tại Việt Nam, dòng <strong>cẩu Kato 25 tấn</strong> (series KR-25H và thế hệ kế nhiệm SR-250R) trải dài từ thập niên 1990 đến sau năm 2010. Hai chiếc cùng mang mác 25 tấn nhưng chênh nhau hàng trăm triệu đồng do khác biệt ở ba cụm cốt lõi: kết cấu chân chống (chữ X hay chữ H), cơ chế dựng cần phụ (Jib lắp tay hay Power Jib/EJIB thủy lực) và hệ thống động cơ cùng hộp đen giới hạn moment tải ACS.",
+        "Không có đời Kato 25 tấn nào phù hợp cho mọi bài toán: đời máy cơ V2/V3 thắng ở chi phí bảo trì gọn và dễ tìm thợ ở công trường tỉnh, còn đời V6–SR250R thắng ở tốc độ dựng cần phụ, an toàn thao tác và khả năng vượt chuẩn vào dự án nhà máy FDI."
+      ],
+      "ten_hop": "Chọn nhanh 3 nhóm thế hệ cẩu Kato 25 tấn theo bài toán công việc",
+      "hop": [
+        "Đời V2 / V3 (máy cơ Mitsubishi 6D16): chân X hoặc H đơn giản, ít cảm biến, thợ địa phương dễ xử lý, hợp công trình dân dụng, mặt bằng hẹp và vốn gọn",
+        "Đời V5 / V6 (2005–2007): chân chữ H mở rộng tới 6,6 m, bán kính quay 4 bánh 4,9 m, có bản Power Jib thủy lực chỉnh góc vô cấp 5°–45° từ cabin",
+        "Đời V7 / V8 / SR-250R (đời cao): joystick điện nhẹ, màn hình màu, cần phụ EJIB tự động, động cơ khí thải mới — qua cửa an toàn nhà máy FDI và lọc hóa dầu",
+        "Hai mẫu sẵn hồ sơ đối chiếu trực tiếp: Kato KR-25H-V2 đời 2005 và Kato KR-25H-V6 đời 2007"
+      ],
+      "ten_khong": "Lưu ý về gọi tên tải trọng và bản Jib trước khi đi xem máy",
+      "khong": [
+        "Phân khúc thương mại gọi chung 25 tấn, nhưng catalog gốc Nhật của KR-25H-V6 ghi tải danh nghĩa tối đa 26.000 kg tại bán kính 3,3 m (cần 9,5 m)",
+        "Cùng đời KR-25H-V6 2006–2007 có cả bản Jib cơ lẫn Power Jib thủy lực — bắt buộc nhìn xi-lanh gốc Jib và đối chiếu mã tài liệu máy"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "1. Đối chiếu ba thế hệ cẩu Kato 25 tấn phổ biến tại Việt Nam",
+      "doan": "Thay vì nhìn riêng năm sản xuất trên đăng kiểm, anh em làm cẩu thường phân tách dòng Kato 25 tấn thành 3 thế hệ công nghệ theo bảng đối chiếu dưới đây:",
+      "ten": "Bảng so sánh thông số công nghệ các đời cẩu Kato KR-25H và SR-250R",
+      "cot": [
+        "Tiêu chí kỹ thuật",
+        "Đời cũ (KR-25H-II / V2 / V3)",
+        "Đời trung (KR-25H-V5 / V6)",
+        "Đời cao (KR-25H-V7 / SR-250R)"
+      ],
+      "hang": [
+        [
+          "Chân chống tiêu chuẩn",
+          "Chân chéo X-Type (hoặc chân H trên V2, mở max 6.300 mm)",
+          "Chân chữ H (H-Type), độ mở tối đa tới 6,6 m",
+          "Chân chữ H đa chế độ mở thông minh"
+        ],
+        [
+          "Cần phụ (Jib 7,9–13,0 m)",
+          "Lắp tay thủ công, chốt góc cố định (tốn 30–60 phút/lần)",
+          "Tùy chọn Jib cơ (3 góc) hoặc Power Jib vô cấp 5°–45°",
+          "EJIB tự động bung và khóa chốt ngay trong cabin"
+        ],
+        [
+          "Điều khiển & Hệ thống ACS",
+          "Tay trang cơ/thủy lực, đồng hồ kim hoặc màn đơn sắc",
+          "Tay trang thủy lực nhẹ, ACS cảnh báo tải đa cấp",
+          "Joystick điện tử nhẹ, màn hình LCD, camera quan sát"
+        ],
+        [
+          "Động cơ & Sửa chữa",
+          "Mitsubishi 6D16 cơ khí, thợ tỉnh xử lý dễ dàng",
+          "6D16-TLE2B tăng áp, bền bỉ, phụ tùng rất sẵn",
+          "Động cơ kim phun điện tử, cần thợ có máy chẩn đoán"
+        ],
+        [
+          "Công trường phù hợp",
+          "Dân dụng, ngõ hẹp, đầu tư quay vòng vốn nhanh",
+          "Lắp kết cấu thép, cầu đường, chạy cả dân dụng lẫn KCN",
+          "Nhà máy FDI, lọc hóa dầu, dự án yêu cầu tuổi đời xe cao"
+        ]
+      ],
+      "nguon": "Tổng hợp hồ sơ kỹ thuật Kato KR-25H và đối chiếu xe thực tế tại bãi VietNhatCorp."
+    },
+    {
+      "loai": "anh",
+      "h2": "2. Ba cụm kỹ thuật quyết định mức giá giữa các đời Kato 25 tấn",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/files/200000335365/file/tong-quan-cac-doi-xe-cau-kato-25-tan-hinh-3.jpg",
+          "alt": "So sánh kết cấu chân chống, cần phụ và hệ điều khiển trên các đời xe cẩu Kato KR-25H",
+          "h3": "Chân chống X-Type vs H-Type: chọn độ linh hoạt hay độ vững tầm vươn xa",
+          "doan": "Trên các đời sâu như KR-25H-III, chân chéo X-Type ra chân nhanh và dễ lách vào mép tường hoặc khoảng hẹp giữa hai dãy nhà. Khi vươn hết 30,5 m cần hoặc đứng trên nền đất đắp yếu, chân chữ H trên KR-25H-V5 và KR-25H-V6 (mở rộng tối đa 6,6 m) phân bổ áp lực xuống nền tốt hơn rõ rệt và giảm rung lắc lúc quay toa mang tải nặng."
+        },
+        {
+          "src": "https://cdn.hstatic.net/files/200000335365/file/tong-quan-cac-doi-xe-cau-kato-25-tan-hinh-4.jpg",
+          "alt": "Khác biệt độ mở rộng và khả năng phân bổ tải nền của chân chống chữ X và chữ H trên cẩu Kato 25 tấn",
+          "h3": "Cần phụ Jib lắp tay vs Power Jib / EJIB thủy lực",
+          "doan": "Với cần phụ lắp tay đời cũ, hai người phải trèo lên thân cần tháo chốt và nối cáp mất 30–60 phút mỗi lần dựng hoặc thu. Bản Power Jib (KR-25H-V6) hoặc EJIB (KR-25H-V7 / SR-250R) cho phép lái cẩu chỉnh góc thủy lực ngay trong cabin, rút ngắn thời gian chuyển vị trí và giảm rủi ro làm việc trên cao. Xem phân tích riêng tại bài <a href=\"/blogs/news/cau-lop-25-tan-kato-kr25h-v6-phan-tich-jib\" style=\"color:#1a3c6e;font-weight:bold;\">so sánh Jib cơ và Power Jib trên Kato KR-25H-V6</a>."
+        },
+        {
+          "src": "https://cdn.hstatic.net/files/200000335365/file/tong-quan-cac-doi-xe-cau-kato-25-tan-hinh-5.jpg",
+          "alt": "So sánh tốc độ bung cần phụ và độ an toàn giữa Jib cơ và Power Jib trên Kato 25 tấn",
+          "h3": "Chi tiết vận hành từ V2/V3 đến V5/V6 và SR-250R",
+          "doan": "Đời KR-25H-V2 2005 vẫn giữ chuẩn cần chính 9,5–30,5 m, Jib 7,9–13,0 m và bán kính đuôi toa 3.150 mm, phù hợp công trình tỉnh ít thợ điện tử. Từ V5/V6 trở lên, hệ thống ACS nhạy hơn, bán kính quay đầu 4 bánh chỉ 4,9 m và cabin thoáng; còn đời V7/V8 và SR-250R dùng joystick điện nhẹ tay nhưng chi phí phụ tùng cảm biến, hộp ACS và động cơ điện tử cao hơn đáng kể so với dòng 6D16."
+        }
+      ]
+    },
+    {
+      "loai": "anh",
+      "h2": "3. Cách chọn đúng đời xe và 5 rủi ro bắt buộc kiểm tra khi xem máy tại bãi",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/files/200000335365/file/tong-quan-cac-doi-xe-cau-kato-25-tan-hinh-7.jpg",
+          "alt": "Đặc điểm nhận diện cấu hình cơ khí dễ bảo dưỡng trên xe cẩu Kato KR-25H-V3",
+          "h3": "Chọn đời theo mặt bằng: V2/V3 cho dân dụng tỉnh, V6 trở lên cho KCN & kèo thép",
+          "doan": "Nếu ưu tiên vốn đầu tư gọn, chạy dân dụng ở tỉnh xa và tự xử lý bảo dưỡng cơ khí: chọn KR-25H-V2 hoặc V3 (xem mẫu <a href=\"/products/cau-dia-hinh-kato-25-tan-kr-25h-v2-doi-2005\" style=\"color:#1a3c6e;font-weight:bold;\">Kato KR-25H-V2 đời 2005</a>). Nếu chuyên lắp mái nhà xưởng hay bung cần phụ liên tục và chạy KCN FDI: ưu tiên <a href=\"/products/cau-lop-25-tan-kato-kr-25h-v6-cu-2007\" style=\"color:#1a3c6e;font-weight:bold;\">Kato KR-25H-V6 đời 2007 Power Jib</a> hoặc đời V7/SR-250R. Muốn so ngang cùng tầm tiền 25 tấn, đặt cạnh <a href=\"/blogs/news/tong-quan-cac-doi-cau-kobelco-rk250\" style=\"color:#1a3c6e;font-weight:bold;\">6 đời Kobelco RK250</a> trước khi xuống cọc."
+        },
+        {
+          "src": "https://cdn.hstatic.net/files/200000335365/file/tong-quan-cac-doi-xe-cau-kato-25-tan-hinh-8.jpg",
+          "alt": "Kato KR-25H-V5 và V6 sử dụng chân chữ H và màn hình cảnh báo tải ACS thế hệ mới",
+          "h3": "Rủi ro 1–3: Nhầm bản Jib, đấu tắt cảm biến ACS và nứt cổ cần / rơ cáp ra cần",
+          "doan": "Ba lỗi tốn tiền sửa nhất trên cẩu Kato 25 tấn cũ gồm: (1) Nhầm V6 bản Jib cơ với Power Jib; (2) Xe bị đấu tắt cảm biến quá tải ACS hoặc công tắc hành trình — khi thử tải tại bãi phải nâng góc cần cao và vươn tối đa để kiểm tra ACS có ngắt đúng ngưỡng không; (3) Nứt cổ cần và mòn con trượt cáp ra cần — bắt buộc ra hết 4 đoạn 30,5 m không tải, giữ góc cao để nghe tiếng rít và soi rò dầu ti thủy lực."
+        },
+        {
+          "src": "https://cdn.hstatic.net/files/200000335365/file/tong-quan-cac-doi-xe-cau-kato-25-tan-hinh-9.jpg",
+          "alt": "Hệ điều khiển joystick và cần phụ thủy lực trên các thế hệ Kato 25 tấn đời cao SR-250R",
+          "h3": "Rủi ro 4–5: Lỗi chuyển 4 chế độ lái cầu 4×4 và lệch năm sản xuất trên tem máy",
+          "doan": "Thử đủ cả 4 chế độ lái và chuyển cầu 4×4 vì xe đậu bãi lâu dễ rò phớt hộp số phụ hoặc kẹt van điện chuyển chế độ cua ghẹ/4 bánh. Cuối cùng, đối chiếu số khung, số máy và năm sản xuất thực trên tem máy Nhật với bộ hồ sơ hải quan nhập khẩu để đảm bảo qua đăng ký biển số và kiểm định an toàn thiết bị nâng thuận lợi."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần đối chiếu biểu đồ tải, kiểm tra trực tiếp Kato KR-25H-V2 (2005), KR-25H-V6 (2007) hoặc đặt tìm đời SR-250R đúng tầm tiền?",
+      "zalo": "Hỏi xe Kato 25T sẵn bãi"
+    },
+    {
+      "loai": "link",
+      "h2": "Hai mẫu Kato 25 tấn sẵn hồ sơ & bài đối chiếu cùng phân khúc",
+      "link": [
+        [
+          "/products/cau-dia-hinh-kato-25-tan-kr-25h-v2-doi-2005",
+          "Kato 25T đời 2005",
+          "Cẩu địa hình Kato KR-25H-V2 đời 2005 (chân 6,3 m, máy 6D16)"
+        ],
+        [
+          "/products/cau-lop-25-tan-kato-kr-25h-v6-cu-2007",
+          "Kato 25T đời 2007",
+          "Cẩu bánh lốp Kato KR-25H-V6 đời 2007 (Power Jib 13 m)"
+        ],
+        [
+          "/blogs/news/cau-lop-25-tan-kato-kr25h-v6-phan-tich-jib",
+          "Phân tích Jib",
+          "Jib cơ vs Power Jib trên Kato KR-25H-V6 & cách đọc biểu đồ tải"
+        ],
+        [
+          "/blogs/news/tong-quan-cac-doi-cau-kobelco-rk250",
+          "Đối thủ 25T",
+          "So sánh 6 đời cẩu bánh lốp Kobelco RK250 (1991–2013)"
+        ],
+        [
+          "/blogs/news/so-sanh-cau-cu-nhat-ban-va-trung-quoc",
+          "Nhật vs Trung Quốc",
+          "So sánh cẩu cũ Nhật Bản và cẩu cũ Trung Quốc"
+        ],
+        [
+          "/blogs/news/kinh-nghiem-kiem-tra-cau-cu-truoc-khi-mua",
+          "Checklist xem máy",
+          "Kinh nghiệm kiểm tra cẩu cũ 6 bước trước khi cọc"
+        ],
+        [
+          "/pages/cau-cu-nhat-ban",
+          "Trang trụ cột",
+          "Cẩu cũ Nhật Bản: phân loại, kiểm định & bảng đời xe"
+        ],
+        [
+          "/collections/cau-lop-cu",
+          "Danh mục lốp cũ",
+          "Toàn bộ cẩu bánh lốp đã qua sử dụng"
+        ],
+        [
+          "/collections/cau-cu",
+          "Danh mục cẩu cũ",
+          "Tất cả xe cẩu cũ sẵn bãi (4,9–250 tấn)"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về các đời xe cẩu Kato 25 tấn",
+      "cau": [
+        [
+          "Kato KR-25H-V2, V3 và KR-25H-V6 khác nhau điểm gì lớn nhất?",
+          "Khác biệt lớn nhất nằm ở hệ chân chống (V3 phổ biến chân chéo X, từ V5/V6 dùng chân chữ H mở tới 6,6 m), màn hình cảnh báo tải ACS thế hệ mới và tùy chọn cần phụ Power Jib chỉnh góc thủy lực từ cabin trên đời V6."
+        ],
+        [
+          "Vì sao Kato KR-25H-V6 có nơi ghi 25 tấn, có nơi ghi 26 tấn?",
+          "Thị trường Việt Nam gọi chung là phân khúc cẩu lốp 25 tấn để dễ phân loại, còn theo catalog gốc Nhật Bản của Kato KR-25H-V6 thì sức nâng định mức tối đa đạt 26.000 kg tại bán kính 3,3 m (cần 9,5 m)."
+        ],
+        [
+          "Đời Kato KR-25H-V3 máy cơ hay đời KR-25H-V6 bền hơn?",
+          "Nếu xét độ đơn giản và dễ sửa ở tỉnh xa ít thợ điện tử thì đời máy cơ V2/V3 có lợi thế vì ít cảm biến. Nếu xét tốc độ dựng Jib, độ an toàn thao tác và khả năng đáp ứng chuẩn công trường nhà máy thì V6 vượt trội hơn rõ rệt."
+        ],
+        [
+          "Chiều dài cần tối đa giữa các đời Kato 25 tấn có chênh lệch nhiều không?",
+          "Đa số đời từ KR-25H-V2 đến KR-25H-V6 giữ chung dải cần chính 4 đoạn 9,5–30,5 m và cần phụ 7,9–13,0 m (chiều cao móc khoảng 31,2 m với cần chính và 44,8 m khi lắp hết Jib). Điểm khác nằm ở tốc độ ra cần, tải ở tầm vươn xa và cơ chế dựng Jib."
+        ],
+        [
+          "Mua cẩu Kato 25 tấn Nhật bãi có đăng ký và kiểm định bình thường không?",
+          "Có, miễn xe có đủ bộ hồ sơ hải quan nhập khẩu hợp lệ, khớp số khung/số máy và vượt qua các bài kiểm tra phanh, lái, cơ cấu an toàn ACS cùng thử tải tĩnh – động của tổ chức kiểm định."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tư vấn chọn đúng đời xe cẩu Kato 25 tấn và hẹn lịch thử tải trực tiếp tại bãi?",
+      "phu": "Hồ sơ hải quan Nhật Bản rõ ràng · Thử tải thực tế trước khi cọc · Hỗ trợ đăng ký & kiểm định trọn gói",
+      "tags": "cẩu Kato 25 tấn | Kato KR-25H | Kato SR-250R | cẩu bánh lốp 25 tấn cũ | cẩu cũ Nhật Bản",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

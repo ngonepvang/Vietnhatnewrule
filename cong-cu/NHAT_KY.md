@@ -1,6 +1,24 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 10:18 — Hoàn tất 100% mảng Blog (113/113 bài XONG + 3 BỎ QUA): 12 bài Blog trang mạnh cuối (Antigravity)
+- **Yêu cầu:** Hoàn thiện toàn bộ 12 bài Blog trang mạnh còn lại theo quy tắc giữ nguyên 100% `<title>` & URL đang có traffic, chuẩn hoá văn phong, hình ảnh và liên kết nội bộ.
+- **Đã làm Đợt 1 (6 bài mạnh đầu — 24/24 ảnh & 86/86 link nội bộ HTTP 200, giữ nguyên 100% `<title>`):**
+  1. `/blogs/news/bang-gia-cau-xcmg` — giữ trọn bảng giá XGC/QY, so sánh QY50K vs XGC85, 5 ảnh thật & 32 link; gỡ `"VAT"`, `"2027"`, trích dẫn chưa xác nhận & tên đơn vị ngoài.
+  2. `/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung` — tăng 1→4 ảnh thật, sửa cảnh báo văn phong, giữ đúng mốc pháp lý `01/01/2027` bỏ tem dán kính theo TT 30/2026.
+  3. `/blogs/news/gia-cau-12-tan` — củng cố chuyển quyền 3 nấc về `/collections/xe-tai-gan-cau` & `/pages/bang-gia-xe-tai-gan-cau-cap-nhat`, tăng 1→4 ảnh xe cẩu 12 tấn.
+  4. `/blogs/news/danh-sach-xe-cau-banh-lop-banh-xich-vietnhatcorp` — củng cố chuyển quyền 3 nấc về `/collections/cau-lop` & `/collections/cau-xich`, tăng 2→4 ảnh thật, giữ 27 link hub & SP.
+  5. `/blogs/news/bang-gia-xe-cau-8-tan` — củng cố chuyển quyền 3 nấc về `/collections/xe-tai-gan-cau-7-8-tan`, tăng 1→4 ảnh xe cẩu 8 tấn, 16 link SP & hub.
+  6. `/blogs/news/huong-dan-mua-gio-nang-nguoi-lap-xe-tai-cau` — sửa 4 URL ảnh thiếu `https://`, sửa lỗi chính tả `"bàng thép"`, cập nhật `QCVN 22:2018/BGTVT`, gỡ `"2027"` & chân trang lặp.
+- **Đã làm Đợt 2 (6 bài mạnh cuối — 27/27 ảnh & 54/54 link nội bộ HTTP 200, giữ nguyên 100% `<title>`):**
+  7. `/blogs/news/phap-ly-dang-kiem-xe-cau-2026` — giữ đủ QCVN 09:2024, NĐ 89/2026, TT 30/2026, TT 79/2024–37/2026, QĐ 43/2025; gỡ `"VAT"` & `"2027"`, tăng 1→4 ảnh thật.
+  8. `/blogs/news/tong-quan-cac-doi-xe-cau-kato-25-tan` — chuẩn hoá 7 ảnh Kato độc lập, giữ đủ bảng 3 thế hệ (V2/V3 vs V5/V6 Power Jib vs V7/SR-250R EJIB), 5 rủi ro xem xe & link đủ 2 SP KR-25H.
+  9. `/blogs/news/cau-kanglim-15-tan-ks5206` — sửa `"Việt Nhật Auto"` → `"VietNhatCorp"`, giữ đủ 4 ảnh, bơm đôi `82+82 L/phút`, `240 kg/cm²`, Load Chart & 4 xe nền 4–5 chân.
+  10. `/blogs/news/quy-dinh-trang-bi-xe-chua-chay-qcvn-10-2025` — **đóng phần Blog mục Mẫu PC24 trong `cho-xu-ly.md`**: giữ chuẩn mốc `01/3/2027` (Khoản 2 Điều 41 NĐ 347/2026) & phạt `30–50 triệu` (Điều 32), tăng 3→4 ảnh thật, tạm gỡ ví dụ chưa xác nhận `KCN Trần Đề – Sóc Trăng`.
+  11. `/blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong` — giữ chuẩn Thông báo `418/TB-VPCP` (10/8/2026), Công văn `2182/3457`, Điều 77 Luật BVMT 2020 & lộ trình LEZ 2027; gỡ `"VAT"`, tăng 1→4 ảnh thật Mingma.
+  12. `/blogs/news/phap-ly-dang-kiem-ro-nang-nguoi-qcvn` — sửa ảnh thiếu `https://` & tăng 1→4 ảnh, giữ khách thật `Công ty TNHH Đầu tư Thương mại & Xây dựng Nhật Minh` (Unic UR-V370), tạm khái quát đơn vị môi trường chưa xác nhận, đủ QCVN 22:2018 & TT 36/2019.
+- **Kiểm tra live & Nghiệm thu toàn mảng Blog:** **12/12 bài trang mạnh HTTP 200**, **12/12 `van-phong: ĐẠT` 0 cảnh báo**, **12/12 `<title>` cũ giữ nguyên chính xác 100%** (0/12 thay đổi), **51/51 ảnh & 140/140 link nội bộ HTTP 200**, tác giả `Cao Hà`, `tags: ""`, `kiem_tra.py repo: ĐẠT`. **Tổng kết mảng Blog: 113/113 bài XONG + 3 BỎ QUA = 116/116 hoàn tất 100%, 0 bài Blog còn lại.**
+
 ## 30/12/2026 09:38 — Hoàn tất 100% nhóm Blog không mạnh: 8 bài Lô Blog 19 (Antigravity)
 - **Yêu cầu:** Hoàn thiện 8 bài Blog không mạnh cuối cùng trước khi chuyển sang 12 bài Blog trang mạnh.
 - **Đã làm (8/8 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
