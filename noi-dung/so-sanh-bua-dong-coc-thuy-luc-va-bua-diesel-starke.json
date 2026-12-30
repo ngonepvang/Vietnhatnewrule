@@ -1,0 +1,218 @@
+{
+  "url": "/blogs/news/so-sanh-bua-dong-coc-thuy-luc-va-bua-diesel-starke",
+  "type": "article",
+  "id": "1003248318",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/pages/bua-dong-coc-starke",
+      "Búa đóng cọc STARKE"
+    ],
+    "So sánh búa thủy lực và búa diesel"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/starke-hhp20-cang-bien-viet-nam_259f7ef2e44a44d2aba033b347c4d2fa.jpg",
+        "alt": "So sánh búa đóng cọc thủy lực HHP và búa đóng cọc diesel D-Series STARKE tại công trường"
+      },
+      "cau": "Địa chất bùn yếu xen cát chặt, cọc PHC dễ vỡ đầu hoặc cấm khói ồn thì chọn búa thủy lực HHP; cần gọn nhẹ không trạm nguồn và tối ưu vốn hoàn nhanh thì chọn búa diesel D-Series",
+      "so": [
+        [
+          "48 – 1.040",
+          "kN·m",
+          "Dải năng lượng búa thủy lực HHP4–HHD1000"
+        ],
+        [
+          "27,2 – 770",
+          "kN·m",
+          "Dải năng lượng búa diesel D8–D220"
+        ],
+        [
+          "94",
+          "%",
+          "Hiệu suất truyền lực hệ thủy lực + 2 tầng đệm"
+        ],
+        [
+          "LH / JB",
+          "",
+          "Giàn đóng cọc STARKE tương thích cả 2 loại búa"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>So sánh búa thủy lực và búa diesel</strong> là bài toán quyết định tiến độ và suất đầu tư khi lập biện pháp thi công móng cọc. Cả búa thủy lực STARKE HHP và búa diesel STARKE D-Series đều tạo xung lực đóng cọc đạt tải trọng lớn, nhưng khác hẳn nhau về nguyên lý sinh lực, khả năng điều tiết từng nhát đập qua tầng đất yếu và thiết bị phụ trợ đi kèm.",
+        "Đưa búa diesel vào vùng bùn nhão sâu dễ gặp cảnh piston khó kích nổ liên tục, ngược lại đưa búa thủy lực kèm trạm nguồn 5,2–26 tấn lên mặt bằng chật hay sà lan nhỏ lại gây vướng víu và đội chi phí đầu tư. Bảng đối chiếu dưới đây trích trực tiếp từ <strong>STARKE Product Manual 2026</strong> và <strong>STARKE Diesel Hammer Catalog 2026</strong>. Xem tổng quan toàn bộ dải thiết bị nền móng tại <a href=\"/pages/bua-dong-coc-starke\" style=\"color:#1a3c6e;font-weight:bold;\">cẩm nang búa đóng cọc STARKE</a>."
+      ],
+      "ten_hop": "Chọn búa đóng cọc thủy lực STARKE (HHP4 – HHD1000) khi",
+      "hop": [
+        "Địa chất phân tầng phức tạp (bùn yếu xen cát chặt) và đóng cọc bê tông ly tâm PHC dễ nứt vỡ đầu ở những mét đầu tiên",
+        "Thi công khu dân cư, nội đô hoặc dự án yêu cầu giảm tiếng ồn, triệt tiêu khói dầu (ghép cùng trạm nguồn điện EP100/EP300/EP350)",
+        "Đóng cọc xiên, cọc ống thép đường kính lớn tới D3.500 mm tại cầu vượt biển, cảng biển và điện gió ngoài khơi cần dữ liệu kiểm soát năng lượng từng nhát"
+      ],
+      "ten_khong": "Chọn búa đóng cọc diesel STARKE (D8 – D220) khi",
+      "khong": [
+        "Muốn tối ưu vốn đầu tư ban đầu và rút gọn thiết bị trên sà lan hoặc mặt bằng hẹp vì không cần mang theo trạm nguồn thủy lực rời",
+        "Công trình ngoài đô thị (KCN, nhiệt điện, bến cảng tổng hợp) có tầng đất phản hồi tốt, đội thợ máy quen bảo dưỡng bơm dầu và xéc-măng ngay tại bãi"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Đối chiếu 8 tiêu chí kỹ thuật & kinh tế: Búa thủy lực HHP vs Búa diesel D-Series",
+      "doan": "Đặt hai dòng búa chủ lực của STARKE cạnh nhau theo thông số chuẩn catalog 2026:",
+      "ten": "So sánh búa đóng cọc thủy lực (HHP/HHD) và búa diesel (D8–D220) STARKE",
+      "cot": [
+        "Tiêu chí đánh giá",
+        "Búa thủy lực STARKE (HHP4 – HHD1000)",
+        "Búa diesel STARKE (D8 – D220)"
+      ],
+      "hang": [
+        [
+          "Dải năng lượng tối đa",
+          "48 – 1.040 kN·m (quả đập 4–65 tấn)",
+          "27,2 – 770 kN·m (piston 0,8–22 tấn)"
+        ],
+        [
+          "Hiệu suất truyền lực",
+          "Lên tới 94% nhờ hệ thủy lực + 2 tầng đệm",
+          "Phụ thuộc độ nảy nổ piston và sức cản đất"
+        ],
+        [
+          "Điều chỉnh năng lượng đập",
+          "Vô cấp theo hành trình & tần số 28–80 bpm",
+          "Chỉnh hạn chế qua lượng bơm dầu (35–52 bpm)"
+        ],
+        [
+          "Thiết bị phụ trợ đi kèm",
+          "Bắt buộc có trạm nguồn Diesel (P/AP) hoặc Điện (EP)",
+          "Không cần trạm nguồn rời — tự cháy nén độc lập"
+        ],
+        [
+          "Làm việc ở tầng bùn yếu",
+          "Rất tốt (hành trình 300–600 mm, nhịp 60–80 bpm bảo vệ cọc)",
+          "Khó kích nổ liên tục khi bùn quá nhão (cần giật mồi)"
+        ],
+        [
+          "Tiếng ồn & Khói thải",
+          "Thấp hơn, không khói dầu (nhất là dùng trạm điện EP)",
+          "Tiếng nổ lớn và có khói dầu diesel mỗi nhát đập"
+        ],
+        [
+          "Đóng cọc xiên / Ngoài khơi",
+          "Cơ cấu kín, đóng tới D3.500 mm ngoài khơi",
+          "Tốt cho cọc trên bờ & bến cảng tới D2.000 mm"
+        ],
+        [
+          "Suất đầu tư ban đầu",
+          "Cao hơn (thân búa + trạm nguồn + ống cao áp)",
+          "Kinh tế hơn (thân búa + trip gear + mũ chụp)"
+        ]
+      ],
+      "nguon": "STARKE Product Manual 2026 & STARKE Diesel Hammer Catalog 2026."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế thi công búa thủy lực HHP và búa diesel STARKE",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-hhp16-panama-tram-nguon_d8bb4832b3374feb9dc86354867c830d.jpg",
+          "alt": "Búa thủy lực STARKE HHP16 ghép trạm nguồn rời cấp dầu 26 MPa điều chỉnh năng lượng vô cấp",
+          "h3": "Ba tình huống búa thủy lực HHP giữ ưu thế tuyệt đối",
+          "doan": "Thứ nhất là đóng cọc PHC qua tầng bùn dày ĐBSCL hoặc ven biển: cài hành trình ngắn 300–600 mm ở nhịp 60–80 bpm giúp cọc hạ êm mà không phát sinh sóng kéo làm nứt ngang thân cọc. Thứ hai là khu đô thị cần ghép trạm nguồn điện EP triệt tiêu khói ồn. Thứ ba là cầu vượt biển và điện gió ngoài khơi đòi hỏi mức năng lượng 600–1.040 kN·m (HHP40, HHP50, HHD1000)."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-hhp14-coc-xien-indonesia_b6f21cac7c0241ab8455f7ac2ea10831.jpg",
+          "alt": "Búa thủy lực STARKE HHP14 thi công đóng cọc xiên qua lớp bùn yếu",
+          "h3": "Kiểm soát hành trình mềm và đóng cọc xiên ổn định",
+          "doan": "Nhờ bình tích áp và kết cấu hai tầng đệm giảm chấn, búa thủy lực HHP giữ ổn định hiệu suất truyền lực tới 94% ngay cả khi nghiêng giàn đóng cọc xiên tại bến cảng."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-d46-cong-truong-viet-nam_ecc72219d66f458f9e2f5171c554675e.jpg",
+          "alt": "Búa đóng cọc diesel STARKE D46 tự hành không cần trạm nguồn thủy lực",
+          "h3": "Khi nào búa diesel D8–D220 thắng về bài toán hoàn vốn?",
+          "doan": "Trên mặt bằng hoặc sà lan nhỏ, búa diesel bỏ hoàn toàn gánh nặng cẩu đặt trạm nguồn 5,2–26 tấn và kéo đường ống áp lực cao. Định mức tiêu hao dầu tham khảo của D36 chỉ khoảng 12,6 lít/giờ và D46 khoảng 16,6 lít/giờ, thợ máy dễ kiểm tra bơm dầu và xéc-măng ngay tại bãi."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-d100-nhiet-dien-hai-duong_5793ec62263f4a79aa8e6b4467a0e207.jpg",
+          "alt": "Tổ hợp búa diesel STARKE D100 theo tài liệu ứng dụng thi công móng nhà máy nhiệt điện",
+          "h3": "Ứng dụng dải búa diesel hạng nặng D80–D220 tại hạ tầng công nghiệp",
+          "doan": "Ảnh tài liệu hãng STARKE ghi nhận dải D100 (340 kN·m) hoạt động dày đặc tại các công trình móng nhà máy nhiệt điện và bến cảng tổng hợp có không gian thoáng ngoài khu dân cư."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-diesel-gian-coc_d18093ecb6bd49f28794f59632dc31ab.jpg",
+          "alt": "Giàn đóng cọc bánh xích STARKE thiết kế dẫn hướng dùng chung cho cả búa HHP và búa diesel",
+          "h3": "Lợi thế dùng chung giàn đóng cọc bánh xích LH và chân bước JB",
+          "doan": "Các giàn đóng cọc bánh xích LH65–LH145 và giàn chân bước JB120B–JB160F của STARKE đều có cữ dẫn hướng tương thích cả hai dòng búa (ví dụ LH86 lắp được tới HHP14 hoặc HD80), giúp nhà thầu đổi đầu búa linh hoạt theo địa chất từng gói thầu."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần kiểm tra khả năng hạ cọc (driveability) và nhận bảng so sánh ngân sách giữa búa thủy lực HHP với búa diesel D-Series theo đường kính cọc?",
+      "zalo": "Gửi hồ sơ cọc qua Zalo"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem cấu hình chi tiết 4 dải búa đóng cọc STARKE",
+      "link": [
+        [
+          "/pages/bua-dong-coc-starke",
+          "Cẩm nang trung tâm",
+          "Tổng quan búa đóng cọc thủy lực & diesel STARKE"
+        ],
+        [
+          "/products/bua-dong-coc-thuy-luc-starke-hhp4-hhp14",
+          "48 – 210 kN·m",
+          "Búa thủy lực STARKE HHP4 – HHP14 cho giàn LH/JB & cẩu 50–100T"
+        ],
+        [
+          "/products/bua-dong-coc-diesel-starke-d8-d72",
+          "27,2 – 244,8 kN·m",
+          "Búa diesel STARKE D8 – D72 tự hành cho KCN & cầu đường"
+        ],
+        [
+          "/products/bua-dong-coc-thuy-luc-starke-hhp16-hhp35",
+          "240 – 525 kN·m",
+          "Búa thủy lực STARKE HHP16 – HHP35 cho cầu cảng lớn"
+        ],
+        [
+          "/products/bua-dong-coc-diesel-starke-d80-d220",
+          "272 – 770 kN·m",
+          "Búa diesel hạng nặng STARKE D80 – D220 cho cọc thép tới 2.000 mm"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp khi chọn giữa búa thủy lực và búa diesel STARKE",
+      "cau": [
+        [
+          "Cùng mức năng lượng khoảng 300 kN·m, nên chọn búa thủy lực HHP20 hay búa diesel D100?",
+          "Nếu dự án là cảng biển thoáng, cọc thép hoặc cọc PHC khỏe và ưu tiên gọn nhẹ không kéo trạm nguồn thì chọn D100 (340 kN·m). Nếu địa chất có tầng bùn yếu xen cát chặt hoặc yêu cầu kiểm soát ứng suất đầu cọc khắt khe thì chọn HHP20 (300 kN·m)."
+        ],
+        [
+          "Búa thủy lực HHP có tiêu hao nhiều dầu thủy lực trong quá trình chạy không?",
+          "Thùng dầu trên trạm nguồn là hệ tuần hoàn kín (dung tích từ 850 lít ở EP100 đến 2.700 lít ở AP800), vận hành bình thường không đốt dầu như búa diesel mà chỉ châm bù định kỳ khi thay lọc hoặc tháo lắp khớp nối nhanh."
+        ],
+        [
+          "Giàn đóng cọc hiện tại đang chạy búa diesel D46 có lắp chuyển sang búa thủy lực STARKE được không?",
+          "Cần kiểm tra cự ly thanh dẫn hướng (lead guide 330 hoặc 600 mm) và sức nâng móc tời chính của giàn; hai mã HHP8 và HHP10 có tự trọng tương đương nhóm D46–D62 và dễ tùy biến ngàm trượt tương thích."
+        ],
+        [
+          "VietNhatCorp có lập báo giá song song cả hai phương án HHP và D-Series để so sánh không?",
+          "Có. Anh chị gửi đường kính cọc, chiều dài hạ cọc và địa chất tóm tắt qua Zalo 0918 666 480 để nhận bảng cấu hình kèm mũ chụp cọc cho cả hai phương án."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần chọn đúng búa thủy lực HHP hoặc búa diesel STARKE kèm trạm nguồn và mũ chụp cọc?",
+      "phu": "Phân phối chính hãng STARKE đủ CO/CQ, ISO 9001 & CE · Tư vấn theo hồ sơ địa chất thực tế · Giao hàng & hỗ trợ kỹ thuật toàn quốc",
+      "tags": "so sánh búa thủy lực và búa diesel | búa đóng cọc thủy lực STARKE | búa đóng cọc diesel STARKE | HHP vs D100",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

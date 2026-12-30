@@ -1,6 +1,24 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 08:48 — Gộp KCN + 301, Xoá Rơ-moóc & Viết lại 10 bài Lô Blog 9 & 10 (Antigravity)
+- **Yêu cầu:** Chủ web chốt: (1) gộp `/blogs/news/xe-cuu-hoa-khu-cong-nghiep-dongfeng` vào bài mạnh `/blogs/news/xe-chua-chay-danh-cho-khu-cong-nghiep` rồi 301; (2) xoá `/blogs/news/thi-truong-ro-mooc-viet-nam`; (3) triển khai tiếp Lô Blog 9 & 10.
+- **Đã xử lý 2 yêu cầu đặc biệt (đều sao lưu bản gốc tại `C:\Users\ADMIN\HaravanBackup`):**
+  - **Gộp + 301 KCN:** Gộp trọn bảng định mức QCVN 10:2025/BCA (75–300 ha ≥ 1 xe, >300 ha ≥ 2 xe), khung chọn theo diện tích nhà xưởng (`<5.000 m²` đến `>30.000 m²`) và 4 cấu hình Dongfeng vào `/blogs/news/xe-chua-chay-danh-cho-khu-cong-nghiep` (giữ nguyên Title mạnh, 5 ảnh, 12 link `HTTP 200`, `van-phong: ĐẠT`, bỏ chữ VAT & 2027, cập nhật mốc Mẫu PC24 `01/3/2027`); sửa sạch 4 link nội bộ trỏ vào URL cũ trên 2 blog + 1 page; xoá bài cũ `1002960938` và tạo redirect 301 (`id=1003122168`). Kiểm tra live: trả đúng **HTTP 301** về đích, trang đích **HTTP 200**.
+  - **Xoá bài Rơ-moóc:** Xác nhận 0 link nội bộ từ trang khác trỏ tới; xoá vĩnh viễn `/blogs/news/thi-truong-ro-mooc-viet-nam` (`1002814739`). Kiểm tra live: **HTTP 404**. Cập nhật `phan-vai-url.csv` đánh dấu `CẤM viết lại` cho cả 2 URL.
+- **Đã làm Lô Blog 9 & 10 (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`):**
+  1. `/blogs/news/ban-cho-thue-cau-lop-1600-tan-xcmg-xca1600` — đổi vai thuần cho thuê (`Cho Thuê Cẩu Lốp 1600 Tấn XCMG XCA1600`), đồng bộ thông số `xe-cau-banh-lop-1600-tan` (96T xe / 235T đối trọng / ô 13×13 m), gỡ 3 dự án chưa xác nhận & đoạn xe tải lạc đề.
+  2. `/blogs/news/so-sanh-xe-bom-be-tong-zoomlion-40m-47m-56m-62m` — bổ sung 2 ảnh thật (2→4 ảnh đủ 40X/47X/56X/62X), đồng bộ thông số 4 trang SP và bỏ câu khẳng định 56X-6RZ giao ngay theo `cho-xu-ly.md`.
+  3. `/blogs/news/cau-tao-bom-nuoc-bep-phun-sung-phun-xe-rua-duong` — bổ sung 4 ảnh thật (0→4 ảnh), giữ chuẩn bơm `65QZF-40/45` & `80QZF-60/90`, bỏ mốc `1.880 vòng/phút` vô lý.
+  4. `/blogs/news/so-sanh-bua-dong-coc-thuy-luc-va-bua-diesel-starke` — chuẩn hoá cấu trúc so sánh 8 tiêu chí HHP vs D-Series (STARKE Manual 2026), 6 ảnh thực tế tài liệu hãng & 4 link SP STARKE.
+  5. `/blogs/news/cau-kanglim-ks2825-12-tan` — **đóng dứt điểm mục `cho-xu-ly.md`**: sửa đúng tải & thùng 4 xe nền (`UD`: 9.400 kg / 7,1 m; `L315`: 11.500 kg / 8,3 m; `Chenglong`: 11.500 kg / 8,4 m; `Dongfeng 5 chân`: 14.600 kg / 8,6 m), gỡ mục lục & khối chốt lặp đôi, 4 ảnh thật.
+  6. `/blogs/news/dau-hieu-mam-quay-toa-may-xuc-bi-hong` — chuẩn hoá URL ảnh `https://` + thêm ảnh Hitachi (3→4 ảnh), đồng bộ chu kỳ bơm mỡ `100–150 giờ` (50–100h nếu lội bùn) với các bài cùng cụm.
+  7. `/blogs/news/so-sanh-cau-kanglim-ks2825-va-ks5206` — đồng bộ đúng chênh lệch `1.950 kg` tải thùng trên cùng xe nền L315 (`11.500` vs `9.550 kg`), bỏ khối chốt lặp đôi, thêm 3 ảnh thật (1→4 ảnh).
+  8. `/blogs/news/xe-tai-gan-cau-cu-co-nen-dau-tu` — cập nhật đúng Title `Xe Tải Gắn Cẩu Cũ: Giá Xe Cẩu 3,5 Tấn Cũ, Thuê Hay Mua?` đón từ khoá 301 (158 imp), thêm 3 ảnh thật (1→4 ảnh), phân tích mốc 500–800 triệu & 6 điểm soi máy.
+  9. `/blogs/news/cau-hyundai-everdigm-5-tan-hlc-5014` — đưa mã cẩu `HLC-5014` lên đầu Title, thay sạch 5 chỗ trống `"Liên hệ hotline"` bằng thông số tải & lòng thùng đối chiếu từ 5 trang SP (`6.550–11.550 kg`, `6,11–8,54 m`, `1,45–2,0 tỷ`), 4 ảnh.
+  10. `/blogs/news/bang-gia-xe-thu-gom-rac-dien-2026` — sửa Title Admin bị lặp `"2026"` hai lần, sửa lỗi `"inox 206"` → `"inox 201"`, gỡ chữ `2027` & tag nhầm `"xe tải gắn cẩu"`, thêm 3 ảnh thật (1→4 ảnh).
+- **Kiểm tra live:** **10/10 bài Lô 9 & 10 + 1 bài KCN gộp đều HTTP 200**, **10/10 `<title>` khớp 100%** (đã sửa trực tiếp 8/8 ô SEO Admin bị ghi đè), **41/41 ảnh & 79/79 link Lô 9 & 10 HTTP 200**, `kiem_tra.py repo: ĐẠT`. Tổng lũy kế Blog: **53 xong** · **3 bỏ qua** · còn **48 bài không mạnh** + **12 bài mạnh** (tổng 116).
+
 ## 30/12/2026 08:35 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 7 & 8 — Antigravity)
 - **Yêu cầu:** Chủ web duyệt tiếp tục (`"Tiếp"`). Tạm giữ nguyên `/blogs/news/xe-cuu-hoa-khu-cong-nghiep-dongfeng` (chờ duyệt gộp + 301 về bài mạnh) và kéo bài kế tiếp `cac-loai-pin-acquy-xe-gom-rac-dien-3-banh` vào đủ 10 bài.
 - **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**

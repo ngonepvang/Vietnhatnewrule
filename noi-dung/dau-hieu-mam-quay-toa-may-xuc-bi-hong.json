@@ -1,0 +1,222 @@
+{
+  "url": "/blogs/news/dau-hieu-mam-quay-toa-may-xuc-bi-hong",
+  "type": "article",
+  "id": "1003164297",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/pages/cach-chon-mam-quay-toa-may-cong-trinh",
+      "Mâm quay toa máy công trình"
+    ],
+    "Dấu hiệu mâm quay toa máy xúc bị hỏng"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/files/200000335365/file/ieu-mam-quay-toa-may-xuc-bi-hong-160k_501cd55aaec14c258ac06212bfc852a2_master.jpg",
+        "alt": "Kiểm tra dấu hiệu mâm quay toa máy xúc bị hỏng, độ rơ dọc trục và vành răng tại công trường"
+      },
+      "cau": "Bắt sớm 6 dấu hiệu hỏng mâm quay toa máy xúc trước khi độ rơ vượt 2–3 mm hoặc mẻ răng ăn khớp giúp chủ máy tránh đại tu hộp giảm tốc quay toa và dừng ca dài ngày",
+      "so": [
+        [
+          "6",
+          "dấu hiệu",
+          "Tiếng kêu, xì mỡ đen, rơ dọc, quay nặng, giật, kẹt"
+        ],
+        [
+          "2 – 3",
+          "mm",
+          "Ngưỡng độ rơ dọc trục đo đồng hồ so cảnh báo mòn sâu"
+        ],
+        [
+          "100 – 150",
+          "giờ",
+          "Chu kỳ bơm mỡ EP2 tiêu chuẩn (50–100h nếu lội bùn)"
+        ],
+        [
+          "10.9 / 12.9",
+          "",
+          "Cấp bền bu-lông bắt buộc thay đồng bộ khi thay mâm"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Dấu hiệu mâm quay toa máy xúc bị hỏng</strong> thường xuất hiện khá sớm trước khi vòng bi vỡ hoàn toàn, nhưng nhiều lái máy dễ nhầm lẫn với lỗi thủy lực hoặc hộp giảm tốc quay toa. Nhận diện đúng 6 tín hiệu cảnh báo (tiếng kêu lạch cạch khi xoay mang tải, rò mỡ đen lẫn mạt sắt, độ rơ dọc trục vượt 2–3 mm, quay nặng nhẹ lệch góc, giật cục lúc hãm phanh và kẹt cứng tại một điểm) giúp đội kỹ thuật dừng máy đúng lúc để phục hồi hoặc thay mới an toàn.",
+        "Trên máy xúc đào bánh xích lẫn bánh lốp, vòng bi mâm quay toa (slewing bearing) vừa gánh toàn bộ trọng lượng phần toa trên, vừa chịu mô-men lật đổi chiều liên tục mỗi chu kỳ đào – đổ đất. Để xem thêm bảng tra kích thước và hướng dẫn chọn mã phụ tùng, anh chị xem tại <a href=\"/pages/cach-chon-mam-quay-toa-may-cong-trinh\" style=\"color:#1a3c6e;font-weight:bold;\">cẩm nang chọn mâm quay toa máy công trình</a>."
+      ],
+      "ten_hop": "Bốn tín hiệu cần dừng máy kiểm tra mâm quay ngay lập tức",
+      "hop": [
+        "Nghe tiếng lạch cạch, nghiến hoặc va đập kim loại trong khoang vòng bi khi bắt đầu xoay cần có gầu đầy tải",
+        "Phát hiện mỡ chuyển màu xám đen lẫn hạt mạt sắt hoặc ánh đồng rò quanh mép phớt chắn bụi dưới gầm toa quay",
+        "Đầu cần hoặc đối trọng bập bênh rõ khi dừng xoay đột ngột, đo đồng hồ so thấy độ rơ dọc trục vượt 2–3 mm",
+        "Thao tác quay một cung góc rất nặng còn cung góc khác lại nhẹ, hoặc khựng giật mạnh khi nhả tay trang phanh quay"
+      ],
+      "ten_khong": "Ba thao tác tuyệt đối không làm khi mâm quay đã có dấu hiệu rơ nặng",
+      "khong": [
+        "Cố ép máy làm việc quá tải khi phát hiện bu-lông liên kết mặt bích bị đứt hoặc lỏng hàng loạt — tiềm ẩn rủi ro lật toa trên",
+        "Tự ý hàn đắp trực tiếp lên vành răng khi mâm còn gắn trên thân máy vì nhiệt hàn làm biến dạng rãnh bi và mất lớp tôi cứng bề mặt",
+        "Tái sử dụng lại bộ bu-lông cũ đã mỏi kim loại khi hạ toa thay mâm quay mới"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "6 dấu hiệu nhận biết mâm quay toa máy xúc bị hỏng và mức độ xử lý",
+      "doan": "Đối chiếu nhanh từng biểu hiện thực tế trên công trường với nguyên nhân cơ khí bên trong để chốt hướng xử lý tương ứng:",
+      "ten": "Bảng chẩn đoán 6 dấu hiệu hỏng mâm quay toa máy xúc theo mức độ",
+      "cot": [
+        "Dấu hiệu thực tế",
+        "Tình trạng bên trong mâm quay",
+        "Hướng xử lý khuyến nghị"
+      ],
+      "hang": [
+        [
+          "1. Tiếng kêu lạch cạch, rít kim loại khi xoay mang tải",
+          "Viên bi/con lăn sứt vỡ bề mặt hoặc vòng cách bị biến dạng",
+          "Dừng máy kiểm tra mỡ và đo độ rơ ngay"
+        ],
+        [
+          "2. Rò rỉ mỡ đen lẫn mạt sắt quanh vành phớt",
+          "Phớt chắn bụi rách/bung do bơm quá áp; rãnh bi đã mài mòn mạnh",
+          "Vệ sinh khoang răng, thay phớt mới nếu rãnh bi chưa rỗ sâu"
+        ],
+        [
+          "3. Toa quay rơ lắc phương đứng vượt 2–3 mm",
+          "Rãnh lăn bị mòn sâu quá giới hạn cho phép",
+          "Lập kế hoạch hạ toa doa phục hồi hoặc thay mâm mới"
+        ],
+        [
+          "4. Quay toa nặng nhẹ không đều theo từng góc",
+          "Mòn vẹt cục bộ vành răng và rãnh bi tại cung góc đào cố định",
+          "Kiểm tra khe hở ăn khớp bánh răng mô-tơ quay & vành răng"
+        ],
+        [
+          "5. Thân máy giật cục, khựng khi hãm phanh quay",
+          "Bề mặt rãnh lăn bị rỗ (pitting) do thiếu mỡ hoặc nhiễm nước bùn",
+          "Kiểm tra song song khoang mỡ hộp giảm tốc và vòng bi"
+        ],
+        [
+          "6. Kẹt cứng hoặc mất truyền động quay tại một điểm",
+          "Mẻ răng liên tiếp, kẹt mảnh vỡ con lăn hoặc gãy trục nhông chủ động",
+          "Bắt buộc dừng máy thay mới đồng bộ mâm quay & kiểm tra nhông quay"
+        ]
+      ],
+      "nguon": "Kinh nghiệm chẩn đoán và cấp phụ tùng mâm quay toa máy xúc Komatsu, Kobelco, Hitachi, Doosan tại VietNhatCorp."
+    },
+    {
+      "loai": "anh",
+      "h2": "Ba nguyên nhân gốc và cách phân biệt hỏng mâm quay với lỗi mô-tơ quay",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/mam-quay-toa-may-xuc-komatsu_._d97dfcd163274e86b81c6f44beca12a7.jpg",
+          "alt": "Vòng bi mâm quay toa máy xúc Komatsu với rãnh bi và vành răng trong đã nhiệt luyện",
+          "h3": "Ba nguyên nhân chính làm mâm quay toa máy xúc nhanh xuống cấp",
+          "doan": "Thứ nhất là thiếu mỡ cực áp EP2 hoặc bơm quá căng làm bung phớt khiến bùn cát lọt thẳng vào rãnh bi. Thứ hai là thói quen dùng thao tác quay toa để ủi gạt đất đá hoặc xoay cần đột ngột khi gầu quá tải tạo lực xung kích lớn gây sứt răng. Thứ ba là bu-lông bích chùng lực siết sau thời gian dài rung động khiến tải dồn lệch làm méo mặt bích."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/mam-quay-toa-may-xuc-kobelco_._6a397a64b5534706a41a9d1ac9f2b5ea.jpg",
+          "alt": "Mâm quay toa máy xúc Kobelco đối chiếu số răng trong và vòng lỗ bu-lông tiêu chuẩn",
+          "h3": "Cách kiểm tra nhanh bằng đồng hồ so để không tháo nhầm hộp giảm tốc",
+          "doan": "Khi máy phát tiếng kêu cục cục lúc dừng quay, tháo nắp kiểm tra khoang mỡ hộp giảm tốc quay toa trước: nếu bộ bánh răng hành tinh vẫn nguyên vẹn và dầu không lẫn mạt thép lớn, hãy đặt đồng hồ so tì vào mép vòng ngoài mâm quay rồi dùng gầu chống xuống đất nâng nhẹ phần gầm trước. Nếu độ nâng dọc trục vượt 2–3 mm, nguyên nhân nằm trực tiếp ở mâm quay."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/bearing-factory-wholesale-hitach_f6dd4b03bd3f49b3a60bf846c34b2c6c.jpg",
+          "alt": "Mâm quay toa máy xúc Hitachi răng trong kiểm tra trước khi thay thế đồng bộ",
+          "h3": "Chọn phục hồi hay thay mới & lịch bảo dưỡng phòng ngừa",
+          "doan": "Nếu mâm mới chớm rò mỡ hoặc lỏng bu-lông, chỉ cần thay phớt, xả sạch mỡ nhiễm bẩn, bơm mỡ EP2 và siết lại lực bu-lông. Nếu rãnh bi mòn nhẹ nhưng vành răng và thân vòng không nứt, có thể doa lại rãnh và thay bi cỡ lớn (oversize). Khi đã rỗ sâu hoặc mẻ nhiều răng thì bắt buộc thay mâm mới kèm toàn bộ bu-lông cấp 10.9 hoặc 12.9."
+        }
+      ]
+    },
+    {
+      "loai": "do",
+      "h2": "Lịch bảo dưỡng phòng ngừa để kéo dài tuổi thọ mâm quay toa máy xúc",
+      "muc": [
+        "Bơm mỡ gốc Lithium chịu cực áp (EP2) cho rãnh bi theo chu kỳ tiêu chuẩn 100–150 giờ làm việc; rút ngắn còn 50–100 giờ nếu máy thường xuyên ngâm bùn nước hoặc chạy công trường nhiều cát bụi (vừa bơm vừa xoay toa từng góc 90° cho mỡ điền đều).",
+        "Dùng mỡ bám dính cao chuyên cho bánh răng hở tại khoang vành răng ăn khớp với nhông mô-tơ quay để chống văng mỡ khi xoay liên tục.",
+        "Mở nắp kiểm tra xả nước đọng trong khoang bánh răng ngay sau các ca máy lội ngập bùn nước và kiểm tra lực siết bu-lông định kỳ.",
+        "Tuyệt đối không dùng lực quay toa để gạt đá, ủi đất hay kéo vật nặng theo phương ngang."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần đối chiếu đúng mã mâm quay toa theo đời máy xúc (Komatsu, Kobelco, Hitachi, Doosan) hoặc kiểm tra số đo 5 thông số khi mất tem?",
+      "zalo": "Gửi đời máy & số đo qua Zalo"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem hướng dẫn bảo dưỡng, chi phí thay và bảng mã mâm quay theo hãng",
+      "link": [
+        [
+          "/pages/cach-chon-mam-quay-toa-may-cong-trinh",
+          "Cẩm nang trung tâm",
+          "Cách chọn mâm quay toa máy công trình đúng mã"
+        ],
+        [
+          "/blogs/news/chi-phi-thay-mam-quay-toa-may-xuc",
+          "Dự toán chi phí",
+          "Giá mâm quay toa máy xúc & chi phí thay bao nhiêu?"
+        ],
+        [
+          "/blogs/news/cach-bao-duong-mam-quay-toa-may-xuc",
+          "Quy trình chi tiết",
+          "Cách bảo dưỡng mâm quay toa máy xúc: lắp đặt & bơm mỡ"
+        ],
+        [
+          "/products/mam-quay-toa-may-xuc-komatsu",
+          "Đủ dòng PC50–PC450",
+          "Mâm quay toa máy xúc Komatsu"
+        ],
+        [
+          "/products/mam-quay-toa-may-xuc-kobelco",
+          "Đủ dòng SK60–SK350",
+          "Mâm quay toa máy xúc Kobelco"
+        ],
+        [
+          "/products/mam-quay-toa-may-xuc-hitachi",
+          "17 dòng EX40–EX350",
+          "Mâm quay toa máy xúc Hitachi"
+        ],
+        [
+          "/products/mam-quay-toa-may-xuc-doosan",
+          "Răng trong chuẩn mã",
+          "Mâm quay toa máy xúc Doosan"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp khi kiểm tra và thay mâm quay toa máy xúc",
+      "cau": [
+        [
+          "Mâm quay toa máy xúc bị rơ nhẹ có doa tiện phục hồi lại rãnh bi được không?",
+          "Có thể doa tiện lại rãnh lăn và thay bộ bi cỡ lớn hơn (oversize) tại xưởng cơ khí chuyên dụng nếu vành răng ăn khớp còn nguyên vẹn và thân vòng không nứt. Nếu rãnh bi đã rỗ sâu hoặc mẻ răng nhiều thì nên thay mới hoàn toàn để tránh phá hỏng sang nhông mô-tơ quay."
+        ],
+        [
+          "Độ rơ mâm quay toa bao nhiêu mm thì phải dừng máy thay thế?",
+          "Khi đo độ rơ dọc trục bằng đồng hồ so tại mép vòng ngoài thấy khe hở vượt 2–3 mm kèm tiếng kêu lạch cạch hoặc chảy mỡ lẫn mạt kim loại, mâm quay đã mòn vượt ngưỡng an toàn và cần hạ toa kiểm tra hoặc thay mới."
+        ],
+        [
+          "Nên dùng loại mỡ nào cho rãnh bi và khoang vành răng máy xúc?",
+          "Rãnh bi dùng mỡ gốc Lithium chịu cực áp (EP2) có phụ gia kháng nước và chống mài mòn; riêng khoang vành răng ăn khớp với nhông mô-tơ quay dùng mỡ bám dính cao dành cho bánh răng hở."
+        ],
+        [
+          "Khi thay mâm quay toa mới có bắt buộc thay toàn bộ bu-lông bích không?",
+          "Nên thay đồng bộ toàn bộ bu-lông cường độ cao cấp bền 10.9 hoặc 12.9 mới. Bu-lông cũ sau nhiều nghìn giờ chịu tải mỏi rất dễ giãn hoặc đứt khi siết lại đủ mô-men."
+        ],
+        [
+          "Mất tem mã máy thì cần đo những kích thước nào để đặt đúng mâm quay?",
+          "Chỉ cần gửi tên đời máy (ví dụ Komatsu PC200-8, Kobelco SK200-8...) hoặc đo 5 thông số: đường kính ngoài, đường kính trong, chiều cao mâm, tổng số răng và số lỗ bu-lông vòng trong – vòng ngoài qua Zalo 0918 666 480."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần kiểm tra mã mâm quay toa máy xúc Komatsu, Kobelco, Hitachi, Doosan, Hyundai và nhận báo giá giao tận công trường?",
+      "phu": "Đối chiếu miễn phí đúng số răng & vòng lỗ bu-lông · Phụ tùng CO/CQ đầy đủ · Hỗ trợ kỹ thuật đo khe hở & siết lực bu-lông",
+      "tags": "dấu hiệu mâm quay toa máy xúc hỏng | sửa chữa mâm quay toa | vòng bi mâm quay máy xúc | bảo dưỡng mâm quay toa",
+      "ngay": "30/12/2026"
+    }
+  ]
+}
