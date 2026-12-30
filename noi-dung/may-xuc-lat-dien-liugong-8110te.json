@@ -14,8 +14,8 @@
     {
       "loai": "hero",
       "anh": {
-        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-8110te_1f936c78bbc9475db7dc960a2be49019.jpg",
-        "alt": "Máy Xúc Lật Điện LiuGong 8110TE (11 Tấn, Gầu 6,2 m³, Pin 706 kWh)"
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-8110te-hd_6d967f856f804c1092bad3deac959ea8.jpg",
+        "alt": "Máy xúc lật điện siêu trọng LiuGong 8110TE 11 tấn xúc đổ đất ngoài trời"
       },
       "cau": "Máy xúc lật điện siêu trọng 11 tấn gầu 6,2 m³, pin LFP 706 kWh và lực bứt phá 317 kN cho đại mỏ",
       "so": [
@@ -65,6 +65,36 @@
         "Tổng thời gian một chu trình xúc nhanh chỉ 11,4 giây cùng lực đào gầu 317 kN và chiều cao xả tải 3.550 mm giúp 8110TE xử lý gọn các khối đá nổ mìn nặng."
       ],
       "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế và góc nhìn kỹ thuật Máy Xúc Lật Điện LiuGong 8110TE",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-8110te-hd-2_daaa70e106e042cdb1dfa3c92dde87cb.jpg",
+          "alt": "Góc 3/4 thực tế máy xúc lật điện LiuGong 8110TE gầu 6,2 m³",
+          "h3": "Góc 3/4 thực tế máy xúc lật điện LiuGong 8110TE gầu 6,2 m³",
+          "doan": [
+            "Góc 3/4 thực tế máy xúc lật điện LiuGong 8110TE gầu 6,2 m³ — ảnh thực tế và thông số cấu hình tiêu chuẩn của Máy Xúc Lật Điện LiuGong 8110TE phân phối tại VietNhatCorp."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-8110te-hd-3_729d91c8f2a647478fbae86f25e3ee31.jpg",
+          "alt": "Cận cảnh gầu 6,2 m³ và thân xe LiuGong 8110TE ngoài trời",
+          "h3": "Cận cảnh gầu 6,2 m³ và thân xe LiuGong 8110TE ngoài trời",
+          "doan": [
+            "Cận cảnh gầu 6,2 m³ và thân xe LiuGong 8110TE ngoài trời — ảnh thực tế và thông số cấu hình tiêu chuẩn của Máy Xúc Lật Điện LiuGong 8110TE phân phối tại VietNhatCorp."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-8110te-hd-4_7ec248357a0d4ac8a2019be699edcb41.jpg",
+          "alt": "Tổng thể studio máy xúc lật điện LiuGong 8110TE pin 706 kWh",
+          "h3": "Tổng thể studio máy xúc lật điện LiuGong 8110TE pin 706 kWh",
+          "doan": [
+            "Tổng thể studio máy xúc lật điện LiuGong 8110TE pin 706 kWh — ảnh thực tế và thông số cấu hình tiêu chuẩn của Máy Xúc Lật Điện LiuGong 8110TE phân phối tại VietNhatCorp."
+          ]
+        }
+      ]
     },
     {
       "loai": "bang",

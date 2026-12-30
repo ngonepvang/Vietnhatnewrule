@@ -14,8 +14,8 @@
     {
       "loai": "hero",
       "anh": {
-        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-906fe_e721ef09d0d94f119a4536605b2a0140.jpg",
-        "alt": "Máy Xúc Đào Điện LiuGong 906FE (6,1 Tấn, Động Cơ Điện 50 kW)"
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-906fe-hd_d5a6611d21674a49a5a124bcf6bab516.jpg",
+        "alt": "Máy xúc đào điện LiuGong 906FE 6,1 tấn ngoài công trường"
       },
       "cau": "Máy xúc đào điện hạng 6 tấn thuần điện dòng F-Series, lực đào gầu 41 kN cho đô thị và nhà xưởng",
       "so": [
@@ -65,6 +65,20 @@
         "Guốc xích rộng 400 mm kết hợp trọng lượng 6.160 kg và kích thước gọn 5.900 × 1.960 × 2.580 mm giúp máy đứng vững khi đào đất chặt hoặc gắn búa thủy lực."
       ],
       "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế và góc nhìn kỹ thuật Máy Xúc Đào Điện LiuGong 906FE",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-906fe-hd-2_1958014c52b64370a3447bbfc4301715.jpg",
+          "alt": "Tổng thể máy xúc đào điện LiuGong 906FE dòng F-Series",
+          "h3": "Tổng thể máy xúc đào điện LiuGong 906FE dòng F-Series",
+          "doan": [
+            "Tổng thể máy xúc đào điện LiuGong 906FE dòng F-Series — ảnh thực tế và thông số cấu hình tiêu chuẩn của Máy Xúc Đào Điện LiuGong 906FE phân phối tại VietNhatCorp."
+          ]
+        }
+      ]
     },
     {
       "loai": "bang",

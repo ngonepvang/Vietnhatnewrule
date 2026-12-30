@@ -14,8 +14,8 @@
     {
       "loai": "hero",
       "anh": {
-        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-848te_50c3d1735bae4ebda0b83baa0b6c7c3e.jpg",
-        "alt": "Máy Xúc Lật Điện LiuGong 848TE (4,8 Tấn, Gầu 2,7 m³, Pin 282 kWh)"
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-848te-hd_e5b87878bfb7408eac891788f09774b4.jpg",
+        "alt": "Máy xúc lật điện LiuGong 848TE 4,8 tấn xúc vật liệu tại bãi"
       },
       "cau": "Máy xúc lật điện phân khúc 4,8 tấn, hai mô-tơ 160 kW và bộ pin Shield 282 kWh sạc 1 giờ",
       "so": [
@@ -65,6 +65,20 @@
         "Hệ hai mô-tơ 160 kW cung cấp mô-men xoắn tức thì, giúp tổng thời gian một chu trình xúc chỉ 10,6 giây, tải lật khi quay toàn vòng 11.370 kg và chiều cao xả tải tiêu chuẩn 2.778 mm."
       ],
       "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế và góc nhìn kỹ thuật Máy Xúc Lật Điện LiuGong 848TE",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-848te-hd-2_305d19121ae741e888a663604ef8aa5b.jpg",
+          "alt": "Góc 3/4 thực tế máy xúc lật điện LiuGong 848TE tại bãi thiết bị",
+          "h3": "Góc 3/4 thực tế máy xúc lật điện LiuGong 848TE tại bãi thiết bị",
+          "doan": [
+            "Góc 3/4 thực tế máy xúc lật điện LiuGong 848TE tại bãi thiết bị — ảnh thực tế và thông số cấu hình tiêu chuẩn của Máy Xúc Lật Điện LiuGong 848TE phân phối tại VietNhatCorp."
+          ]
+        }
+      ]
     },
     {
       "loai": "bang",

@@ -14,8 +14,8 @@
     {
       "loai": "hero",
       "anh": {
-        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-856he-max_bbf07260c1a5464c9cf160c25517405a.jpg",
-        "alt": "Máy Xúc Lật Điện LiuGong 856HE-MAX (Gầu 3,5 m³, Pin LFP 350 kWh)"
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-856he-max-hd_b90a936001ad4b9f9bfa6fe5e1445efe.jpg",
+        "alt": "Máy xúc lật điện LiuGong 856HE-MAX thực tế trong nhà xưởng công nghiệp"
       },
       "cau": "Xúc lật điện 3,5 m³ hai mô-tơ 160 kW, tích hợp thu hồi năng lượng thông minh và sạc ≤ 75 phút",
       "so": [
@@ -65,6 +65,20 @@
         "Tải lật không tải khi máy thẳng đạt 16.400 kg (14.480 kg khi xoay tối đa) và lực xúc gầu 162 kN, đi cùng dây dẫn chuẩn IP67 bảo vệ ổn định trong điều kiện mưa ẩm."
       ],
       "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế và góc nhìn kỹ thuật Máy Xúc Lật Điện LiuGong 856HE-MAX",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-856he-max-hd-2_322ca227b77b4e8d99efc33463653036.jpg",
+          "alt": "Tổng thể studio sắc nét máy xúc lật điện LiuGong 856HE-MAX",
+          "h3": "Tổng thể studio sắc nét máy xúc lật điện LiuGong 856HE-MAX",
+          "doan": [
+            "Tổng thể studio sắc nét máy xúc lật điện LiuGong 856HE-MAX — ảnh thực tế và thông số cấu hình tiêu chuẩn của Máy Xúc Lật Điện LiuGong 856HE-MAX phân phối tại VietNhatCorp."
+          ]
+        }
+      ]
     },
     {
       "loai": "bang",

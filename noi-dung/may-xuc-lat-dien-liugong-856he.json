@@ -14,8 +14,8 @@
     {
       "loai": "hero",
       "anh": {
-        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-856he_657ab7a9805c4da5be95b40bf2ea548d.jpg",
-        "alt": "Máy Xúc Lật Điện LiuGong 856HE (5,8 Tấn, Gầu 3,5 m³, Pin 350/423 kWh)"
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-856he-hd_6f0ae1c73c4b4ce7b5daac8f0e0d6def.jpg",
+        "alt": "Máy xúc lật điện LiuGong 856HE 5,8 tấn gầu 3,5 m³ thực tế ngoài trời"
       },
       "cau": "Máy xúc lật điện hạng 5,8 tấn gầu 3,5 m³, hai tùy chọn pin 350/423 kWh và lực đào 187 kN",
       "so": [
@@ -65,6 +65,28 @@
         "Bản pin 423 kWh đẩy tải lật tĩnh khi thẳng lên 17.800 kg (15.600 kg khi quay toàn vòng), trong khi bản pin 350 kWh giữ tự trọng 19.840 kg tối ưu chi phí đầu tư ban đầu."
       ],
       "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế và góc nhìn kỹ thuật Máy Xúc Lật Điện LiuGong 856HE",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-856he-hd-2_11c4cb9fb6e248fba7293936ce2cf4ed.jpg",
+          "alt": "Góc nhìn thực tế máy xúc lật điện LiuGong 856HE tại công trường",
+          "h3": "Góc nhìn thực tế máy xúc lật điện LiuGong 856HE tại công trường",
+          "doan": [
+            "Góc nhìn thực tế máy xúc lật điện LiuGong 856HE tại công trường — ảnh thực tế và thông số cấu hình tiêu chuẩn của Máy Xúc Lật Điện LiuGong 856HE phân phối tại VietNhatCorp."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-lat-dien-liugong-856he-hd-3_0afe6547974141f3b91d6415e5a75e31.jpg",
+          "alt": "Tổng thể studio máy xúc lật điện LiuGong 856HE",
+          "h3": "Tổng thể studio máy xúc lật điện LiuGong 856HE",
+          "doan": [
+            "Tổng thể studio máy xúc lật điện LiuGong 856HE — ảnh thực tế và thông số cấu hình tiêu chuẩn của Máy Xúc Lật Điện LiuGong 856HE phân phối tại VietNhatCorp."
+          ]
+        }
+      ]
     },
     {
       "loai": "bang",

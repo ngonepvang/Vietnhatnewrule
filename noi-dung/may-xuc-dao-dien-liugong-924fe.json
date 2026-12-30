@@ -14,8 +14,8 @@
     {
       "loai": "hero",
       "anh": {
-        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-924fe_b2c4389a67ec4e7eb75339a2090fca99.jpg",
-        "alt": "Máy Xúc Đào Điện LiuGong 924FE (25 Tấn, Pin LFP 423/528 kWh)"
+        "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-924fe-hd_5ae66b81bf354e45b8e975876aee3c6b.jpg",
+        "alt": "Máy xúc đào điện LiuGong 924FE 25 tấn thi công tại mỏ đá"
       },
       "cau": "Máy xúc điện 25 tấn khung gầm gia cường, tùy chọn pin tới 528 kWh và cabin nâng cao 2,5 m",
       "so": [
@@ -65,6 +65,28 @@
         "Bản cabin lật (26.500 kg) và cabin nâng cao 2,5 m (28.100 kg) vẫn giữ trọn lực đào gầu 153 kN, lực tay cần 105 kN, lực kéo 220 kN và tầm với đào 9.890 mm, giúp thợ lái quan sát an toàn khi xúc tải vào thành thùng xe cao hoặc toa tàu."
       ],
       "nguon": "Thông số đối chiếu từ tài liệu kỹ thuật chính hãng LiuGong (phiên bản 2025–2026)."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế và góc nhìn kỹ thuật Máy Xúc Đào Điện LiuGong 924FE",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-924fe-hd-2_9defad3d459b4f92b3d86b534c94b800.jpg",
+          "alt": "Góc ngang toàn thân máy xúc đào điện LiuGong 924FE tại bãi",
+          "h3": "Góc ngang toàn thân máy xúc đào điện LiuGong 924FE tại bãi",
+          "doan": [
+            "Góc ngang toàn thân máy xúc đào điện LiuGong 924FE tại bãi — ảnh thực tế và thông số cấu hình tiêu chuẩn của Máy Xúc Đào Điện LiuGong 924FE phân phối tại VietNhatCorp."
+          ]
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/may-xuc-dao-dien-liugong-924fe-hd-3_4af6e53509804c70ab330e943d4af0b7.jpg",
+          "alt": "Thiết kế khung đuôi và cụm đối trọng của LiuGong 924FE",
+          "h3": "Thiết kế khung đuôi và cụm đối trọng của LiuGong 924FE",
+          "doan": [
+            "Thiết kế khung đuôi và cụm đối trọng của LiuGong 924FE — ảnh thực tế và thông số cấu hình tiêu chuẩn của Máy Xúc Đào Điện LiuGong 924FE phân phối tại VietNhatCorp."
+          ]
+        }
+      ]
     },
     {
       "loai": "bang",

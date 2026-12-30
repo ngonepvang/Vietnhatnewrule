@@ -1,6 +1,12 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 17:28 — Nâng cấp toàn bộ 54 ảnh gốc HD thực tế từ nguồn LiuGong quốc tế cho 17 SP + Pillar + 3 Blog Máy Xúc Điện (Antigravity)
+- **Yêu cầu:** Thay thế toàn bộ ảnh thumbnail cũ chất lượng thấp bằng ảnh gốc độ phân giải cao tìm trên mạng/nguồn chính hãng LiuGong (giữ nguyên logo LiuGong, bỏ sạch watermark đại lý khác).
+- **Đã làm:** Thu thập, kiểm duyệt trực quan từng tấm (contact sheet) và xử lý **54 ảnh HD chuẩn 4:3 (`1200×900`)** cho đủ 17/17 model (2–4 góc chụp thực tế công trường & studio sáng sạch/model, loại bỏ hoàn toàn ảnh có watermark `MASCUS`, `Hải Âu`, `machines4u`, `Alibaba`).
+- **Đã đồng bộ Haravan & Repo:** Upload 54 ảnh HD mới và xoá sạch 38 ảnh cũ khỏi thư viện media của 17 sản phẩm; cập nhật lại `body_html` đồng bộ ảnh CDN mới cho **17 trang Product + Pillar `/pages/may-xuc-dien-liugong` (17 thẻ `72×54px` + 2 ảnh hiện trường) + 3 bài Blog chuyên sâu** (giữ nguyên 22/22 SEO Title Admin đã chốt).
+- **Kiểm tra live:** **54/54 ảnh CDN mới HTTP 200**, **0 cảnh báo văn phong**, `kiem_tra.py repo: ĐẠT`, đồng bộ Drive & push Git `ban-ngay-21`.
+
 ## 30/12/2026 16:50 — Xây dựng & xuất bản trọn bộ cụm Máy Xúc Điện LiuGong (22 URL mới — Phương án 3, Antigravity)
 - **Yêu cầu:** Nghiên cứu và triển khai trọn bộ Phương án 3 cho cụm Máy xúc điện LiuGong trên `vietnhatcorp.net` từ `D:\ECOAUTO` và thông số hãng; bỏ hoàn toàn thương hiệu/thông tin ECO AUTO, giá bán để `"Liên hệ"`, ẩn danh khách hàng trong bảng TCO (`Cảng Sơn Tây` → bài toán mẫu cảng bốc xếp hàng rời), giữ mốc hoàn vốn `~6 tháng`.
 - **Đã tạo mới & xuất bản 22 URL chuẩn SEO (giá `0đ` = Liên hệ, `inventory_management: null`, tác giả Blog `Cao Hà`, `tags: ""`, 0 cảnh báo `van-phong`):**
