@@ -102,7 +102,6 @@
 - `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: LTC550L5 đúng là 80 km/h, 40.800 kg, ra cần 95 giây; breadcrumb trỏ nhầm sang Cẩu Soosan.
 - `/collections/xe-hyundai`: chưa có nội dung.
 - `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t`: số STC550T lệch trang sản phẩm.
-- `/blogs/news/cau-hyundai-everdigm-hlc-12015-12-tan`: ảnh AI chưa ghi "Ảnh minh họa".
 
 Lượt chạy: làm mục "Lượt sau làm sớm" trước, xong thì xoá dòng đó.
 
@@ -248,3 +247,4 @@ Trang mạnh, đêm 28/12:
 - Lô Blog 5 & 6 (30/12): đã xử lý dứt điểm lỗi lạc chủ đề cẩu & lệch chu kỳ bơm mỡ trên `/blogs/news/chi-phi-thay-mam-quay-toa-may-xuc`, sửa FAQ `HLC-8016` đúng 6 đốt (19,8 m) trên `cau-8-tan-7-dot-hyundai-everdigm-hlc-8027`, và thay thế 9/9 Title SEO cũ bị ghi đè trong Admin.
 - Lô Blog 7 & 8 (30/12): đã chốt xong phân hạng bằng lái `C1` (>3.500–7.500 kg) và `C` (>7.500 kg) theo Khoản 3 Điều 57 Luật 36/2024/QH15 (hiệu lực 01/01/2025) trên `/blogs/news/quy-dinh-dang-kiem-va-mua-xe-phun-nuoc-rua-duong-tra-gop`; phát hiện & sửa lỗi nghiêm trọng trên `/blogs/news/so-sanh-cau-soosan-va-kanglim` (trước đó ô Title Admin bị dán nhầm thành `"Bảng Giá Xe Cẩu 3 Tấn"`), đồng thời cập nhật 10/10 Title SEO Admin.
 - Gộp KCN + 301, Xoá Rơ-moóc & Lô Blog 9 & 10 (30/12): đã gộp nội dung `/blogs/news/xe-cuu-hoa-khu-cong-nghiep-dongfeng` vào bài mạnh `/blogs/news/xe-chua-chay-danh-cho-khu-cong-nghiep` (giữ nguyên Title mạnh, đã kiểm tra 301 live & cập nhật 4 link trỏ nội bộ); đã xoá vĩnh viễn `/blogs/news/thi-truong-ro-mooc-viet-nam` (live HTTP 404); đã xử lý dứt điểm mục lệch tải chở/lòng thùng `cau-kanglim-ks2825-12-tan` (đồng bộ cả sang `so-sanh-cau-kanglim-ks2825-va-ks5206`), lấp đủ 5 thông số xe nền cho `cau-hyundai-everdigm-5-tan-hlc-5014`, sửa lỗi `"inox 206"` → `"inox 201"` trên `bang-gia-xe-thu-gom-rac-dien-2026`, và gỡ 3 dự án chưa xác nhận (`Ea Nam`, `Đầm Nại`, `Long Sơn`) trên `ban-cho-thue-cau-lop-1600-tan-xcmg-xca1600` (nếu là dự án thật anh báo để đưa lại).
+- Lô Blog 11 & 12 (30/12): đã đóng dứt điểm mục chờ gắn nhãn `"Ảnh minh họa."` cho ảnh AI trên `/blogs/news/cau-hyundai-everdigm-hlc-12015-12-tan` (và `hlc-8016-8-tan`); sửa lỗi sai bản chất kỹ thuật trên `/blogs/news/so-sanh-cau-tu-hanh` (bài cũ ghi nhầm Hyundai Everdigm HLC là cẩu gập khúc và lộ chữ `"silo / cannibal"`, `"bảng thông số bạn cung cấp"`), đồng thời rút gọn Title quá 75–82 ký tự trên 2 bài STARKE & Zoomlion.

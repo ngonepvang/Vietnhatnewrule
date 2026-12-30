@@ -1,6 +1,21 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 09:02 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 11 & 12 — Antigravity)
+- **Yêu cầu:** Chủ web duyệt tiếp tục (`"ok"`).
+- **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
+  1. `/blogs/news/so-sanh-cau-soosan-va-hyundai-everdigm` — bổ sung 4 ảnh thật (0→4 ảnh), đồng bộ số `SCS524/525` & `SCS1516S` (móc 27,5 m / đầu cần 28,5 m) và đối chiếu 4 cỡ 5–15 tấn.
+  2. `/blogs/news/chon-xe-nen-gan-cau-kanglim` — đồng bộ tải & lòng thùng 4 hãng xe nền theo đúng hồ sơ sản phẩm (`UD` 9.400 kg/7,1 m, `L315` 11.500 kg/8,3 m, `Chenglong` 11.500 kg/8,4 m, `Dongfeng 5 chân` 14.600 kg/8,6 m, `Hino` 9.650 kg/7,9 m), sửa chính tả, gỡ khối chốt lặp đôi, thêm 2 ảnh (2→4).
+  3. `/blogs/news/so-sanh-xe-cau-20-tan-xcmg-gsqs500-6-va-22-tan-sunhunk-s5506` — bổ sung 2 ảnh thật Sunhunk S5506 (2→4 ảnh), đồng bộ khung giá `3,5–3,6 tỷ`, giữ trọn vùng tải 4–16 m & bảng đối chiếu nhóm 15–22 tấn.
+  4. `/blogs/news/cau-hyundai-everdigm-hlc-12015-12-tan` — **đóng dứt điểm mục `cho-xu-ly.md`**: dùng ảnh thật Chenglong/Dongfeng + gắn rõ nhãn `"Ảnh minh họa."` trên ảnh AI Hyundai HD320; bổ sung đủ tải & lòng thùng 3 xe nền (`10.600 / 10.200 / 10.300 kg`, `8,2–8,5 m`), 4 ảnh.
+  5. `/blogs/news/so-sanh-cau-tu-hanh` — **sửa lỗi bản chất kỹ thuật nặng:** bài cũ ghi nhầm Hyundai Everdigm HLC là cẩu gập khúc và lộ chữ `"silo / cannibal"`, `"bảng thông số bạn cung cấp"`, `"2027"`, khối chốt lặp đôi; chuẩn hoá đúng 4+1 hãng cẩu thước Hàn Quốc (dẫn nhánh cẩu gập sang Palfinger), thêm 3 ảnh thật (1→4).
+  6. `/blogs/news/nang-cap-cau-xcmg-20-tan-gsqs500-6-2026` — chuẩn hoá so sánh đời 2025 vs 2026 (2 ty nâng cần, chân chống giữa, góc nâng 75°, tự trọng +570 kg = 23.870 kg), giữ trọn 4 ảnh thật cận cảnh & bổ sung đủ 3 link SP.
+  7. `/blogs/news/cong-nghe-bom-be-tong-zoomlion-cifa-va-ky-luc-can-bom` — bổ sung 2 ảnh thật (2→4 ảnh), hệ thống bảng 4 công nghệ CIFA (ABC ≤ 0,4 m, APC giảm >50% tắc ống, kết cấu 400.000 m³, bảo trì nhanh 50–75%) kèm FAQ & 4 link SP.
+  8. `/blogs/news/kinh-nghiem-chon-bua-dong-coc-starke-theo-duong-kinh-coc` — sửa Title Admin cũ bị cắt cụt `"& Địa C"` về đúng 53 ký tự (`Cách Chọn Búa Đóng Cọc Theo Đường Kính Cọc & Địa Chất`), giữ trọn ma trận 7 nhóm cọc & 6 ảnh tài liệu hãng.
+  9. `/blogs/news/cau-hyundai-everdigm-hlc-8016-8-tan` — bổ sung đủ tải & lòng thùng 4 xe nền 3 chân (`9.000 / 9.500 / 9.605 kg`, `8,185–8,3 m`), tăng từ 2→4 ảnh và gắn rõ `"Ảnh minh họa."` cho ảnh minh họa Hino/Dongfeng N270.
+  10. `/blogs/news/kinh-nghiem-chon-mua-xe-bom-be-tong-can-zoomlion` — sửa Title Admin cũ bị cắt cụt (`82→48 ký tự` đúng `title_dx`), thêm 2 ảnh thật (2→4), hệ thống bảng 5 điểm soi kỹ thuật & GCN đăng kiểm.
+- **Kiểm tra live:** **10/10 bài HTTP 200**, **10/10 `<title>` khớp chính xác 100%** (đã sửa trực tiếp 6/6 ô SEO Admin bị ghi đè/cắt cụt), **37/37 ảnh & 62/62 link nội bộ HTTP 200**, `kiem_tra.py repo: ĐẠT`. Tổng lũy kế Blog: **63 xong** · **3 bỏ qua** · còn **38 bài không mạnh** + **12 bài mạnh** (tổng 116).
+
 ## 30/12/2026 08:48 — Gộp KCN + 301, Xoá Rơ-moóc & Viết lại 10 bài Lô Blog 9 & 10 (Antigravity)
 - **Yêu cầu:** Chủ web chốt: (1) gộp `/blogs/news/xe-cuu-hoa-khu-cong-nghiep-dongfeng` vào bài mạnh `/blogs/news/xe-chua-chay-danh-cho-khu-cong-nghiep` rồi 301; (2) xoá `/blogs/news/thi-truong-ro-mooc-viet-nam`; (3) triển khai tiếp Lô Blog 9 & 10.
 - **Đã xử lý 2 yêu cầu đặc biệt (đều sao lưu bản gốc tại `C:\Users\ADMIN\HaravanBackup`):**

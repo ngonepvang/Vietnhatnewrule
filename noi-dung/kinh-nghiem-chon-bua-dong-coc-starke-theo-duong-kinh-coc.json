@@ -1,0 +1,242 @@
+{
+  "url": "/blogs/news/kinh-nghiem-chon-bua-dong-coc-starke-theo-duong-kinh-coc",
+  "type": "article",
+  "id": "1003248320",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/pages/bua-dong-coc-starke",
+      "Búa đóng cọc STARKE"
+    ],
+    "Cách chọn búa đóng cọc theo đường kính cọc"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/starke-hhp30-cau-muara-lassa_f36a570e3ac24cd8a8e9aa40599f7aff.jpg",
+        "alt": "Búa đóng cọc thủy lực STARKE HHP30 đóng cọc ống vách thép đường kính 1.500 mm tại công trường cầu"
+      },
+      "cau": "Chọn đúng công suất búa đóng cọc hay máy ép tĩnh theo đường kính cọc, trọng lượng đoạn cọc và trụ địa chất SPT để tránh chối giả giữa tầng cát chặt hoặc vỡ đầu cọc PHC",
+      "so": [
+        [
+          "7",
+          "nhóm máy",
+          "HHP · Diesel D · Búa rung SV · Ép tĩnh PH · Giàn LH/JB"
+        ],
+        [
+          "250 – 3.500",
+          "mm",
+          "Dải kích thước từ cọc vuông □250 tới ống thép D3.500"
+        ],
+        [
+          "10 – 85",
+          "tấn",
+          "Ngưỡng trọng lượng cọc phù hợp (D36 đến D220)"
+        ],
+        [
+          "SPT",
+          "Driveability",
+          "Mô phỏng số nhát đập/mét lún trước khi chốt búa"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Cách chọn búa đóng cọc theo đường kính cọc và địa chất</strong> là khâu dễ phát sinh thiệt hại lớn nhất khi lập biện pháp thi công nền móng. Nếu chọn búa quá nhỏ, cọc dễ gặp hiện tượng chối giả ngay giữa lớp cát chặt mà không xuyên tới cao độ thiết kế; ngược lại đưa búa quá nặng đóng cọc PHC cỡ nhỏ dễ làm vỡ đầu cọc và đội tiền thuê cẩu treo hoặc giàn dẫn hướng.",
+        "Dựa trên 7 dòng thiết bị trong <strong>STARKE Product Manual 2026</strong>, bài viết lập sẵn ma trận đối chiếu nhanh theo 4 đầu vào bắt buộc: loại & đường kính cọc, trọng lượng một đoạn cọc, địa chất SPT và điều kiện mặt bằng (đô thị cấm ồn hay ngoài khơi). Xem tổng quan toàn hệ thiết bị tại <a href=\"/pages/bua-dong-coc-starke\" style=\"color:#1a3c6e;font-weight:bold;\">cẩm nang búa đóng cọc STARKE</a>."
+      ],
+      "ten_hop": "Tra nhanh nhóm thiết bị STARKE theo 4 nhóm cọc phổ biến",
+      "hop": [
+        "Cọc vuông □250–500 mm hoặc cọc PHC Φ300–600 mm trong đô thị: chọn máy ép cọc tĩnh PH180 – PH600 (không ồn, không rung; dùng PH350X/PH800X nếu ép nghiêng 0–40°)",
+        "Cọc vuông / PHC nặng 5–27 tấn ngoài đô thị: chọn búa diesel D12 – D72 hoặc búa thủy lực HHP4 – HHP14 gắn trên giàn LH/JB",
+        "Cừ ván thép Larsen & ống vách casing D600–1.500 mm: dùng búa rung thủy lực SV325-2 đến SV600",
+        "Cọc ống thép D1.000–3.500 mm cảng nước sâu & điện gió: chọn HHP20 – HHD1000, D100 – D220 hoặc búa rung kép Tandem 2×SV400"
+      ],
+      "ten_khong": "Hai sai lầm tính tải khiến công trường bị dừng giữa chừng",
+      "khong": [
+        "Chỉ lấy trọng lượng thân búa trong catalog để chọn cẩu treo mà quên cộng thêm mũ chụp cọc (pile cap), ngàm kẹp (clamp) và bộ ống dầu thủy lực tại đúng bán kính vươn cần",
+        "Bỏ qua giới hạn 'Max. weight for suitable pile' của búa diesel (D36 tối đa 10 tấn, D46 tối đa 15 tấn, D100 tối đa 40 tấn, D180 tối đa 80 tấn) hoặc quên tính độ lún nền dưới xác máy ép tĩnh PH600 (178 tấn chưa gồm đối trọng)"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Ma trận chọn model STARKE theo đường kính cọc và điều kiện thi công",
+      "doan": "Đối chiếu trực tiếp chủng loại và đường kính cọc trên bản vẽ kết cấu móng với dòng thiết bị STARKE tương ứng:",
+      "ten": "Bảng tra nhanh thiết bị đóng & ép cọc STARKE theo kích thước cọc (Catalog 2026)",
+      "cot": [
+        "Chủng loại & Kích thước cọc",
+        "Công trình điển hình",
+        "Nhóm máy STARKE khuyến nghị",
+        "Lưu ý phối ghép thiết bị"
+      ],
+      "hang": [
+        [
+          "Cọc vuông □250–450 mm · PHC Φ250–600 mm",
+          "Nhà cao tầng, trường học, đô thị",
+          "Máy ép tĩnh PH180 – PH600",
+          "Không ồn, đọc trực tiếp lực ép từng cọc"
+        ],
+        [
+          "Cọc vuông □500–700 mm · PHC Φ600–1.000 mm",
+          "Cao ốc lớn, đất có lớp kẹp cứng",
+          "PH700 – PH1200B hoặc PH1200Z",
+          "PH1200Z tích hợp đầu khoan dẫn trước khi ép"
+        ],
+        [
+          "Cọc xiên góc 0–40° (□400–600 / Φ500–600)",
+          "Kè sông, sân bay, tường chắn",
+          "PH350X / PH800X hoặc LH86 + HHP14",
+          "Ép xiên êm trong phố hoặc đóng trên giàn LH"
+        ],
+        [
+          "Cừ ván Larsen & ống casing D600–1.500 mm",
+          "Hố vây cofferdam, cọc khoan nhồi",
+          "Búa rung SV325-2 đến SV600",
+          "Cẩu ≥ 50–200 tấn · Trạm P550 / AP800 / AP1200"
+        ],
+        [
+          "Cọc PHC / Cọc ống thép nặng 10–40 tấn",
+          "Nhà xưởng lớn, cầu đường, cảng vừa",
+          "D36–D100 hoặc HHP8–HHP20",
+          "Giàn LH86–130 / JB120B–138B hoặc cẩu xích"
+        ],
+        [
+          "Cọc ống thép D1.200–3.500 mm (40–85+ tấn)",
+          "Cảng nước sâu, cầu vượt biển, điện gió",
+          "HHP25–HHD1000 / D125–D220 / 2×SV400",
+          "Sà lan đóng cọc biển & trạm P1200 / P1400"
+        ],
+        [
+          "Nền đá granite / đá vôi cấm nổ mìn",
+          "Mỏ đá, hạ nền công trình vùng núi",
+          "Búa phá đá HHR100 / HHR160 / ZC80",
+          "Lắp máy xúc đào từ ≥ 55–80 tấn"
+        ]
+      ],
+      "nguon": "Tổng hợp theo STARKE Product Manual 2026 & tài liệu kỹ thuật dự án STARKE."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế 5 nhóm thiết bị nền móng STARKE theo từng loại cọc",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-ph1200b-1200-tan_1a1bfff3a9b74f39a3eee06454a0cd5b.jpg",
+          "alt": "Máy ép cọc thủy lực tĩnh STARKE PH1200B lực ép 1.200 tấn cho cọc PHC D400 đến D1000",
+          "h3": "1. Cọc vuông & cọc PHC nội đô → Máy ép tĩnh PH180 – PH1200B/Z",
+          "doan": "Máy ép tĩnh giải quyết triệt để tiếng ồn và rung chấn cạnh nhà dân. Nếu địa chất có tầng cát chặt hoặc lớp đá phong hóa mỏng khiến ép thẳng bị chối sớm, chọn PH1200Z có đầu khoan dẫn tích hợp để khoan mồi trước khi ép."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-ph350x-ep-coc-nghieng-30-do_9a6f5ca14bfd4310bd5a8f22d2d59dbb.jpg",
+          "alt": "Máy ép cọc nghiêng STARKE PH350X ép cọc góc nghiêng tới 30–40 độ",
+          "h3": "2. Cọc xiên kè sông & tường chắn → PH350X / PH800X hoặc giàn LH",
+          "doan": "Các dự án kè bờ, bến thủy và nền sân bay yêu cầu góc cọc nghiêng tới 30–40° có thể dùng dòng máy ép nghiêng chuyên biệt PH350X/PH800X trong đô thị hoặc dùng búa thủy lực HHP lắp trên giàn dẫn hướng LH."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-sv325-4-cau-canada_8df8991aa1fa470a90b1577d11017c61.jpg",
+          "alt": "Búa rung thủy lực STARKE SV325-4 đóng cừ ván thép và ống vách casing",
+          "h3": "3. Cừ ván thép Larsen & ống vách casing → Búa rung SV325 – SV600",
+          "doan": "Búa rung thủy lực hạ và nhổ cừ thép, ống casing nhanh gấp nhiều lần búa đóng thông thường. Ví dụ SV325-4 có thân búa nặng 6.708 kg (chưa ngàm kẹp), hãng khuyến nghị treo trên cẩu bánh xích từ ≥ 80 tấn trở lên tùy bán kính làm việc."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-d180-coc-2000mm-nam-sa_a6e6819861f743f1a89b3f546fba367b.jpg",
+          "alt": "Búa đóng cọc diesel hạng nặng STARKE D180 năng lượng 630 kN.m đóng cọc ống thép 2.000 mm",
+          "h3": "4. Cọc ống thép đường kính lớn 1.200–3.500 mm → D125–D220 & HHP25–HHD1000",
+          "doan": "Trên các bến cảng nước sâu và cầu vượt biển, cọc ống thép nặng 40–85 tấn đòi hỏi dải năng lượng cực lớn như D180 (630 kN·m), D220 (770 kN·m) hoặc búa thủy lực HHP30–HHD1000 (tới 1.040 kN·m) đi kèm mũ chụp gia công riêng."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-hhr100-mo-da_88324304f05d410a803bf1384e979df5.jpg",
+          "alt": "Búa phá đá năng lượng cao STARKE HHR100 gắn trên máy xúc xử lý nền đá cấm nổ mìn",
+          "h3": "5. Hạ nền đá cứng nơi cấm nổ mìn → Búa phá đá HHR100 / HHR160",
+          "doan": "Với công trình gặp đá granite hay đá vôi gần khu dân cư không được nổ mìn, cụm búa phá đá năng lượng cao HHR100/HHR160 (tới 160 kN·m, mũi đục 350 mm) gắn máy xúc từ 55–80 tấn giúp bóc đá liên tục mà vẫn đảm bảo an toàn."
+        }
+      ]
+    },
+    {
+      "loai": "do",
+      "h2": "4 nguyên tắc kỹ thuật kiểm tra trước khi chốt cấu hình búa & cẩu treo",
+      "muc": [
+        "Kiểm tra trọng lượng một đoạn cọc đơn chiếc đối chiếu cột 'Max. weight for suitable pile' (D36 tối đa 10 tấn, D46 tối đa 15 tấn, D100 tối đa 40 tấn, D180 tối đa 80 tấn).",
+        "Với máy ép tĩnh PH, tính đủ cả xác máy và tải đối trọng trên nền đất công trường (riêng xác PH600 chưa đối trọng đã nặng 178 tấn) để tránh lún nghiêng giàn ép.",
+        "Tính tổng tải treo móc cẩu gồm thân búa + mũ chụp cọc (pile cap) + ngàm kẹp + cụm ống dầu thủy lực rồi tra đúng bán kính làm việc trên biểu đồ tải cẩu.",
+        "Gửi bản vẽ cọc và trụ địa chất SPT để kỹ sư chạy trước báo cáo mô phỏng khả năng đóng cọc (Driveability report) và gia công mũ chụp đúng tiết diện cọc vuông, PHC hay ống thép."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Gửi bản vẽ đường kính cọc, chiều dài cọc và trụ địa chất SPT qua Zalo để nhận mô phỏng Driveability và đề xuất đúng model STARKE?",
+      "zalo": "Gửi bản vẽ cọc qua Zalo"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem chi tiết các nhóm thiết bị nền móng STARKE liên quan",
+      "link": [
+        [
+          "/pages/bua-dong-coc-starke",
+          "Cẩm nang trung tâm",
+          "Tổng quan búa đóng cọc & máy ép cọc STARKE"
+        ],
+        [
+          "/blogs/news/so-sanh-bua-dong-coc-thuy-luc-va-bua-diesel-starke",
+          "So HHP vs Diesel",
+          "So sánh búa đóng cọc thủy lực và búa diesel STARKE"
+        ],
+        [
+          "/products/may-ep-coc-thuy-luc-tinh-starke-ph180-ph1200b",
+          "180 – 1.200 tấn",
+          "Máy ép cọc thủy lực tĩnh STARKE PH180 – PH1200B"
+        ],
+        [
+          "/products/bua-dong-coc-thuy-luc-starke-hhp4-hhp14",
+          "48 – 210 kN·m",
+          "Búa đóng cọc thủy lực STARKE HHP4 – HHP14"
+        ],
+        [
+          "/products/bua-rung-thuy-luc-starke-sv325-sv600",
+          "Cừ Larsen & casing",
+          "Búa rung thủy lực STARKE SV325 – SV600"
+        ],
+        [
+          "/products/bua-dong-coc-diesel-starke-d80-d220",
+          "272 – 770 kN·m",
+          "Búa đóng cọc diesel hạng nặng STARKE D80 – D220"
+        ],
+        [
+          "/products/may-ep-coc-nghieng-khoan-ep-starke-ph350x-ph800x-ph1200z",
+          "Ép xiên & khoan dẫn",
+          "Máy ép cọc nghiêng & khoan ép STARKE PH350X – PH1200Z"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp khi chọn búa đóng cọc theo đường kính cọc",
+      "cau": [
+        [
+          "Cọc PHC D500 dài 30 m nặng khoảng 12–13 tấn nên chọn búa diesel hay thủy lực mã nào?",
+          "Nếu dùng búa diesel, cần chọn tối thiểu từ D46 (giới hạn cọc tối đa 15 tấn) hoặc D50 (tối đa 20 tấn) để đủ lực thắng sức cản đất; nếu dùng búa thủy lực nên chọn từ HHP8 đến HHP12."
+        ],
+        [
+          "Khi nào nên chọn máy ép tĩnh PH1200Z thay vì PH1200B?",
+          "Cả hai cùng đạt lực ép tối đa 1.200 tấn, nhưng PH1200Z được tích hợp sẵn bộ khoan dẫn giúp phá lớp cát chặt hoặc đá phong hóa mỏng trước khi ép cọc xuống cao độ thiết kế."
+        ],
+        [
+          "Cẩu bánh xích 80 tấn có treo đủ búa rung STARKE SV325-4 không?",
+          "Thân búa SV325-4 nặng 6.708 kg (chưa gồm ngàm kẹp) và catalog STARKE khuyến nghị cẩu từ ≥ 80 tấn; tuy nhiên bắt buộc phải tra biểu đồ tải thực tế của cẩu tại đúng bán kính đứng đóng cọc."
+        ],
+        [
+          "Cần gửi thông số nào để nhận đề xuất đúng model STARKE và báo giá mũ chụp cọc?",
+          "Anh chị chỉ cần gửi 3 thông tin qua Zalo 0918 666 480: (1) Chủng loại & đường kính cọc, (2) Chiều dài đoạn cọc & tải trọng thiết kế, (3) Tóm tắt địa chất SPT và điều kiện mặt bằng."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần kiểm tra Driveability và nhận báo giá thiết bị đóng – ép cọc STARKE khớp đúng kích thước cọc?",
+      "phu": "Phân phối chính hãng STARKE đủ CO/CQ, ISO 9001 & CE · Gia công mũ chụp cọc theo bản vẽ · Hỗ trợ kỹ thuật lắp đặt toàn quốc",
+      "tags": "chọn búa đóng cọc theo đường kính cọc | cách chọn búa đóng cọc | chọn máy ép cọc tĩnh | búa đóng cọc STARKE",
+      "ngay": "30/12/2026"
+    }
+  ]
+}
