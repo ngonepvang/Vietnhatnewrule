@@ -1,0 +1,81 @@
+{
+  "url": "/collections/xe-van-tai",
+  "type": "collection",
+  "id": "1004561887",
+  "breadcrumb": [
+    [
+      "/collections/xe-chuyen-dung",
+      "Xe chuyên dùng"
+    ],
+    "Xe vận tải"
+  ],
+  "khoi": [
+    {
+      "loai": "mo",
+      "doan": [
+        "Danh mục <strong>xe vận tải</strong> tại VietNhatCorp tập hợp các dòng xe tải thùng thương mại và đầu kéo phục vụ vận chuyển hàng hóa thông thường lẫn vận tải xanh tại khu công nghiệp, tiêu biểu là xe tải nhẹ <strong>Isuzu NPR 400 (3,5 tấn)</strong> và <strong>đầu kéo chạy điện XCMG EX700S (520 kW, pin CATL 801 kWh)</strong>.",
+        "Nếu anh chị tìm riêng các nhóm xe có lắp thiết bị chuyên dùng như cẩu tự hành, cứu hộ, nâng đầu hay xe điện cảng biển, chọn thẳng danh mục chuyên biệt bên dưới để xem đủ cấu hình hơn."
+      ]
+    },
+    {
+      "loai": "the",
+      "h2": "Chọn dòng xe vận tải theo tải trọng và cung đường khai thác",
+      "the": [
+        [
+          "Xe tải nhẹ 3,5 tấn (Chạy nội đô, tuyến ngắn linh hoạt)",
+          "Nền Isuzu NPR 400 động cơ Common Rail tiết kiệm dầu, đóng được thùng lửng, thùng bạt hoặc thùng kín.<br><a href=\"/products/xe-tai-3-5-tan-isuzu-npr-400\" style=\"color:#1a3c6e;font-weight:bold;\">Xem Xe tải Isuzu NPR 400 3,5 tấn ›</a>"
+        ],
+        [
+          "Đầu kéo chạy điện hạng nặng (Cảng biển, nhà máy, KCN)",
+          "XCMG EX700S trang bị bộ pin CATL 801 kWh công suất 520 kW, giảm chi phí nhiên liệu trên tuyến cố định.<br><a href=\"/products/dau-keo-dien-xcmg-ex700s\" style=\"color:#1a3c6e;font-weight:bold;\">Xem Đầu kéo điện XCMG EX700S ›</a>"
+        ],
+        [
+          "Vận tải tự bốc xếp hàng nặng (Xe tải gắn cẩu & đầu kéo cẩu)",
+          "Kết hợp vừa chở hàng vừa tự cẩu không phụ thuộc xe nâng tại điểm giao nhận công trình.<br><a href=\"/collections/xe-tai-gan-cau\" style=\"color:#1a3c6e;font-weight:bold;\">Xe tải gắn cẩu</a> · <a href=\"/collections/dau-keo-gan-cau\" style=\"color:#1a3c6e;font-weight:bold;\">Đầu kéo gắn cẩu ›</a>"
+        ],
+        [
+          "Vận tải vật liệu mỏ & hệ xe tải điện xanh",
+          "Tổng hợp đầu kéo điện Sany, XCMG và xe tự đổ mỏ chạy điện cho doanh nghiệp chuyển đổi năng lượng.<br><a href=\"/collections/xe-tai-dien-viet-nam\" style=\"color:#1a3c6e;font-weight:bold;\">Danh mục xe tải điện</a> · <a href=\"/collections/xe-tai-ben\" style=\"color:#1a3c6e;font-weight:bold;\">Xe tải ben ›</a>"
+        ]
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần tư vấn chọn xe tải thùng đóng theo yêu cầu hay tính bài toán chuyển đổi sang đầu kéo điện cho tuyến cảng – KCN?",
+      "zalo": "Hỏi cấu hình xe vận tải"
+    },
+    {
+      "loai": "link",
+      "h2": "Các nhóm danh mục vận tải & chuyên dùng liên quan",
+      "link": [
+        [
+          "/collections/xe-tai-dien-viet-nam",
+          "Xe tải & đầu kéo điện",
+          "Danh mục xe tải điện ở Việt Nam (Sany, XCMG)"
+        ],
+        [
+          "/collections/xe-tai-ben",
+          "Xe tự đổ",
+          "Danh mục xe tải ben & xe tự đổ mỏ chạy điện"
+        ],
+        [
+          "/collections/xe-chuyen-dung",
+          "Danh mục tổng",
+          "Toàn bộ xe chuyên dùng tại VietNhatCorp"
+        ],
+        [
+          "/pages/xe-tai-dien",
+          "Kiến thức xe điện",
+          "Xe tải điện là gì? Phân loại & công nghệ pin"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần nhận báo giá xe tải Isuzu NPR 400, đầu kéo điện XCMG EX700S hoặc cấu hình vận tải theo yêu cầu?",
+      "phu": "Đủ giấy tờ xuất xưởng & đăng kiểm · Hỗ trợ vay 70–80% tới 60 tháng · Giao xe toàn quốc",
+      "tags": "xe vận tải | xe tải Isuzu NPR 400 | đầu kéo điện XCMG EX700S | xe tải ben | đầu kéo gắn cẩu | xe tải điện",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

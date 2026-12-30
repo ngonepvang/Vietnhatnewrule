@@ -1,0 +1,134 @@
+{
+  "breadcrumb": [
+    ["/pages/xe-tai-gan-cau", "Xe tải gắn cẩu"],
+    "Sát-xi xe nền đóng chuyên dùng"
+  ],
+  "khoi": [
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Xe tải sát-xi (Chassis Cab)</strong> là phần xe cơ sở nguyên bản gồm buồng lái, động cơ, hộp số, cầu chủ động và khung dầm sắt-xi chưa lắp thùng hàng, dùng làm nền tảng thiết kế lắp đặt cần cẩu tự hành, bồn xi-téc chữa cháy, xe phun nước rửa đường, xe nâng đầu chở máy công trình hoặc rổ nâng người.",
+        "Tại VietNhatCorp, đội ngũ kỹ thuật phân phối và tư vấn phối ghép sát-xi nền chính hãng từ <strong>Hino, Isuzu, Hyundai, UD Trucks, Dongfeng, Chenglong, HOWO, FAW, JAC và Daewoo</strong> (từ 2 chân 4×2 đến 5 chân 10×4 và đầu kéo 6×4), bảo đảm tương thích cửa trích công suất PTO, phân bố tải trục hợp lý và sẵn hồ sơ thiết kế xuất xưởng theo QCVN 09:2024/BGTVT."
+      ],
+      "ten_hop": "Nên chốt đồng bộ sát-xi & thiết bị ngay từ đầu khi",
+      "hop": [
+        "Cần tối ưu tải trọng hàng cho phép và chiều dài lòng thùng sau khi lắp cẩu tự hành 3–20 tấn",
+        "Đóng xe chữa cháy, xe phun nước hoặc xe nâng đầu cần bản vẽ thẩm định và đăng kiểm QCVN 09:2024/BGTVT",
+        "Cần chọn đúng hộp số có cửa trích công suất PTO khớp bơm thủy lực của cẩu hoặc bơm chuyên dùng"
+      ],
+      "ten_khong": "Tránh mua sát-xi rời không đối chiếu bản vẽ khi",
+      "khong": [
+        "Chưa tính phân bố tải cầu trước (dễ vượt tải trục trước khi lắp cẩu hạng trung/nặng ngay sau cabin)",
+        "Tự ý đổi khoảng cách trục hoặc loại sắt-xi 1 lớp mỏng cho bộ cẩu yêu cầu dầm lồng hai lớp gia cường"
+      ]
+    },
+    {
+      "loai": "the",
+      "h2": "Bốn tiêu chí kỹ thuật cốt lõi khi chọn xe sát-xi nền",
+      "the": [
+        [
+          "Kết cấu sắt-xi & khung phụ",
+          "Cẩu tự hành tạo mô-men xoắn cục bộ lớn ngay sau cabin. Xe nền đóng cẩu từ hạng trung đến hạng nặng ưu tiên dầm sắt-xi lồng hai lớp nguyên bản, đi kèm khung phụ chạy suốt chiều dài dầm để chống vặn xoắn khi chống chân."
+        ],
+        [
+          "Cửa trích công suất PTO theo hộp số",
+          "Hộp số sát-xi phải có cửa trích công suất (PTO) khớp tỷ số truyền và lưu lượng bơm thủy lực của cẩu, bơm chữa cháy hoặc tời kéo. Tra cứu chi tiết tại <a href=\"/blogs/news/cach-chon-pto-theo-hop-so\" style=\"color:#1a3c6e;font-weight:bold;\">cách chọn PTO theo hộp số xe tải</a>."
+        ],
+        [
+          "Phân bố tải trục & chiều dài cơ sở",
+          "Tự trọng bộ cẩu hoặc bồn chuyên dùng dồn trực tiếp lên cầu trước và cụm cầu sau. Chiều dài cơ sở quyết định độ dài lòng thùng còn lại và tải trọng cho phép sau khi hoàn thiện đăng kiểm theo QCVN 09:2024/BGTVT."
+        ],
+        [
+          "Công thức bánh xe theo địa hình",
+          "Đường quốc lộ ưu tiên 4×2 hoặc 6×2 để tiết kiệm nhiên liệu và giữ tải hàng cao; công trường nền yếu, leo dốc hoặc kéo tải nặng bắt buộc chọn hai cầu chủ động 6×4, 8×4 hoặc 10×4 để bảo đảm lực kéo."
+        ]
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Phân loại xe sát-xi nền theo số chân và công thức bánh xe",
+      "doan": [
+        "Mỗi phân khúc tải trọng cẩu hoặc dung tích bồn chuyên dùng tương ứng một nhóm công thức bánh xe sát-xi để giữ tải trọng cho phép ổn định và đạt chuẩn an toàn kỹ thuật:"
+      ],
+      "ten": "Nguyên tắc chọn xe sát-xi nền theo tải trọng thiết bị chuyên dùng",
+      "cot": ["Cấu hình công thức bánh xe", "Dòng sát-xi tiêu biểu", "Ứng dụng đóng mới phù hợp"],
+      "hang": [
+        ["Xe 2 chân (4×2)", "Hino XZU/FC, Isuzu NQR/FRR, Hyundai W11XL, JAC N900, Dongfeng B180, Chenglong M3", "Gắn cẩu tự hành 3 – 5 tấn (và một số mẫu 6–7 tấn gọn), xe chữa cháy 1,5 – 5 khối"],
+        ["Xe 3 chân (6×2 / 6×4)", "Hino FL/FM, Isuzu FVM/FVZ, Dongfeng N270/KL270, Chenglong LZ1250, UD Croner/Quester", "Gắn cẩu tự hành 7 – 8 tấn, cẩu gập 8 – 12 tấn, xe chữa cháy 6 – 8 khối 2 cầu"],
+        ["Xe 4 chân (8×4) & 5 chân (10×4)", "Dongfeng L315/KL340, Chenglong LZ1310/LZ1340, HOWO TX350, Hyundai HD320, UD Quester 8×4, FAW JH6", "Gắn cẩu hạng nặng 10 – 20 tấn, xe nâng đầu chở máy công trình tải lớn"],
+        ["Đầu kéo 6×4", "Isuzu Giga, FAW J6P, HOWO, Daewoo Novus, UD Quester", "Gắn cẩu gập robot Palfinger / Sunhunk kéo sơ-mi rơ-moóc tải nặng"]
+      ],
+      "nguon": "Tổng hợp theo cấu hình thiết kế đóng mới xe chuyên dùng theo QCVN 09:2024/BGTVT tại VietNhatCorp."
+    },
+    {
+      "loai": "chu",
+      "h2": "So sánh hai nhóm hãng xe sát-xi phổ biến tại Việt Nam",
+      "doan": [
+        "<strong>Nhóm sát-xi Nhật Bản và Hàn Quốc (<a href=\"/collections/hino\" style=\"color:#1a3c6e;font-weight:bold;\">Hino</a>, <a href=\"/collections/isuzu\" style=\"color:#1a3c6e;font-weight:bold;\">Isuzu</a>, <a href=\"/collections/xe-hyundai\" style=\"color:#1a3c6e;font-weight:bold;\">Hyundai</a>, UD Trucks):</strong> Ưu thế ở độ bền động cơ, tiêu hao nhiên liệu ổn định, giá trị thanh khoản tốt khi đổi xe và mạng lưới phụ tùng rộng khắp. Nhóm này phù hợp với doanh nghiệp vận tải đường dài, khai thác tần suất liên tục hoặc dự án yêu cầu định mức bảo dưỡng chuẩn hãng.",
+        "<strong>Nhóm sát-xi Trung Quốc thế hệ mới (<a href=\"/collections/xe-dongfeng\" style=\"color:#1a3c6e;font-weight:bold;\">Dongfeng</a>, <a href=\"/collections/xe-chenglong-hai-au\" style=\"color:#1a3c6e;font-weight:bold;\">Chenglong</a>, HOWO, <a href=\"/collections/xe-faw\" style=\"color:#1a3c6e;font-weight:bold;\">FAW</a>, JAC):</strong> Ưu thế ở chi phí đầu tư ban đầu dễ thu hồi vốn, khung dầm hai lớp dày chịu cẩu hạng nặng 7–20 tấn và chiều dài thùng đa dạng — điển hình như cấu hình <a href=\"/products/xe-tai-thung-lung-cho-lap-cau-chenglong-6x4\" style=\"color:#1a3c6e;font-weight:bold;\">xe tải thùng lửng chờ lắp cẩu Chenglong 6×4 (thùng 9,53 m)</a> đã có sẵn hồ sơ thiết kế.",
+        "Trước khi chốt hãng xe nền, chủ xe nên đối chiếu bài toán số chân tại <a href=\"/blogs/news/chon-xe-tai-gan-cau-theo-so-chan-6x2-6x4-8x4\" style=\"color:#1a3c6e;font-weight:bold;\">chọn xe tải gắn cẩu theo số chân 6×2, 6×4 hay 8×4</a> và kinh nghiệm ghép cấu hình thực tế ở bài <a href=\"/blogs/news/chon-xe-nen-gan-cau-kanglim\" style=\"color:#1a3c6e;font-weight:bold;\">kinh nghiệm chọn xe nền Hino, Isuzu, Dongfeng, Chenglong, UD</a>."
+      ]
+    },
+    {
+      "loai": "chu",
+      "h2": "Lưu ý về hồ sơ thiết kế, gia cường sắt-xi và đăng kiểm xuất xưởng",
+      "doan": [
+        "Mọi xe chuyên dùng đóng mới trên nền sát-xi đều phải tuân thủ quy chuẩn kỹ thuật quốc gia về chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô (QCVN 09:2024/BGTVT). Toàn bộ hạng mục gia cường khung phụ (lót sắt-xi), vị trí đế cẩu, chân chống sau và kết cấu thùng hàng phải khớp tuyệt đối với bản vẽ thiết kế đã thẩm định.",
+        "Hai lỗi phổ biến khiến xe chậm ra phiếu xuất xưởng gồm: chọn sát-xi có tải cầu trước thấp hơn tự trọng tổ hợp cabin cộng cần cẩu, hoặc thay đổi chiều dài cơ sở ngoài hồ sơ thiết kế. Chủ xe có thể xem quy trình đầy đủ tại <a href=\"/blogs/news/phap-ly-dang-kiem-xe-cau-2026\" style=\"color:#1a3c6e;font-weight:bold;\">pháp lý đóng mới và đăng kiểm QCVN 09:2024</a>."
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần tính toán tải trọng cầu, chiều dài lòng thùng và chọn đúng sát-xi nền trước khi đặt cẩu?",
+      "zalo": "Nhận tư vấn kỹ thuật qua Zalo"
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp khi chọn mua xe sát-xi đóng chuyên dùng",
+      "cau": [
+        [
+          "Có nên mua sát-xi trước rồi tự tìm xưởng lắp cẩu rời không?",
+          "Nên chốt đồng thời sát-xi và model cẩu hoặc thiết bị chuyên dùng ngay từ đầu. Mỗi tổ hợp xe nền – thiết bị cần bản vẽ thiết kế riêng và xác nhận tương thích PTO; ghép trọn gói tại đơn vị chuyên dùng giúp tối ưu tải trọng hàng cho phép và tránh phát sinh chi phí làm lại hồ sơ đăng kiểm."
+        ],
+        [
+          "Khi nào cần gia cường khung phụ (lót sắt-xi) khi lắp cẩu tự hành?",
+          "Hầu hết cấu hình lắp cẩu từ 3 tấn trở lên đều cần hệ khung phụ chạy dọc dầm sắt-xi và lót tăng cứng vị trí đế cẩu theo tính toán kết cấu. Với cẩu 7–20 tấn, gia cường sắt-xi đúng bản vẽ thẩm định là yêu cầu bắt buộc để chống nứt dầm và đạt kiểm định xuất xưởng."
+        ],
+        [
+          "Xe nền 6×2 khác 6×4 thế nào khi lắp cùng một bộ cẩu 7–8 tấn?",
+          "Xe 6×2 có một cầu chủ động và một cầu lết/dẫn hướng, tự trọng nhẹ hơn nên giữ tải hàng cao và tiết kiệm nhiên liệu trên đường nhựa. Xe 6×4 có hai cầu chủ động phía sau, bám đường và leo dốc vượt trội khi vào công trình nền đất yếu."
+        ]
+      ]
+    },
+    {
+      "loai": "link",
+      "h2": "Cẩm nang kỹ thuật chọn sát-xi, hộp số PTO và danh mục hãng xe nền",
+      "link": [
+        ["/products/xe-tai-thung-lung-cho-lap-cau-chenglong-6x4", "Xe chờ lắp cẩu sẵn hồ sơ", "Xe tải thùng lửng chờ lắp cẩu Chenglong 6×4 (thùng 9,53 m)"],
+        ["/pages/xe-tai-gan-cau", "Chuyên trang trụ cột", "Xe tải gắn cẩu là gì? Phân loại và cấu tạo"],
+        ["/blogs/news/chon-xe-tai-gan-cau-theo-so-chan-6x2-6x4-8x4", "Hướng dẫn kỹ thuật", "Chọn xe tải gắn cẩu theo số chân 6×2, 6×4 hay 8×4"],
+        ["/blogs/news/cach-chon-pto-theo-hop-so", "Hướng dẫn kỹ thuật", "Cách chọn PTO theo hộp số xe tải"],
+        ["/blogs/news/chon-xe-nen-gan-cau-kanglim", "Kinh nghiệm chọn xe nền", "Chọn xe nền Hino, Isuzu, Dongfeng, Chenglong, UD"],
+        ["/blogs/news/phap-ly-dang-kiem-xe-cau-2026", "Pháp lý đăng kiểm", "Pháp lý đóng mới & đăng kiểm QCVN 09:2024"],
+        ["/collections/hino", "Danh mục hãng xe nền", "Xe nền Hino gắn cẩu & chuyên dùng"],
+        ["/collections/isuzu", "Danh mục hãng xe nền", "Xe nền Isuzu gắn cẩu & chuyên dùng"],
+        ["/collections/xe-hyundai", "Danh mục hãng xe nền", "Xe nền Hyundai gắn cẩu & chuyên dùng"],
+        ["/collections/xe-dongfeng", "Danh mục hãng xe nền", "Xe nền Dongfeng gắn cẩu & chuyên dùng"],
+        ["/collections/xe-chenglong-hai-au", "Danh mục hãng xe nền", "Xe nền Chenglong Hải Âu gắn cẩu"],
+        ["/collections/xe-faw", "Danh mục hãng xe nền", "Xe nền FAW và đầu kéo gắn cẩu"]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tư vấn chọn sát-xi nền đóng cẩu tự hành hoặc xe chuyên dùng chuẩn tải trọng?",
+      "phu": "Miễn phí tính toán phân bố tải trọng cầu, chiều dài lòng thùng và hồ sơ thiết kế xuất xưởng theo QCVN 09:2024/BGTVT",
+      "ly_do": [
+        "Phân phối sát-xi nền chính hãng Hino, Isuzu, Hyundai, UD Trucks, Dongfeng, Chenglong, HOWO, FAW",
+        "Đồng bộ sẵn bản vẽ thiết kế cẩu tự hành, bồn chữa cháy, xe nâng đầu và thủ tục đăng kiểm trọn gói",
+        "Hỗ trợ vay vốn ngân hàng và giao xe toàn quốc từ hệ thống Hà Nội – TP.HCM"
+      ],
+      "tags": "xe sát xi nền đóng cẩu | sát xi xe tải chuyên dùng | chọn xe nền gắn cẩu | hộp số PTO",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

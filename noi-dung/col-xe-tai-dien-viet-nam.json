@@ -1,0 +1,81 @@
+{
+  "url": "/collections/xe-tai-dien-viet-nam",
+  "type": "collection",
+  "id": "1004704795",
+  "breadcrumb": [
+    [
+      "/pages/xe-tai-dien",
+      "Xe tải điện"
+    ],
+    "Xe tải điện ở Việt Nam"
+  ],
+  "khoi": [
+    {
+      "loai": "mo",
+      "doan": [
+        "Danh mục <strong>xe tải điện ở Việt Nam</strong> tại VietNhatCorp tập hợp trọn bộ phương tiện vận tải và máy công trình chạy điện 100% dùng pin Lithium LFP — từ xe van giao hàng nội đô, đầu kéo cảng biển 6×4, xe ben tự đổ mỏ 90 tấn đến máy xúc đào điện và thiết bị quét sạch khu công nghiệp.",
+        "Toàn bộ cấu hình không phát thải trực tiếp tại ống xả, giúp doanh nghiệp logistics, nhà máy và mỏ khai thác giảm chi phí nhiên liệu lẫn bảo dưỡng động cơ. Đọc trước kiến thức cấu tạo pin LFP, công nghệ đổi pin 5 phút và bài toán hoàn vốn tại <a href=\"/pages/xe-tai-dien\" style=\"color:#1a3c6e;font-weight:bold;\">xe tải điện là gì? Phân loại & công nghệ pin</a>."
+      ]
+    },
+    {
+      "loai": "the",
+      "h2": "Chọn nhóm xe tải điện theo đúng cung đường và cường độ ca làm việc",
+      "the": [
+        [
+          "Giao hàng nội đô & khu dân cư (Xe van điện 945 kg)",
+          "Kim Long GK48EV thùng kín 5,9 m³, chạy ~305 km mỗi lần sạc, không bị cấm giờ tải nặng trong phố.<br><a href=\"/products/xe-van-dien-kim-long-gk48ev\" style=\"color:#1a3c6e;font-weight:bold;\">Xem Xe van điện Kim Long GK48EV ›</a>"
+        ],
+        [
+          "Kéo container cảng biển, ICD & nhà máy (Đầu kéo điện 6×4)",
+          "Pin CATL / LFP 423–801 kWh, tùy chọn sạc nhanh DC hoặc đổi pin 5 phút chạy liên tục 2–3 ca.<br><a href=\"/products/dau-keo-dien-sany-425\" style=\"color:#1a3c6e;font-weight:bold;\">Sany 425</a> · <a href=\"/products/dau-keo-dien-sany-mtb-588\" style=\"color:#1a3c6e;font-weight:bold;\">Sany MTB 588</a> · <a href=\"/products/dau-keo-dien-xcmg-ex700s\" style=\"color:#1a3c6e;font-weight:bold;\">XCMG EX700S ›</a>"
+        ],
+        [
+          "Khai thác mỏ & công trường xanh (Tự đổ 90T · Máy xúc điện)",
+          "Xe ben mỏ XCMG XGE136 (90 tấn) tận dụng phanh tái tạo xuống dốc và máy xúc điện XE215EV pin 422,87 kWh.<br><a href=\"/products/xe-tai-tu-do-mo-chay-dien-xge136\" style=\"color:#1a3c6e;font-weight:bold;\">XCMG XGE136 90T</a> · <a href=\"/products/may-xuc-dao-dien-xcmg-xe215ev\" style=\"color:#1a3c6e;font-weight:bold;\">XCMG XE215EV ›</a>"
+        ],
+        [
+          "Vệ sinh khu công nghiệp & đô thị xanh (Quét đường · Robot)",
+          "Máy quét đường mini Fulongma FLMSD22C và robot tự hành FLMSD15 vận hành êm cho khuôn viên nhà máy.<br><a href=\"/products/may-quet-duong-mini-fulongma-flmsd22c\" style=\"color:#1a3c6e;font-weight:bold;\">Fulongma FLMSD22C</a> · <a href=\"/products/robot-lam-sach-fulongma-flmsd15\" style=\"color:#1a3c6e;font-weight:bold;\">Robot FLMSD15 ›</a>"
+        ]
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Gửi cự ly tuyến chạy mỗi ca và hạ tầng điện bãi xe để kỹ sư tính toán công suất pin, trạm sạc DC và thời gian hoàn vốn.",
+      "zalo": "Tính bài toán xe tải điện"
+    },
+    {
+      "loai": "link",
+      "h2": "Tài liệu phân tích chi phí và trạm sạc cho đội xe tải điện",
+      "link": [
+        [
+          "/pages/xe-tai-dien",
+          "Trang tổng quan",
+          "Xe tải điện là gì? Phân loại & công nghệ pin"
+        ],
+        [
+          "/blogs/news/so-sanh-chi-phi-van-hanh-xe-tai-dien-va-xe-dau-diesel",
+          "Bài toán hoàn vốn",
+          "So sánh chi phí vận hành xe tải điện và xe dầu Diesel"
+        ],
+        [
+          "/blogs/news/ha-tang-tram-sac-dc-va-doi-pin-xe-tai-dien",
+          "Hạ tầng nạp điện",
+          "Hạ tầng trạm sạc DC và đổi pin cho đội xe tải điện"
+        ],
+        [
+          "/blogs/news/so-sanh-dau-keo-dien-sany-va-xcmg-ex700s",
+          "So sánh đầu kéo",
+          "So sánh đầu kéo điện Sany 425 / MTB 588 và XCMG EX700S"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần báo giá theo lô và tư vấn hạ tầng sạc cho đội xe tải điện, đầu kéo điện tại Việt Nam?",
+      "phu": "Đủ CO/CQ & đăng kiểm 7–15 ngày · Hỗ trợ vay 70–80% · Đào tạo an toàn điện cao áp tận nơi",
+      "tags": "xe tải điện ở Việt Nam | đầu kéo điện Sany | đầu kéo điện XCMG | xe van điện Kim Long | xe mỏ chạy điện | vận tải xanh",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

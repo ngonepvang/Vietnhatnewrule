@@ -1,0 +1,77 @@
+{
+  "url": "/collections/xe-mt",
+  "type": "collection",
+  "id": "1004492898",
+  "breadcrumb": [
+    "Xe môi trường"
+  ],
+  "khoi": [
+    {
+      "loai": "mo",
+      "doan": [
+        "Danh mục <strong>xe môi trường</strong> tại VietNhatCorp tổng hợp 4 nhóm phương tiện phục vụ công ty vệ sinh đô thị (URENCO), ban quản lý khu công nghiệp, khu đô thị và đơn vị dịch vụ môi trường: xe thu gom rác chạy điện 3–4 bánh, xe cuốn ép rác, xe phun nước rửa đường tưới cây và xe hút chất thải / quét hút bụi đường.",
+        "Thay vì xem lẫn toàn bộ thiết bị trên một trang dài, anh chị có thể rẽ thẳng vào từng phân nhánh bên dưới theo đúng định mức kỹ thuật gói thầu hoặc địa bàn thu gom."
+      ]
+    },
+    {
+      "loai": "the",
+      "h2": "Chọn nhóm xe môi trường theo nghiệp vụ vận hành",
+      "the": [
+        [
+          "Thu gom rác ngõ hẹp, KĐT & KCN (Xe rác điện Mingma)",
+          "Chạy điện êm, không phát thải, dung tích 400 L đến 3,7 m³, vào lọt ngõ rộng từ 1,0–1,8 m.<br><a href=\"/collections/xe-thu-gom-rac-dien\" style=\"color:#1a3c6e;font-weight:bold;\">Xem kho xe thu gom rác điện</a> · <a href=\"/products/xe-thu-gom-rac-chay-dien-thung-inox\" style=\"color:#1a3c6e;font-weight:bold;\">Thùng Inox kín ›</a>"
+        ],
+        [
+          "Trung chuyển rác tuyến chính (Xe cuốn ép rác 5–22 khối)",
+          "Đóng trên nền Isuzu, Hino và Chenglong, đủ cấu hình 5–6 khối cho nội đô và 22 khối chở đi bãi tập kết.<br><a href=\"/products/xe-cuon-ep-rac-6-khoi-isuzu\" style=\"color:#1a3c6e;font-weight:bold;\">Isuzu 6 khối</a> · <a href=\"/products/chenglong-cuon-ep-rac-22-khoi\" style=\"color:#1a3c6e;font-weight:bold;\">Chenglong 22 khối ›</a>"
+        ],
+        [
+          "Rửa đường, tưới cây, cấp nước KCN (Xe téc 2–21 khối)",
+          "Trang bị béc phun trước/sau và súng phun tầm xa trên nền Dongfeng, Howo, Chenglong, Foton, Isuzu.<br><a href=\"/collections/xe-phun-nuoc-rua-duong\" style=\"color:#1a3c6e;font-weight:bold;\">Xem kho xe phun nước rửa đường</a> · <a href=\"/products/xe-phun-nuoc-rua-duong-chenglong-14-khoi\" style=\"color:#1a3c6e;font-weight:bold;\">Chenglong 14 khối ›</a>"
+        ],
+        [
+          "Hút bể phốt & quét hút bụi công nghiệp",
+          "Xe hút chất thải Hyundai 6 khối cho hầm cầu/hố ga và xe quét hút bụi đường chạy điện cho nhà máy, công viên.<br><a href=\"/products/xe-hut-chat-thai-hyundai-6-khoi-mighty-w11s\" style=\"color:#1a3c6e;font-weight:bold;\">Hyundai W11S hút 6 khối</a> · <a href=\"/products/xe-quet-hut-nang-thung-rac-240l-480l\" style=\"color:#1a3c6e;font-weight:bold;\">Xe quét hút 240/480L ›</a>"
+        ]
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần lập dự toán, đối chiếu định mức bồn/bơm hoặc hồ sơ kỹ thuật xe môi trường phục vụ đấu thầu?",
+      "zalo": "Hỏi dự toán xe môi trường"
+    },
+    {
+      "loai": "link",
+      "h2": "Trang kiến thức nền và danh mục chuyên biệt",
+      "link": [
+        [
+          "/pages/xe-dien-3-banh",
+          "Kiến thức xe điện",
+          "Xe điện 3 bánh chở rác là gì? Phân loại & cấu tạo"
+        ],
+        [
+          "/pages/xe-tuoi-nuoc-rua-duong",
+          "Kiến thức xe téc nước",
+          "Cấu tạo xe tưới nước rửa đường, bơm 65QZF/80QZF"
+        ],
+        [
+          "/products/xe-cuon-ep-rac-22-khoi-hino",
+          "Ép rác Hino 22 khối",
+          "Xe cuốn ép rác Hino 22 khối cho tuyến trung chuyển"
+        ],
+        [
+          "/blogs/news/xe-dien-thu-gom-rac-co-can-dang-ky-khong",
+          "Pháp lý xe rác điện",
+          "Xe điện thu gom rác có cần đăng ký biển số không?"
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tư vấn chọn cấu hình xe môi trường khớp định mức kỹ thuật gói thầu?",
+      "phu": "Đủ CO/CQ & hồ sơ đăng kiểm · Hỗ trợ vay 70–80% · Giao xe và đào tạo vận hành toàn quốc",
+      "tags": "xe môi trường | xe cuốn ép rác | xe phun nước rửa đường | xe thu gom rác điện | xe hút chất thải | xe quét đường",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

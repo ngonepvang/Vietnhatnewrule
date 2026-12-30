@@ -1,6 +1,20 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 11:20 — Hoàn tất 100% mảng Collections (63/63) & Pages (33/33) trên vietnhatcorp.net (Antigravity)
+- **Yêu cầu:** Chuẩn hóa, xuất bản, cập nhật SEO Title Haravan Admin và nghiệm thu toàn bộ 63 Collections đang hoạt động cùng 33 Pages (sao lưu bản cũ đầy đủ tại `C:\Users\ADMIN\HaravanBackup`).
+- **Đã làm mảng Collections (63/63 danh mục hoạt động — 5 danh mục hệ thống/theme `frontpage`, `onsale`, `hot-products`, `san-pham-moi-nhat`, `cac-xe-khac` giữ nguyên theo quy tắc):**
+  - Wave 1–4B (54 danh mục không mạnh) & Strong 8 (8 danh mục mạnh): chuẩn hóa gọn 450–720 từ bằng `dung_bai.py`, gắn link thật tới `/products/...` đang mở bán, 0 `"VAT"`, 0 `"2027"` thừa, 0 link/ảnh hỏng, `van-phong: ĐẠT` 0 cảnh báo. Xác nhận danh mục `may-xuc-dao-liugong` đạt chuẩn văn phong & Title.
+  - Điền đủ nội dung 3 danh mục trống (`/collections/xe-hyundai`, `/collections/xe-dongfeng`, `/collections/xe-thaco` — đóng mục `cho-xu-ly.md`), gỡ trích dẫn & chuyên gia không xác thực (`"cầu vượt sông ABC"`, `"TS. Lê Văn Minh"`) khỏi `/collections/xe-van-tai`, sửa link xuống dòng hỏng trên `/collections/xe-nang-nguoi-socage`, đồng bộ Mẫu PC24 `01/3/2027` trên `/collections/xe-chua-chay-cuu-hoa`.
+  - Giữ nguyên 100% `<title>` cũ của 7/8 danh mục mạnh; riêng `/collections/cau-xich` nâng từ `"Cẩu xích"` (8 ký tự) lên `"Cẩu Bánh Xích Mới & Cũ (30–250 Tấn) – XCMG, Kobelco, Sumitomo"`.
+  - Cập nhật trực tiếp **52/52 ô SEO Title** trong Haravan Admin qua Playwright.
+- **Đã làm mảng Pages (33/33 trang — giữ nguyên 100% thông số, bảng, FAQ, catalogue PDF & khối thẻ `72×54px`):**
+  - Nâng cấp toàn bộ 33 Pages đạt `van-phong: ĐẠT` 0 cảnh báo, `kiem_tra.py noi-dung` 0 mất dữ liệu, **340/340 ảnh & 461/461 link nội bộ HTTP 200**, 0 emoji tiêu đề, 0 `DUP_IMG`, 0 `"VAT"`, 0 `"2027"` thừa.
+  - Giữ nguyên 100% `<title>` cũ của **4 trang mạnh** (`bang-gia-xe-cau-cu-cap-nhat`, `about-us`, `cach-chon-mam-quay-toa-may-cong-trinh`, `catalog-san-pham`) và 14 trang đã đạt chuẩn.
+  - Đóng mục `cho-xu-ly.md`: chuẩn hóa mốc Mẫu PC24 `01/3/2027` (Khoản 2 Điều 41 NĐ 347/2026) & khử 3 ảnh trùng trên `/pages/xe-cuu-hoa-chua-chay`; đồng bộ `SCS1516S` (`27,5 m` móc / `28,5 m` đầu cần) & khử thẻ N270 trùng trên `/pages/cau-soosan`; khử ảnh trùng trên `/pages/xe-tai-dien`; thêm khối CTA dẫn trực tiếp xuống `/collections/cau-lop` và `/collections/cau-xich` trên `/pages/cau-banh-lop-cau-banh-xich`; viết mới hoàn chỉnh `/pages/sat-xi` (1.718 từ) và nâng cấp `/pages/lien-he` (giữ bản đồ Google Maps).
+  - Cập nhật trực tiếp **15/15 ô SEO Title** Pages cần sửa trong Haravan Admin qua Playwright.
+- **Kiểm tra live & Nghiệm thu toàn bộ website:** **96/96 URL (63 Collections + 33 Pages) HTTP 200**, **96/96 `<title>` khớp chính xác 100%**, `kiem_tra.py repo: ĐẠT`, đồng bộ bàn giao lên `G:\My Drive\Claude AGent`, push Git `ban-ngay-21` và khai báo lại `sitemap.xml` trên Google Search Console. **Chỉ còn duy nhất 7 sản phẩm máy xúc đào LiuGong (giữ theo quy tắc chưa đụng), 5 danh mục hệ thống/theme trống và 6 URL BỎ QUA.**
+
 ## 30/12/2026 10:18 — Hoàn tất 100% mảng Blog (113/113 bài XONG + 3 BỎ QUA): 12 bài Blog trang mạnh cuối (Antigravity)
 - **Yêu cầu:** Hoàn thiện toàn bộ 12 bài Blog trang mạnh còn lại theo quy tắc giữ nguyên 100% `<title>` & URL đang có traffic, chuẩn hoá văn phong, hình ảnh và liên kết nội bộ.
 - **Đã làm Đợt 1 (6 bài mạnh đầu — 24/24 ảnh & 86/86 link nội bộ HTTP 200, giữ nguyên 100% `<title>`):**
