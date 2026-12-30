@@ -14,8 +14,8 @@
     {
       "loai": "hero",
       "anh": {
-        "src": "https://file.hstatic.net/200000335365/file/c_u_85_t_n_qy85m__2__grande.jpg",
-        "alt": "Thiết kế đầu xe và cabin composite trên dòng cẩu bánh lốp 85 tấn XCMG QY85KH"
+        "src": "https://cdn.hstatic.net/products/200000335365/a__3___fileminimizer__6997cc7f037a4660aa2ac5107139d867.png",
+        "alt": "Cẩu bánh lốp 85 tấn XCMG QY85KH cần chính 50,5 m và chiều cao xe 3.785 mm"
       },
       "cau": "Cùng sức nâng 85 tấn và tổng trọng lượng 46.000 kg nhưng XCMG QY85KH (thế hệ 3) vượt XCT85_M (thế hệ 2) ở cần 50,5 m, cao nâng 72,3 m, đối trọng 20 tấn, chân chữ H và động cơ 276 kW China V",
       "so": [
@@ -138,24 +138,25 @@
       "h2": "Hình ảnh chi tiết kết cấu và điểm nâng cấp nổi bật trên XCMG 85 tấn",
       "muc": [
         {
-          "src": "https://file.hstatic.net/200000335365/file/c_u_85_t_n_qy85m__4__grande.jpg",
-          "alt": "Cụm mâm quay toa, đối trọng đa tầng và giá treo cần phụ Jib trên cẩu 85 tấn XCMG",
+          "src": "https://cdn.hstatic.net/products/200000335365/a__4___fileminimizer__2bd12836a79e45b5ac7125136319d4a0.png",
+          "alt": "Bố trí chân chống chữ H và đối trọng 20 tấn trên cẩu bánh lốp 85 tấn XCMG QY85KH",
           "h3": "1. Nâng cấp đối trọng 20 tấn và mô-men mở hết cần 1.744 kN·m",
-          "doan": "Nhờ tăng đối trọng tối đa từ 15 tấn lên 20 tấn và đổi sang chân chống chữ H, QY85KH nâng mô-men khi ra hết cần từ 1.607 kN·m lên 1.744 kN·m, giữ tải ổn định hơn ở bán kính làm việc xa khi dựng nhà xưởng và lao dầm."
+          "doan": "Nhờ tăng đối trọng tối đa từ 15 tấn lên 20 tấn và đổi sang chân chống chữ H, QY85KH nâng mô-men khi ra hết cần từ 1.607 kN·m lên 1.744 kN·m, giữ tải ổn định hơn ở bán kính làm việc xa khi dựng nhà xưởng và lao dầm.",
+          "chu_thich": "Ảnh tài liệu hãng dòng XCMG QY85KH."
         },
         {
-          "src": "https://cdn.hstatic.net/products/200000335365/a__3___fileminimizer__6997cc7f037a4660aa2ac5107139d867.png",
-          "alt": "Tổng thể cẩu bánh lốp 85 tấn XCMG QY85KH cần chính 50,5 m và chiều cao xe 3.785 mm",
+          "src": "https://cdn.hstatic.net/files/200000335365/file/cau-lop-70-tan-xcmg-qy70kh-hinh-2.jpg",
+          "alt": "Minh họa thiết kế khung gầm 4 trục dòng cẩu bánh lốp XCMG QY-KH (mẫu QY70KH cùng thế hệ)",
           "h3": "2. Thân xe thấp hơn 125 mm nhưng trục cơ sở dài hơn 550 mm",
           "doan": "Dù dài hơn 300 mm (15.000 mm), chiều cao tổng thể của QY85KH hạ xuống còn 3.785 mm giúp đi qua cầu chui và cổng nhà máy thuận lợi hơn, đồng thời khoảng cách trục 2–3 kéo dài lên 4.500 mm tăng độ đầm khi chạy đường trường.",
-          "chu_thich": "Ảnh tài liệu hãng dòng XCMG QY85KH."
+          "chu_thich": "Ảnh minh họa dòng cẩu bánh lốp XCMG QY-KH (mẫu QY70KH cùng ngôn ngữ thiết kế)."
         },
         {
-          "src": "https://cdn.hstatic.net/products/200000335365/a__4___fileminimizer__2bd12836a79e45b5ac7125136319d4a0.png",
-          "alt": "Bố trí chân chống chữ H và động cơ SINOTRUK D10.38-50 276 kW trên XCMG QY85KH",
+          "src": "https://cdn.hstatic.net/products/200000335365/cau_95_tan_xcmg_dcf6fb13e1414608b2b6fb6848d313ad.jpg",
+          "alt": "Cẩu bánh lốp phân khúc cận trên XCMG QY95KH 95 tấn cùng thế hệ KH động cơ công suất lớn",
           "h3": "3. Động cơ SINOTRUK D10.38-50 (276 kW) khỏe hơn và đạt China V",
           "doan": "So với máy WD615.334 (247 kW, China III) trên XCT85_M, động cơ 276 kW của QY85KH đạt mô-men xoắn tới 1.560–1.720 N·m ở vòng tua thấp 1.900 v/ph, cải thiện sức leo dốc lên 45% và vận hành êm hơn trong điều kiện đèo dốc.",
-          "chu_thich": "Ảnh tài liệu hãng dòng XCMG QY85KH."
+          "chu_thich": "Ảnh minh họa dòng XCMG phân khúc 85–95 tấn (mẫu cận trên QY95KH)."
         }
       ]
     },

@@ -1,0 +1,288 @@
+{
+  "url": "/blogs/news/bieu-do-tai-cau-dongyang",
+  "type": "article",
+  "id": "1003164288",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/pages/cau-dongyang",
+      "Cẩu Dongyang"
+    ],
+    "Biểu đồ tải cẩu Dongyang (SS1416 – SS3506)"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/df-l315-ss3506-vt__5__98094d6872154fadb6a51a1defc99234.jpg",
+        "alt": "Kiểm tra bán kính làm việc và khẩu độ chân chống theo biểu đồ tải trên xe cẩu Dongyang"
+      },
+      "cau": "Sức nâng 7 tấn, 8 tấn, 12 tấn hay 15 tấn trên cẩu Dongyang chỉ đạt ở tầm gần nhất (2,0–3,0 m) với chân chống mở 100% và đủ đường cáp — ví dụ SS2036 tụt từ 8.000 kg @ 2 m xuống còn 400 kg @ 19,8 m",
+      "so": [
+        [
+          "6 model",
+          "VIPEC–DY",
+          "SS1416 · SS1926 · SS2036 · SS2037 · SS2725LB · SS3506"
+        ],
+        [
+          "15,5 – 25,2",
+          "m",
+          "Dải bán kính làm việc lớn nhất từ 6 đốt tới 7 đốt"
+        ],
+        [
+          "5,7 – 7,0",
+          "m",
+          "Khẩu độ chân chống trước phải mở hết 100% theo bảng tải"
+        ],
+        [
+          "Trừ móc",
+          "bắt buộc",
+          "Hàng thuần = Số trên biểu đồ − (cụm móc + cáp + ma-ní)"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Biểu đồ tải cẩu Dongyang</strong> (Load Chart) gắn trực tiếp trên trụ cẩu của hãng Dongyang Mechatronics (Hàn Quốc) quy định tải trọng nâng lớn nhất cho phép tại từng bán kính, chiều dài đốt cần và góc nâng. Đọc chuẩn bảng tải trước mỗi ca nâng là yêu cầu bắt buộc để chống cong đốt cần, hỏng mâm quay toa hoặc lật xe tại công trường.",
+        "Bài viết tổng hợp đầy đủ bảng tải định mức theo catalog VIPEC–DY cho trọn bộ 6 model từ <strong>SS1416</strong> đến <strong>SS3506</strong>, hướng dẫn 3 bước tra tải ngoài thực địa và các giới hạn an toàn về khẩu độ chân chống. Tham khảo cấu hình xe tại <a href=\"/collections/dongyang\" style=\"color:#1a3c6e;font-weight:bold;\">xe tải gắn cẩu Dongyang</a> và <a href=\"/blogs/news/bang-gia-xe-cau-dongyang-2026\" style=\"color:#1a3c6e;font-weight:bold;\">bảng giá xe cẩu Dongyang</a>."
+      ],
+      "ten_hop": "Bốn nguyên tắc vàng khi tra biểu đồ tải cẩu Dongyang",
+      "hop": [
+        "Mốc tải cực đại chỉ tính ở tầm gần nhất: SS1416 (7.000 kg), SS1926 (7.400 kg), SS2036/SS2037 (8.000 kg), SS2725LB (12.000 kg) tại 2,0 m; riêng SS3506 tính 15.000 kg tại 3,0 m",
+        "Đo bán kính từ tâm trụ quay tới điểm xa nhất của quỹ đạo nâng – hạ, giữ góc nâng cần cao và chỉ ra đúng số đốt cần thiết",
+        "Điều kiện nền & chân chống: xe đỗ nền phẳng cứng, kê đệm lót đĩa kích và rút hết 100% dầm chân chống trước/sau (từ 5,7/4,4 m tới 7,0/5,36 m)",
+        "Đi đủ số đường cáp tời (4 hoặc 6 đường cáp theo catalog) và luôn trừ khối lượng móc cẩu, cáp treo, ma-ní khỏi số ghi trên bảng"
+      ],
+      "ten_khong": "Ba thao tác cấm tuyệt đối khi nâng hàng theo bảng tải",
+      "khong": [
+        "Cấm kéo lê ngang hoặc giật mạnh kiện hàng đang kẹt — lực quán tính động vượt tải tĩnh dễ làm xoắn đốt cần hoặc gãy răng mâm quay toa",
+        "Không lấy tải chuẩn bảng khi mặt bằng chật chỉ mở được nửa chân chống — lúc này phải giảm sâu tải nâng và ưu tiên nâng về phía sau thùng xe",
+        "Cấm bỏ qua kiểm tra công tắc chống chạm mỏ (Anti-Two-Block) và quay nhanh qua vùng đầu cabin khi đang mang hàng nặng"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng chỉ tiêu cốt lõi 6 model cẩu Dongyang (VIPEC–DY)",
+      "doan": "Đối chiếu 4 thông số định danh của toàn bộ dải cẩu Dongyang từ 6–7 tấn đến 15 tấn:",
+      "ten": "Thông số gốc 6 dòng cẩu Dongyang theo catalog VIPEC–DY",
+      "cot": [
+        "Model",
+        "Sức nâng tối đa",
+        "Mô-men nâng",
+        "Bán kính tối đa",
+        "Cao làm việc · Số đốt"
+      ],
+      "hang": [
+        [
+          "SS1416",
+          "7.000 kg @ 2,0 m",
+          "14.000 kg·m",
+          "15,5 m (600 kg)",
+          "17,3 m · 6 đốt lục giác"
+        ],
+        [
+          "SS1926",
+          "7.400 kg @ 2,0 m",
+          "19.000 kg·m",
+          "19,8 m (400 kg)",
+          "22,7 m · 6 đốt lục giác"
+        ],
+        [
+          "SS2036",
+          "8.000 kg @ 2,0 m (8.100 kg sau)",
+          "19.000 kg·m",
+          "19,8 m (400 kg)",
+          "22,7 m · 6 đốt lục giác"
+        ],
+        [
+          "SS2037",
+          "8.000 kg @ 2,0 m (8.100 kg sau)",
+          "19.000 kg·m",
+          "22,6 m (280 kg*)",
+          "25,6 m · 7 đốt lục giác"
+        ],
+        [
+          "SS2725LB",
+          "12.000 kg @ 2,0 m*",
+          "29.000 kg·m",
+          "20,2 m (950 kg)",
+          "23,2 m · 5 đốt lục giác"
+        ],
+        [
+          "SS3506",
+          "15.000 kg @ 3,0 m",
+          "45.000 kg·m",
+          "25,2 m (1.000 kg @ 25,3 m)",
+          "28,7 m · 6 đốt lục giác"
+        ]
+      ],
+      "nguon": "Catalog VIPEC–DY (Dongyang). *Lưu ý đối chiếu tài liệu hãng: SS2037 ở 22,6 m tài liệu hãng ghi 250 kg; SS2725LB tài liệu hãng ghi 10 tấn @ 3,0 m — khi vận hành luôn theo mốc an toàn thấp hơn."
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng tải định mức chi tiết theo từng mốc bán kính làm việc (kg / m)",
+      "doan": "Tra nhanh sức nâng tại từng mốc bán kính (★ yêu cầu đi đủ đường cáp chuẩn theo catalog VIPEC–DY):",
+      "ten": "Biểu đồ tải rút gọn theo bán kính của 6 model Dongyang",
+      "cot": [
+        "Model",
+        "Tầm gần",
+        "Tầm trung",
+        "Tầm xa & Cực đại"
+      ],
+      "hang": [
+        [
+          "SS1416",
+          "★7.000 kg/2,0 m · 3.800 kg/4,5 m",
+          "2.100 kg/5,9 m · 1.250 kg/8,3 m · 950 kg/10,7 m",
+          "750 kg/13,1 m · 600 kg/15,5 m"
+        ],
+        [
+          "SS1926",
+          "★7.400 kg/2,0 m · 3.900 kg/4,7 m",
+          "2.100 kg/7,7 m · 1.250 kg/10,7 m · 850 kg/13,7 m",
+          "600 kg/16,8 m · 400 kg/19,8 m"
+        ],
+        [
+          "SS2036",
+          "★8.000 (8.100) kg/2,0 m · 3.900 kg/4,7 m",
+          "2.100 kg/7,7 m · 1.250 kg/10,7 m · 850 kg/13,7 m",
+          "600 kg/16,8 m · 400 kg/19,8 m"
+        ],
+        [
+          "SS2037",
+          "★8.000 (8.100) kg/2,0 m · 3.500 kg/4,7 m",
+          "1.800 kg/7,8 m · 1.000 kg/10,8 m · 750 kg/13,8 m",
+          "530 kg/16,7 m · 380 kg/19,6 m · 280 kg/22,6 m"
+        ],
+        [
+          "SS2725LB",
+          "★12.000 kg/2,0 m · 5.500 kg/5,4 m",
+          "2.900 kg/9,1 m · 1.850 kg/12,8 m",
+          "1.250 kg/16,5 m · 950 kg/20,2 m"
+        ],
+        [
+          "SS3506",
+          "★15.000 kg/3,0 m · 7.500 kg/6,0 m",
+          "4.000 kg/9,9 m · 2.500 kg/13,7 m · 1.750 kg/17,6 m",
+          "1.300 kg/21,4 m · 1.000 kg/25,3 m"
+        ]
+      ],
+      "nguon": "Catalog VIPEC–DY (Dongyang). Luôn kiểm lại tem bảng tải kim loại gắn trực tiếp trên trụ cẩu của xe đang vận hành."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế và cách đối chiếu khẩu độ chân chống trên từng dòng Dongyang",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/files/200000335365/file/hino-fm8jw7a-cau-dongyang-ss2036-8-tan-hinh-1.jpg",
+          "alt": "Xe tải Hino FM8JW7A gắn cẩu Dongyang SS2036 8 tấn 6 đốt khẩu độ chân chống trước 6,1 m",
+          "h3": "1. Nhóm 8 tấn 6 đốt (SS2036): khỏe hơn bản 7 đốt ở tầm trung 10,7 m",
+          "doan": "Cùng sức nâng 8.000 kg @ 2,0 m và chân chống trước 6,1 m / sau 4,4 m, nhưng ở bán kính ~10,7–10,8 m bản 6 đốt SS2036 nâng được 1.250 kg (nhỉnh hơn 250 kg so với 1.000 kg của SS2037) do không phải gánh tự trọng đốt cần thứ 7."
+        },
+        {
+          "src": "https://cdn.hstatic.net/files/200000335365/file/hino-fm8jw7a-cau-dongyang-ss2037-8-tan-hinh-1.jpg",
+          "alt": "Xe tải Hino FM8JW7A gắn cẩu Dongyang SS2037 8 tấn 7 đốt vươn xa 22,6 m",
+          "h3": "2. Nhóm 8 tấn 7 đốt (SS2037): đổi chút tải tầm trung lấy 22,6 m tầm với",
+          "doan": "Khi công việc hay phải vươn qua tường rào, đưa vật liệu lên mái nhà xưởng hoặc lắp pin mặt trời ở tầm 19–22,6 m, đốt cần thứ 7 giúp SS2037 làm việc được ở những điểm mà bản 6 đốt không chạm tới."
+        },
+        {
+          "src": "https://cdn.hstatic.net/files/200000335365/file/chenglong-5-chan-cau-dongyang-ss3506-15-tan-hinh-1.jpg",
+          "alt": "Xe tải 5 chân Chenglong gắn cẩu Dongyang SS3506 15 tấn chân chống trước 7,0 m",
+          "h3": "3. Nhóm hạng nặng 12–15 tấn (SS2725LB · SS3506): mở hết chân 6,2–7,0 m",
+          "doan": "Với SS2725LB (chân trước 6,2 m / sau 5,36 m) và SS3506 (chân trước 7,0 m / sau 5,36 m), việc kiểm tra độ phẳng nền, kê tấm lót chân kích và đọc đúng kim quả dọi góc nâng gắn trên đốt cần gốc giúp giữ an toàn tuyệt đối khi nhấc kiện 4–15 tấn."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần kỹ sư đối chiếu trọng lượng kiện hàng và bán kính công trình thực tế với bảng tải gốc VIPEC–DY để chọn đúng mã SS1416 – SS3506?",
+      "zalo": "Tra biểu đồ tải Dongyang qua Zalo"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem các cấu hình xe tải gắn cẩu Dongyang và bài đánh giá liên quan",
+      "link": [
+        [
+          "/pages/cau-dongyang",
+          "Cẩm nang Dongyang",
+          "Cẩu Dongyang là gì? Phân loại 6 model"
+        ],
+        [
+          "/collections/dongyang",
+          "Danh mục chính",
+          "Toàn bộ xe tải gắn cẩu Dongyang"
+        ],
+        [
+          "/blogs/news/bang-gia-xe-cau-dongyang-2026",
+          "Tham khảo giá",
+          "Bảng giá xe tải gắn cẩu Dongyang (6–15 tấn)"
+        ],
+        [
+          "/blogs/news/cau-dongyang-co-tot-khong",
+          "Đánh giá chi tiết",
+          "Cẩu Dongyang có tốt không? Ưu nhược điểm"
+        ],
+        [
+          "/products/hino-fl8jt7a-cau-dongyang-ss1416-6-tan",
+          "SS1416 · 15,5 m",
+          "Hino FL8JT7A gắn cẩu Dongyang SS1416"
+        ],
+        [
+          "/products/hino-fm8jw7a-cau-dongyang-ss2036-8-tan",
+          "SS2036 · 6 đốt 19,8 m",
+          "Hino FM8JW7A gắn cẩu Dongyang SS2036"
+        ],
+        [
+          "/products/hino-fm8jw7a-cau-dongyang-ss2037-8-tan",
+          "SS2037 · 7 đốt 22,6 m",
+          "Hino FM8JW7A gắn cẩu Dongyang SS2037"
+        ],
+        [
+          "/products/chenglong-lz1310-gan-cau-dy-ss2725lb-12-tan",
+          "SS2725LB · 12 tấn",
+          "Chenglong LZ1310 gắn cẩu Dongyang SS2725LB"
+        ],
+        [
+          "/products/chenglong-5-chan-cau-dongyang-ss3506-15-tan",
+          "SS3506 · 15 tấn",
+          "Chenglong 5 chân gắn cẩu Dongyang SS3506"
+        ],
+        [
+          "/products/mam-quay-toa-dongyang",
+          "Phụ tùng chính hãng",
+          "Mâm quay toa cẩu Dongyang"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp khi đọc biểu đồ tải cẩu Dongyang",
+      "cau": [
+        [
+          "Vì sao SS1926 và SS2036 cùng mô-men 19.000 kg·m nhưng tải tối đa khác nhau?",
+          "Cả hai cùng vươn 19,8 m và mô-men 19.000 kg·m, nhưng SS1926 có chân chống trước rộng 5,7 m (tải max 7.400 kg @ 2,0 m), còn SS2036 mở chân trước rộng 6,1 m nên nâng được 8.000 kg @ 2,0 m (8.100 kg về phía sau)."
+        ],
+        [
+          "Tại sao cẩu Dongyang SS3506 15 tấn lại tính tải cực đại ở mốc 3,0 m thay vì 2,0 m?",
+          "Do bệ trụ cẩu hạng nặng trên xe 4–5 chân lớn hơn, bán kính làm việc tối thiểu khả dụng quanh xe rộng hơn nên catalog VIPEC–DY quy định mốc tầm gần chuẩn của SS3506 là 15.000 kg tại 3,0 m (45.000 kg·m)."
+        ],
+        [
+          "Làm sao thợ lái biết chính xác góc nâng cần khi đang cẩu hàng?",
+          "Trên thân đốt cần gốc (đốt 1) của cẩu Dongyang gắn sẵn kim chỉ góc cơ học (quả dọi góc nâng) giúp người vận hành nhìn trực tiếp góc cần và đối chiếu với vạch chia độ trên bảng tải kim loại."
+        ],
+        [
+          "Vào ngõ hẹp chỉ mở được nửa chân chống thì có nâng đúng số trên bảng tải được không?",
+          "Không được. Khi không rút hết dầm chân chống ngang, mô-men chống lật giảm rất mạnh; thợ lái phải giảm sâu tải trọng nâng so với bảng chuẩn và tránh quay hàng sang ngang hông xe."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần nhận file catalog VIPEC–DY và tư vấn chọn đúng model Dongyang SS1416 – SS3506 theo bảng tải?",
+      "phu": "Đủ dải 6–15 tấn nhập khẩu Hàn Quốc CO/CQ đầy đủ · Hỗ trợ vay 70–80% tới 60 tháng · Đăng kiểm trọn gói 7–15 ngày",
+      "tags": "biểu đồ tải cẩu Dongyang | cách đọc bảng tải cẩu Dongyang | SS1416 | SS1926 | SS2036 | SS2037 | SS2725LB | SS3506",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

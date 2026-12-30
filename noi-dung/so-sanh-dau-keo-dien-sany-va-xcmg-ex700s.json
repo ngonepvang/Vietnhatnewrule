@@ -1,0 +1,218 @@
+{
+  "url": "/blogs/news/so-sanh-dau-keo-dien-sany-va-xcmg-ex700s",
+  "type": "article",
+  "id": "1003196843",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/pages/xe-tai-dien",
+      "Xe tải điện"
+    ],
+    "So sánh đầu kéo điện Sany MTB 588, Sany 425 & XCMG EX700S"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/xe-dau-keo-dien-425-kwh-1k__1__169f7dad2cbf4c64ab2bc4945b6d90c8.jpg",
+        "alt": "Đầu kéo điện container 6x4 Sany 425 đối chiếu với SANY MTB 588 và XCMG EX700S"
+      },
+      "cau": "Cùng cầu 6×4, tốc độ 89 km/h và lốp 12R22.5 nhưng 3 đầu kéo điện chia rõ 3 kịch bản: Sany 425 tối ưu vốn tuyến cảng, MTB 588 đổi pin 5 phút chạy 24/7 (GCW 80T), còn EX700S khỏe nhất 520 kW kèm pin CATL tới 801 kWh",
+      "so": [
+        [
+          "405 – 520",
+          "kW",
+          "Công suất cực đại: Sany 425 · MTB 588 (480) · EX700S (700 HP)"
+        ],
+        [
+          "423 – 801",
+          "kWh",
+          "Dung lượng pin Lithium: từ tuyến cảng tới tuyến liên tỉnh"
+        ],
+        [
+          "5 phút",
+          "đổi pin",
+          "Lợi thế chạy 3 ca liên tục trên SANY MTB 588 (hỗ trợ CCS2 & GB/T)"
+        ],
+        [
+          "V2V",
+          "sạc chéo",
+          "Tính năng truyền điện cứu hộ giữa các xe trên XCMG EX700S"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>So sánh đầu kéo điện Sany và XCMG</strong> giúp doanh nghiệp logistics cảng biển và vận tải khu công nghiệp chốt đúng cấu hình giữa ba mẫu chủ lực: <strong>Sany 425 EVJL425CG64</strong>, <strong>SANY MTB 588</strong> và <strong>XCMG EX700S</strong>. Cả ba đều dẫn động 6×4, tốc độ tối đa 89 km/h và dùng cỡ lốp 12R22.5, nhưng tách biệt rõ ở dung lượng pin (423–801 kWh), mô-men xoắn (2.400–2.800 N·m) và phương thức nạp điện (sạc nhanh DC súng kép hay đổi pin 5 phút).",
+        "Bài viết đặt đủ 6 nhóm thông số cốt lõi cạnh nhau và ghép từng mẫu vào đúng mô hình tuyến chạy thực tế. Tham khảo thêm tổng quan tại <a href=\"/pages/xe-tai-dien\" style=\"color:#1a3c6e;font-weight:bold;\">xe tải điện là gì</a> và toàn bộ danh mục <a href=\"/collections/xe-tai-dien-viet-nam\" style=\"color:#1a3c6e;font-weight:bold;\">xe tải điện ở Việt Nam</a>."
+      ],
+      "ten_hop": "Chọn đúng 1 trong 3 mẫu đầu kéo điện theo bài toán vận tải",
+      "hop": [
+        "Sany 425 EVJL425CG64 (pin 423 kWh · 405 kW · tổng tải 49 tấn): tối ưu vốn đầu tư ban đầu cho tuyến cảng – ICD cố định có khoảng nghỉ ~1 giờ sạc kép 400A giữa chuyến",
+        "SANY MTB 588 (pin 588 kWh · 480 kW · mô-men 2.800 N·m · GCW 80 tấn): phù hợp đội xe lớn chạy 3 ca 24/7 có trạm đổi pin 5 phút hoặc kéo hàng siêu nặng",
+        "XCMG EX700S (520 kW ~ 700 HP · 5 tùy chọn pin CATL tới 801,24 kWh · sạc chéo V2V): mạnh nhất cho tuyến liên tỉnh dài và địa hình đèo dốc"
+      ],
+      "ten_khong": "Hai điểm cần xác nhận kỹ trước khi chốt cấu hình pin và trạm sạc",
+      "khong": [
+        "Đừng mua gói pin quá lớn nếu tuyến chạy cảng ngắn dưới 150 km/ngày — gói 400–423 kWh giúp giữ tự trọng xe gọn (11,06–11,7 tấn) và giảm đáng kể vốn đầu tư ban đầu",
+        "Đối chiếu chuẩn súng sạc tại bãi (CCS2 hay GB/T) và xác nhận công suất trạm biến áp 3 pha trước khi ký hợp đồng đặt xe"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng so sánh thông số kỹ thuật Sany 425 vs SANY MTB 588 vs XCMG EX700S",
+      "doan": "Đặt trực diện thông số công bố của 3 dòng đầu kéo điện 6×4 đang phân phối tại VietNhatCorp:",
+      "ten": "Đối chiếu Sany 425 EVJL425CG64, SANY MTB 588 và XCMG EX700S",
+      "cot": [
+        "Tiêu chí kỹ thuật",
+        "Sany 425 EVJL425CG64",
+        "SANY MTB 588",
+        "XCMG EX700S"
+      ],
+      "hang": [
+        [
+          "Dung lượng pin",
+          "423 kWh",
+          "588 kWh (SANY Mota)",
+          "400,61 – 801,24 kWh (CATL · 5 tùy chọn)"
+        ],
+        [
+          "Công suất cực đại",
+          "405 kW (~543 HP)",
+          "480 kW",
+          "520 kW (~700 HP)"
+        ],
+        [
+          "Mô-men xoắn cực đại",
+          "2.400 N·m",
+          "2.800 N·m",
+          "2.600 N·m"
+        ],
+        [
+          "Tổng tải trọng thiết kế",
+          "49.000 kg",
+          "80.000 kg (GCW kết hợp)",
+          "48.000 kg (theo hồ sơ kỹ thuật)"
+        ],
+        [
+          "Trọng lượng không tải",
+          "11.700 kg",
+          "12.800 kg",
+          "11.060 – 14.000 kg (tùy gói pin)"
+        ],
+        [
+          "Phương thức nạp điện",
+          "Sạc kép 400A (20–80% ≤ 50 phút)",
+          "Sạc kép 600A ≤ 55 phút / Đổi pin 5 phút (CCS2 & GB/T)",
+          "Sạc 300A–600A / Hỗ trợ sạc chéo V2V"
+        ]
+      ],
+      "nguon": "Thông số kỹ thuật theo hồ sơ từng sản phẩm đầu kéo điện tại VietNhatCorp."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế và phân tích lợi thế khai thác từng dòng đầu kéo điện",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/dau-keo-dien-sany-mtb-588-1k_256d45000a0b475e9c5a62c7511934c2.jpg",
+          "alt": "Đầu kéo điện SANY MTB 588 pin 588 kWh hỗ trợ đổi pin 5 phút và tổng tải kết hợp 80 tấn",
+          "h3": "1. SANY MTB 588: mạnh ở tốc độ quay vòng 3 ca và sức kéo 80 tấn",
+          "doan": "Với đội xe chạy liên tục 24/7 tại cảng hoặc mỏ vật liệu không có khoảng trống 1 giờ chờ sạc, khả năng thay khối pin đầy trong 5 phút cùng mô-men 2.800 N·m và tương thích cả hai chuẩn CCS2 lẫn GB/T giúp SANY MTB 588 giữ hiệu suất vận hành tương đương đầu kéo dầu."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/dau-keo-dien-xcmg-ex700s-1k__5__6bef240d610d4190927d047f92cc2828.jpg",
+          "alt": "Đầu kéo điện XCMG EX700S công suất 520 kW tùy chọn pin CATL tới 801,24 kWh",
+          "h3": "2. XCMG EX700S: dẫn đầu về công suất 520 kW và dải pin linh hoạt",
+          "doan": "Cho phép chọn tới 5 cỡ pin CATL từ 400,61 đến 801,24 kWh tùy cự ly tuyến chạy. Công suất 520 kW (~700 HP) khỏe khi leo đèo dốc đường dài, đồng thời tính năng sạc chéo V2V giúp cứu hộ điện trực tiếp giữa các xe trong đội."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/dau-keo-dien-byd-1k__2__8b4ff28b76844190a382cfd57cf85af9.jpg",
+          "alt": "Đầu kéo container thuần điện BYD bổ sung thêm lựa chọn trong danh mục đầu kéo điện VietNhatCorp",
+          "h3": "3. Sany 425 & BYD: phương án gọn vốn cho tuyến cảng – KCN cố định",
+          "doan": "Nếu quy trình bốc dỡ container có sẵn 50–60 phút chờ giữa hai chuyến, Sany 425 (423 kWh, sạc kép 400A ≤ 50 phút) cho tỷ suất đầu tư cân đối nhất. Doanh nghiệp cũng có thể tham khảo thêm đầu kéo điện BYD trong cùng danh mục."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần tính toán chọn gói pin 423–801 kWh và phương án trạm sạc DC/đổi pin đồng bộ cho đội xe đầu kéo điện?",
+      "zalo": "Tư vấn cấu hình đầu kéo điện"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem chi tiết các mẫu đầu kéo điện và bài phân tích hạ tầng – chi phí",
+      "link": [
+        [
+          "/products/dau-keo-dien-sany-425",
+          "423 kWh · 405 kW",
+          "Đầu kéo điện Sany 425 EVJL425CG64"
+        ],
+        [
+          "/products/dau-keo-dien-sany-mtb-588",
+          "588 kWh · Đổi pin 5 phút",
+          "Đầu kéo điện SANY MTB 588"
+        ],
+        [
+          "/products/dau-keo-dien-xcmg-ex700s",
+          "520 kW · Pin tới 801 kWh",
+          "Đầu kéo điện XCMG EX700S"
+        ],
+        [
+          "/products/dau-keo-dien-byd-2026",
+          "Đầu kéo thuần điện",
+          "Đầu kéo điện BYD"
+        ],
+        [
+          "/blogs/news/ha-tang-tram-sac-dc-va-doi-pin-xe-tai-dien",
+          "Hạ tầng sạc",
+          "Hạ tầng trạm sạc DC & đổi pin 5 phút cho xe tải điện"
+        ],
+        [
+          "/blogs/news/so-sanh-chi-phi-van-hanh-xe-tai-dien-va-xe-dau-diesel",
+          "Bài toán hoàn vốn",
+          "So sánh chi phí vận hành xe tải điện và xe dầu Diesel"
+        ],
+        [
+          "/collections/xe-tai-dien-viet-nam",
+          "Danh mục chính",
+          "Toàn bộ xe tải điện ở Việt Nam"
+        ],
+        [
+          "/pages/xe-tai-dien",
+          "Kiến thức nền",
+          "Xe tải điện là gì? Phân loại & thông số"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về đầu kéo điện Sany và XCMG EX700S",
+      "cau": [
+        [
+          "Trong ba mẫu trên, đầu kéo điện nào có công suất lớn nhất?",
+          "XCMG EX700S đạt công suất cực đại 520 kW (~700 HP), cao hơn SANY MTB 588 (480 kW) và Sany 425 EVJL425CG64 (405 kW)."
+        ],
+        [
+          "Mẫu nào có mô-men xoắn và tổng tải kết hợp lớn nhất?",
+          "SANY MTB 588 dẫn đầu về mô-men xoắn cực đại (2.800 N·m) và tổng trọng tải kết hợp thiết kế (GCW) 80.000 kg."
+        ],
+        [
+          "Cả ba mẫu có dùng chung cỡ lốp và chuẩn sạc nhanh tại Việt Nam không?",
+          "Cả ba mẫu đều dùng lốp 12R22.5 và hỗ trợ sạc nhanh DC công suất cao; riêng SANY MTB 588 tương thích cả hai chuẩn CCS2 và GB/T."
+        ],
+        [
+          "Tuyến cảng dưới 150 km/ngày nên chọn gói pin bao nhiêu kWh?",
+          "Gói pin 400–423 kWh trên Sany 425 hoặc bản tiêu chuẩn XCMG EX700S là hợp lý nhất để giữ tự trọng nhẹ và tối ưu chi phí đầu tư ban đầu."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần báo giá và phương án vay 70–80% cho đầu kéo điện Sany 425, SANY MTB 588 hoặc XCMG EX700S?",
+      "phu": "Tư vấn đồng bộ xe + gói pin + trạm sạc DC / đổi pin · Hỗ trợ vay tới 60 tháng · Đăng ký – đăng kiểm trọn gói 7–15 ngày",
+      "tags": "so sánh đầu kéo điện Sany và XCMG | đầu kéo điện Sany 425 | SANY MTB 588 | XCMG EX700S | xe tải điện",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

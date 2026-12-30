@@ -1,6 +1,21 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 09:24 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 15 & 16 — Antigravity)
+- **Yêu cầu:** Tiếp tục chuỗi triển khai toàn bộ bài Blog còn lại.
+- **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
+  1. `/blogs/news/cach-chon-cau-xich-cu-theo-tai-trong-va-cong-trinh` — bổ sung 2 ảnh thật (2→4), hệ thống công thức 4 bước tra Load Chart + 4 phân khúc 4,9–250 tấn.
+  2. `/blogs/news/bao-duong-va-kiem-tra-gam-xich-cau-banh-xich-cu` — bổ sung 2 ảnh thật (2→4), checklist 4 cụm gầm xích/mâm quay/cáp tời, đồng bộ chu kỳ bơm mỡ EP2 `100–150h`.
+  3. `/blogs/news/so-sanh-cau-xich-cu-kobelco-sumitomo-hitachi-ihi` — đối chiếu 4 hãng cẩu xích Nhật bãi, bổ sung 2 ảnh thật (2→4) & 6 link SP.
+  4. `/blogs/news/so-sanh-cau-lop-liugong-ltc550l5-va-sany-stc550t` — **đóng dứt điểm 2 mục `cho-xu-ly.md`**: đồng bộ chuẩn brochure `LTC550L5` (`80 km/h`, `40.800 kg`, ra cần `95s`) và hồ sơ `STC550T` 2019 (`46 m`, `44.000 kg`, Weichai `276 kW`), sửa breadcrumb (gỡ Soosan lạc đề), thay ảnh 404 `stc55t-2019`.
+  5. `/blogs/news/xcmg-xct85-va-qy85kh` — thay thế 2 ảnh 404 cũ bằng ảnh tài liệu QY85KH & minh họa dòng QY-KH (4 ảnh), đối chiếu 12 chỉ tiêu thế hệ 2 vs thế hệ 3.
+  6. `/blogs/news/so-sanh-mam-quay-toa-cau-tadano-unic-soosan-kanglim` — sửa breadcrumb (gỡ Soosan lạc đề), đồng bộ chu kỳ bơm mỡ EP2 `100–150h`, bổ sung 4 ảnh đủ 4 hãng & 5 link SP.
+  7. `/blogs/news/bua-dong-coc-thuy-luc-dien-gio-ngoai-khoi-starke` — sửa Title Admin cũ cắt cụt `"Giải Pháp STAR"` (75→54 ký tự đúng `PV_DX`), giữ đủ 6 ảnh dự án & bảng phân dải HHP20–HHD1000 / Tandem SV.
+  8. `/blogs/news/so-sanh-ro-nang-composite-va-thep` — sửa URL ảnh thiếu `https://`, tăng 2→4 ảnh, chuẩn hoá 7 chỉ tiêu & 4 nhóm ngành nghề.
+  9. `/blogs/news/lo-trinh-chuyen-doi-xe-rac-dien-ha-noi-tphcm-2026-2028` — tăng 1→4 ảnh thật Mingma, gỡ chữ `"bảng giá 2027"` thừa trong FAQ, giữ đúng mốc chính sách LEZ 2026–2028.
+  10. `/blogs/news/cach-chon-xe-thu-gom-rac-dien-theo-be-rong-ngo-hem` — tăng 1→4 ảnh thật Mingma, bỏ câu `"leo dốc 25°"` chưa xác nhận theo `cho-xu-ly.md`, đủ 5 khoảng bề rộng 0,9 m → >1,8 m.
+- **Kiểm tra live:** **10/10 bài HTTP 200**, **10/10 `<title>` khớp chính xác 100%** (sửa trực tiếp 2/2 ô SEO Admin bị ghi đè/cắt cụt), **42/42 ảnh & 69/69 link nội bộ HTTP 200**, `kiem_tra.py repo: ĐẠT`. Tổng lũy kế Blog: **83 xong** · **3 bỏ qua** · còn **18 bài không mạnh** + **12 bài mạnh** (tổng 116).
+
 ## 30/12/2026 09:16 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 13 & 14 — Antigravity)
 - **Yêu cầu:** Chủ web yêu cầu triển khai trọn bộ toàn bộ các bài Blog còn lại (`"Còn bao nhiêu bài nữa. Triển luôn hết di"`).
 - **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**

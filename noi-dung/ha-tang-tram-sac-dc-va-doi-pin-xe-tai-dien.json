@@ -1,0 +1,201 @@
+{
+  "url": "/blogs/news/ha-tang-tram-sac-dc-va-doi-pin-xe-tai-dien",
+  "type": "article",
+  "id": "1003196844",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/pages/xe-tai-dien",
+      "Xe tải điện"
+    ],
+    "Hạ tầng trạm sạc DC & đổi pin xe tải điện"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/dau-keo-dien-sany-mtb-588-1k_256d45000a0b475e9c5a62c7511934c2.jpg",
+        "alt": "Đầu kéo điện SANY MTB 588 hỗ trợ sạc nhanh DC súng kép 600A và đổi pin tự động 5 phút"
+      },
+      "cau": "Xe tải và đầu kéo điện dùng pin từ 41,86 kWh đến 801 kWh không thể sạc bằng điện dân dụng 1 pha — chọn đúng giữa 3 cấp hạ tầng (AC/CCS2, DC súng kép 400–600A, đổi pin 5 phút) quyết định tốc độ quay vòng cả đội xe",
+      "so": [
+        [
+          "35 phút",
+          "xe van điện",
+          "Kim Long GK48EV (41,86 kWh): CCS2 125A (20–80%) hoặc AC 6,6 kW"
+        ],
+        [
+          "≤ 50 – 55",
+          "phút",
+          "Đầu kéo 400–801 kWh cắm 2 súng DC song song 400A–600A"
+        ],
+        [
+          "5 phút",
+          "đổi pin",
+          "Trạm đổi pin tự động cho SANY MTB 588 chạy 3 ca 24/7"
+        ],
+        [
+          "4.000 – 4.500",
+          "chu kỳ",
+          "Tuổi thọ pin LFP thương mại có làm mát chất lỏng TMS & BMS"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Trạm sạc và đổi pin xe tải điện</strong> là hạng mục doanh nghiệp phải tính song song ngay từ lúc chọn xe. Bộ pin trên xe tải và máy công trình điện trải từ 38,6–41,86 kWh (máy quét, xe van) tới 400–801 kWh (đầu kéo container, xe ben mỏ), nên quy hoạch công suất trạm biến áp 3 pha, chuẩn đầu súng CCS2 hay GB/T và bán kính quay đầu trong bãi quyết định trực tiếp chi phí mỗi kWh và số chuyến/ngày.",
+        "Bài viết hệ thống 3 cấp độ hạ tầng nạp năng lượng theo từng nhóm xe và 4 bước khảo sát mặt bằng bãi xe trước khi lắp đặt. Xem tổng quan hệ sinh thái tại <a href=\"/pages/xe-tai-dien\" style=\"color:#1a3c6e;font-weight:bold;\">xe tải điện là gì</a> và danh mục <a href=\"/collections/xe-tai-dien-viet-nam\" style=\"color:#1a3c6e;font-weight:bold;\">xe tải điện ở Việt Nam</a>."
+      ],
+      "ten_hop": "Ba cấp độ hạ tầng sạc theo dung lượng pin và cường độ chạy",
+      "hop": [
+        "Cấp 1 — AC 6,6 kW & DC 125A (pin ~38–42 kWh): dành cho xe van Kim Long GK48EV (sạc AC 7 giờ qua đêm hoặc CCS2 125A 35 phút 20–80%) và máy quét Fulongma FLMSD22C, lắp gọn ngay tại kho có điện 3 pha",
+        "Cấp 2 — Trụ sạc nhanh DC súng kép 400A–600A (pin 400–801 kWh): dành cho Sany 425, XCMG EX700S và máy xúc điện XE215EV; cắm đồng thời 2 súng nạp 20–80% trong 50–55 phút, cần trạm biến áp riêng",
+        "Cấp 3 — Trạm đổi pin tự động 5 phút: dành cho đội xe SANY MTB 588 chạy 3 ca liên tục tại cảng hoặc mỏ vật liệu, rút thời gian nạp tương đương đổ dầu Diesel"
+      ],
+      "ten_khong": "Bốn hạng mục khảo sát mặt bằng bãi xe trước khi đặt trụ sạc",
+      "khong": [
+        "Kiểm công suất dự phòng trạm biến áp hiện hữu và thủ tục nâng công suất điện lực nếu lắp từ 2 trụ DC công suất lớn trở lên",
+        "Kiểm chuẩn cổng sạc CCS2 (Châu Âu) hay GB/T (Trung Quốc) khớp 100% với model xe đầu tư để tránh lệch chuẩn súng",
+        "Bố trí đủ bán kính quay đầu cho sơ-mi rơ-moóc, mái che mưa nắng và thiết bị PCCC chuyên dụng cho khu vực trạm sạc; tận dụng giờ thấp điểm hoặc điện mặt trời áp mái để kéo giảm giá điện"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng đối chiếu 3 phương án nạp điện cho từng dòng xe tải & máy điện",
+      "doan": "Tổng hợp dung lượng pin, chuẩn sạc và thời gian nạp theo hồ sơ các thiết bị điện tại VietNhatCorp:",
+      "ten": "Đối chiếu cấp độ trạm sạc và thời gian nạp theo nhóm xe tải điện",
+      "cot": [
+        "Cấp độ hạ tầng",
+        "Dòng xe tương thích",
+        "Dung lượng pin",
+        "Thời gian nạp / Yêu cầu điện"
+      ],
+      "hang": [
+        [
+          "Cấp 1: AC 6,6 kW / DC 125A",
+          "Kim Long GK48EV · Fulongma FLMSD22C",
+          "38,6 – 41,86 kWh",
+          "AC qua đêm (~7 giờ) hoặc CCS2 35 phút (20–80%)"
+        ],
+        [
+          "Cấp 2: DC súng kép 400A–600A",
+          "Sany 425 · XCMG EX700S · XCMG XE215EV · XGE136",
+          "400 – 801 kWh",
+          "≤ 50–55 phút (20–80%) · Bắt buộc điện 3 pha & trạm biến áp riêng"
+        ],
+        [
+          "Cấp 3: Đổi pin tự động",
+          "SANY MTB 588 (cả CCS2 & GB/T)",
+          "588 kWh (SANY Mota)",
+          "Khoảng 5 phút/lần thay khối pin đầy cho đội chạy 24/7"
+        ]
+      ],
+      "nguon": "Thông số kỹ thuật các dòng xe tải điện và máy công trình điện phân phối tại VietNhatCorp."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh các nhóm xe điện tương ứng từng cấp độ trạm sạc",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/xe-van-dien-kim-long-gk48ev-1k_39b2ecfc9b1c40bc996774a49e660a10.jpg",
+          "alt": "Xe van điện Kim Long GK48EV hỗ trợ sạc nhanh CCS2 35 phút và sạc chậm AC 6,6 kW qua đêm",
+          "h3": "1. Phân khúc giao hàng nội đô (Cấp 1): tận dụng ngay điện kho bãi",
+          "doan": "Xe van điện Kim Long GK48EV (pin 41,86 kWh) linh hoạt cả sạc chậm AC 6,6 kW qua đêm tại kho hàng lẫn sạc nhanh CCS2 125A giữa ca chỉ 35 phút — không đòi hỏi đầu tư trạm biến áp công suất quá lớn."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/dau-keo-dien-xcmg-ex700s-1k__5__6bef240d610d4190927d047f92cc2828.jpg",
+          "alt": "Đầu kéo điện XCMG EX700S hỗ trợ sạc siêu tốc 600A và sạc chéo cứu hộ V2V giữa các xe",
+          "h3": "2. Phân khúc đầu kéo container (Cấp 2): sạc kép 400–600A & sạc chéo V2V",
+          "doan": "Sạc đồng thời 2 súng công suất cao giúp nạp 20–80% ngay trong thời gian chờ bốc dỡ container dưới 1 giờ. Các dòng như XCMG EX700S còn hỗ trợ truyền điện chéo V2V từ xe khác để cứu hộ khi cạn pin giữa tuyến."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/xe-tai-tu-do-mo-chay-dien-xge136-1k_bd04d07312384a9f80c35df9f99a5e23.jpg",
+          "alt": "Xe tải tự đổ mỏ chạy điện XGE136 dùng pin CATL 704 kWh cho khai trường mỏ",
+          "h3": "3. Khai trường mỏ & đội xe 3 ca: kết hợp điện mặt trời và sạc thấp điểm",
+          "doan": "Các đội xe ben mỏ như XGE136 (pin CATL 704 kWh) hay đầu kéo SANY MTB 588 tối ưu mạnh giá điện đầu vào bằng cách lắp trạm sạc ngay tại bãi mỏ, sạc vào khung giờ thấp điểm ban đêm hoặc đấu nối điện mặt trời áp mái nhà máy."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần tư vấn công suất trạm biến áp, chọn chuẩn súng sạc CCS2/GB/T và báo giá đồng bộ trụ sạc DC theo số lượng xe?",
+      "zalo": "Tư vấn hạ tầng trạm sạc DC"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem các mẫu xe tải điện tương thích và bài phân tích chi phí vận hành",
+      "link": [
+        [
+          "/products/dau-keo-dien-sany-mtb-588",
+          "Sạc kép 600A & đổi pin 5 phút",
+          "Đầu kéo điện SANY MTB 588"
+        ],
+        [
+          "/products/dau-keo-dien-xcmg-ex700s",
+          "Sạc 600A & sạc chéo V2V",
+          "Đầu kéo điện XCMG EX700S"
+        ],
+        [
+          "/products/dau-keo-dien-sany-425",
+          "Sạc kép 400A ≤ 50 phút",
+          "Đầu kéo điện Sany 425 EVJL425CG64"
+        ],
+        [
+          "/products/xe-van-dien-kim-long-gk48ev",
+          "CCS2 35 phút / AC 6,6 kW",
+          "Xe van điện Kim Long GK48EV"
+        ],
+        [
+          "/products/xe-tai-tu-do-mo-chay-dien-xge136",
+          "Pin CATL 704 kWh",
+          "Xe tải tự đổ mỏ chạy điện XGE136"
+        ],
+        [
+          "/products/may-xuc-dao-dien-xcmg-xe215ev",
+          "Máy xúc thuần điện",
+          "Máy xúc đào điện XCMG XE215EV"
+        ],
+        [
+          "/blogs/news/so-sanh-chi-phi-van-hanh-xe-tai-dien-va-xe-dau-diesel",
+          "Tính hoàn vốn",
+          "So sánh chi phí vận hành xe tải điện và xe dầu Diesel"
+        ],
+        [
+          "/collections/xe-tai-dien-viet-nam",
+          "Danh mục chính",
+          "Toàn bộ xe tải điện tại VietNhatCorp"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về trạm sạc và đổi pin xe tải điện",
+      "cau": [
+        [
+          "Có dùng điện sinh hoạt 1 pha để sạc đầu kéo điện được không?",
+          "Không. Đầu kéo điện mang bộ pin 400–801 kWh bắt buộc dùng trụ sạc nhanh DC đấu từ lưới điện 3 pha công suất lớn (thường cần trạm biến áp riêng tại bãi xe)."
+        ],
+        [
+          "Sạc nhanh súng kép 400A–600A có làm nhanh chai pin LFP không?",
+          "Pin LFP thương mại trên đầu kéo điện được tích hợp hệ thống quản lý nhiệt bằng chất lỏng (TMS) và BMS điều tiết dòng sạc, đạt tuổi thọ thiết kế 4.000–4.500 chu kỳ sạc."
+        ],
+        [
+          "Doanh nghiệp có tận dụng điện mặt trời áp mái để sạc xe tải điện được không?",
+          "Có. Kết hợp điện mặt trời áp mái tại nhà máy hoặc kho bãi vào ban ngày cùng khung giờ điện thấp điểm ban đêm giúp kéo giảm đáng kể đơn giá mỗi kWh sạc."
+        ],
+        [
+          "Đầu kéo điện hết pin giữa đường thì xử lý cứu hộ thế nào?",
+          "Các dòng như XCMG EX700S hỗ trợ sạc chéo V2V cho phép xe cùng đội truyền điện trực tiếp sang để di chuyển về trạm sạc gần nhất."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tư vấn đồng bộ đội xe tải điện cùng phương án trụ sạc DC hoặc trạm đổi pin 5 phút tại bãi?",
+      "phu": "Đủ dải xe van, máy công trình, xe ben mỏ đến đầu kéo container · Hỗ trợ khảo sát phương án trạm sạc & vay vốn 70–80% tới 60 tháng",
+      "tags": "trạm sạc và đổi pin xe tải điện | sạc nhanh DC súng kép | đổi pin 5 phút | đầu kéo điện | xe tải điện",
+      "ngay": "30/12/2026"
+    }
+  ]
+}
