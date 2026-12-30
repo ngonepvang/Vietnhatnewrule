@@ -1,6 +1,21 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 08:15 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 5 & 6 — Antigravity)
+- **Yêu cầu:** Chủ web duyệt tiếp tục (`"Tiếp"`).
+- **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
+  1. `/blogs/news/vay-mua-xe` (142 imp) — chuẩn hoá 5 bước vay trả góp 70–80%, bảng so vay ngân hàng vs thuê mua tài chính, bỏ chữ VAT, thêm 3 ảnh thật (1→4 ảnh).
+  2. `/blogs/news/chi-phi-thay-mam-quay-toa-may-xuc` (131 imp) — đưa `"Giá"` lên đầu Title (`50 ký tự`), xoá sạch khối cẩu lạc chủ đề & lịch bơm mỡ 40–50 giờ sai ở cuối bài (xử lý dứt điểm mục chờ trong `cho-xu-ly.md`), đồng bộ chu kỳ 100–150 giờ với bài quy trình, bổ sung 3 ảnh mâm máy xúc (1→4 ảnh).
+  3. `/blogs/news/cach-chon-pto-theo-hop-so` (114 imp) — thêm `"PTO Là Gì?"` vào Title (`47 ký tự`), giữ trọn bảng tra 27 mã hộp số – PTO, gỡ khối chốt lặp đôi, thêm 3 ảnh PTO & bơm thủy lực (1→4 ảnh).
+  4. `/blogs/news/gia-xe-tai-gan-cau-15-tan` (111 imp) — sửa Title Admin cũ chứa `"Mới Nhất 2026 | Top 5 Mẫu Xe Hot Nhất"`, gỡ chữ VAT, tách rõ giá cẩu rời và xe hoàn thiện 6 hãng 3,0–3,5 tỷ, thêm 3 ảnh xe 15 tấn (1→4 ảnh).
+  5. `/blogs/news/kinh-nghiem-chon-xe-tai-gan-cau` (110 imp) — đổi Title chuẩn bỏ `"Chuẩn Nhất Vietnhatcorp"` & `"5 lưu ý"`, gỡ khối chốt lặp đôi, hệ thống 8 bước chọn tải trọng – xe nền, thêm 3 ảnh thật (1→4 ảnh).
+  6. `/blogs/news/bang-gia-xe-tai-gan-cau-hyundai-everdigm` (84 imp) — bỏ năm 2026/2027 thừa, xoá dòng lỗi khuyết tên model ở nhóm 15 tấn, chuẩn hoá link ảnh `https://`, giữ trọn bảng giá 14 cấu hình HLC 5–15 tấn.
+  7. `/blogs/news/cau-kanglim-ks2056t-s-8-tan` (79 imp) — xoá mục lục bị lặp 3 lần liên tiếp và khối chốt lặp đôi, giữ đủ thông số KS2056T-S (8.100 kg @ 2 m, 20,3 m), thêm 3 ảnh thật xe 3–4 chân (1→4 ảnh).
+  8. `/blogs/news/cau-8-tan-7-dot-hyundai-everdigm-hlc-8027` (75 imp) — gỡ đoạn nháp lộ `"Dự án thực tế đang tổng hợp"`, sửa FAQ sai từ `"HLC-8016 5 đốt"` → đúng `"6 đốt (19,8 m còn 630 kg)"`, chuẩn hoá ảnh `https://` + thêm ảnh đối chiếu (3→4 ảnh).
+  9. `/blogs/news/chon-cau-kanglim-theo-tai-trong` (70 imp) — gỡ khối chốt lặp đôi và khối sản phẩm chen giữa bảng, hệ thống bảng 6 mã KS1056–KS5206, 4 kịch bản & 3 bước tự tính tải.
+  10. `/blogs/news/bang-gia-xe-tuoi-nuoc-rua-duong-va-kinh-nghiem-chon` (60 imp) — sửa Title Admin cũ `"2–17 Khối 2026"` thành `"Giá Xe Tưới Nước Rửa Đường 2–21 Khối & Kinh Nghiệm Chọn"`, gỡ chữ VAT & lỗi chính tả, bổ sung 4 ảnh thật (0→4 ảnh).
+- **Kiểm tra live:** **10/10 bài HTTP 200**, **10/10 `<title>` ngoài web khớp 100%** (đã sửa trực tiếp 9/9 ô SEO bị ghi đè trong Haravan Admin), **39/39 ảnh & 90/90 link nội bộ HTTP 200**, `kiem_tra.py repo: ĐẠT`. Tổng lũy kế Blog đã xong: **32/115 bài** (còn 70 bài không mạnh + 13 bài mạnh).
+
 ## 29/12/2026 17:30 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 3 & 4 — Antigravity)
 - **Yêu cầu:** Chủ web duyệt triển khai tiếp Lô Blog 3 & 4 (`"Ok triển luôn đi"`).
 - **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**

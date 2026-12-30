@@ -142,7 +142,6 @@ Cần chủ web xử lý, nhóm mâm quay (28/12):
 - Trang điều khiển từ xa: hãng, mã, tầm sóng, thời lượng pin. Gỡ ảnh cửa xe in số điện thoại công ty khác.
 
 Lượt sau làm sớm:
-- /blogs/news/chi-phi-thay-mam-quay-toa-may-xuc: khối cuối nói về cẩu, lạc chủ đề; chu kỳ bơm mỡ lệch với bài quy trình.
 
 - Xe rác điện 3 khối nâng sau: lòng thùng bài cũ (2.400×1.300×1.200 mm) nhân ra 3,7 m³, không khớp 3 m³, đã bỏ. Cần catalogue.
 - Xe rác điện 400L: thùng rộng 840 mm bằng cả thân xe, kiểm lại số.
@@ -248,3 +247,4 @@ Trang mạnh, đêm 28/12:
 - ĐÃ XONG TITLE SEO LỖI (29/12): Đã cập nhật trực tiếp qua Haravan Admin (`D:b-web-mcp-bridgeb-profile`) cho 5/57 sản phẩm có Title SEO bị cắt cụt/văn mẫu/lỗi chính tả và kiểm tra live khớp 100% ngoài web. 43 trang còn lại đã đạt chuẩn SEO nên giữ nguyên.
 - Lô 10 Blog đầu (29/12): tạm bỏ 3 tên/trích dẫn khách hàng chưa xác nhận từ bài cũ (`anh Tiến tại Thái Bình` trên `xe-chua-chay-dongfeng`, `anh Quang` trên `gia-cau-15-tan-cu`, và trích dẫn `đơn vị PCCC KCN Bình Dương` trên `bang-gia-xe-chua-chay-dongfeng-2-8-khoi`). Khách nào là thật anh báo để đưa lại.
 - Lô Blog 3 & 4 (29/12): đã gỡ chuỗi chờ dữ liệu trên `cau-dongyang-co-tot-khong` và `xe-tai-gan-cau-co-khoan-hyundai-everdigm`; riêng `HLC-8026` khi có catalogue chi tiết (bán kính nâng max, tự trọng cẩu, lưu lượng bơm) anh gửi để bổ sung vào bảng so sánh.
+- Lô Blog 5 & 6 (30/12): đã xử lý dứt điểm lỗi lạc chủ đề cẩu & lệch chu kỳ bơm mỡ trên `/blogs/news/chi-phi-thay-mam-quay-toa-may-xuc`, sửa FAQ `HLC-8016` đúng 6 đốt (19,8 m) trên `cau-8-tan-7-dot-hyundai-everdigm-hlc-8027`, và thay thế 9/9 Title SEO cũ bị ghi đè trong Admin.

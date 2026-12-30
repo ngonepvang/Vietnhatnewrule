@@ -1,0 +1,363 @@
+{
+  "url": "/blogs/news/cach-chon-pto-theo-hop-so",
+  "type": "article",
+  "id": "1003061769",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/collections/phu-tung-phu-kien",
+      "Phụ tùng & Phụ kiện"
+    ],
+    "PTO là gì & cách chọn theo hộp số"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/b__tr_ch_c_ng_su_t_pto_cho_xe_t_i_isuzu__6__9fa0df5b060346ecbe0532756a9c20cc.jpg",
+        "alt": "Bộ trích công suất PTO (con cóc trích lực) lắp trên hộp số xe tải chuyên dùng"
+      },
+      "cau": "PTO (bộ trích công suất) lắp ăn khớp trực tiếp vào cửa hộp số — cùng tên xe Chenglong H5 nhưng khác mã hộp số FAST đã dùng 3 mã PTO khác hẳn nhau",
+      "so": [
+        [
+          "PTO",
+          "",
+          "Power Take-Off: trích lực động cơ quay bơm thủy lực"
+        ],
+        [
+          "27",
+          "mã hộp số",
+          "Bảng tra nhanh Dongfeng, Chenglong, Hyundai, JAC, Howo, Isuzu"
+        ],
+        [
+          "2",
+          "kiểu đóng",
+          "Điều khiển khí nén hoặc chân không tùy hệ xe"
+        ],
+        [
+          "1",
+          "ảnh tem",
+          "Chụp tem hộp số hoặc số VIN là tra trúng mã ngay"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>PTO là gì?</strong> PTO là viết tắt của <em>Power Take-Off</em> — trong nghề gọi là <strong>bộ trích công suất</strong> hay <strong>con cóc trích lực</strong>. Đây là cụm hộp bánh răng gắn trực tiếp lên cửa chờ của hộp số xe tải để trích cơ năng từ động cơ, truyền mô-men quay sang bơm thủy lực phục vụ toàn bộ hệ chuyên dùng như xe tải gắn cẩu, xe ben, xe bồn chở xăng dầu, xe ép rác, xe hút chất thải, xe cứu hộ sàn trượt và xe nâng người.",
+        "Quy tắc quan trọng nhất khi mua thay thế là <strong>chọn PTO theo mã hộp số, tuyệt đối không chọn chỉ theo tên xe</strong>. Điểm bắt mặt bích, số răng ăn khớp và hướng quay được thiết kế riêng cho từng dòng hộp số; ngay cùng một dòng Chenglong H5, bản H5-240 dùng hộp số <code>FAST 8JS85TC</code> (lắp <code>HWP-F34/31TQ</code>), bản H5-270 dùng <code>FAST 9JS119TA</code> (lắp <code>HWP-F15/65TQ</code>), còn bản H5-350 dùng <code>FAST 10JSD140T</code> (lắp <code>HWP-F15/70TQ-09D</code>)."
+      ],
+      "ten_hop": "Trước khi hỏi giá PTO, chuẩn bị sẵn một trong các thông tin sau",
+      "hop": [
+        "Ảnh chụp rõ tem mã hộp số dán ngay trên vỏ hộp số (nhanh và chính xác nhất)",
+        "Số khung (VIN) hoặc sổ đăng kiểm ghi rõ model xe nền, năm sản xuất",
+        "Kiểu đóng ngắt hiện có trên xe (khí nén hay chân không) và loại bơm thủy lực đang ghép cùng"
+      ],
+      "ten_khong": "Tránh đặt PTO theo cảm tính trong hai trường hợp",
+      "khong": [
+        "Chỉ báo tên dòng xe chung chung (ví dụ “xe Chenglong H5”, “xe JAC N900”) mà bỏ qua mã hộp số — cùng JAC N900E5 có cả hộp số C6J76T lẫn 6DS60T-D dùng 2 mã PTO khác nhau",
+        "Quên đối chiếu kiểu răng thẳng hay răng nghiêng (ví dụ JAC N900E5 dùng HWP-F36/63TQ răng thẳng, còn JAC N750E5 dùng HWP-F36/63TQ-X răng nghiêng)"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng tra cứu nhanh mã PTO theo hãng xe và mã hộp số phổ biến",
+      "doan": "Bảng dưới đây tổng hợp 27 tổ hợp xe tải – hộp số – mã PTO tham khảo gặp nhiều nhất tại xưởng lắp dựng xe chuyên dùng ở Việt Nam:",
+      "ten": "Bảng tra cứu PTO theo dòng xe và mã hộp số (tham khảo nhanh)",
+      "cot": [
+        "Hãng / Dòng xe",
+        "Model xe",
+        "Mã hộp số",
+        "Mã PTO tương ứng",
+        "Kiểu điều khiển"
+      ],
+      "hang": [
+        [
+          "Hyundai",
+          "HD320",
+          "DYMOS H160S6",
+          "HWP-C10/28TQ",
+          "Khí nén"
+        ],
+        [
+          "Hyundai",
+          "W11S",
+          "5L502 11R / FK1085",
+          "HWP-C31/34TV",
+          "Chân không"
+        ],
+        [
+          "Dongfeng / Chenglong",
+          "Hải Âu H5-240",
+          "FAST 8JS85TC",
+          "HWP-F34/31TQ",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng / Chenglong",
+          "Hải Âu M3-200",
+          "FAST 8JS85TC",
+          "HWP-F34/31TQ",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng / Chenglong",
+          "Hải Âu M3-170",
+          "FAST 8JS75TC",
+          "HWP-F34/31TQ",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng",
+          "Hoàng Huy 340 KL",
+          "FAST 8JS85TC",
+          "HWP-F34/31TQ",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng",
+          "Hoàng Huy KR",
+          "FAST 8JS85TM",
+          "HWP-F34/31TQ",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng",
+          "Hoàng Huy VR 180",
+          "8JS85TE-C",
+          "HWP-F34/31TQ",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng",
+          "Captain C",
+          "FAST EATON 8JS75TC",
+          "HWP-F34/31TQ",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng / Chenglong",
+          "Hải Âu H5-270",
+          "FAST 9JS119TA",
+          "HWP-F15/65TQ",
+          "Khí nén"
+        ],
+        [
+          "JAC",
+          "A5-260",
+          "9JS119TA",
+          "HWP-F15/65TQ",
+          "Khí nén"
+        ],
+        [
+          "UD Trucks",
+          "F9R11T",
+          "FAST 9JS119T-B",
+          "HWP-F15/65TQ",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng / Chenglong",
+          "Hải Âu H5-350",
+          "FAST 10JSD140T",
+          "HWP-F15/70TQ-09D",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng / Chenglong",
+          "Hải Âu H7-330",
+          "9JSD135T-B",
+          "HWP-F15/70TQ-09D",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng",
+          "Hoàng Huy KL 340",
+          "FAST 9JSD150T-B",
+          "HWP-F15/70TQ-09D",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng",
+          "Hoàng Huy 315 VL",
+          "9JSD135T-B",
+          "HWP-F15/70TQ-09D",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng",
+          "D3V (Changxing)",
+          "FAST 10JSD160T",
+          "HWP-F15/70TQ-2",
+          "Khí nén"
+        ],
+        [
+          "JAC",
+          "N900E5",
+          "C6J76T",
+          "HWP-F32/42TQ",
+          "Khí nén"
+        ],
+        [
+          "Thaco",
+          "Linker T2-12",
+          "FAST EATON C6J55T",
+          "HWP-F36/42TQ",
+          "Khí nén"
+        ],
+        [
+          "JAC",
+          "N900E5",
+          "6DS60T-D",
+          "HWP-F36/63TQ (răng thẳng)",
+          "Theo cấu hình chuẩn"
+        ],
+        [
+          "JAC",
+          "N750E5",
+          "FAST 6DSX60T",
+          "HWP-F36/63TQ-X (răng nghiêng)",
+          "Khí nén"
+        ],
+        [
+          "Isuzu",
+          "NQR550",
+          "MYY6S",
+          "HWP-G32/64TQ",
+          "Khí nén"
+        ],
+        [
+          "Sinotruk",
+          "T7H 440",
+          "HW25712XSTL",
+          "HWP-HW70-TQ",
+          "Khí nén"
+        ],
+        [
+          "Sinotruk / Howo",
+          "Howo Vimid",
+          "HW16709XSTL",
+          "HWP-HW70-TQ",
+          "Khí nén"
+        ],
+        [
+          "Dongfeng / Chenglong",
+          "Hải Âu L3",
+          "WLY 6TS55-451-80",
+          "HWP-W25/67TQ",
+          "Khí nén"
+        ],
+        [
+          "Sinotruk",
+          "MAX 280",
+          "HW11708STCL",
+          "AZ970029000044 (truyền động)",
+          "Khí nén"
+        ],
+        [
+          "Thaco",
+          "Linker",
+          "ZHUZHOU 6TR45",
+          "HWP-ZC33/62TV",
+          "Chân không"
+        ]
+      ],
+      "nguon": "Bảng tra cứu kỹ thuật tham khảo tại VietNhatCorp. Một số lô sản xuất có thể thay đổi mã hộp số theo năm — luôn đối chiếu ảnh tem hộp số thực tế trên xe trước khi chốt đơn."
+    },
+    {
+      "loai": "anh",
+      "h2": "Các nhóm bộ trích công suất PTO và bơm thủy lực đồng bộ tại VietNhatCorp",
+      "doan": "Bên cạnh việc tra trúng mã hộp số, chọn đồng bộ mặt bích đầu ra của PTO với chiều quay và lưu lượng của bơm thủy lực giúp hệ thống chuyên dùng chạy êm và không bị kêu bánh răng:",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/files/200000335365/file/bo-trich-cong-suat-hinh-2.jpg",
+          "alt": "Bộ trích công suất PTO dùng cho hộp số FAST, DYMOS, HW trên xe Dongfeng, Chenglong, Howo",
+          "h3": "PTO cho xe tải trung – nặng (Dongfeng, Chenglong, Hyundai, Howo, JAC)",
+          "doan": "Đáp ứng đủ các dòng hộp số FAST 8/9/10 cấp, DYMOS, HW, WLY với cả hai cơ cấu điều khiển khí nén và chân không."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/coc-trich-luc-pto_b3336cff9f374a94b84a5520c150984d.png",
+          "alt": "Bộ trích công suất PTO chính hãng lắp cho hộp số xe tải Hino và Isuzu",
+          "h3": "PTO chuyên biệt cho xe tải Nhật (Isuzu MYY / Hino)",
+          "doan": "Cung cấp đúng chủng loại PTO đóng ngắt điện/khí nén lắp chuẩn hộp số Isuzu (như MYY6S) và các đời hộp số Hino, tránh phải chế cháo mặt bích."
+        },
+        {
+          "src": "https://product.hstatic.net/200000335365/product/bom_thuy_luc_cho_xe_tai_gan_cau__4__3751655957b740488d78cd638d949baa.jpg",
+          "alt": "Bơm thủy lực lắp trực tiếp với bộ trích công suất PTO trên xe tải gắn cẩu",
+          "h3": "Phối ghép đồng bộ PTO với bơm thủy lực xe cẩu & xe chuyên dùng",
+          "doan": "Khi lắp mới hoặc thay thế, kỹ thuật viên kiểm tra luôn hướng quay trục ra (trái/phải), tỷ số truyền và lưu lượng bơm để cần cẩu hoặc hệ ben đạt đúng áp suất thiết kế."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Không tìm thấy mã xe của anh chị trong bảng trên? Chụp ảnh tem hộp số hoặc gửi số VIN qua Zalo — kỹ thuật tra đúng mã PTO miễn phí trong vài phút.",
+      "zalo": "Gửi ảnh tem hộp số tra mã PTO"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem các mẫu PTO và phụ tùng thủy lực liên quan tại VietNhatCorp",
+      "link": [
+        [
+          "/collections/phu-tung-phu-kien",
+          "Danh mục chính",
+          "Toàn bộ phụ tùng & phụ kiện xe chuyên dùng"
+        ],
+        [
+          "/products/bo-trich-cong-suat",
+          "Đa dòng hộp số",
+          "Bộ trích công suất (PTO) cho xe tải chuyên dùng"
+        ],
+        [
+          "/products/bo-trich-cong-suat-pto-hyva-isuzu",
+          "Xe tải Isuzu",
+          "Bộ trích công suất PTO Hyva cho xe tải Isuzu"
+        ],
+        [
+          "/products/trich-cong-suat-hino",
+          "Xe tải Hino",
+          "Bộ trích công suất PTO cho xe tải Hino"
+        ],
+        [
+          "/products/bom-thuy-luc-cho-xe-tai-cau-gan-cau",
+          "Ghép đồng bộ",
+          "Bơm thủy lực cho xe tải gắn cẩu"
+        ],
+        [
+          "/pages/xe-tai-gan-cau",
+          "Cẩm nang ứng dụng",
+          "Xe tải gắn cẩu là gì? Phân loại & cấu tạo"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về PTO và cách chọn đúng mã theo hộp số",
+      "cau": [
+        [
+          "Tại sao không thể đặt mua PTO chỉ dựa vào tên dòng xe tải?",
+          "Vì PTO lắp ăn khớp trực tiếp vào cửa hộp số, mà cùng một dòng xe (như Chenglong H5 hay JAC N900) nhà máy lắp nhiều mã hộp số khác nhau theo đời và công suất. Đặt theo tên xe rất dễ nhầm mặt bích hoặc sai số răng."
+        ],
+        [
+          "Làm sao biết chính xác xe của mình đang lắp hộp số mã gì?",
+          "Kiểm tra tem nhôm/tem mã dán trực tiếp trên thân vỏ hộp số, tra hồ sơ đăng kiểm hoặc gửi số khung (VIN) cho đội kỹ thuật VietNhatCorp tra giúp trước khi báo giá."
+        ],
+        [
+          "PTO điều khiển khí nén và điều khiển chân không khác nhau điểm nào?",
+          "Khác ở cơ cấu đóng/ngắt ăn khớp bánh răng truyền động. Chọn loại nào phụ thuộc hoàn toàn vào hệ thống nguồn hơi/chân không sẵn có trên xe tải nền và thiết bị chuyên dùng lắp phía sau."
+        ],
+        [
+          "Xe không có tên trong bảng 27 dòng trên thì có tra và đặt hàng được không?",
+          "Được. Bảng trên chỉ tóm tắt 27 cấu hình phổ biến nhất; chỉ cần gửi ảnh tem hộp số hoặc số VIN qua Zalo 0918 666 480, kỹ thuật viên sẽ tra đúng mã PTO, kiểu đầu ra và tương thích bơm thủy lực."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tra cứu chính xác mã bộ trích công suất PTO và bơm thủy lực đồng bộ cho xe chuyên dùng?",
+      "phu": "Gửi ảnh tem hộp số hoặc số VIN qua Zalo 0918 666 480 — tư vấn miễn phí đúng mã hộp số, kiểu điều khiển và giao hàng toàn quốc.",
+      "ngay": "30/12/2026",
+      "tags": "PTO là gì | cách chọn PTO theo hộp số | bảng tra cứu PTO | bộ trích công suất xe tải | con cóc trích lực | PTO Dongfeng Chenglong Isuzu Hino | VietNhatCorp"
+    }
+  ]
+}
