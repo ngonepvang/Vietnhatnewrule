@@ -1,0 +1,215 @@
+{
+  "url": "/blogs/news/cau-dongyang-tam-trung-ss1416-ss1926",
+  "type": "article",
+  "id": "1003236053",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/pages/cau-dongyang",
+      "Cẩu Dongyang"
+    ],
+    "Cẩu Dongyang SS1416 & SS1926"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/dongfeng_hg_gan_cau_ss1926__5__0327d5362cb04345b9639e612365a52c.jpg",
+        "alt": "So sánh cẩu tự hành tầm trung Dongyang SS1416 (6–7 tấn) và Dongyang SS1926 (7–7,4 tấn)"
+      },
+      "cau": "Cùng 6 đốt lục giác và khẩu độ chân chống 5,7 m / 4,4 m nhưng Dongyang SS1926 mạnh hơn 5 tấn·m mô-men và vươn xa hơn SS1416 đúng 4,3 m (19,8 m so với 15,5 m)",
+      "so": [
+        [
+          "14 vs 19",
+          "tấn·m",
+          "Mô-men nâng SS1416 vs SS1926 (VIPEC – DY)"
+        ],
+        [
+          "15,5 vs 19,8",
+          "m",
+          "Tầm với tối đa (SS1416 còn 600 kg · SS1926 còn 400 kg)"
+        ],
+        [
+          "17,3 vs 22,7",
+          "m",
+          "Chiều cao làm việc tối đa của hai model 6 đốt"
+        ],
+        [
+          "1,95 – 2,30",
+          "tỷ",
+          "Giá tham khảo Dongfeng 6×4 SS1926 & Hino SS1416"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Cẩu Dongyang SS1416 và SS1926</strong> là cặp đôi cẩu tự hành tầm trung 6 đốt lục giác của Dongyang (Hàn Quốc) rất dễ bị nhầm là ngang cấp tải vì cùng ghi quanh nhóm 6–7 tấn và dùng chung khẩu độ chân chống trước 5,7 m / chân sau 4,4 m. Thực tế, theo <strong>Catalog chính hãng VIPEC – DY</strong>, hai model này phục vụ hai tầm với chênh nhau tới <strong>4,3 mét</strong>.",
+        "<strong>Dongyang SS1416</strong> đạt mô-men <strong>14.000 kg·m</strong> (7.000 kg @ 2,0 m, tầm với 15,5 m, cao 17,3 m) gọn nhẹ cho việc dưới 15 m, trong khi <strong>Dongyang SS1926</strong> dùng kết cấu khung mô-men <strong>19.000 kg·m</strong> (7.400 kg @ 2,0 m, tầm với 19,8 m, cao 22,7 m) gần sát dòng 8 tấn SS2036. Xem toàn bộ dải 6–15 tấn cùng hãng tại <a href=\"/pages/cau-dongyang\" style=\"color:#1a3c6e;font-weight:bold;\">cẩm nang cẩu Dongyang</a>."
+      ],
+      "ten_hop": "Chọn nhanh đúng 1 trong 2 model Dongyang tầm trung",
+      "hop": [
+        "Chọn Dongyang SS1416 (14 tấn·m · 15,5 m): công việc cẩu vật liệu, cây xanh, máy móc trong phạm vi 15 m, muốn ghép lên xe Nhật bền bỉ như Hino FL8JT7A (giá tham khảo ~2,30 tỷ)",
+        "Chọn Dongyang SS1926 (19 tấn·m · 19,8 m): cần vươn xa gần 20 m và cao 22,7 m gần bằng cẩu 8 tấn nhưng muốn chân chống trước gọn hơn (5,7 m vs 6,1 m của SS2036) và vốn gọn (~1,95 tỷ trên Dongfeng 6×4)"
+      ],
+      "ten_khong": "Điểm cần kiểm trước khi chốt SS1926 hay lên hẳn SS2036 (8 tấn)",
+      "khong": [
+        "Dù SS1926 có cùng bán kính 19,8 m với SS2036, sức nâng sát trụ của SS1926 là 7.400 kg @ 2,0 m thay vì 8.000 kg @ 2,0 m của dòng 8 tấn",
+        "Nếu cần tầm với trên 20–22,6 m để dựng kèo mái nhà xưởng cao tầng, nên chuyển hẳn sang dòng 7 đốt Dongyang SS2037 thay vì ép đầu cần SS1926"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng đối chiếu thông số và biểu đồ tải Dongyang SS1416 vs SS1926",
+      "doan": "Toàn bộ thông số trích trực tiếp từ Catalog chính hãng VIPEC – DY để chủ xe đối chiếu sức nâng theo từng mốc bán kính:",
+      "ten": "So sánh thông số kỹ thuật Dongyang SS1416 và Dongyang SS1926 (VIPEC – DY)",
+      "cot": [
+        "Chỉ tiêu kỹ thuật",
+        "Dongyang SS1416 (6 đốt)",
+        "Dongyang SS1926 (6 đốt)"
+      ],
+      "hang": [
+        [
+          "Sức nâng lớn nhất",
+          "7.000 kg @ 2,0 m",
+          "7.400 kg @ 2,0 m"
+        ],
+        [
+          "Mô-men nâng tối đa",
+          "14.000 kg·m (14 tấn·m)",
+          "19.000 kg·m (19 tấn·m)"
+        ],
+        [
+          "Bán kính làm việc tối đa",
+          "15,5 m (còn 600 kg)",
+          "19,8 m (còn 400 kg)"
+        ],
+        [
+          "Chiều cao làm việc tối đa",
+          "17,3 m",
+          "22,7 m"
+        ],
+        [
+          "Biểu đồ tải các mốc bán kính",
+          "7.000/2m · 3.800/4,5m · 2.100/5,9m · 1.250/8,3m · 950/10,7m · 750/13,1m · 600/15,5m",
+          "7.400/2m · 3.900/4,7m · 2.100/7,7m · 1.250/10,7m · 850/13,7m · 600/16,8m · 400/19,8m"
+        ],
+        [
+          "Thủy lực & Cáp tời",
+          "65,5 L/p · 210 kgf/cm² · 90 L · Ø10×90 m",
+          "78 L/p · 210 kgf/cm² · 120 L · Ø10×100 m"
+        ],
+        [
+          "Khẩu độ chân chống trước / sau",
+          "5,7 m / 4,4 m",
+          "5,7 m / 4,4 m"
+        ],
+        [
+          "Giá tham khảo xe hoàn thiện",
+          "Hino FL8JT7A + SS1416: ~2,30 tỷ đồng",
+          "Dongfeng 6×4 + SS1926: ~1,95 tỷ đồng"
+        ]
+      ],
+      "nguon": "Catalog chính hãng VIPEC – DY và hồ sơ cấu hình xe tại VietNhatCorp."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế xe nền ghép Dongyang SS1416 và SS1926",
+      "muc": [
+        {
+          "src": "https://product.hstatic.net/200000335365/product/hino-fljt7a-ss1416_d4ab87661bb340e9a00b6c839bcb13da.jpg",
+          "alt": "Xe tải 3 chân Hino FL8JT7A gắn cẩu Dongyang SS1416 6–7 tấn 6 đốt",
+          "h3": "Hino FL8JT7A gắn Dongyang SS1416: gọn cần 15,5 m, bền bỉ xe Nhật",
+          "doan": "Ở cự ly 10,7 m SS1416 nâng 950 kg và ở đầu cần 15,5 m còn 600 kg. Đặt trên nền Hino FL8JT7A, bộ xe giữ giá trị thanh khoản tốt và vận hành ổn định cho các đội vật liệu, thiết bị điện lực trong bán kính dưới 15 m."
+        },
+        {
+          "src": "https://product.hstatic.net/200000335365/product/fljt7a-ss1416_879119340e3345cf86e3714d8535f0a4.jpg",
+          "alt": "Góc hông xe Hino gắn cẩu tự hành Dongyang SS1416 thùng lửng tại bãi",
+          "h3": "Lợi thế lưu lượng bơm 78 L/p và tầm vươn 19,8 m của SS1926",
+          "doan": "Ở cùng mốc bán kính 10,7 m, SS1926 nâng tới 1.250 kg (so với 950 kg của SS1416) và tiếp tục vươn tới 16,8 m (600 kg) và 19,8 m (400 kg). Lưu lượng bơm 78 L/p cùng thùng dầu 120 L giúp thao tác liên tục mượt hơn."
+        },
+        {
+          "src": "https://product.hstatic.net/200000335365/product/chenglong_lz1310_gan_dy_ss2725lb_12_tan__1__c249073e0b43472b9b7c4b4ce7907db9.jpg",
+          "alt": "Hệ sinh thái xe tải gắn cẩu Dongyang Hàn Quốc từ 6 tấn đến 15 tấn tại VietNhatCorp",
+          "h3": "Nâng cấp liền mạch lên SS2036/2037 (8 tấn) hoặc SS2725LB (12 tấn)",
+          "doan": "Nếu bài toán công trình vượt tầm với 19,8 m hoặc kiện hàng thường nặng trên 7,5 tấn, dải Dongyang có sẵn bước chuyển mượt sang SS2037 (7 đốt · 22,6 m) và SS2725LB (12 tấn)."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần đối chiếu trực tiếp bảng tải VIPEC – DY và báo giá lăn bánh Hino FL8JT7A SS1416 so với Dongfeng 6×4 SS1926?",
+      "zalo": "Nhận báo giá Dongyang qua Zalo"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem chi tiết cấu hình sản phẩm và bài viết cụm Dongyang",
+      "link": [
+        [
+          "/products/hino-fl8jt7a-cau-dongyang-ss1416-6-tan",
+          "~2,30 tỷ · tầm 15,5 m",
+          "Hino FL8JT7A gắn cẩu Dongyang SS1416 6 tấn"
+        ],
+        [
+          "/products/dongfeng-6x4-cau-dongyang-ss1926-7-tan",
+          "~1,95 tỷ · tầm 19,8 m",
+          "Dongfeng 6×4 gắn cẩu Dongyang SS1926 7 tấn"
+        ],
+        [
+          "/pages/cau-dongyang",
+          "Cẩm nang Dongyang",
+          "Tổng quan xe tải gắn cẩu Dongyang (6–15 tấn)"
+        ],
+        [
+          "/collections/dongyang",
+          "Xem danh mục",
+          "Toàn bộ danh mục xe tải gắn cẩu Dongyang"
+        ],
+        [
+          "/blogs/news/cau-dongyang-ss2036-va-ss2037-8-tan",
+          "So lên dòng 8 tấn",
+          "Cẩu Dongyang SS2036 (6 đốt) và SS2037 (7 đốt) 8 tấn"
+        ],
+        [
+          "/blogs/news/bang-gia-xe-cau-dongyang-2026",
+          "Bảng giá Dongyang",
+          "Bảng giá xe tải gắn cẩu Dongyang theo phân khúc"
+        ],
+        [
+          "/collections/xe-tai-gan-cau-7-8-tan",
+          "Lọc nhóm 7–8 tấn",
+          "Danh mục xe tải gắn cẩu 7–8 tấn đa hãng"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về Dongyang SS1416 và SS1926",
+      "cau": [
+        [
+          "Vì sao SS1416 và SS1926 cùng có 6 đốt cần nhưng tầm vươn chênh nhau tới 4,3 m?",
+          "SS1416 thuộc khung mô-men 14.000 kg·m dùng các đốt cần ngắn cho bán kính 15,5 m; còn SS1926 dùng khung kết cấu mô-men lớn 19.000 kg·m (ngang tầm cẩu 8 tấn) với thùng dầu 120 lít và bơm 78 L/p nên vươn xa tới 19,8 m."
+        ],
+        [
+          "Dongyang SS1926 khác gì so với dòng 8 tấn SS2036?",
+          "Cả hai cùng đạt bán kính 19,8 m và chiều cao 22,7 m, nhưng SS1926 đạt 7.400 kg @ 2,0 m và khẩu độ chân trước gọn hơn (5,7 m so với 6,1 m của SS2036)."
+        ],
+        [
+          "Nên chọn Hino FL8JT7A gắn SS1416 hay Dongfeng 6×4 gắn SS1926?",
+          "Chọn Hino FL8JT7A SS1416 (~2,30 tỷ) khi ưu tiên độ bền xe nền Nhật Bản và làm việc chủ yếu dưới 15 m. Chọn Dongfeng 6×4 SS1926 (~1,95 tỷ) khi cần vươn xa gần 20 m mà vẫn giữ mức đầu tư dưới 2 tỷ."
+        ],
+        [
+          "Hai mẫu xe này có hỗ trợ vay trả góp 70–80% không?",
+          "Có. Toàn bộ xe tải gắn cẩu Dongyang tại VietNhatCorp đều hỗ trợ vay ngân hàng hoặc thuê mua tài chính 70–80% tới 60 tháng và hoàn thiện đăng kiểm trọn gói."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần nhận bảng tải gốc VIPEC – DY và dự toán lăn bánh xe gắn cẩu Dongyang SS1416 / SS1926?",
+      "phu": "Cẩu Dongyang nhập khẩu Hàn Quốc đủ CO/CQ · Hỗ trợ vay 70–80% tới 60 tháng · Đăng ký – đăng kiểm và giao xe toàn quốc",
+      "tags": "cẩu Dongyang SS1416 | cẩu Dongyang SS1926 | cẩu Dongyang tầm trung 7 tấn | Dongfeng gắn SS1926",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

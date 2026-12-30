@@ -1,0 +1,220 @@
+{
+  "url": "/blogs/news/bua-dong-coc-thuy-luc-dien-gio-ngoai-khoi-starke",
+  "type": "article",
+  "id": "1003248317",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/pages/bua-dong-coc-starke",
+      "Búa đóng cọc STARKE"
+    ],
+    "Búa đóng cọc điện gió ngoài khơi & gần bờ"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/cong-truong-bien-sa-lan-coc-ong-thep_3b2eaae43d784d44a92805f676fe9dd1.jpg",
+        "alt": "Sà lan cẩu biển triển khai búa đóng cọc thủy lực cho cọc ống thép đường kính lớn ngoài khơi"
+      },
+      "cau": "Thi công móng điện gió gần bờ & ngoài khơi cần kết hợp hai nhịp: búa rung kép Tandem (6.400–8.230 kN) xuyên nhanh tầng bùn mềm, rồi chốt cao độ bằng búa thủy lực STARKE HHP20–HHD1000 (300–1.040 kN·m)",
+      "so": [
+        [
+          "300 – 1.040",
+          "kN·m",
+          "Dải năng lượng đập STARKE HHP20 đến HHD1000 (1 kN·m = 1 kJ)"
+        ],
+        [
+          "20 – 65",
+          "tấn",
+          "Khối lượng quả đập (búa HHD1000 tổng 109 tấn · P1400 1.048 kW)"
+        ],
+        [
+          "D800 – 3.500",
+          "mm",
+          "Đường kính cọc PHC & ống thép cho móng HRPC, Jacket, cầu biển"
+        ],
+        [
+          "6.400 – 8.230",
+          "kN",
+          "Lực ly tâm búa rung kép Tandem 2×SV400 & 2×SV600"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Búa đóng cọc điện gió ngoài khơi</strong> và gần bờ (offshore / nearshore wind) phải giải quyết đồng thời ba bài toán: năng lượng đập lớn từ 300 đến trên 1.000 kJ, điều chỉnh được lực nhát đập khi cọc đi qua tầng bùn sét yếu (tránh vỡ đầu cọc PHC hoặc móp thành ống thép) và vận hành tin cậy trên sà lan đóng cọc hoặc tàu tự nâng ngoài biển.",
+        "Tại Việt Nam — đặc biệt dải ven biển và bãi bồi Đồng bằng sông Cửu Long (Bạc Liêu, Cà Mau, Trà Vinh, Bến Tre) với kết cấu móng đài cao đa cọc (HRPC) và móng chân đế Jacket — tổ hợp búa thủy lực <strong>STARKE HHP20–HHD1000</strong> phối hợp búa rung kép <strong>Tandem 2×SV400 / 2×SV600</strong> giúp rút ngắn đáng kể thời gian thuê tàu biển. Tham khảo toàn bộ 7 dòng thiết bị nền móng tại <a href=\"/pages/bua-dong-coc-starke\" style=\"color:#1a3c6e;font-weight:bold;\">búa đóng cọc STARKE là gì</a> và danh mục <a href=\"/collections/bua-dong-coc-thuy-luc\" style=\"color:#1a3c6e;font-weight:bold;\">búa đóng cọc thủy lực STARKE</a>."
+      ],
+      "ten_hop": "Cấu hình STARKE theo 3 nhóm móng công trình biển & điện gió",
+      "hop": [
+        "Móng đài cao đa cọc (HRPC) & Jacket gần bờ (PHC D800–D1.000 hoặc pin-pile thép D1.200–D2.500 mm): dùng STARKE HHP20 – HHP50 (300–750 kN·m)",
+        "Cọc ống thép siêu lớn ngoài khơi & cầu vượt biển (D2.000–D3.500 mm dài 50–70 m): dùng STARKE HHD1000 (1.040 kN·m, quả đập 65 tấn) với trạm nguồn đôi P1400 (CAT-C18×2, 1.048 kW)",
+        "Hạ nhanh đoạn cọc qua 15–25 m tầng bùn sét mặt: kẹp hạ ban đầu bằng Tandem 2×SV400 (6.400 kN) hoặc 2×SV600 (8.230 kN) trước khi đưa búa xung kích thủy lực vào đóng chốt"
+      ],
+      "ten_khong": "Hai giới hạn kỹ thuật bắt buộc lưu ý khi lập biện pháp thi công biển",
+      "khong": [
+        "Mức năng lượng lớn nhất hiện nay của STARKE là HHD1000 (1.040 kN·m), phù hợp pin-pile Jacket, HRPC và ống thép tới ~3.500 mm; với Monopile XXL nước sâu 40–60 m đường kính 7–10 m đòi búa 2.500–4.000 kJ trở lên cần tính lại bài toán driveability",
+        "Tính đủ sức nâng sà lan/cẩu biển: riêng xác búa HHP50 đã nặng 74,6 tấn và HHD1000 nặng 109 tấn (chưa tính mũ chụp cọc), đòi hỏi cẩu biển hoặc sà lan từ 250–500+ tấn tùy bán kính"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng phân dải búa đóng cọc thủy lực & búa rung kép STARKE cho công trình biển",
+      "doan": "Tổng hợp thông số từ STARKE Product Manual 2026 (quy đổi 1 kN·m = 1 kJ) cho các hạng mục điện gió gần bờ, cầu vượt biển và cảng nước sâu:",
+      "ten": "Phân dải thiết bị STARKE HHP20 – HHD1000 & Tandem SV cho đóng cọc biển",
+      "cot": [
+        "Model STARKE",
+        "Năng lượng / Lực ly tâm",
+        "Quả đập / Xác búa",
+        "Trạm nguồn đồng bộ",
+        "Ứng dụng mục tiêu trên biển"
+      ],
+      "hang": [
+        [
+          "HHP20 – HHP30",
+          "300 – 450 kN·m (kJ)",
+          "Quả đập 20 – 30 tấn",
+          "P550 / P600 / AP800",
+          "Cọc PHC D800–D1.000, ống thép D1.000–D1.500 (HRPC gần bờ)"
+        ],
+        [
+          "HHP35 – HHP40",
+          "525 – 600 kN·m (kJ)",
+          "Quả đập 35 – 40 tấn",
+          "P600 / AP800 / P1200",
+          "Cọc pin-pile Jacket D1.500–D2.200 mm, cảng nước sâu"
+        ],
+        [
+          "HHP50",
+          "750 kN·m (kJ)",
+          "Quả đập 50T · Búa 74,6T",
+          "P1200 (894 kW · 2 máy)",
+          "Cọc thép đường kính lớn ngoài khơi, cầu vượt biển"
+        ],
+        [
+          "HHD1000",
+          "1.040 kN·m (kJ)",
+          "Quả đập 65T · Búa 109T",
+          "P1400 (1.048 kW · 2 máy)",
+          "Cọc ống thép D2.500–D3.500 mm+ dài 50–70 m"
+        ],
+        [
+          "Tandem 2×SV400 / 2×SV600",
+          "6.400 – 8.230 kN lực rung",
+          "Xác búa 37,3 – 44 tấn",
+          "AP1200 × 2",
+          "Hạ nhanh cọc ống thép qua tầng bùn mặt trước khi đóng chốt"
+        ]
+      ],
+      "nguon": "STARKE Product Manual 2026 & hồ sơ công trình biển của hãng."
+    },
+    {
+      "loai": "anh",
+      "h2": "Quy trình kết hợp Tandem + HHP và công trình biển kiểm chứng STARKE",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/thi-cong-coc-ngoai-khoi-man-bot-khi_e6b42c8b93f1499ba1ed6ee2761ffcdb.jpg",
+          "alt": "Thi công đóng cọc móng điện gió ngoài khơi bằng búa thủy lực kết hợp màn bọt khí giảm ồn",
+          "h3": "1. Điều chỉnh từng nhát đập qua tầng bùn yếu và giảm ồn hàng hải",
+          "doan": "Địa chất ven biển ĐBSCL gồm lớp bùn sét Holocene mềm nằm trên lớp cát chặt. Búa thủy lực STARKE cho phép hạ nhẹ nhát đầu khi cọc đi qua tầng bùn rồi tăng dần lực đập tới 450–1.040 kN·m khi chạm tầng chịu lực, không xả khói dầu như búa diesel và dễ phối hợp màn bọt khí (bubble curtain) bảo vệ sinh thái biển."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-tandem-2xsv400-kep-coc-1524mm_a71142733e274903aa69685e384ab9c5.jpg",
+          "alt": "Tổ hợp búa rung kép STARKE Tandem 2xSV400 kẹp hạ nhanh cọc ống thép D1.524 mm trên biển",
+          "h3": "2. Bước 1 dùng Tandem 2×SV400 hạ nhanh qua tầng bùn mặt",
+          "doan": "Kẹp ống thép đường kính 1.500–3.500 mm qua khung dẫn (template) trên sà lan đóng cọc, bật lực rung 6.400–8.230 kN giúp cọc tự trôi nhanh qua 15–25 m tầng bùn đầu tiên. Thực tế tại dự án giàn khoan & cọc biển Trạm Giang (2022–2024), tổ hợp Tandem 2×SV400 đã hạ thành công cọc ống thép D1.524 mm × 52 m."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-hhd1000-cau-vuot-bien-3500mm_da2edb46c9924d7481f04ec46a75ceae.jpg",
+          "alt": "Siêu búa đóng cọc thủy lực STARKE HHD1000 năng lượng 1.040 kN.m đóng cọc D3.500 mm",
+          "h3": "3. Bước 2 chốt độ chối bằng HHP50 / HHD1000 & trạm nguồn đôi dự phòng",
+          "doan": "Trạm nguồn đôi P1200 (Cummins QSX15×2, 894 kW) và P1400 (CAT-C18×2, 1.048 kW) cấp lưu lượng tới 1.872 L/phút và đảm bảo hệ thống không dừng đột ngột trên biển nếu một nhánh cần bảo trì. Tại cầu Châu Sơn – Đại Sơn (2024), 3 bộ HHP50 hoạt động đồng thời; tại cầu Muara Lassa (Malaysia), HHP30 đóng ống vách D1.500 mm sâu 72–78 m."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/starke-hhd1000-sa-lan-tuong-son_963b6bcc97cd43968bacee53bd300f73.jpg",
+          "alt": "Búa thủy lực STARKE HHD1000 tác nghiệp trên tàu đóng cọc chuyên dụng tại cầu vượt biển cảng Tượng Sơn",
+          "h3": "4. Kiểm chứng HHD1000 trên tàu đóng cọc 'Shui Xin Qi 1'",
+          "doan": "Tại công trình cầu đường sắt vượt biển cảng Tượng Sơn (Chiết Giang, 2023), búa thủy lực STARKE HHD1000 gắn trên tàu đóng cọc chuyên dụng 'Shui Xin Qi 1' đã đóng hoàn thiện cọc ống thép D3.500 mm dài 57 m theo đúng độ chối thiết kế."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/mo-hinh-thi-cong-dien-gio-ngoai-khoi_3044d95d37ea4f5492b7a46eec4b86eb.jpg",
+          "alt": "Sơ đồ tổ hợp búa thủy lực và sà lan chuyên dụng STARKE cho móng đài cao HRPC và Jacket điện gió",
+          "h3": "5. Sơ đồ bố trí sà lan đóng cọc (Piling Barge) và sàn đạo bãi bồi",
+          "doan": "Tùy mực nước thủy triều tại vùng bãi bồi nước nông hay vùng biển hở, nhà thầu bố trí sà lan neo định vị hoặc khung dẫn cố định giữ cọc thẳng đứng tuyệt đối trước khi đóng."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Cần kiểm tra bài toán đóng cọc (driveability) theo báo cáo địa chất biển và nhận báo giá đồng bộ búa HHP/HHD1000, trạm nguồn đôi & mũ chụp cọc?",
+      "zalo": "Gửi hồ sơ địa chất tư vấn STARKE"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem các dòng búa đóng cọc biển STARKE và tài liệu kỹ thuật liên quan",
+      "link": [
+        [
+          "/products/bua-dong-coc-thuy-luc-starke-hhp40-hhp50-hhd1000",
+          "600 – 1.040 kN·m",
+          "Búa đóng cọc thủy lực STARKE HHP40 / HHP50 / HHD1000"
+        ],
+        [
+          "/products/bua-rung-thuy-luc-kep-starke-tandem-2xsv400-2xsv600",
+          "6.400 – 8.230 kN",
+          "Búa rung thủy lực kép STARKE Tandem 2×SV400 / 2×SV600"
+        ],
+        [
+          "/products/bua-dong-coc-thuy-luc-starke-hhp16-hhp35",
+          "240 – 525 kN·m",
+          "Búa đóng cọc thủy lực STARKE HHP16 – HHP35"
+        ],
+        [
+          "/pages/bua-dong-coc-starke",
+          "Tổng quan 7 dòng",
+          "Búa đóng cọc STARKE là gì? Phân loại & thông số"
+        ],
+        [
+          "/collections/bua-dong-coc-thuy-luc",
+          "Danh mục búa thủy lực",
+          "Tất cả búa đóng cọc thủy lực STARKE"
+        ],
+        [
+          "/blogs/news/bua-rung-thuy-luc-starke-sv-series-thi-cong-cang-bien",
+          "Thi công cảng biển",
+          "Thi công cọc cảng biển bằng búa rung thủy lực SV Series"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp về búa đóng cọc điện gió ngoài khơi STARKE",
+      "cau": [
+        [
+          "Búa thủy lực STARKE có đáp ứng dự án điện gió gần bờ tại Việt Nam không?",
+          "Có. Với các dự án điện gió ven biển và bãi bồi ĐBSCL (Bạc Liêu, Cà Mau, Trà Vinh, Bến Tre) dùng móng đài cao đa cọc HRPC hoặc chân đế Jacket (cọc PHC/ống thép D800–D2.500 mm), dải HHP20 đến HHD1000 (300–1.040 kN·m) đáp ứng đúng dải năng lượng yêu cầu."
+        ],
+        [
+          "Cần sà lan hoặc cẩu biển sức nâng bao nhiêu để vận hành HHP50 và HHD1000?",
+          "Xác búa HHP50 nặng 74,6 tấn và HHD1000 nặng 109 tấn (chưa tính mũ chụp cọc). Nhà thầu cần bố trí sà lan đóng cọc chuyên dụng hoặc cẩu biển từ 250–500+ tấn tùy bán kính làm việc và chiều dài cọc."
+        ],
+        [
+          "Vì sao búa thủy lực ưu việt hơn búa diesel khi đóng cọc điện gió trên biển?",
+          "Búa thủy lực kiểm soát chính xác năng lượng từng nhát đập qua tầng bùn yếu để không làm dập đầu cọc, hiệu suất truyền năng lượng cao, không xả khói dầu ra biển và dễ phối hợp màn bọt khí giảm tiếng ồn hàng hải."
+        ],
+        [
+          "VietNhatCorp có hỗ trợ tính driveability trước khi chốt model STARKE không?",
+          "Có. Anh chị gửi báo cáo địa chất biển, đường kính – bề dày cọc và thông số sà lan qua Zalo 0918 666 480 để đội kỹ thuật phối hợp kiểm tra khả năng đóng cọc và đề xuất cấu hình đồng bộ."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tư vấn cấu hình búa thủy lực HHP / HHD1000 và Tandem SV cho dự án điện gió hoặc cầu cảng ngoài khơi?",
+      "phu": "Nhập khẩu chính hãng STARKE đủ CO/CQ, ISO 9001 & CE · Hỗ trợ kiểm tra driveability & thiết kế mũ chụp cọc · Kỹ thuật lắp đặt toàn quốc",
+      "tags": "búa đóng cọc điện gió ngoài khơi | búa thủy lực HHD1000 | búa thủy lực HHP50 | Tandem 2xSV400 | búa đóng cọc STARKE",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

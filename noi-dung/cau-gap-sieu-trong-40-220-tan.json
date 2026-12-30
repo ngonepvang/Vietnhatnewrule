@@ -1,0 +1,262 @@
+{
+  "url": "/blogs/news/cau-gap-sieu-trong-40-220-tan",
+  "type": "article",
+  "id": "1003164284",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/collections/cau-gap-sieu-trong",
+      "Cẩu gập siêu trọng"
+    ],
+    "Chọn cẩu gập 40–220 tấn theo công trình"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/cau-gap-160-tan-sunhunk-h7280__1__cb6bdf924f6a4a3b92b795f30b8067a8.jpg",
+        "alt": "Cẩu gập siêu trọng Sunhunk lắp trên khung gầm tự hành phục vụ nâng máy công nghiệp nặng trong không gian hẹp"
+      },
+      "cau": "Chọn cẩu gập siêu trọng Sunhunk (60–185 tấn) phải dựa trên bán kính đặt hàng thay vì mỗi số tấn: K2680 (60,6T) vươn xa tới 23 m, còn H7280/H8280 (160–185T) mạnh ở vùng gần 4,2–12 m",
+      "so": [
+        [
+          "60,6 – 185",
+          "tấn",
+          "4 model Sunhunk: K2680 · H3480 · H7280 · H8280"
+        ],
+        [
+          "248 – 828",
+          "tấn·m",
+          "Dải mô-men nâng cực đại · EN12999 · quay 360°"
+        ],
+        [
+          "19,2 – 23",
+          "m",
+          "Tầm với tối đa (K2680 vươn xa nhất 23 m, cao 26,3 m)"
+        ],
+        [
+          "39,5 – 55,2",
+          "tấn",
+          "Tự trọng xe tự hành Sinotruk 460 HP · 6 chân chống"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Chọn cẩu gập 40–220 tấn theo tải trọng và công trình</strong> là bài toán chuyên biệt cho các đội lắp máy công nghiệp nặng, di dời máy ép nhựa/CNC cỡ lớn vào nhà xưởng có trần thấp hoặc nâng kiện siêu trọng tại mặt bằng chật mà cẩu bánh lốp cần thẳng không xoay trở được. Bốn model cẩu gập siêu trọng Sunhunk tại VietNhatCorp phủ dải <strong>60,6 tấn đến 185 tấn</strong> gồm <strong>K2680</strong>, <strong>H3480</strong>, <strong>H7280</strong> và <strong>H8280</strong>.",
+        "Điểm đáng nhớ nhất khi so sánh 4 model này: <strong>K2680</strong> tuy có tải tối đa nhỏ nhất nhóm (60,6 tấn @ 3,7 m) nhưng lại có <strong>tầm với xa nhất (23 m) và chiều cao nâng lớn nhất (26,3 m)</strong> — hơn H7280 và H8280 đúng 3,8 m tầm với. Vì vậy chọn nhầm model mô-men lớn hơn đôi khi vẫn không giải được bài toán đưa kiện nhẹ vào sâu. Xem toàn bộ danh mục tại <a href=\"/collections/cau-gap-sieu-trong\" style=\"color:#1a3c6e;font-weight:bold;\">cẩu gập siêu trọng</a>."
+      ],
+      "ten_hop": "Ba bước chọn đúng model cẩu gập siêu trọng Sunhunk",
+      "hop": [
+        "Bước 1: Đo chính xác khối lượng kiện hàng nặng nhất và bán kính hạ tải tính từ tâm quay cẩu (không tính từ mép xe)",
+        "Bước 2: Đối chiếu biểu đồ tải của model gần nhất, luôn dự phòng biên an toàn theo giới hạn 85% tải gây lật và tiêu chuẩn chống quá tải EN12999",
+        "Bước 3: Kiểm tra thực địa khẩu độ mở 6 chân chống (khoảng 7,8–8,2 m), tải nền, tự trọng xe (39,5–55,2 tấn) và tuyến đường – tải cầu di chuyển"
+      ],
+      "ten_khong": "Bốn giới hạn kỹ thuật bắt buộc kiểm tra trước khi chốt hợp đồng",
+      "khong": [
+        "Đừng lấy sức nâng cực đại (60,6T @ 3,7 m; 80T @ 4 m; 160T @ 4,5 m; 185T @ 4,2 m) làm tải làm việc ở tầm 10–15 m — tải cho phép giảm rất nhanh theo từng mét vươn",
+        "Cần yêu cầu biểu đồ tải chi tiết theo đúng cấu hình đối trọng tùy chọn (tới 15–35 tấn) trước khi lập Lift Plan; tuyệt đối không nội suy bằng mắt giữa hai mốc tầm với"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng so sánh 4 model cẩu gập siêu trọng Sunhunk (K2680 · H3480 · H7280 · H8280)",
+      "doan": "Cả 4 model đều lắp trên khung gầm tự hành Sinotruk 460 HP, trang bị 6 chân chống, quay liên tục 360° và điều khiển từ xa cho cả cần lẫn chân chống:",
+      "ten": "Thông số cốt lõi 4 model cẩu gập siêu trọng Sunhunk tại VietNhatCorp",
+      "cot": [
+        "Model",
+        "Mô-men",
+        "Tải max @ bán kính",
+        "Tầm với / Cao nâng",
+        "Kết cấu cần",
+        "Tự trọng xe"
+      ],
+      "hang": [
+        [
+          "K2680 (60T)",
+          "248 t·m",
+          "60,6 tấn @ 3,7 m",
+          "23,0 m / 26,3 m",
+          "10 đốt vươn tuần tự",
+          "39.500 kg"
+        ],
+        [
+          "H3480 (80T)",
+          "348 t·m",
+          "80 tấn @ 4,0 m",
+          "21,3 m / 23,8 m",
+          "8 đốt + 2 đốt đẩy",
+          "41.000 kg"
+        ],
+        [
+          "H7280 (160T)",
+          "728 t·m",
+          "160 tấn @ 4,5 m",
+          "19,2 m / 22,0 m",
+          "6 đốt + 4 đốt đẩy",
+          "54.650 kg"
+        ],
+        [
+          "H8280 (185T)",
+          "828 t·m",
+          "185 tấn @ 4,2 m",
+          "19,2 m / 22,4 m",
+          "6 đoạn + 4 tăng cường",
+          "55.200 kg"
+        ]
+      ],
+      "nguon": "Tổng hợp thông số từng trang sản phẩm Sunhunk tại VietNhatCorp. Chiều cao và tầm với đo với cần thẳng chưa mang tải."
+    },
+    {
+      "loai": "luoi",
+      "h2": "Đối chiếu biểu đồ tải H7280 và sức đẩy cần ở góc 50° giữa các model",
+      "doan": "Biểu đồ tải công bố của Sunhunk H7280 minh họa rất rõ quy luật giảm tải theo tầm với (vùng làm việc nặng 4,5–12,2 m giữ từ 160 tấn xuống 54 tấn, ở 19,2 m còn 24 tấn), cùng sức đẩy từng đốt cần ở góc 50°:",
+      "ten": "Tải cho phép H7280 theo tầm với & Sức đẩy cần chính ở góc 50°",
+      "cot": [
+        "Model / Mốc so sánh",
+        "Đốt 1 / Tầm gần",
+        "Đốt 2 / Tầm trung",
+        "Đốt 3",
+        "Đốt 4 / Tầm xa"
+      ],
+      "hang": [
+        [
+          "H7280 (biểu đồ tải)",
+          "160T @ 4,5 m · 128T @ 5,6 m",
+          "93T @ 7,5 m · 70T @ 9,6 m",
+          "54T @ 12,2 m · 42,5T @ 14,1 m",
+          "30,5T @ 16,7 m · 24T @ 19,2 m"
+        ],
+        [
+          "K2680 (đẩy góc 50°)",
+          "35 tấn / 8,2 m",
+          "30 tấn / 9,5 m",
+          "24 tấn / 10,8 m",
+          "20 tấn / 12,2 m"
+        ],
+        [
+          "H3480 (đẩy góc 50°)",
+          "55 tấn / 8,2 m",
+          "Theo tài liệu đốt 1–2",
+          "Tùy chọn cần ngỗng 9 đốt",
+          "Tùy chọn cần phụ J15 / J20"
+        ],
+        [
+          "H7280 (đẩy góc 50°)",
+          "110 tấn / 9,6 m",
+          "103 tấn / 11,1 m",
+          "95 tấn / 12,6 m",
+          "80 tấn / 14,4 m"
+        ],
+        [
+          "H8280 (đẩy góc 50°)",
+          "120 tấn / cao 9,9 m",
+          "110 tấn / 11,4 m",
+          "100 tấn / 12,9 m",
+          "85 tấn / 14,7 m"
+        ]
+      ],
+      "nguon": "Trang sản phẩm từng model Sunhunk tại VietNhatCorp. Không nội suy bằng mắt giữa hai mốc bảng tải."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế và ứng dụng chuyên biệt từng model Sunhunk",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/cau-gap-sunhunk-k2680-60-tan__4__3c99ae39e6584782ba8bb34a59baf8e7.jpg",
+          "alt": "Cẩu gập siêu trọng Sunhunk K2680 60 tấn cần 10 đốt vươn xa 23 m",
+          "h3": "K2680 (60,6 tấn · 248 t·m): nhẹ xác nhất và vươn xa nhất (23 m)",
+          "doan": "Phù hợp kiện máy dưới 60 tấn nhưng điểm đặt nằm sâu trong xưởng hoặc trên cao (tới 26,3 m). Tự trọng 39.500 kg dễ xin tuyến di chuyển nhất nhóm, tùy chọn tời 5 tấn, cần phụ J15/FJ30 và đối trọng 15 tấn."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/cau-gap-sunhunk-h3480-80-tan__2__._d6c0a5c2089046b7bc5d380c754b2bc0.jpg",
+          "alt": "Cẩu gập siêu trọng Sunhunk H3480 80 tấn điều khiển từ xa Scanreco",
+          "h3": "H3480 (80 tấn · 348 t·m): bước đệm khỏe hơn 20 tấn đẩy ở 8,2 m",
+          "doan": "Cùng ở tầm với 8,2 m góc 50°, đốt 1 của H3480 đẩy tới 55 tấn (so với 35 tấn của K2680), trang bị remote Scanreco, tùy chọn đối trọng 5/10/15 tấn và cần phụ J15/J20."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/cau-gap-sunhunk-h8280-185-tan__1__._6d16174bac1e4cb5b9f095e3e6d3e702.jpg",
+          "alt": "Cẩu gập siêu trọng Sunhunk H8280 185 tấn mô-men 828 tấn mét trên khung tự hành",
+          "h3": "H7280 (160 tấn) & H8280 (185 tấn): nhóm siêu trọng lắp máy công nghiệp nặng",
+          "doan": "Phục vụ di dời máy dập, biến áp siêu nặng, thiết bị đóng tàu từ 100–185 tấn ở bán kính gần đến trung bình. Khẩu độ chân chống khoảng 7,83–7,86 m, đối trọng tùy chọn tới 30–35 tấn và cần phụ J20."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Gửi trọng lượng kiện hàng và bán kính đặt tải qua Zalo để kỹ thuật đối chiếu biểu đồ tải đúng cấu hình đối trọng Sunhunk?",
+      "zalo": "Tra biểu đồ tải Sunhunk"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem chi tiết 4 model Sunhunk và tài liệu pháp lý liên quan",
+      "link": [
+        [
+          "/collections/cau-gap-sieu-trong",
+          "Danh mục chính",
+          "Toàn bộ cẩu gập siêu trọng tại VietNhatCorp"
+        ],
+        [
+          "/products/cau-gap-sunhunk-k2680-60-tan",
+          "60,6T · 248 t·m · 23 m",
+          "Cẩu gập siêu trọng Sunhunk K2680 60 tấn"
+        ],
+        [
+          "/products/cau-gap-sunhunk-h3480-80-tan",
+          "80T · 348 t·m · 21,3 m",
+          "Cẩu gập siêu trọng Sunhunk H3480 80 tấn"
+        ],
+        [
+          "/products/cau-gap-160-tan-sunhunk-h7280",
+          "160T · 728 t·m · đủ bảng tải",
+          "Cẩu gập siêu trọng Sunhunk H7280 160 tấn"
+        ],
+        [
+          "/products/cau-gap-sunhunk-h8280",
+          "185T · 828 t·m",
+          "Cẩu gập siêu trọng Sunhunk H8280 185 tấn"
+        ],
+        [
+          "/blogs/news/phap-ly-dang-kiem-xe-cau-chuyen-dung",
+          "Hồ sơ lưu hành",
+          "Pháp lý và đăng kiểm xe cẩu chuyên dùng"
+        ],
+        [
+          "/pages/xe-tai-gan-cau",
+          "Tổng quan thiết bị nâng",
+          "Cẩm nang xe tải gắn cẩu & phân loại theo tải trọng"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp khi chọn cẩu gập siêu trọng Sunhunk",
+      "cau": [
+        [
+          "Cần nâng khối 60 tấn ở bán kính 10 m, H7280 có đáp ứng đủ không?",
+          "Bảng tải H7280 ghi 70 tấn @ 9,6 m và 54 tấn @ 12,2 m. Vì 10 m nằm giữa hai mốc, không được ước lượng bằng mắt mà cần đối chiếu bảng tải chi tiết theo đúng mức đối trọng 10/20/30 tấn trước khi chốt phương án."
+        ],
+        [
+          "Tải dưới 60 tấn nên chọn K2680 hay H3480?",
+          "Nếu kiện hàng cần đưa xa hoặc lên cao, chọn K2680 (vươn 23 m, cao 26,3 m). Nếu hàng nặng tập trung ở bán kính trung bình 6–10 m, H3480 khỏe hơn hẳn (đốt 1 đẩy 55 tấn @ 8,2 m so với 35 tấn của K2680)."
+        ],
+        [
+          "Lắp thêm cần phụ Jib có mở rộng được tầm với cho cẩu gập siêu trọng không?",
+          "Có: K2680 có tùy chọn cần phụ J15/FJ30 (tải ở FJ30 khoảng 800–5.000 kg tùy góc), H3480 có J15/J20, còn H7280 và H8280 có J20 để tăng tầm với cho các mã hàng nhẹ ở độ cao lớn."
+        ],
+        [
+          "Cẩu gập siêu trọng Sunhunk có tự di chuyển giữa các công trình được không?",
+          "Có, xe lắp trên khung gầm tự hành Sinotruk 460 HP. Tuy nhiên do tự trọng từ 39,5 đến 55,2 tấn, cần kiểm tra tải trọng cầu đường và xin giấy phép lưu hành tuyến trước khi điều xe."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần tra biểu đồ tải đúng cấu hình đối trọng và báo giá cẩu gập siêu trọng Sunhunk K2680 – H8280?",
+      "phu": "Tư vấn theo trọng lượng kiện hàng & bán kính thực tế · Hỗ trợ vay 70–80% tới 60 tháng · Hồ sơ CO/CQ & kiểm định đầy đủ",
+      "tags": "ứng dụng cẩu gập siêu trọng 40–220 tấn | cẩu gập Sunhunk | K2680 | H3480 | H7280 | H8280",
+      "ngay": "30/12/2026"
+    }
+  ]
+}

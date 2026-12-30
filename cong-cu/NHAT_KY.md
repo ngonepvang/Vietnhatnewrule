@@ -1,6 +1,21 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 30/12/2026 09:16 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 13 & 14 — Antigravity)
+- **Yêu cầu:** Chủ web yêu cầu triển khai trọn bộ toàn bộ các bài Blog còn lại (`"Còn bao nhiêu bài nữa. Triển luôn hết di"`).
+- **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**
+  1. `/blogs/news/cau-dongyang-tam-trung-ss1416-ss1926` — chuẩn hoá đối chiếu VIPEC-DY (`SS1416` 14 t·m / 15,5 m vs `SS1926` 19 t·m / 19,8 m), cách chọn xe nền 2–3 chân, 4 ảnh thật & 2 link SP.
+  2. `/blogs/news/kinh-nghiem-kiem-tra-cau-cu-truoc-khi-mua` — thay thế ảnh hỏng 404 (`stc55t-2019`), hệ thống 6 bước kiểm tra thực địa cho cả cẩu lốp và cẩu xích cũ, 5 ảnh thật & 4 link SP.
+  3. `/blogs/news/so-sanh-xcmg-qy30k5c-va-qy30k5h` — sửa link hỏng `/products/xe-cau-xcmg-qy30k5h-30-tan`, gỡ đoạn boilerplate xe tải gắn cẩu lạc đề & bỏ năm `2026` trong Title Admin, 4 ảnh & 4 link SP.
+  4. `/blogs/news/huong-dan-lap-dat-gio-nang-nguoi-len-can-cau` — chuẩn hoá 2 kiểu lắp đầu chốt và mặt bích, giữ khách thật đã xác nhận `Công ty TNHH Đầu tư Thương mại & Xây dựng Nhật Minh` (Unic UR-V370), 6 ảnh bản vẽ/thực tế.
+  5. `/blogs/news/xe-chua-chay-dongfeng-2-5-6-khoi-giao-toan-quoc-tron-goi` — đổi đúng Title `Đăng Kiểm & Nghiệm Thu Xe Chữa Cháy: Hồ Sơ, Quy Trình` (53c) tránh giẫm Collection, cập nhật mốc Mẫu PC24 `01/3/2027`, tạm gỡ ví dụ chưa xác nhận `KCN Trần Đề – Sóc Trăng`, gắn `"Ảnh minh họa."`, 4 ảnh.
+  6. `/blogs/news/so-sanh-cau-cu-nhat-ban-va-trung-quoc` — đối chiếu 7 tiêu chí và 3 phân khúc 25T / 50–55T / 80–130T, 4 ảnh & 6 link SP.
+  7. `/blogs/news/bang-gia-xe-cau-dongyang-2026` — đồng bộ bảng 6 model `SS1416–SS3506` với hồ sơ sản phẩm, phân tách 4 nhóm chi phí lăn bánh, 4 ảnh & 6 link SP.
+  8. `/blogs/news/cau-gap-sieu-trong-40-220-tan` — chuyển góc ứng dụng & chọn tải (`Chọn Cẩu Gập 40–220 Tấn Theo Tải Trọng & Công Trình`, 51c) tránh trùng Collection, đối chiếu bảng tải H7280 & góc đẩy 50° trên 4 model Sunhunk, 4 ảnh.
+  9. `/blogs/news/cho-thue-xe-cau-banh-lop-va-banh-xich` — bổ sung 4 ảnh thật (0→4 ảnh), hệ thống 4 phân khúc thuê 4,9–1.600 tấn & bảng so cẩu lốp vs cẩu xích, 5 link SP.
+  10. `/blogs/news/bua-rung-thuy-luc-starke-sv-series-thi-cong-cang-bien` — đưa `"Cảng Biển"` lên trọng tâm Title (`Thi Công Cọc Cảng Biển Bằng Búa Rung Thủy Lực SV Series`, 55c) tách khỏi Collection, giữ chuẩn công nghệ No-Welding & SV400 sâu 37 m, 6 ảnh hãng.
+- **Kiểm tra live:** **10/10 bài HTTP 200**, **10/10 `<title>` khớp chính xác 100%** (đã sửa trực tiếp 6/6 ô SEO Admin bị ghi đè), **38/38 ảnh & 71/71 link nội bộ HTTP 200**, `kiem_tra.py repo: ĐẠT`. Tổng lũy kế Blog: **73 xong** · **3 bỏ qua** · còn **28 bài không mạnh** + **12 bài mạnh** (tổng 116).
+
 ## 30/12/2026 09:02 — Viết lại, chuẩn hoá & đăng 10 bài Blog kế tiếp (Lô Blog 11 & 12 — Antigravity)
 - **Yêu cầu:** Chủ web duyệt tiếp tục (`"ok"`).
 - **Đã làm (10/10 bài `van-phong: ĐẠT` 0 cảnh báo, tác giả `Cao Hà`, `tags: ""`, sao lưu bản cũ tại `C:\Users\ADMIN\HaravanBackup`):**

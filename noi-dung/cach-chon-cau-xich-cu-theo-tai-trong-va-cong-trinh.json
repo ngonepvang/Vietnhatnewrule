@@ -1,0 +1,218 @@
+{
+  "url": "/blogs/news/cach-chon-cau-xich-cu-theo-tai-trong-va-cong-trinh",
+  "type": "article",
+  "id": "1003200684",
+  "blog_id": "1000620485",
+  "breadcrumb": [
+    [
+      "/pages/cau-xich-cu",
+      "Cẩu bánh xích cũ"
+    ],
+    "Cách chọn cẩu bánh xích cũ theo tải trọng & công trình"
+  ],
+  "khoi": [
+    {
+      "loai": "hero",
+      "anh": {
+        "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-xich-kobelco-cke2500-2-250-tan-doi-2008-1k__5__0a6ef21cbd6747e699f233a947445eba.jpg",
+        "alt": "Cẩu bánh xích cũ Kobelco CKE2500-2 tải trọng 250 tấn phục vụ thi công cầu cảng và kết cấu nặng"
+      },
+      "cau": "Chọn tải trọng cẩu bánh xích cũ phải xuất phát từ mã hàng nặng nhất ở bán kính xa nhất cộng 20–25% dự phòng — con số 50 tấn hay 80 tấn trên vỏ máy chỉ đạt ở tầm 3,5–4 m sát thân",
+      "so": [
+        [
+          "4,9 – 250",
+          "tấn",
+          "4 phân khúc từ cẩu xích mini, ống lồng tới cần giàn hạng nặng"
+        ],
+        [
+          "+20 – 25",
+          "%",
+          "Hệ số dự phòng bắt buộc cộng thêm vào (mã hàng + móc + cáp)"
+        ],
+        [
+          "2",
+          "loại cần",
+          "Cần ống lồng cơ động mặt bằng hẹp · Cần giàn vươn xa trên 40 m"
+        ],
+        [
+          "100%",
+          "tra bảng tải",
+          "Đối chiếu Load Chart đúng chiều dài cần trước khi đặt cọc"
+        ]
+      ]
+    },
+    {
+      "loai": "mo",
+      "doan": [
+        "<strong>Cách chọn cẩu bánh xích cũ</strong> chuẩn kỹ thuật không dựa vào tên gọi danh nghĩa ghi trên vỏ máy (50 tấn, 80 tấn hay 100 tấn) mà phải tính ngược từ khối lượng kiện hàng thực tế, bán kính từ tâm quay toa đến điểm hạ tải và hệ số an toàn 20–25%. Chọn thiếu tải làm máy báo quá tải ở tầm xa; chọn dư tải quá mức khiến tiền mua máy, chi phí tháo lắp đối trọng và số chuyến moóc lùn tăng vọt mỗi lần chuyển công trường.",
+        "Dưới đây là quy trình 4 bước chọn đúng cỡ máy từ 4,9 tấn đến 250 tấn theo đặc thù 4 nhóm công trình phổ biến tại Việt Nam, kết nối trực tiếp với cẩm nang <a href=\"/pages/cau-xich-cu\" style=\"color:#1a3c6e;font-weight:bold;\">các đời cẩu bánh xích cũ</a> và danh mục <a href=\"/collections/cau-xich-cu\" style=\"color:#1a3c6e;font-weight:bold;\">cẩu bánh xích cũ</a> sẵn bãi."
+      ],
+      "ten_hop": "Quy trình 4 bước chốt đúng tải trọng cẩu xích cũ",
+      "hop": [
+        "Bước 1 — Tính tổng tải treo móc: cộng trọng lượng cấu kiện nặng nhất + móc cẩu + cáp treo/xà gánh và đo bán kính từ tâm quay toa tới điểm đặt",
+        "Bước 2 — Tra Load Chart đúng chiều dài cần: tải cho phép trên biểu đồ phải lớn hơn tổng tải thực tế tối thiểu 20–25%",
+        "Bước 3 — Chọn loại cần theo mặt bằng: công trường hẹp, vướng dây điện và phải đổi vị trí liên tục chọn cần ống lồng; đứng dài ngày vươn trên 40 m chọn cần giàn",
+        "Bước 4 — Tính bài toán di chuyển: đối chiếu số chuyến xe moóc lùn chở thân máy, đốt cần và đối trọng giữa các công trình"
+      ],
+      "ten_khong": "Ba sai lầm khiến nhà thầu tốn hàng trăm triệu sau khi nhận máy",
+      "khong": [
+        "Lấy tải danh định ở 3,5–4 m để ước lượng tầm xa: một chiếc cẩu xích 55 tấn khi lắp cần 30–36 m ra bán kính 18 m thực tế chỉ còn khoảng 6–8 tấn",
+        "Bỏ qua áp suất nền đất và bản guốc xích trên nền bùn yếu ven sông hoặc hố đào sâu mà không tính phương án trải tôn lót (steel plate)",
+        "Không hỏi trước yêu cầu giới hạn tuổi thiết bị trong hồ sơ thầu (nhiều dự án FDI/cầu đường khống chế năm sản xuất máy)"
+      ]
+    },
+    {
+      "loai": "luoi",
+      "h2": "Bảng đối chiếu phân khúc cẩu bánh xích cũ theo loại công trình",
+      "doan": "Bốn phân khúc tải trọng dưới đây phủ hầu hết các hạng mục hạ tầng, nền móng và lắp dựng tại Việt Nam:",
+      "ten": "Chọn cỡ cẩu bánh xích cũ theo hạng mục thi công thực tế",
+      "cot": [
+        "Hạng mục công trình",
+        "Dải tải khuyên dùng",
+        "Model tham khảo sẵn hàng",
+        "Lưu ý kỹ thuật trọng tâm"
+      ],
+      "hang": [
+        [
+          "Hầm hẹp, cải tạo trong phố, nhà xưởng thấp",
+          "4,9 – 30 tấn",
+          "Maeda LC785, Zoomlion ZCT300V",
+          "Ưu tiên cần ống lồng thò thụt nhanh, không cần bãi dài lắp đốt cần"
+        ],
+        [
+          "Ép cọc, rút cừ, khoan cọc nhồi cỡ nhỏ",
+          "40 – 55 tấn",
+          "Kobelco 7055, XCMG XGC55",
+          "Kiểm tra tốc độ tời phụ, phanh tời và két làm mát dầu thủy lực"
+        ],
+        [
+          "Cầu vượt, cống hộp, lắp kèo nhà xưởng lớn",
+          "60 – 90 tấn",
+          "Hitachi KH230-3, Kobelco 7080",
+          "Kiểm tra đủ bộ đốt cần chính, chốt nối và cần phụ Jib theo hồ sơ"
+        ],
+        [
+          "Lao dầm cầu, cảng biển, nhiệt điện, búa rung lớn",
+          "100 – 250 tấn",
+          "Zoomlion ZCC1000, Kobelco CKE2500-2",
+          "Tính phương án sà lan hoặc gia cố nền bãi, lập Lift Plan trước khi cọc"
+        ]
+      ],
+      "nguon": "Tổng hợp theo kinh nghiệm cấp máy nền móng và lắp dựng tại VietNhatCorp. Luôn đối chiếu Load Chart từng đời máy cụ thể."
+    },
+    {
+      "loai": "anh",
+      "h2": "Hình ảnh thực tế các phân khúc cẩu bánh xích cũ theo cấu hình cần",
+      "muc": [
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/cau-xich-ong-long-30-tan-zoomlion-zct300v-2021-1k_48e573919a2345dca82c58dc31b229b4.jpg",
+          "alt": "Cẩu bánh xích cần ống lồng 30 tấn Zoomlion ZCT300V cơ động trong mặt bằng hẹp",
+          "h3": "Nhóm cần ống lồng (4,9–30 tấn): cơ động nhanh, qua dầm cầu và dây điện",
+          "doan": "Khi công trình phải di chuyển vị trí liên tục, vướng đường dây trung thế hoặc không có bãi dài để nằm lắp đốt cần giàn, cẩu xích cần ống lồng như Zoomlion ZCT300V rút ngắn hàng giờ thao tác tháo lắp mỗi tuần."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/cau-xich-55-tan-doi-2019-xcmg-xgc55__2__368a045f031c4c5e8fc368ca7c0b63c8.jpg",
+          "alt": "Cẩu bánh xích 55 tấn XCMG XGC55 đời 2019 chuyên ép cọc và thi công nền móng",
+          "h3": "Nhóm nền móng 40–55 tấn: chủ lực ép cọc D400–D600 và rút cừ",
+          "doan": "Các đội ép cọc dân dụng và khu công nghiệp chọn mạnh phân khúc 50–55 tấn (Kobelco 7055, XCMG XGC55) nhờ sức ổn định khi kéo búa rung/cọc bê tông, tiêu hao nhiên liệu vừa phải và vận chuyển gọn."
+        },
+        {
+          "src": "https://cdn.hstatic.net/products/200000335365/cau-banh-xich-200-tan-sany-scc2000-hd__11__bb34efc053b344a5a8993b1f073dbbc1.jpg",
+          "alt": "Cẩu bánh xích hạng nặng Sany SCC2000 200 tấn cần giàn vươn xa trên công trường",
+          "h3": "Nhóm cần giàn hạng nặng 80–250 tấn: tối ưu mô-men ở bán kính xa",
+          "doan": "Khi bán kính làm việc vượt 20–24 m hoặc cần chiều dài cần chính trên 40 m để lao dầm cầu, lắp kết cấu thép nặng và đóng cọc cảng biển, cần giàn cùng hệ đối trọng lớn phát huy ưu thế tuyệt đối về sức nâng và khả năng mang tải di chuyển (Pick & Carry)."
+        }
+      ]
+    },
+    {
+      "loai": "goi",
+      "cau": "Gửi trọng lượng mã hàng nặng nhất, bán kính đặt hàng và mặt bằng thi công để kỹ sư VietNhatCorp tra Load Chart chọn đúng cỡ cẩu xích cũ?",
+      "zalo": "Tra Load Chart chọn cẩu xích"
+    },
+    {
+      "loai": "link",
+      "h2": "Xem các model cẩu bánh xích cũ sẵn bãi và bảng giá đối chiếu",
+      "link": [
+        [
+          "/pages/cau-xich-cu",
+          "Cẩm nang chính",
+          "Các đời cẩu bánh xích cũ & thông số cơ bản"
+        ],
+        [
+          "/collections/cau-xich-cu",
+          "Xem danh mục",
+          "Toàn bộ cẩu bánh xích cũ sẵn hàng"
+        ],
+        [
+          "/pages/bang-gia-xe-cau-cu-cap-nhat",
+          "Mặt bằng giá",
+          "Bảng giá xe cẩu cũ cập nhật tại VietNhatCorp"
+        ],
+        [
+          "/products/cau-xich-ong-long-30-tan-zoomlion-zct300v-2021",
+          "30 tấn · cần ống lồng",
+          "Cẩu xích ống lồng 30 tấn Zoomlion ZCT300V"
+        ],
+        [
+          "/products/cau-banh-xich-kobelco-7055-cu-1991",
+          "55 tấn · Nhật bãi",
+          "Cẩu bánh xích Kobelco 7055 cũ"
+        ],
+        [
+          "/products/cau-banh-xich-xcmg-xgc55-55-tan-doi-2019",
+          "55 tấn · đời 2019",
+          "Cẩu bánh xích XCMG XGC55 55 tấn"
+        ],
+        [
+          "/products/cau-banh-xich-thuy-luc-hitachi-kh230-3-doi-1995",
+          "60 tấn · nền móng",
+          "Cẩu bánh xích Hitachi KH230-3 đời 1995"
+        ],
+        [
+          "/products/cau-banh-xich-kobelco-7080-cu-1996",
+          "80 tấn · phổ biến",
+          "Cẩu bánh xích Kobelco 7080 cũ"
+        ],
+        [
+          "/products/can-cau-banh-xich-cu-100-tan-zoomlion-zcc1000",
+          "100 tấn · cầu cảng",
+          "Cẩu bánh xích cũ 100 tấn Zoomlion ZCC1000"
+        ],
+        [
+          "/products/cau-banh-xich-kobelco-cke2500-2-250-tan-doi-2008",
+          "250 tấn · siêu trọng",
+          "Cẩu bánh xích Kobelco CKE2500-2 250 tấn"
+        ]
+      ]
+    },
+    {
+      "loai": "faq",
+      "h2": "Câu hỏi thường gặp khi chọn tải trọng cẩu bánh xích cũ",
+      "cau": [
+        [
+          "Thi công ép cọc ly tâm D400–D600 nên chọn cẩu xích bao nhiêu tấn?",
+          "Hầu hết các đội ép cọc dân dụng và khu công nghiệp chọn phân khúc 50–65 tấn (như Kobelco 7055, XCMG XGC55, Hitachi KH230-3 hoặc Kobelco 7065) để vừa cẩu cọc, treo búa rung vừa giữ độ ổn định khi rút cừ."
+        ],
+        [
+          "Khi nào nên nâng cấp từ nhóm 55 tấn lên 80–100 tấn?",
+          "Khi bán kính làm việc vượt 20–24 m, cần lắp dựng dầm cầu nặng hoặc thi công khoan cọc nhồi đường kính lớn đòi hỏi chiều dài cần chính trên 40 m, chuyển lên nhóm 80–100 tấn giúp giữ biên an toàn cao hơn."
+        ],
+        [
+          "Cẩu bánh xích cũ có di chuyển mang tải (Pick & Carry) được không?",
+          "Có — đây là ưu thế rõ nhất so với cẩu bánh lốp. Tuy nhiên tải trọng mang di chuyển phải tuân thủ bảng tải Pick & Carry riêng của nhà sản xuất, mặt nền phải san phẳng, không nghiêng quá giới hạn và lót tôn nếu đất yếu."
+        ],
+        [
+          "Trước khi chốt mua cẩu bánh xích cũ cần tự kiểm 4 câu hỏi nào?",
+          "Một là tải mã hàng nặng nhất + bán kính đặt tối đa; hai là gói thầu có khống chế năm sản xuất máy không; ba là mặt bằng đủ dài để lắp cần giàn hay phải dùng cần ống lồng; bốn là dự toán đã tính phí moóc lùn và kiểm định lần đầu chưa."
+        ]
+      ]
+    },
+    {
+      "loai": "chot",
+      "cau": "Cần kỹ sư đối chiếu Load Chart và chọn đúng model cẩu bánh xích cũ cho dự án của anh chị?",
+      "phu": "Đủ dải 4,9–250 tấn (Kobelco · Sumitomo · Hitachi · IHI · XCMG · Zoomlion) · Xem máy chạy thử trực tiếp · Hồ sơ kiểm định đầy đủ",
+      "tags": "cách chọn cẩu bánh xích cũ | cẩu xích cũ 50 tấn | cẩu xích cũ 80 tấn | cẩu xích cũ 100 tấn | chọn cẩu xích theo công trình",
+      "ngay": "30/12/2026"
+    }
+  ]
+}
