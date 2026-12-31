@@ -1,6 +1,11 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 31/12/2026 17:13 — Trả lại khoảng cách dòng gốc của menu dọc trang sản phẩm & Blog (`changeSet: 175`, Antigravity)
+- **Yêu cầu:** Menu dọc sau khi thêm CSS `flex`/`line-height` bị xít nhau quá — trả về y nguyên độ thoáng cũ, chỉ giữ rút gọn 7 tên danh mục dài để khỏi chờm ra.
+- **Đã sửa (`templates/product.liquid` & `snippets/blog-sidebar.liquid`):** Gỡ toàn bộ inline style `flex`/`line-height` và thẻ `<span>` thừa; khôi phục đúng markup gốc (`rowHeight = 38px`), chỉ giữ lại `case collection.handle` rút gọn 7 nhãn dài (`title` tooltip vẫn giữ nguyên tên đầy đủ, SEO `<title>`/H1 các Collection không đổi).
+- **Kiểm tra live:** `50/50` mục trang sản phẩm `badCount = 0`, `50/50` mục trang Blog `badCount = 0`, duyệt trực quan `restored_product_sidebar.png` & `restored_blog_sidebar.png` thoáng đúng chuẩn gốc.
+
 ## 31/12/2026 16:36 — Hoàn tất Giai đoạn 4/C: Pillar `/pages/cau-sunhunk` & 4 Blog giãn cách 7 ngày/bài (Antigravity)
 - **Yêu cầu:** Làm nốt giai đoạn 4 (Pillar `/pages/cau-sunhunk` + Giai đoạn C 4 Blog có ảnh `4:3`, giãn cách đăng 7 ngày/bài).
 - **Đã triển khai & tối ưu SEO Title/Meta trực tiếp trong Haravan Admin (`0` dấu vết `Trường Thịnh`, `author: "Cao Hà"`, `tags: ""` rỗng, `0` ảnh trùng lặp):**
