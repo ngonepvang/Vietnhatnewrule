@@ -1,6 +1,11 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 31/12/2026 16:20 — Rút gọn 7 nhãn dài & chống tràn menu dọc trang sản phẩm (`templates/product.liquid`, Antigravity)
+- **Yêu cầu:** Menu dọc bị vài chữ dài chờm ra ngoài khung đen — rút gọn các nhãn đó.
+- **Đã sửa (`templates/product.liquid`, theme `1001128209`, `changeSet: 173`):** Giữ nguyên 100% H1 và SEO `<title>` của các Collection; dùng `case collection.handle` rút gọn 7 nhãn hiển thị trên sidebar (`Búa Đóng Cọc STARKE`, `Búa Đóng Cọc Diesel`, `Búa Thủy Lực STARKE`, `Xe Chữa Cháy Cứu Hỏa`, `Phụ Tùng & Thủy Lực`, `Cẩu Hyundai Everdigm`, `Xe Nâng Đầu Chở Máy`) và thêm flex + `text-overflow:ellipsis` để không bao giờ tràn khung sang ảnh sản phẩm.
+- **Kiểm tra live:** `50/50` mục đạt `overflow = 0`, duyệt trực quan `after_product_sidebar_fixed.png` sạch đẹp, số lượng căn thẳng bên phải.
+
 ## 31/12/2026 16:08 — Tạo `/collections/sunhunk` (12 SP) & đưa `Cẩu Sunhunk` lên Mega Menu, Mobile Drawer, Sidebar trang chủ (Antigravity)
 - **Yêu cầu:** Cập nhật `Sunhunk` lên Menu website `vietnhatcorp.net`.
 - **Đã làm:**
