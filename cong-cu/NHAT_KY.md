@@ -1,6 +1,20 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 31/12/2026 10:48 — Thay khối Logo đối tác cuối trang chủ bằng khối 8 Bài Blog Tương Tác Cao Nhất (Antigravity)
+- **Yêu cầu:** Gỡ dải logo đối tác (`section-brand`) ở cuối trang chủ và thay bằng khối bài Blog có tương tác tốt nhất kèm ảnh đại diện/logo của từng bài.
+- **Tuyển chọn theo dữ liệu GSC 90 ngày thực tế (`phan-vai-url.csv` — tổng 725 lượt nhấp / 27.738 lượt hiển thị):**
+  1. `bang-gia-cau-xcmg` (372 clicks / 10.556 hiển thị)
+  2. `phap-ly-dang-kiem-xe-cau-chuyen-dung` (71 clicks / 3.581 hiển thị)
+  3. `quy-dinh-trang-bi-xe-chua-chay-qcvn-10-2025` (58 clicks / 699 hiển thị)
+  4. `phap-ly-dang-kiem-xe-cau-2026` (57 clicks / 1.439 hiển thị — giữ trọn logo tròn 1:1 `contain`)
+  5. `huong-dan-mua-gio-nang-nguoi-lap-xe-tai-cau` (48 clicks / 1.947 hiển thị — giữ trọn logo tròn 1:1 `contain`)
+  6. `gia-cau-12-tan` (43 clicks / 3.520 hiển thị)
+  7. `danh-sach-xe-cau-banh-lop-banh-xich-vietnhatcorp` (43 clicks / 3.176 hiển thị)
+  8. `bang-gia-xe-cau-8-tan` (33 clicks / 2.820 hiển thị)
+- **Đã cập nhật giao diện (`snippets/section-blog.liquid`, `assets/timber.scss.liquid`, `config/settings_data.json`):** Chuyển `home_section_8` từ `section-brand` sang `section-blog`; dựng lưới 4 cột × 2 hàng (2 cột tablet, 1 cột mobile) có nhãn chủ đề, ảnh/logo tự khớp khung (không cắt chữ trên logo vuông 1:1), tiêu đề 2 dòng, tóm tắt gọn và nút `"Xem tất cả bài viết ›"` về `/blogs/news`.
+- **Kiểm tra live:** 8/8 ảnh tải đầy đủ, 9/9 liên kết HTTP 200, 0 khối `section-brand` thừa, đồng bộ Drive & push Git `ban-ngay-21`.
+
 ## 31/12/2026 10:30 — Chuẩn hóa toàn bộ Hệ thống Menu, Mega Menu 5 cột, Mobile Drawer & Giao diện Trang chủ (Antigravity)
 - **Yêu cầu:** Rà soát và nâng cấp Menu + giao diện `vietnhatcorp.net` để hiển thị đủ toàn bộ danh mục sản phẩm đang kinh doanh (đặc biệt cụm mới Máy xúc điện LiuGong, Máy xúc đào LiuGong, Xe tải điện, Búa đóng cọc STARKE, Xe bơm bê tông, Xe cứu hộ, Xe nâng đầu, Xe nâng người, Cẩu cũ...).
 - **Sao lưu trước khi sửa:** Lưu trọn bộ JSON cấu hình 8 Menu gốc, `settings_data.json` và 16 tệp Liquid/HTML/SCSS gốc của theme `Customize WD - 16/09/2023` (`id=1001128209`) tại `C:\Users\ADMIN\HaravanBackup\menu_theme_20261231`.
