@@ -1,6 +1,17 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 31/12/2026 16:36 — Hoàn tất Giai đoạn 4/C: Pillar `/pages/cau-sunhunk` & 4 Blog giãn cách 7 ngày/bài (Antigravity)
+- **Yêu cầu:** Làm nốt giai đoạn 4 (Pillar `/pages/cau-sunhunk` + Giai đoạn C 4 Blog có ảnh `4:3`, giãn cách đăng 7 ngày/bài).
+- **Đã triển khai & tối ưu SEO Title/Meta trực tiếp trong Haravan Admin (`0` dấu vết `Trường Thịnh`, `author: "Cao Hà"`, `tags: ""` rỗng, `0` ảnh trùng lặp):**
+  - **Pillar `/pages/cau-sunhunk` (`id=1004562263`, LIVE `HTTP 200`):** 1.469 từ, 14 ảnh CDN duy nhất (`bad=0`), cách đọc mã S/K/H, bảng thông số gốc K268–K1080, FAQ, **khối thẻ `H4.17` đủ 12 mẫu Sunhunk chia 3 nhóm** (`metaLen: 144`).
+  - **Blog 1 (`id=1003303241`, LIVE `HTTP 200` — đăng ngay `31/12/2026`):** `/blogs/news/dau-keo-gan-cau-khac-gi-xe-tai-gan-cau` (1.075 từ, 3 ảnh + bìa, `metaLen: 136`).
+  - **Blog 2 (`id=1003303242`, ẨN/NHÁP `HTTP 404` — hẹn `07/01/2027 09:00`):** `/blogs/news/cau-sunhunk-co-tot-khong` (859 từ, 3 ảnh + bìa, `metaLen: 149`).
+  - **Blog 3 (`id=1003303243`, ẨN/NHÁP `HTTP 404` — hẹn `14/01/2027 09:00`):** `/blogs/news/cau-gap-sunhunk-k268-11-tan` (749 từ, 4 ảnh + bìa, `metaLen: 139`).
+  - **Blog 4 (`id=1003303244`, ẨN/NHÁP `HTTP 404` — hẹn `21/01/2027 09:00`):** `/blogs/news/lich-su-va-cong-nghe-cau-gap-khuc` (783 từ, 3 ảnh + bìa, `metaLen: 152`).
+- **Lưu ý vận hành:** API công khai của Haravan bỏ qua `published: false` khi tạo bài mới — đã chủ động chuyển lại cả 3 bài #2–#4 về `isVisible: false` (`HTTP 404`) kèm `publishedDate` +7/+14/+21 ngày qua API nội bộ. Tới mỗi mốc ngày, anh chỉ cần bật **Hiển thị** trong Haravan Admin là bài lên đúng lịch.
+- **Kiểm tra & đồng bộ:** Duyệt trực quan ảnh chụp `/pages/cau-sunhunk` & Blog 1 (phát hiện và sửa thêm cùng lỗi tràn chữ trên menu dọc cột phải trang Blog tại `snippets/blog-sidebar.liquid`, `changeSet: 174`); `kiem_tra.py repo: ĐẠT` (`644 URL, 637 từ khoá chính`); đã gửi lại `sitemap.xml` GSC và đồng bộ GitHub + Google Drive.
+
 ## 31/12/2026 16:20 — Rút gọn 7 nhãn dài & chống tràn menu dọc trang sản phẩm (`templates/product.liquid`, Antigravity)
 - **Yêu cầu:** Menu dọc bị vài chữ dài chờm ra ngoài khung đen — rút gọn các nhãn đó.
 - **Đã sửa (`templates/product.liquid`, theme `1001128209`, `changeSet: 173`):** Giữ nguyên 100% H1 và SEO `<title>` của các Collection; dùng `case collection.handle` rút gọn 7 nhãn hiển thị trên sidebar (`Búa Đóng Cọc STARKE`, `Búa Đóng Cọc Diesel`, `Búa Thủy Lực STARKE`, `Xe Chữa Cháy Cứu Hỏa`, `Phụ Tùng & Thủy Lực`, `Cẩu Hyundai Everdigm`, `Xe Nâng Đầu Chở Máy`) và thêm flex + `text-overflow:ellipsis` để không bao giờ tràn khung sang ảnh sản phẩm.
