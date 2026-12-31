@@ -1,6 +1,25 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 31/12/2026 14:32 — Xuất bản Giai đoạn B: 9 SP mới cụm Sunhunk / Palfinger / Sany Palfinger (Antigravity)
+- **Yêu cầu:** Lên các bài theo Giai đoạn 2 (`Giai đoạn B` trong `SKILL_Sunhunk_Dau_Keo_Gan_Cau.md`).
+- **Đã xuất bản 9/9 Product mới (giá `0` = Liên hệ, `inventory_management: null`, sạch 100% thương hiệu `Trường Thịnh`, giữ nguyên `SHACMAN`/`RITAVÕ`, `42` ảnh `1200×900` = `6,66 MB`, `3` ảnh inline độc lập/bài):**
+  1. `1078986474` — `/products/dau-keo-howo-sitrak-440hp-gan-cau-sunhunk-k268` (5 ảnh, 2.075 từ)
+  2. `1078986476` — `/products/dau-keo-faw-jh6-430hp-gan-cau-sunhunk-k268` (5 ảnh, 1.880 từ)
+  3. `1078986477` — `/products/dau-keo-ud-8x4-350hp-gan-cau-sunhunk-k1080` (5 ảnh, 1.953 từ)
+  4. `1078986479` — `/products/xe-nang-dau-shacman-x3000-8x4-gan-cau-sunhunk-k328` (4 ảnh, 1.905 từ)
+  5. `1078986480` — `/products/xe-tai-shacman-8x4-400hp-gan-cau-sunhunk-k628` (3 ảnh, 1.814 từ)
+  6. `1078986482` — `/products/xe-tai-shacman-x3000-8x4-400hp-gan-cau-sunhunk-k828-35-tan` (5 ảnh, 1.766 từ)
+  7. `1078986483` — `/products/dau-keo-howo-t7h-440hp-gan-cau-palfinger-pk18500c` (5 ảnh, 1.662 từ — **đã đẩy ảnh vươn cần có ghế trên cao lên vị trí #1** để tách biệt hoàn toàn với #1 `HOWO SITRAK K268`)
+  8. `1078986486` — `/products/dau-keo-howo-th7-460hp-gan-cau-sany-palfinger-spk42502d` (5 ảnh, 1.832 từ)
+  9. `1078986490` — `/products/dau-keo-hyundai-hd1000-gan-cau-sany-palfinger-spk12000c` (5 ảnh, 1.676 từ)
+- **Tối ưu & kiểm tra live:**
+  - Cập nhật trực tiếp **9/9 ô Tiêu đề trang (SEO) & Mô tả trang (SEO)** trong Haravan Admin qua trình duyệt (`Title OK=9/9`, `Meta OK=9/9`, 144–148 ký tự kèm hotline `0918 666 480`).
+  - `9/9` trang HTTP 200 · `42/42` ảnh gallery HTTP 200 · `27/27` ảnh inline độc lập (`0` trùng) · `28/28` link nội bộ HTTP 200 · `collects.json` khớp 100% cả 9/9 SP · `0` dấu vết `Trường Thịnh`.
+  - Cập nhật `SKILL_Sunhunk_Dau_Keo_Gan_Cau.md`, `phan-vai-url.csv` (+9 dòng), `da-lam.csv` (+9 dòng), `kiem_tra.py repo: ĐẠT` (`638 URL, 631 từ khoá chính`).
+  - Đã gửi lại `sitemap.xml` lên Google Search Console (`ok: true`, `31/12/2026 14:31`).
+- **Việc dở dang tiếp theo (theo `SKILL_Sunhunk_Dau_Keo_Gan_Cau.md`):** Tạo `/pages/cau-sunhunk` & `/collections/sunhunk`, gắn 6 SP Sunhunk cũ + 6 SP Sunhunk mới vào `/collections/sunhunk`, cập nhật Menu/Sidebar, và viết Giai đoạn C (4 Blog ngắn có ảnh 4:3, `author: "Cao Hà"`, `tags: ""`, giãn cách đăng 7 ngày/bài).
+
 ## 31/12/2026 12:52 — Nâng cấp ảnh 4:3 & lọc lỗi cho 14 SP Sunhunk / Đầu kéo Palfinger & Sany Palfinger + đẩy Instruction lên GitHub (Antigravity)
 - **Yêu cầu:** Nâng cấp chất lượng ảnh các bài viết sẵn có (chỉ loại thương hiệu `Trường Thịnh`, giữ `Shacman`/`Ritavõ`, chuẩn `4:3 1200×900`) và đưa Instruction tinh giản (`SKILL_Sunhunk_Dau_Keo_Gan_Cau.md`) lên GitHub để làm tiếp các phần sau.
 - **Đã hoàn thành Giai đoạn A trên Haravan (giữ nguyên URL 14/14 SP, 0 ảnh `body_html` hỏng):**

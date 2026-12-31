@@ -93,23 +93,23 @@ source_reference: https://truongthinhmotors.com/san-pham/dau-keo-gan-cau-766
 
 ---
 
-### 4.3. Giai đoạn B — Tạo mới **9 Product** chọn lọc (đủ Sunhunk + Palfinger + Sany Palfinger)
+### 4.3. Giai đoạn B — Tạo mới **9 Product** chọn lọc ✅ ĐÃ HOÀN TẤT (31/12/2026)
 
-> Định mức chữ Product vừa phải & chất lượng: **~900–1.500 từ** sạch, đủ Mini-table + Bảng thông số thật + Ứng dụng + FAQ ngắn + Khối chốt `#1a3c6e`; **3–5 ảnh 4:3 sạch/SP**; `price: 0`, `inventory_management: null`.
+> **Kết quả live 31/12/2026:** `9/9` trang HTTP 200 · `price: 0` (Liên hệ) · `inventory_management: null` · `42/42` ảnh gallery `1200×900` (tổng 6,66 MB, `0` lỗi) · `27/27` ảnh inline độc lập (`0` trùng) · `28/28` link nội bộ HTTP 200 · `0` dấu vết `Trường Thịnh` · `collects.json` khớp 100% cả 9/9 SP *(sẽ gắn thêm vào `/collections/sunhunk` ở bước tạo Collection)*.
 
-| # | Hãng cẩu | Slug đề xuất | Nguồn tham khảo TTM | Collection gắn vào |
-| :---: | --- | --- | --- | --- |
-| 1 | Sunhunk | `/products/dau-keo-howo-sitrak-440hp-gan-cau-sunhunk-k268` | `-822` (11T, 6 khúc, chân xoay 180°) | `dau-keo-gan-cau`, `cau-gap`, `sunhunk` |
-| 2 | Sunhunk | `/products/dau-keo-faw-jh6-430hp-gan-cau-sunhunk-k268` | `-838` *(bỏ trùng `-837`)* | `dau-keo-gan-cau`, `cau-gap`, `sunhunk`, `xe-faw` |
-| 3 | Sunhunk | `/products/dau-keo-ud-8x4-350hp-gan-cau-sunhunk-k1080` | `-820` / `-739` *(gộp 1 trang, ghi tùy chọn Fly Jib FJ20)* | `dau-keo-gan-cau`, `cau-gap`, `sunhunk` |
-| 4 | Sunhunk | `/products/xe-nang-dau-shacman-x3000-8x4-gan-cau-sunhunk-k328` | `-1021` (15T, nâng đầu chở máy cơ giới) | `sunhunk`, `cau-gap`, `nangdau`, `xe-tai-gan-cau-15-tan` |
-| 5 | Sunhunk | `/products/xe-tai-shacman-8x4-400hp-gan-cau-sunhunk-k628` | `-665` *(28,4T / 56,8 t·m)* | `sunhunk`, `cau-gap`, `xe-tai-gan-cau` |
-| 6 | Sunhunk | `/products/xe-tai-shacman-x3000-8x4-400hp-gan-cau-sunhunk-k828-35-tan` | `-1010` (35T / 70 t·m) | `sunhunk`, `cau-gap`, `xe-tai-gan-cau` |
-| 7 | Palfinger | `/products/dau-keo-howo-t7h-440hp-gan-cau-palfinger-pk18500c` | `-890` (8T, ghế trên cao) | `dau-keo-gan-cau`, `cau-gap`, `palfinger` |
-| 8 | Sany Palfinger | `/products/dau-keo-howo-th7-460hp-gan-cau-sany-palfinger-spk42502d` | `-811` (15T, chân xoay 180°) | `dau-keo-gan-cau`, `cau-gap`, `sany-palfinger`, `xe-tai-gan-cau-15-tan` |
-| 9 | Sany Palfinger | `/products/dau-keo-hyundai-hd1000-gan-cau-sany-palfinger-spk12000c` | `-548` (6,3T trên Hyundai) | `dau-keo-gan-cau`, `cau-gap`, `sany-palfinger`, `xe-hyundai` |
+| # | ID Haravan | Hãng cẩu | URL đã xuất bản | Ảnh | Từ | Collection đã gắn |
+| :---: | :---: | --- | --- | :---: | :---: | --- |
+| 1 | `1078986474` | Sunhunk | `/products/dau-keo-howo-sitrak-440hp-gan-cau-sunhunk-k268` | 5 | 2.075 | `dau-keo-gan-cau`, `cau-gap` |
+| 2 | `1078986476` | Sunhunk | `/products/dau-keo-faw-jh6-430hp-gan-cau-sunhunk-k268` | 5 | 1.880 | `dau-keo-gan-cau`, `cau-gap`, `xe-faw` |
+| 3 | `1078986477` | Sunhunk | `/products/dau-keo-ud-8x4-350hp-gan-cau-sunhunk-k1080` | 5 | 1.953 | `dau-keo-gan-cau`, `cau-gap` |
+| 4 | `1078986479` | Sunhunk | `/products/xe-nang-dau-shacman-x3000-8x4-gan-cau-sunhunk-k328` | 4 | 1.905 | `cau-gap`, `nangdau`, `xe-tai-gan-cau-15-tan` |
+| 5 | `1078986480` | Sunhunk | `/products/xe-tai-shacman-8x4-400hp-gan-cau-sunhunk-k628` | 3 | 1.814 | `xe-tai-gan-cau`, `cau-gap` |
+| 6 | `1078986482` | Sunhunk | `/products/xe-tai-shacman-x3000-8x4-400hp-gan-cau-sunhunk-k828-35-tan` | 5 | 1.766 | `xe-tai-gan-cau`, `cau-gap` |
+| 7 | `1078986483` | Palfinger | `/products/dau-keo-howo-t7h-440hp-gan-cau-palfinger-pk18500c` | 5 | 1.662 | `dau-keo-gan-cau`, `cau-gap`, `palfinger` |
+| 8 | `1078986486` | Sany Palfinger | `/products/dau-keo-howo-th7-460hp-gan-cau-sany-palfinger-spk42502d` | 5 | 1.832 | `dau-keo-gan-cau`, `cau-gap`, `sany-palfinger`, `xe-tai-gan-cau-15-tan` |
+| 9 | `1078986490` | Sany Palfinger | `/products/dau-keo-hyundai-hd1000-gan-cau-sany-palfinger-spk12000c` | 5 | 1.676 | `dau-keo-gan-cau`, `cau-gap`, `sany-palfinger`, `xe-hyundai` |
 
-*(Không mở riêng hàng loạt xe lặp lại hoặc cẩu rời đợt này để giữ site gọn; chỉ bổ sung thêm sau khi nhóm 9 SP này vận hành ổn.)*
+*(Ghi chú ảnh đại diện #7 `HOWO T7H PK18500-C`: đã đẩy ảnh vươn cần thực tế có ghế điều khiển trên cao lên vị trí #1 để khác biệt hoàn toàn với #1 `HOWO SITRAK K268`.)*
 
 ---
 
