@@ -32,7 +32,7 @@ source_reference: https://truongthinhmotors.com/san-pham/dau-keo-gan-cau-766
 1. **Tỷ lệ & kích thước chuẩn:** Mọi ảnh đại diện SP và ảnh minh họa Blog đều xuất chuẩn **`4:3` (`1200×900` px)**, dung lượng mục tiêu **`~120–180 KB`** (JPG sắc nét).
 2. **Bảo toàn khung xe:** Giữ **trọn đầu, đuôi, cần cẩu và chân chống** khi crop 4:3; **cấm blur padding** (làm mờ 2 bên). Nền thiếu thì vẽ bù/mở nền sạch tự nhiên hoặc chọn góc khác.
 3. **Sàng lọc watermark:**
-   - **Loại bỏ / xóa sạch** mọi ảnh có chữ/số điện thoại/khung thương hiệu `Trường Thịnh` / `0908 06 16 88`.
+   - **Ưu tiên XÓA SẠCH** chữ/biển hiệu/số điện thoại/khung thương hiệu `Trường Thịnh` / `TMM` / `0908 06 16 88` (bằng AI editing hoặc tái tạo nền tôn/màu cục bộ) để **giữ lại các ảnh gốc đẹp, độ phân giải cao** thay vì loại bỏ ảnh. Chỉ loại ảnh khi hỏng/mờ/sai model hoặc không thể xử lý sạch.
    - **Chấp nhận** ảnh rõ nét có logo `RITAVÕ`, `SHACMAN`, `HOWO`, `SUNHUNK`, `PALFINGER`, `SANY PALFINGER`.
 4. **Cấm ảnh trùng lặp:** Trong cùng 1 bài (Product / Blog / Pillar), mỗi `<img src="...">` là **1 ảnh gốc độc lập** — cấm chèn lặp 2 URL khác nhau hoặc ảnh lật ngang (mirror).
 5. **Blog bắt buộc có ảnh:** Mỗi bài Blog phải có **2–4 ảnh thực tế chất lượng 4:3** (bìa + minh họa các mục chính), có `alt` tiếng Việt mô tả đúng model/tính năng (không dính chữ Trường Thịnh).
@@ -95,21 +95,21 @@ source_reference: https://truongthinhmotors.com/san-pham/dau-keo-gan-cau-766
 
 ### 4.3. Giai đoạn B — Tạo mới **9 Product** chọn lọc ✅ ĐÃ HOÀN TẤT (31/12/2026)
 
-> **Kết quả live 31/12/2026:** `9/9` trang HTTP 200 · `price: 0` (Liên hệ) · `inventory_management: null` · `42/42` ảnh gallery `1200×900` (tổng 6,66 MB, `0` lỗi) · `27/27` ảnh inline độc lập (`0` trùng) · `28/28` link nội bộ HTTP 200 · `0` dấu vết `Trường Thịnh` · `collects.json` khớp 100% cả 9/9 SP *(sẽ gắn thêm vào `/collections/sunhunk` ở bước tạo Collection)*.
+> **Kết quả live 31/12/2026 (đã nâng cấp ảnh đẹp xóa chữ `Trường Thịnh`):** `9/9` trang HTTP 200 · `price: 0` (Liên hệ) · `inventory_management: null` · `47/47` ảnh gallery `1200×900` (tổng 6,91 MB, `0` lỗi) · `28/28` ảnh inline độc lập (`0` trùng) · `28/28` link nội bộ HTTP 200 · `0` dấu vết `Trường Thịnh` · `collects.json` khớp 100% cả 9/9 SP *(sẽ gắn thêm vào `/collections/sunhunk` ở bước tạo Collection)*.
 
 | # | ID Haravan | Hãng cẩu | URL đã xuất bản | Ảnh | Từ | Collection đã gắn |
 | :---: | :---: | --- | --- | :---: | :---: | --- |
 | 1 | `1078986474` | Sunhunk | `/products/dau-keo-howo-sitrak-440hp-gan-cau-sunhunk-k268` | 5 | 2.075 | `dau-keo-gan-cau`, `cau-gap` |
-| 2 | `1078986476` | Sunhunk | `/products/dau-keo-faw-jh6-430hp-gan-cau-sunhunk-k268` | 5 | 1.880 | `dau-keo-gan-cau`, `cau-gap`, `xe-faw` |
+| 2 | `1078986476` | Sunhunk | `/products/dau-keo-faw-jh6-430hp-gan-cau-sunhunk-k268` | 6 | 1.880 | `dau-keo-gan-cau`, `cau-gap`, `xe-faw` |
 | 3 | `1078986477` | Sunhunk | `/products/dau-keo-ud-8x4-350hp-gan-cau-sunhunk-k1080` | 5 | 1.953 | `dau-keo-gan-cau`, `cau-gap` |
-| 4 | `1078986479` | Sunhunk | `/products/xe-nang-dau-shacman-x3000-8x4-gan-cau-sunhunk-k328` | 4 | 1.905 | `cau-gap`, `nangdau`, `xe-tai-gan-cau-15-tan` |
-| 5 | `1078986480` | Sunhunk | `/products/xe-tai-shacman-8x4-400hp-gan-cau-sunhunk-k628` | 3 | 1.814 | `xe-tai-gan-cau`, `cau-gap` |
-| 6 | `1078986482` | Sunhunk | `/products/xe-tai-shacman-x3000-8x4-400hp-gan-cau-sunhunk-k828-35-tan` | 5 | 1.766 | `xe-tai-gan-cau`, `cau-gap` |
+| 4 | `1078986479` | Sunhunk | `/products/xe-nang-dau-shacman-x3000-8x4-gan-cau-sunhunk-k328` | 5 | 1.905 | `cau-gap`, `nangdau`, `xe-tai-gan-cau-15-tan` |
+| 5 | `1078986480` | Sunhunk | `/products/xe-tai-shacman-8x4-400hp-gan-cau-sunhunk-k628` | 4 | 1.814 | `xe-tai-gan-cau`, `cau-gap` |
+| 6 | `1078986482` | Sunhunk | `/products/xe-tai-shacman-x3000-8x4-400hp-gan-cau-sunhunk-k828-35-tan` | 6 | 1.766 | `xe-tai-gan-cau`, `cau-gap` |
 | 7 | `1078986483` | Palfinger | `/products/dau-keo-howo-t7h-440hp-gan-cau-palfinger-pk18500c` | 5 | 1.662 | `dau-keo-gan-cau`, `cau-gap`, `palfinger` |
 | 8 | `1078986486` | Sany Palfinger | `/products/dau-keo-howo-th7-460hp-gan-cau-sany-palfinger-spk42502d` | 5 | 1.832 | `dau-keo-gan-cau`, `cau-gap`, `sany-palfinger`, `xe-tai-gan-cau-15-tan` |
-| 9 | `1078986490` | Sany Palfinger | `/products/dau-keo-hyundai-hd1000-gan-cau-sany-palfinger-spk12000c` | 5 | 1.676 | `dau-keo-gan-cau`, `cau-gap`, `sany-palfinger`, `xe-hyundai` |
+| 9 | `1078986490` | Sany Palfinger | `/products/dau-keo-hyundai-hd1000-gan-cau-sany-palfinger-spk12000c` | 6 | 1.676 | `dau-keo-gan-cau`, `cau-gap`, `sany-palfinger`, `xe-hyundai` |
 
-*(Ghi chú ảnh đại diện #7 `HOWO T7H PK18500-C`: đã đẩy ảnh vươn cần thực tế có ghế điều khiển trên cao lên vị trí #1 để khác biệt hoàn toàn với #1 `HOWO SITRAK K268`.)*
+*(Ghi chú nâng cấp ảnh đẹp 31/12/2026: đã xóa sạch biển hiệu `TMM / TRUONG THINH MOTORS` — giữ nguyên logo `SHACMAN`, `RITAVÕ`, `PALFINGER`, `SUNHUNK`, `HYUNDAI` — trên 8 ảnh gốc đẹp nhất và đưa lên làm ảnh đại diện/bản vẽ cho #2 `FAW JH6`, #4 `SHACMAN K328`, #5 `SHACMAN K628` [bản vẽ], #6 `SHACMAN K828`, #7 `HOWO T7H` [2 ảnh], #9 `Hyundai HD1000` [2 ảnh].)*
 
 ---
 

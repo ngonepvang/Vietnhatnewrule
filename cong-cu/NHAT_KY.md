@@ -1,6 +1,20 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 31/12/2026 15:08 — Phục hồi & xóa sạch chữ `Trường Thịnh` trên 8 ảnh gốc đẹp cho 6 SP Giai đoạn B (Antigravity)
+- **Yêu cầu:** Tận dụng lại các ảnh gốc đẹp bị bỏ sót do dính biển hiệu `Trường Thịnh` — xóa sạch chữ thay vì loại bỏ ảnh.
+- **Đã xử lý & xuất chuẩn `1200×900` (4:3, 191–217 KB):**
+  - **AI editing (Nano Banana):** `HOWO T7H PK18500-C` `#16` (xóa `TMM TRUONG THINH MOTORS` trên vách tôn sóng) & `SHACMAN X3000 K828` `#02` (vươn cần trời xanh, giữ nguyên `RITAVÕ`/`SHACMAN`/`WEICHAI`).
+  - **Tái tạo tôn sóng / xóa cục bộ OpenCV+NumPy (giữ nguyên 100% điểm ảnh xe & số kỹ thuật):** `Hyundai HD1000 SPK12000-C` (`#02` trước trái & `#09` trước phải — xóa `TMM`/`TRUONG THINH MOTORS` cả sau cần đỏ `SPK 12000`), `HOWO T7H` `#02` (xóa biển hiệu + dòng chữ kính chắn gió, giữ biển vàng `PALFINGER`), `FAW JH6 K268` `#06`, `SHACMAN X3000 K328` `#02` (xóa cả biển nền & chữ trên thành thùng nhôm), và bản vẽ `SHACMAN 8x4 K628` `#07` (xóa băng rôn góc phải dưới bằng nền trắng tuyệt đối, giữ 100% thông số).
+- **Đã cập nhật live 6 SP (xóa ảnh cũ yếu/trùng):**
+  - `1078986490` Hyundai HD1000 (6 ảnh — 2 góc trước trái/phải mới làm #1/#2, bỏ góc trước cũ)
+  - `1078986482` SHACMAN X3000 K828 (6 ảnh — ảnh vươn cần trời xanh làm #1)
+  - `1078986483` HOWO T7H PK18500-C (5 ảnh — ảnh vươn cần + chính diện mới làm #1/#2, xóa 2 ảnh ghép studio trùng)
+  - `1078986476` FAW JH6 K268 (6 ảnh — ảnh ngoài trời làm #1)
+  - `1078986479` SHACMAN X3000 K328 nâng đầu (5 ảnh — ảnh trước sắc nét làm #1)
+  - `1078986480` SHACMAN 8x4 K628 (4 ảnh — bổ sung bản vẽ thiết kế tổng thể vào gallery & thân bài)
+- **Kiểm tra live:** `47/47` ảnh gallery HTTP 200 (`6,91 MB`, 0 lỗi) · `28/28` ảnh inline HTTP 200 (0 trùng lặp) · duyệt trực quan `AFTER_PHASE2_9_HEROES_V2.jpg` đạt sạch 100%.
+
 ## 31/12/2026 14:32 — Xuất bản Giai đoạn B: 9 SP mới cụm Sunhunk / Palfinger / Sany Palfinger (Antigravity)
 - **Yêu cầu:** Lên các bài theo Giai đoạn 2 (`Giai đoạn B` trong `SKILL_Sunhunk_Dau_Keo_Gan_Cau.md`).
 - **Đã xuất bản 9/9 Product mới (giá `0` = Liên hệ, `inventory_management: null`, sạch 100% thương hiệu `Trường Thịnh`, giữ nguyên `SHACMAN`/`RITAVÕ`, `42` ảnh `1200×900` = `6,66 MB`, `3` ảnh inline độc lập/bài):**
