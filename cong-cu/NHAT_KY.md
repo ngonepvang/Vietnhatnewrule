@@ -1,6 +1,15 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 31/12/2026 16:08 — Tạo `/collections/sunhunk` (12 SP) & đưa `Cẩu Sunhunk` lên Mega Menu, Mobile Drawer, Sidebar trang chủ (Antigravity)
+- **Yêu cầu:** Cập nhật `Sunhunk` lên Menu website `vietnhatcorp.net`.
+- **Đã làm:**
+  - **Tạo mới danh mục hãng `/collections/sunhunk` (`id=1004924542`, 393 từ):** Không tranh từ khóa `"cẩu gập siêu trọng"` với `/collections/cau-gap-sieu-trong` (`pos 4,6`); gắn đủ **12/12 sản phẩm Sunhunk** (6 SP cũ + 6 SP mới Giai đoạn B); cập nhật trực tiếp SEO Title & Meta Description trong Haravan Admin (`Title: Cẩu Sunhunk & Xe Tải Gắn Cẩu Sunhunk Chính Hãng`, `Meta: 147 ký tự kèm 0918 666 480`).
+  - **Cập nhật Menu `xe-cau-chuyen-dung` (`id=10001808989`, `CẨU CHUYÊN DÙNG & CẨU GẬP` — dùng chung Mega Menu Desktop & Mobile Drawer):** Chèn mục **`Cẩu Sunhunk` → `/collections/sunhunk`** vào vị trí **#7** (ngay sau *Cẩu gập Sany Palfinger* và trước *Cẩu gập siêu trọng Sunhunk*; tổng `13 → 14` mục).
+  - **Cập nhật Sidebar danh mục trang chủ (`snippets/section-collections.liquid`, theme `1001128209`):** Thêm **`sunhunk|Cẩu Sunhunk,`** ngay sau *Cẩu Gập Palfinger* (`26 → 27` mục, hiển thị tự động `Cẩu Sunhunk (12)`).
+- **Kiểm tra live:** `/collections/sunhunk` `HTTP 200`, đúng `<title>`/`<meta>`, hiển thị đủ 12/12 SP; `5/5` danh mục liên quan `HTTP 200`; chụp ảnh nghiệm thu trực quan Mega Menu Desktop & Sidebar trang chủ; đã gửi lại `sitemap.xml` GSC và cập nhật `phan-vai-url.csv` & `da-lam.csv`.
+- **Việc tiếp theo khi làm tiếp:** Tạo Pillar `/pages/cau-sunhunk` (khối thẻ SP `H4.17`) và triển khai Giai đoạn C (4 Blog ngắn có ảnh 4:3, giãn cách đăng 7 ngày/bài).
+
 ## 31/12/2026 15:08 — Phục hồi & xóa sạch chữ `Trường Thịnh` trên 8 ảnh gốc đẹp cho 6 SP Giai đoạn B (Antigravity)
 - **Yêu cầu:** Tận dụng lại các ảnh gốc đẹp bị bỏ sót do dính biển hiệu `Trường Thịnh` — xóa sạch chữ thay vì loại bỏ ảnh.
 - **Đã xử lý & xuất chuẩn `1200×900` (4:3, 191–217 KB):**

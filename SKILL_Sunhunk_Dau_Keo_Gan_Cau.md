@@ -61,7 +61,7 @@ source_reference: https://truongthinhmotors.com/san-pham/dau-keo-gan-cau-766
 | Hành động | Tầng | URL | Vai trò / Từ khóa chính | Cấm nhắm / Lưu ý |
 | :---: | --- | --- | --- | --- |
 | **TẠO MỚI** | T2 Pillar con | `/pages/cau-sunhunk` | `cẩu sunhunk là gì`, `xuất xứ sunhunk`, `cách đọc mã K/S/H` *(kèm khối thẻ SP `H4.17`)* | Không nhắm `"cẩu gập siêu trọng"` trần, không ghi số đếm cứng |
-| **TẠO MỚI** | T5 Collection hãng | `/collections/sunhunk` | `cẩu sunhunk`, `xe tải gắn cẩu sunhunk` *(300–600 từ thương mại)* | Không tranh `"cẩu gập siêu trọng"` với `cau-gap-sieu-trong` |
+| **✅ ĐÃ TẠO (31/12/2026)** | T5 Collection hãng | `/collections/sunhunk` (`id=1004924542`) | `cẩu sunhunk`, `xe tải gắn cẩu sunhunk` *(393 từ, gắn đủ 12/12 SP Sunhunk, đã lên Mega Menu + Mobile Drawer + Sidebar trang chủ)* | Không tranh `"cẩu gập siêu trọng"` với `cau-gap-sieu-trong` |
 | **GIỮ + RÀ** | T5b Chuyên đề | `/collections/dau-keo-gan-cau` | `đầu kéo gắn cẩu` *(Palfinger, Sany Palfinger & Sunhunk)* | **Giữ 300–600 từ** — cấm dán bài 2.600 từ vào chân trang |
 | **GIỮ** | T5b Chuyên đề | `/collections/cau-gap` | `cẩu gập robot` | Gắn thêm các SP xe cẩu gập Sunhunk mới |
 | **GIỮ** | T5b Chuyên đề | `/collections/cau-gap-sieu-trong` | `cẩu gập siêu trọng` (60–185T) | Đang `pos 4,6` — giữ nguyên slug & title! |
