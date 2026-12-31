@@ -1,6 +1,17 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 31/12/2026 12:52 — Nâng cấp ảnh 4:3 & lọc lỗi cho 14 SP Sunhunk / Đầu kéo Palfinger & Sany Palfinger + đẩy Instruction lên GitHub (Antigravity)
+- **Yêu cầu:** Nâng cấp chất lượng ảnh các bài viết sẵn có (chỉ loại thương hiệu `Trường Thịnh`, giữ `Shacman`/`Ritavõ`, chuẩn `4:3 1200×900`) và đưa Instruction tinh giản (`SKILL_Sunhunk_Dau_Keo_Gan_Cau.md`) lên GitHub để làm tiếp các phần sau.
+- **Đã hoàn thành Giai đoạn A trên Haravan (giữ nguyên URL 14/14 SP, 0 ảnh `body_html` hỏng):**
+  - **4 mẫu siêu trọng Sunhunk (`K2680`, `H3480`, `H7280`, `H8280`):** Gỡ sạch ảnh sai model (`H8280/H5280` trong `K2680`, 3 ảnh `H8280` trong `H7280`), ảnh AI trong `H3480` và ảnh lệch tỷ lệ; thay bằng **19 ảnh gốc chính hãng `hctm.com.cn` (4K–6K)** xử lý chuẩn `1200×900` (75–175 KB).
+  - **`dau-keo-shacman-s6000-gan-cau-gap-sunhunk-k268`:** Nén 4 ảnh nặng (`#4/#6/#7/#8` → 172–184 KB), giữ nguyên logo `RITAVÕ`/`SHACMAN`, **đã gắn vào `/collections/dau-keo-gan-cau` & `/collections/cau-gap`** (hết mồ côi collection).
+  - **Xử lý thương hiệu Trường Thịnh & lỗi model:** Gỡ 2 ảnh sai `PK18500` & dính chữ `TRUONG THINH` trên `dau-keo-howo-6x4-cau-gap-palfinger-pk32080c`; **xóa sạch chữ `M TRUONG THINH` trên kính chắn gió `#1`** của `dau-keo-gan-pk32080` (UD Quester).
+  - **Tối ưu dung lượng:** Nén toàn bộ ảnh nặng ở `Daewoo CL4TF` (656/720 KB → 221/241 KB), `Isuzu Giga` (`#2/#3`), `FAW JH6` (684–1.076 KB → 198–229 KB), `UD Quester` (611–851 KB → 170–274 KB), `FAW J6P SPK18500` (**3,39 MB & 3,33 MB → 205 KB**, giảm ~6,9 MB/lượt tải).
+  - **Đã thêm Instruction chuẩn vào repo:** `SKILL_Sunhunk_Dau_Keo_Gan_Cau.md` (chốt phạm vi tinh giản 1 Pillar + 1 Collection + 9 SP mới + 4 Blog có ảnh 4:3 giãn cách 7 ngày/bài).
+- **Kiểm tra live:** `64/64` ảnh gallery HTTP 200 · `0` ảnh `body_html` hỏng · `0` ảnh trùng · `0` ảnh `>295 KB` (tổng 9,57 MB) · `0` dấu vết `Trường Thịnh` · `dau-keo-shacman-s6000-gan-cau-gap-sunhunk-k268` đã hiện trong cả `dau-keo-gan-cau` & `cau-gap`.
+- **Việc dở dang (làm tiếp sau theo `SKILL_Sunhunk_Dau_Keo_Gan_Cau.md`):** Tạo `/pages/cau-sunhunk` & `/collections/sunhunk`, gắn 6 SP Sunhunk cũ vào `/collections/sunhunk`, viết 9 SP mới (Giai đoạn B) và 4 Blog ngắn giãn cách 7 ngày/bài (Giai đoạn C).
+
 ## 31/12/2026 10:48 — Thay khối Logo đối tác cuối trang chủ bằng khối 8 Bài Blog Tương Tác Cao Nhất (Antigravity)
 - **Yêu cầu:** Gỡ dải logo đối tác (`section-brand`) ở cuối trang chủ và thay bằng khối bài Blog có tương tác tốt nhất kèm ảnh đại diện/logo của từng bài.
 - **Tuyển chọn theo dữ liệu GSC 90 ngày thực tế (`phan-vai-url.csv` — tổng 725 lượt nhấp / 27.738 lượt hiển thị):**
