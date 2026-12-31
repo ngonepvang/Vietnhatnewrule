@@ -1,6 +1,25 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 31/12/2026 10:30 — Chuẩn hóa toàn bộ Hệ thống Menu, Mega Menu 5 cột, Mobile Drawer & Giao diện Trang chủ (Antigravity)
+- **Yêu cầu:** Rà soát và nâng cấp Menu + giao diện `vietnhatcorp.net` để hiển thị đủ toàn bộ danh mục sản phẩm đang kinh doanh (đặc biệt cụm mới Máy xúc điện LiuGong, Máy xúc đào LiuGong, Xe tải điện, Búa đóng cọc STARKE, Xe bơm bê tông, Xe cứu hộ, Xe nâng đầu, Xe nâng người, Cẩu cũ...).
+- **Sao lưu trước khi sửa:** Lưu trọn bộ JSON cấu hình 8 Menu gốc, `settings_data.json` và 16 tệp Liquid/HTML/SCSS gốc của theme `Customize WD - 16/09/2023` (`id=1001128209`) tại `C:\Users\ADMIN\HaravanBackup\menu_theme_20261231`.
+- **Đã tái cấu trúc toàn bộ 8 Menu Haravan (0 link trùng, 0 link hỏng trỏ về `/`):**
+  - **Mega Menu `SẢN PHẨM` nâng thành 5 cột link đầy đủ (63 mục, thay cột 5 ảnh "PHỤ TÙNG" bị trùng bằng nhóm sản phẩm thật):**
+    1. `XE TẢI GẮN CẨU` (15 mục — đủ 7 hãng cẩu, đầu kéo gắn cẩu, đủ 5 dải tải trọng 3T→15–22T & Bảng giá).
+    2. `CẨU CHUYÊN DÙNG & CẨU GẬP` (13 mục — cẩu lốp, cẩu xích, cẩu mini, cẩu tháp, Palfinger, Sany Palfinger, Sunhunk, LiuGong, Zoomlion, XCMG, Sany, cho thuê cẩu 800–4.000T).
+    3. `MÁY XÚC & NỀN MÓNG` (11 mục — Máy xúc điện LiuGong + cẩm nang, Máy xúc đào LiuGong, Xe bơm bê tông Zoomlion, trọn bộ Búa đóng cọc STARKE thủy lực/diesel/rung + Khoan cọc nhồi & xi măng đất).
+    4. `XE ĐIỆN & MÔI TRƯỜNG` (9 mục — tạo mới menu `xe-dien-moi-truong`: Xe tải điện & Đầu kéo điện, Xe thu gom rác điện Mingma, Xe môi trường, Xe phun nước rửa đường, Xe chữa cháy cứu hỏa & cẩm nang PCCC).
+    5. `XE CHUYÊN DÙNG & XE NỀN` (15 mục — Xe nâng đầu, Xe cứu hộ giao thông, Xe nâng người & SOCAGE, Xe chở thức ăn chăn nuôi, Xe ben, Sát-xi & 7 hãng xe nền Hino/Isuzu/Hyundai/Chenglong/Dongfeng/FAW/Thaco).
+  - **Thêm mới Dropdown `XE CẨU CŨ` (6 mục):** Tất cả xe cẩu cũ, Cẩu Nhật bãi, Cẩu Trung Quốc, Cẩu lốp cũ, Cẩu xích cũ, Bảng giá xe cẩu cũ.
+  - **Chuẩn hóa Dropdown `PHỤ TÙNG - PHỤ KIỆN` (6 mục):** Thay các tiêu đề SEO quá dài bằng nhãn gọn rõ (Tất cả phụ tùng, Mâm quay toa xe tải gắn cẩu, Phụ tùng máy công trình, Thủy lực Hyva, 2 cẩm nang chọn mâm quay toa).
+  - **Sửa sạch Footer (3 cột `ĐIỀU HƯỚNG` / `XE CHUYÊN DÙNG` / `XE CẨU & TẢI TRỌNG`):** Sửa link hỏng `/collections/xe-cuu-ho-giao-thong/Cứu-hộ` → `/collections/xe-cuu-ho-giao-thong`, sửa `/collections/cac-xe-khac` → danh mục thật, bỏ link `/pages/wishlist` 404 ở icon tài khoản.
+- **Đã nâng cấp giao diện Theme (`snippets/menu.liquid`, `layout/theme.liquid`, `assets/timber.scss.liquid`, `snippets/section-collections.liquid`, `snippets/section-product-new2.liquid`, `templates/index.liquid`, `config/settings.html`, `config/settings_data.json`):**
+  - **Sửa lỗi nghiêm trọng trên Mobile Drawer (`layout/theme.liquid`):** Sửa cú pháp Liquid `linklists[settings[mega_col]]` bị rỗng 0 link thành 63 link hoạt động đầy đủ trên di động (tăng `max-height` mở rộng menu mobile & phân cấp màu sắc dễ bấm).
+  - **Mở rộng Mega Menu full-width 100% khung header:** Cân 5 cột đều nhau 20%, tiêu đề cam `#ff9f00` thẳng hàng, chữ thường có dấu dễ đọc, tự cuộn nếu màn hình thấp.
+  - **Nâng cấp Trang chủ:** Mở rộng cột `DANH MỤC` bên trái từ 9 lên **26 danh mục** kèm số sản phẩm tự động (khớp chiều cao khối sản phẩm bên phải); bật thêm khối trưng bày **`MÁY XÚC ĐIỆN LIUGONG — XÚC ĐÀO & XÚC LẬT ĐIỆN`** (12 mẫu ảnh HD); sửa chính tả khối `"Tại sao chọn chúng tôi?"` (`Cữa hàng`, `cam kêt`, `tân nơi`, `bảo hàng`).
+- **Kiểm tra live & nghiệm thu:** Chụp ảnh kiểm duyệt trực quan Desktop (Mega Menu, 2 Dropdown, toàn trang chủ, Footer) và Mobile Drawer; kiểm tra **81/81 liên kết nội bộ trên Header/Mobile/Sidebar/Footer đạt HTTP 200 (0 lỗi 404)**; đồng bộ Drive & push Git `ban-ngay-21`.
+
 ## 30/12/2026 17:28 — Nâng cấp toàn bộ 54 ảnh gốc HD thực tế từ nguồn LiuGong quốc tế cho 17 SP + Pillar + 3 Blog Máy Xúc Điện (Antigravity)
 - **Yêu cầu:** Thay thế toàn bộ ảnh thumbnail cũ chất lượng thấp bằng ảnh gốc độ phân giải cao tìm trên mạng/nguồn chính hãng LiuGong (giữ nguyên logo LiuGong, bỏ sạch watermark đại lý khác).
 - **Đã làm:** Thu thập, kiểm duyệt trực quan từng tấm (contact sheet) và xử lý **54 ảnh HD chuẩn 4:3 (`1200×900`)** cho đủ 17/17 model (2–4 góc chụp thực tế công trường & studio sáng sạch/model, loại bỏ hoàn toàn ảnh có watermark `MASCUS`, `Hải Âu`, `machines4u`, `Alibaba`).
