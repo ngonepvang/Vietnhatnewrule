@@ -1,6 +1,16 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 02/01/2027 14:35 — Tạo mới & xuất bản sản phẩm UD Quester CGE 350 (8×4) gắn cẩu Dongyang SS2725LB 12 tấn (Antigravity)
+- **Yêu cầu:** Lấy bài xe tải gắn cẩu UD Trucks Quester CGE 350 (8×4) lắp cẩu Dongyang SS2725LB 12 tấn 5 khúc từ nguồn `ototruongphat.com.vn` + 6 ảnh local `UD SS2725LB`, chuẩn hóa cho `vietnhatcorp.net` sau khi chủ web duyệt phương án.
+- **Đã triển khai:**
+  - **Xử lý ảnh sạch 100%:** Xóa sạch dấu ngôi sao Gemini trên cả 6 ảnh local (`1200×900` JPG `174–190 KB`, `ud-quester-8x4-cau-dongyang-ss2725lb-1..6.jpg` làm gallery chính); tải & chuẩn hóa 4 ảnh chi tiết hãng (`khung-gam-8x4`, `dong-co-gh8e-350-euro5`, `noi-that-cabin`, `vo-lang-dong-ho`, `1200×900`) lên Haravan Files để minh họa trong thân bài (không đưa vào gallery chính).
+  - **Tạo mới & xuất bản sản phẩm (`id=1079080629`, LIVE `HTTP 200`):** `/products/ud-quester-8x4-cau-dongyang-ss2725lb-12-tan`, `price: 0` (hiển thị Liên hệ), `inventory_management: null`, biến thể `UD Quester CGE 350 8×4 + SS2725LB (12 tấn, 5 khúc)` (`SKU: UD-8X4-SS2725LB-12T`), gắn đủ 3 Collection (`xe-tai-gan-cau`, `dongyang`, `xe-tai-gan-cau-10-13-tan`).
+  - **Nội dung & chuẩn hóa kỹ thuật (`kiem_tra.py van-phong: ĐẠT`):** Sạch 100% thương hiệu nguồn (`Trường Phát`, `Mr. Khanh`, `0909`, mã kiểu loại cơ sở đóng thùng); chốt bộ tải `10.700 kg` / tổng tải `30.000 kg` / lòng thùng `8.250 × 2.350 × 625 mm` tham khảo; không ghi *"nhập khẩu Nhật Bản"*; đồng bộ thông số cẩu `SS2725LB` theo VIPEC–DY (`12.000 kg @ 2 m`, `29 tấn·m`, `20,2 m`, chân `6,2 / 5,36 m`) kèm đối chiếu song song tài liệu hãng (`10.000 kg @ 3 m`, `1.700 kg @ 12,8 m`); 7/7 ảnh thân bài độc lập `1200×900`, `0` lặp.
+  - **SEO Admin & Hub-Spoke:** Ghi trực tiếp SEO Title (`Xe tải UD Quester 8×4 gắn cẩu Dongyang SS2725LB 12 tấn`) & Meta Description (`157` ký tự) trong Haravan Admin (`update-seo-any.mjs`). Cập nhật liên kết ngược trên cả 4 Hub Dongyang (`kiem_tra.py noi-dung: ĐẠT` cả 4): `/collections/dongyang`, `/collections/xe-tai-gan-cau-10-13-tan`, `/pages/cau-dongyang` (bổ sung thẻ thứ 8 cân đều 4×2) và `/blogs/news/cau-dongyang-ss2725lb-12-tan` (`author: "Cao Hà"`, `tags: ""`).
+- **Kiểm tra live & GSC:** Live `HTTP 200`, `<title>`/`<meta>` khớp chuẩn, `7/7` ảnh thân bài `1200×900` (`broken=0`), `14/14` link nội bộ `HTTP 200`, mobile `390px` `overflow=0`, duyệt trực quan 6 ảnh chụp desktop/mobile/Pillar; đã gửi lại `sitemap.xml` GSC (`ok: true`, `635` URL).
+- **Chờ chủ web bổ sung khi có xe giao:** Giấy chứng nhận đăng kiểm thực tế (tự trọng, tải chính thức, lòng thùng) và giá công khai nếu muốn hiển thị.
+
 ## 02/01/2027 09:38 — Rà live 43 dòng `title-seo-can-dan.csv`, cập nhật 14 Title SEO lỗi/cũ & đóng dứt điểm backlog Title (Antigravity)
 - **Yêu cầu:** Rà live toàn bộ 43 dòng còn `title_nen_dan` trong `title-seo-can-dan.csv` và xử lý dứt điểm (AI tự dán trong Haravan Admin, chủ web không cần dán tay).
 - **Đã phân loại & xử lý (không đụng 2 trang mạnh `XGC50`, `Kobelco 7080` và 27 trang có Title đang tốt):**
