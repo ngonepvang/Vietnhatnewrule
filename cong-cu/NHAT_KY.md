@@ -1,6 +1,14 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 02/01/2027 16:12 — Đồng bộ giá 1,65 tỷ & tải 7.200 kg của Chenglong M3 HLC-5014 trên 3 trang sản phẩm anh em (Antigravity)
+- **Yêu cầu:** Đồng bộ 3 trang sản phẩm còn trích so sánh theo giá/tải cũ của Chenglong M3 (`1,6 tỷ / 7.500 kg / 9,87 m / 213 triệu/tấn`).
+- **Đã triển khai (đã sao lưu bản gốc tại `C:\Users\ADMIN\HaravanBackup`, giữ nguyên Title/Slug/ảnh/link):**
+  - `/products/dongfeng-b180-gan-cau-hlc-5014-5-tan` (`id=1035340146`): đổi so sánh sang `"Chênh có 50 triệu"` / `"Rẻ hơn M3 50 triệu"`, tải nhỉnh `"6 tạ"`, thẻ M3 `"Từ 1,65 tỷ, chở 7.200 kg"`.
+  - `/products/xe-tai-jac-9-tan-gan-cau-hyundai-5-tan-hlc5014` (`id=1071150279`): cập nhật thanh so sánh giá/tải (`1,65 tỷ · 7.200 kg`, `~229 triệu/tấn` vs JAC `221 triệu/tấn`), chiều dài xe (`9,745 m`), tỉ lệ thanh phần trăm và thẻ liên kết M3.
+  - `/products/xe-tai-jac-n900-gan-cau-soosan-scs334` (`id=1076235571`): cập nhật biểu đồ chi phí/tấn của M3 thành `229 triệu mỗi tấn` (`1,65 tỷ, 7.200 kg`, `width:94.6%`) và mốc cập nhật `02/01/2027`.
+- **Kiểm tra live & GSC:** `kiem_tra.py van-phong: ĐẠT` cả 3/3; `kiem_tra.py noi-dung`: 0 mất ảnh/link/độ dài; cả 3 URL live `HTTP 200`, `missing=[]`, `stale=[]`; gửi lại `sitemap.xml` GSC và đồng bộ GitHub + Google Drive.
+
 ## 02/01/2027 15:43 — Cập nhật thông số đăng kiểm mới & giá 1,65 tỷ cho Chenglong M3 gắn cẩu Everdigm HLC-5014 5 tấn (Antigravity)
 - **Yêu cầu:** Cập nhật `/products/chenglong-m3-gan-cau-hlc-5014-5-tan` theo Giấy chứng nhận kiểu loại mới số `12350/NVICC09-01/26-00` (cấp `25/09/2026`, hiệu lực đến `25/09/2029`, đạt `QCVN 09:2024/BGTVT`, TT `55/2024/TT-BGTVT`) và đổi giá mới thành **`1,650 tỷ`** (`1.650.000.000 đ`).
 - **Đã triển khai (sao lưu bản gốc trước khi sửa tại `C:\Users\ADMIN\HaravanBackup`):**
