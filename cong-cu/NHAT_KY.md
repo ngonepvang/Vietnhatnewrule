@@ -1,6 +1,13 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 02/01/2027 09:38 — Rà live 43 dòng `title-seo-can-dan.csv`, cập nhật 14 Title SEO lỗi/cũ & đóng dứt điểm backlog Title (Antigravity)
+- **Yêu cầu:** Rà live toàn bộ 43 dòng còn `title_nen_dan` trong `title-seo-can-dan.csv` và xử lý dứt điểm (AI tự dán trong Haravan Admin, chủ web không cần dán tay).
+- **Đã phân loại & xử lý (không đụng 2 trang mạnh `XGC50`, `Kobelco 7080` và 27 trang có Title đang tốt):**
+  - **Cập nhật trực tiếp 14/14 Title SEO qua Playwright (`update-seo-any.mjs`, `failed=[]`):** 3 trang cắt cụt (`STARKE LH65–LH145`, `STARKE PH350X/PH800X/PH1200Z`, `Nippon Sharyo DH608-120M`), 1 trang sai đơn vị (`LiuGong LTC1000L5` `"đối trọng 31,5m"`), 3 trang chính tả `"Cẩu gấp"` + đồng bộ 4 mẫu Sunhunk siêu trọng (`K2680`, `H3480`, `H7280`, `H8280`), 3 trang còn năm cũ `2025/2026` (`Isuzu FVR 13 Khối`, `Sany STC550T`, `XCMG XGC45`, cộng `Chenglong M3` `"2026"` = 4!), 2 trang lặp từ / thiếu mã (`JAC N750 Plus E5`, `Dongfeng KL340 HLC-12015`).
+  - **Kiểm tra live:** **`14/14` `<title>` khớp chính xác 100%**.
+  - **Đóng backlog:** Làm sạch toàn bộ 43 dòng `title_nen_dan` trong `title-seo-can-dan.csv` (`remaining_non_empty = 0`).
+
 ## 31/12/2026 17:13 — Trả lại khoảng cách dòng gốc của menu dọc trang sản phẩm & Blog (`changeSet: 175`, Antigravity)
 - **Yêu cầu:** Menu dọc sau khi thêm CSS `flex`/`line-height` bị xít nhau quá — trả về y nguyên độ thoáng cũ, chỉ giữ rút gọn 7 tên danh mục dài để khỏi chờm ra.
 - **Đã sửa (`templates/product.liquid` & `snippets/blog-sidebar.liquid`):** Gỡ toàn bộ inline style `flex`/`line-height` và thẻ `<span>` thừa; khôi phục đúng markup gốc (`rowHeight = 38px`), chỉ giữ lại `case collection.handle` rút gọn 7 nhãn dài (`title` tooltip vẫn giữ nguyên tên đầy đủ, SEO `<title>`/H1 các Collection không đổi).
