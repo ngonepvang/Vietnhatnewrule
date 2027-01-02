@@ -1,6 +1,17 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 02/01/2027 15:28 — Tạo mới & xuất bản sản phẩm Xe Quét Đường 5 Khối Isuzu Fulongma FLM5070TSLQL6 (Antigravity)
+- **Yêu cầu:** Lấy bài xe quét đường 5 khối Fulongma từ `thegioixechuyendung.vn/xe-quet-duong-5-khoi-fulongma/` kết hợp Giấy chứng nhận Đăng kiểm `25KOT/420768` (29/12/2025), chuẩn hóa và xuất bản lên `vietnhatcorp.net` theo Plugin v2.0.0 (thông số lấy theo phiếu đăng kiểm, ảnh tách Gallery + Haravan Files, giá để `0`).
+- **Đã triển khai:**
+  - **Xử lý ảnh sạch 100% (8/8 ảnh `1200×900` JPG `180–198 KB`, 0 blur padding, 0 trùng lặp):** 4 ảnh thực tế nhà máy có logo Minh Hải Auto (`xe-quet-duong-5-khoi-fulongma-flm5070tslql6-1..4.jpg`, xử lý khung 4:3 sạch nền sàn bê tông) làm Gallery sản phẩm; 4 ảnh chi tiết chính hãng Fulongma (`cabin-isuzu-4kh1`, `goc-truoc-trai-7300kg`, `mieng-hut-chan-khong-sau`, `goc-sau-thung-inox`) upload riêng lên Haravan Files (`/settings/files`) minh họa thân bài.
+  - **Tạo mới & xuất bản sản phẩm (`id=1079082488`, LIVE `HTTP 200`):** `/products/xe-quet-duong-5-khoi-isuzu-fulongma-flm5070tslql6`, `price: 0` (hiển thị Liên hệ), `inventory_management: null`, biến thể `Isuzu 4KH1CN6LB · Fulongma FLM5070TSLQL6` (`SKU: FLM5070TSLQL6-ISUZU-5M3`), Thương hiệu `Fulongma`, Chủng loại `Xe môi trường`, gắn đủ 2 Collection (`/collections/xe-mt`, `/collections/isuzu`).
+  - **Nội dung & đối chiếu pháp lý (`kiem_tra.py van-phong: ĐẠT`):** Sạch 100% thông tin nguồn (`VNEU`, `thegioixechuyendung`, `0912 39 8586`) và bảo mật tuyệt đối số khung/số máy/tờ khai hải quan trên GCN; toàn bộ thông số cốt lõi lấy chính thức từ GCN `25KOT/420768` (tự trọng `4.870 kg`, tải chở `2.300 kg`, tổng tải `7.300 kg` lái được bằng C1, kích thước `5.845 × 1.990 × 2.370 mm`, trục `3.360 mm`, máy `4KH1CN6LB` `2.999 cm³` `88 kW`, lốp `7.00R16`, 02 chỗ ngồi, đạt TT `54/2024/TT-BGTVT`); tách riêng mục tham khảo hệ quét hút theo `fulongmagroup.com`.
+  - **SEO Admin & Hub-Spoke:** Ghi trực tiếp SEO Title (`Xe Quét Đường 5 Khối Isuzu Fulongma FLM5070TSLQL6: Thông Số`, 59 ký tự) & Meta Description (156 ký tự kèm `0918 666 480`) trong Haravan Admin (`update-seo-any.mjs`). Cập nhật liên kết ngược 2 chiều trên cả 3 Hub (sao lưu tại `C:\Users\ADMIN\HaravanBackup` & `kiem_tra.py noi-dung: ĐẠT` cả 3): `/collections/xe-mt` (kèm sửa lỗi thừa `› ›` breadcrumb), `/collections/isuzu` và `/products/may-quet-duong-mini-fulongma-flmsd22c` (thành lưới 10 thẻ cân đối 5×2).
+- **Kiểm tra live & GSC:** Live `HTTP 200`, `<title>`/`<meta>` khớp chuẩn, 8/8 ảnh thân bài `1200×900` (`broken=0`, `0` lặp), 9/9 link nội bộ `HTTP 200`, 3/3 Hub nhận link ngược, mobile `390px` `overflow=0`, duyệt trực quan 7 ảnh chụp desktop/mobile; đã gửi lại `sitemap.xml` GSC (`ok: true`, `635` URL).
+- **Chờ bổ sung sau (nếu cần):** Giá công khai (nếu muốn hiện), dự án bàn giao thực tế (tên/SL/năm) và video vận hành thực địa.
+
+
 ## 02/01/2027 14:35 — Tạo mới & xuất bản sản phẩm UD Quester CGE 350 (8×4) gắn cẩu Dongyang SS2725LB 12 tấn (Antigravity)
 - **Yêu cầu:** Lấy bài xe tải gắn cẩu UD Trucks Quester CGE 350 (8×4) lắp cẩu Dongyang SS2725LB 12 tấn 5 khúc từ nguồn `ototruongphat.com.vn` + 6 ảnh local `UD SS2725LB`, chuẩn hóa cho `vietnhatcorp.net` sau khi chủ web duyệt phương án.
 - **Đã triển khai:**
