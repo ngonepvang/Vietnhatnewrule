@@ -1,6 +1,14 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 02/01/2027 16:40 — Nâng cấp toàn bộ ảnh 4:3 ~160KB (bỏ chữ TQ/watermark) cho 28/28 sản phẩm danh mục Xe Thu Gom Rác Điện (Antigravity)
+- **Yêu cầu:** Thay thế ảnh yếu/cắt nền nhỏ/dính chữ Trung Quốc và bổ sung thêm ảnh thực tế đẹp (tham khảo `mingma.vn` và các hãng cùng mẫu `xwqchina`, `electricgarbagetruck`, `sdluhuan`, `by-enviro`, `marshell`), xóa sạch chữ Trung Quốc, chuẩn hóa `4:3` (`1200×900`, ~`160 KB`, không viền mờ) cho toàn bộ 28 sản phẩm trong `/collections/xe-thu-gom-rac-dien`.
+- **Đã triển khai (đã sao lưu bản gốc tại `C:\Users\ADMIN\HaravanBackup\2027-01-02_collection_xe-thu-gom-rac-dien_28_products.json`):**
+  - **Xử lý sạch & xuất chuẩn `126` ảnh `1200×900` JPG progressive (trung bình `159.6 KB`, 0 viền mờ, 0 chữ Trung Quốc, 0 logo/watermark ngoài):** Xử lý dứt điểm các bài trước đây lộ chữ Trung Quốc lớn (`xe-phun-rua-cao-ap-day-tay-va-m1`, `xe-thu-gom-rac-dien-2-tan-lithium-2-khoi`, `xe-thu-gom-rac-chay-dien-500kg`, `xe-tai-dien-ben-tu-do-3-banh-900kg`) và bổ sung ảnh thực tế đa góc nhìn cho các bài trước đây chỉ có 1–2 ảnh nhỏ (`xe-dien-3-banh-cho-3-thung-660l` 1→4 ảnh, `xe-quet-duong-mini-yx-14c-14a-1360a` 2→5 ảnh, `xe-quet-duong-cong-nghiep-2m2-2m5` 2→5 ảnh, `xe-thu-gom-rac-thong-minh-3-7-khoi` 2→4 ảnh, `xe-rua-ap-luc-cao-dien-m2-m3` 2→4 ảnh, `xe-dien-bon-banh-phun-rua-cao-ap` 2→4 ảnh, `xe-dien-3-banh-thu-gom-rac-400l` 2→4 ảnh, `xe-thu-gom-rac-chay-dien-thung-inox` 2→5 ảnh...).
+  - **Duyệt trực quan 100% ảnh trước khi đăng** qua contact sheet `out_qa_1_14.jpg`, `out_qa_15_28.jpg` và `micro_6_qa.jpg`.
+  - **Xuất bản không gián đoạn trên Haravan (`28/28` SP):** Tải mới `126` ảnh → cập nhật đồng bộ `body_html` (đổi khung Hero `aspect-ratio:4/3` chống cắt đầu/đáy, bổ sung khối ảnh Flexbox 2 cột cân đối cho bài thiếu ảnh, giữ nguyên 100% nội dung/thông số/link, `28/28` đạt `kiem_tra.py van-phong`) → gỡ sạch `86` ảnh cũ thừa/dính chữ TQ khỏi Gallery.
+- **Kiểm tra live, GSC & đồng bộ:** Live `28/28` URL sản phẩm + `/collections/xe-thu-gom-rac-dien` đều `HTTP 200`, `broken=0`, `dup=0`, Mobile `390px` `maxOverflow=0`, đã duyệt trực quan ảnh chụp Desktop/Mobile và lưới danh mục; đã gửi lại `sitemap.xml` GSC (`ok: true`, `635` URL), chạy `kiem_tra.py repo: ĐẠT` và đồng bộ GitHub (`ban-ngay-21`) + Google Drive.
+
 ## 02/01/2027 16:12 — Đồng bộ giá 1,65 tỷ & tải 7.200 kg của Chenglong M3 HLC-5014 trên 3 trang sản phẩm anh em (Antigravity)
 - **Yêu cầu:** Đồng bộ 3 trang sản phẩm còn trích so sánh theo giá/tải cũ của Chenglong M3 (`1,6 tỷ / 7.500 kg / 9,87 m / 213 triệu/tấn`).
 - **Đã triển khai (đã sao lưu bản gốc tại `C:\Users\ADMIN\HaravanBackup`, giữ nguyên Title/Slug/ảnh/link):**
