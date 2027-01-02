@@ -45,6 +45,7 @@
 - XCMG XCA500, XCA1600: thiếu catalogue và bảng tải; XCA500 thiếu cân nặng từng cấu hình.
 - XCMG XCA700: số lấy từ tài liệu hãng bản 1/2023 dành cho Úc, máy bán ở VN có thể khác động cơ và đối trọng.
 - Ảnh thật cần: XCA100 (4 trục; 7 ảnh cũ là XCT100/XCT130), XCA500, XCA700, XCA1600 không dính logo đơn vị khác.
+- UD Quester CGE 350 8×4 gắn Dongyang SS2725LB (/products/ud-quester-8x4-cau-dongyang-ss2725lb-12-tan): đang ghi tải 10.700 kg, thùng 8.250 × 2.350 × 625 mm tham khảo và giá Liên hệ; cần giấy chứng nhận đăng kiểm thực tế của xe giao (tự trọng, tải chính thức, lòng thùng) và giá bán công khai khi có.
 - Dongyang SS2725LB: catalogue VIPEC (12 tấn ở 2 m) lệch catalogue hãng (10 tấn ở 3 m; 12,8 m: 1.850 và 1.700 kg). Bài đang theo VIPEC đã chốt, dặn khách theo số thấp.
 - Dongyang: LZ1310 cần giấy chứng nhận (thùng 8.360 mm, tải 11.300 kg là dự kiến); HD320 cần giá, đời xe; Hino FM8JW7A cần tự trọng, giấy. Giá L315 2,9 tỷ, LZ1310 2,96 tỷ, 315HP 3,25 tỷ được chia theo tấn ở trang L315: đổi giá thì sửa phép chia.
 - Thaco Ollin gắn UR-V344: hồ sơ tự mâu thuẫn (5.900 + 3.950 vượt tổng tải 9.250 kg; thùng 6.260 mm không vừa xe 8.300 mm). Cần giấy chứng nhận.
