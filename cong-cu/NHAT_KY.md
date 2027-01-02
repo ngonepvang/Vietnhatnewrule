@@ -1,6 +1,19 @@
 # NHẬT KÝ LÀM VIỆC vietnhatcorp.net
 Mới nhất ở trên cùng. Mỗi lần xong một lệnh thì thêm một mục: giờ, chủ web yêu cầu gì, đã làm gì, kết quả kiểm tra, việc dở dang, việc chờ chủ web.
 
+## 02/01/2027 15:43 — Cập nhật thông số đăng kiểm mới & giá 1,65 tỷ cho Chenglong M3 gắn cẩu Everdigm HLC-5014 5 tấn (Antigravity)
+- **Yêu cầu:** Cập nhật `/products/chenglong-m3-gan-cau-hlc-5014-5-tan` theo Giấy chứng nhận kiểu loại mới số `12350/NVICC09-01/26-00` (cấp `25/09/2026`, hiệu lực đến `25/09/2029`, đạt `QCVN 09:2024/BGTVT`, TT `55/2024/TT-BGTVT`) và đổi giá mới thành **`1,650 tỷ`** (`1.650.000.000 đ`).
+- **Đã triển khai (sao lưu bản gốc trước khi sửa tại `C:\Users\ADMIN\HaravanBackup`):**
+  - **Cập nhật trang sản phẩm (`product_id=1050052913`, `variant_id=1112349163`, giữ nguyên Slug & Title gốc theo `phan-vai-url.csv`):**
+    - Mã kiểu loại & tên biến thể: `LZ1161M3ABT/NPU-GC1` → **`LZ1161M3ABT/VHC-TLGC26-HD5T + HLC-5014`** (đổi trực tiếp trong Haravan Admin PUT `200`, `SKU: CLM3-HLC5014`, `inventory_management: null`).
+    - Giá bán: `1.600.000.000 đ` (`1,6 tỷ`) → **`1.650.000.000 đ` (`1,65 tỷ`)**.
+    - Thông số GCN mới: tự trọng `8.305` → **`8.605 kg (4.790 / 3.815)`**; tải chở hàng `7.500` → **`7.200 kg`** (vẫn xếp đủ 6 pallet × 1,2 tấn); phân bổ toàn bộ `16.000 kg` (`6.140 / 9.860` → **`6.210 / 9.790`**); kích thước bao `9.870 × 2.500 × 3.630` → **`9.745 × 2.500 × 3.600 mm`**; lòng thùng `6.700 × 2.350 × 600` → **`6.500 × 2.360 × 650 mm`**; bổ sung phanh đỗ khí nén kết hợp lò xo tích năng trục 2; cập nhật đồng bộ toàn bộ phép tính suy dẫn (`144 bao` xi măng, dư `50 cm` thép 6 m, tầm cuối thùng `6,8–7,3 m`, nhẹ hơn B180 `600 kg`, quá tải `1,2 tấn` khi xếp 7 pallet, vốn trả trước 20–30% `330–495 triệu`, chênh `50 triệu` so với Dongfeng B180).
+    - SEO Admin (`update-seo-any.mjs`, `st=200`): giữ nguyên Title `Xe tải Chenglong M3 gắn cẩu Hyundai Everdigm HLC-5014 5 tấn`, cập nhật Meta Description mới (`152` ký tự: `chở 7.200 kg, thùng 6,5 m, nâng 5 tấn, giá từ 1,65 tỷ`).
+    - `kiem_tra.py van-phong`: **ĐẠT**; `kiem_tra.py noi-dung`: 0 mất ảnh/link/độ dài, chỉ thay đúng 15 số cũ của GCN/giá cũ.
+  - **Đồng bộ bài Hub model (`/blogs/news/cau-hyundai-everdigm-5-tan-hlc-5014`, `article_id=1003081877`, `author: "Cao Hà"`, `tags: ""`):** Cập nhật bảng đối chiếu 5 xe nền & thẻ liên kết cho Chenglong M3 thành `7.200 kg`, lòng thùng `6,50 m`, giá `1,65 tỷ` (`~229 triệu/tấn hàng`); `kiem_tra.py van-phong`: **ĐẠT**. (Hai bảng giá `/blogs/news/bang-gia-xe-tai-gan-cau-hyundai-everdigm` và `/blogs/news/bang-gia-xe-cau-5-tan` đã sẵn mức `1,65 tỷ`).
+- **Kiểm tra live & GSC:** Live Product & Hub đều `HTTP 200`, `<title>`/`<meta>` khớp chuẩn, `0` chuỗi cũ sót lại, `3/3` ảnh thân bài nạp nét (`0` lỗi, `0` lặp), `11/11` link nội bộ `HTTP 200`, mobile `390px` `overflow = 0`, duyệt trực quan 5 ảnh chụp Desktop/Mobile; đã gửi lại `sitemap.xml` GSC (`ok: true`, `635` URL).
+- **Ghi nhận cần đồng bộ tiếp (nếu chủ web duyệt):** 3 trang sản phẩm anh em còn trích so sánh theo giá/tải cũ của Chenglong M3 (`1,6 tỷ / 7.500 kg / 9,87 m / 213 triệu/tấn`): `/products/dongfeng-b180-gan-cau-hlc-5014-5-tan`, `/products/xe-tai-jac-9-tan-gan-cau-hyundai-5-tan-hlc5014` và `/products/xe-tai-jac-n900-gan-cau-soosan-scs334` (đã ghi vào `cho-xu-ly.md`).
+
 ## 02/01/2027 15:28 — Tạo mới & xuất bản sản phẩm Xe Quét Đường 5 Khối Isuzu Fulongma FLM5070TSLQL6 (Antigravity)
 - **Yêu cầu:** Lấy bài xe quét đường 5 khối Fulongma từ `thegioixechuyendung.vn/xe-quet-duong-5-khoi-fulongma/` kết hợp Giấy chứng nhận Đăng kiểm `25KOT/420768` (29/12/2025), chuẩn hóa và xuất bản lên `vietnhatcorp.net` theo Plugin v2.0.0 (thông số lấy theo phiếu đăng kiểm, ảnh tách Gallery + Haravan Files, giá để `0`).
 - **Đã triển khai:**
